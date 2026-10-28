@@ -22,7 +22,7 @@ from hypothesis import given, settings, strategies as st  # noqa: E402
 
 import ing_build  # noqa: E402
 def make_world(label, pre=True):
-    """在临时目录里搭一个可写的仓库副本。pre=True 时数据换成 git HEAD（入库前）的版本。"""
+    """在临时目录里搭一个可写的仓库副本。pre=True 时数据换成 git 提交 ddea0bf（入库前）的版本。"""
     base = tempfile.mkdtemp(prefix="ing_prop_%s_" % label)
     shutil.copytree(os.path.join(ROOT, "scripts"), os.path.join(base, "scripts"),
                     ignore=shutil.ignore_patterns("__pycache__"))
@@ -43,8 +43,11 @@ def make_world(label, pre=True):
     return base
 
 
+PRE_COMMIT = "ddea0bf"   # 入库前的最后一个提交；不能用 HEAD，入库提交之后 HEAD 已是入库后的数据
+
+
 def git_head_bytes(rel):
-    r = subprocess.run(["git", "-C", ROOT, "show", "HEAD:" + rel], capture_output=True)
+    r = subprocess.run(["git", "-C", ROOT, "show", PRE_COMMIT + ":" + rel], capture_output=True)
     if r.returncode != 0:
         raise unittest.SkipTest("无法从 git HEAD 读取 %s（需要 git 仓库）" % rel)
     return r.stdout
