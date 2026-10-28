@@ -111,7 +111,7 @@ diagnose/style.css    诊断页布局（含 @media print）；配色和导航在
 tests/test_engine.js  Node 测试（无依赖）：node tests/test_engine.js
 scripts/screenshot.js 无头 Chrome 冒烟测试 + 截图：node scripts/screenshot.js
 screenshots/          诊断流程 01–05，首页 / 图谱 / 窄屏 06–16，全部祖先与长名称 17–20，高中 21–27，选择性必修 28–31，小学英语 32–35，分享图 38–40，初中英语 43–46，高中英语 51–54
-data/questions.json   题库（6159 题：数学 3355 + 英语 2804，见 docs/questions.md）
+data/questions.json   题库（9099 题：数学 3519 + 语文 1608 + 英语 2896 + 物理 1076；数学与英语的说明见 docs/questions.md）
 ```
 
 ### 测试

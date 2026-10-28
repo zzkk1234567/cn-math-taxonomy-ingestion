@@ -20716,5 +20716,287 @@
     "prerequisiteId": "cnc_p397",
     "strength": "hard",
     "reason": "写毕业赠言之前，要先会围绕一个意思选择材料。"
+  },
+  {
+    "topicId": "cnm_316",
+    "prerequisiteId": "cnm_140",
+    "strength": "hard",
+    "reason": "含30°角的直角三角形性质"
+  },
+  {
+    "topicId": "cnm_316",
+    "prerequisiteId": "cnm_133",
+    "strength": "hard",
+    "reason": "线段垂直平分线的性质"
+  },
+  {
+    "topicId": "cnm_316",
+    "prerequisiteId": "cnm_125",
+    "strength": "hard",
+    "reason": "作垂线构造直角三角形后，用 HL 判定证明全等"
+  },
+  {
+    "topicId": "cnm_316",
+    "prerequisiteId": "cnm_130",
+    "strength": "soft",
+    "reason": "特殊角图形中作辅助线，常用到全等的常见模型"
+  },
+  {
+    "topicId": "cnm_317",
+    "prerequisiteId": "cnm_137",
+    "strength": "hard",
+    "reason": "等腰三角形是最常见的分类背景"
+  },
+  {
+    "topicId": "cnm_317",
+    "prerequisiteId": "cnm_115",
+    "strength": "hard",
+    "reason": "分类讨论求角度时，要用内角和定理列式并检验"
+  },
+  {
+    "topicId": "cnm_318",
+    "prerequisiteId": "cnm_317",
+    "strength": "hard",
+    "reason": "存在性问题要先会按不同情形分类讨论，再逐类检验"
+  },
+  {
+    "topicId": "cnm_318",
+    "prerequisiteId": "cnm_174",
+    "strength": "hard",
+    "reason": "坐标系中用勾股表示距离"
+  },
+  {
+    "topicId": "cnm_318",
+    "prerequisiteId": "cnm_099",
+    "strength": "soft",
+    "reason": "范围问题常转为不等式组"
+  },
+  {
+    "topicId": "cnm_319",
+    "prerequisiteId": "cnm_132",
+    "strength": "hard",
+    "reason": "折叠的性质就是轴对称的性质"
+  },
+  {
+    "topicId": "cnm_319",
+    "prerequisiteId": "cnm_121",
+    "strength": "hard",
+    "reason": "对应边角相等来自全等三角形的性质"
+  },
+  {
+    "topicId": "cnm_320",
+    "prerequisiteId": "cnm_319",
+    "strength": "hard",
+    "reason": "先要找出折叠产生的相等线段"
+  },
+  {
+    "topicId": "cnm_320",
+    "prerequisiteId": "cnm_176",
+    "strength": "hard",
+    "reason": "用勾股定理建立方程"
+  },
+  {
+    "topicId": "cnm_320",
+    "prerequisiteId": "cnm_042",
+    "strength": "soft",
+    "reason": "折叠后列出的方程常需移项合并来求解"
+  },
+  {
+    "topicId": "cnm_321",
+    "prerequisiteId": "cnm_198",
+    "strength": "hard",
+    "reason": "函数的表格、图象、解析式表示"
+  },
+  {
+    "topicId": "cnm_321",
+    "prerequisiteId": "cnm_197",
+    "strength": "hard",
+    "reason": "读取数据和估读图象，需要先会从函数图象中获取信息"
+  },
+  {
+    "topicId": "cnm_321",
+    "prerequisiteId": "cnm_098",
+    "strength": "soft",
+    "reason": "方案比较常转为不等式"
+  },
+  {
+    "topicId": "cnm_322",
+    "prerequisiteId": "cnm_191",
+    "strength": "hard",
+    "reason": "在特殊四边形背景下讨论"
+  },
+  {
+    "topicId": "cnm_322",
+    "prerequisiteId": "cnm_209",
+    "strength": "hard",
+    "reason": "用函数关系式刻画随时间的变化"
+  },
+  {
+    "topicId": "cnm_323",
+    "prerequisiteId": "cnm_071",
+    "strength": "hard",
+    "reason": "需要理解定义、命题的含义"
+  },
+  {
+    "topicId": "cnm_323",
+    "prerequisiteId": "cnm_029",
+    "strength": "soft",
+    "reason": "代入求值是检验理解的常用手段"
+  },
+  {
+    "topicId": "cnm_324",
+    "prerequisiteId": "cnm_323",
+    "strength": "hard",
+    "reason": "先具备读懂新定义的能力"
+  },
+  {
+    "topicId": "cnm_324",
+    "prerequisiteId": "cnm_205",
+    "strength": "hard",
+    "reason": "一次函数解析式与方程联立"
+  },
+  {
+    "topicId": "cnm_324",
+    "prerequisiteId": "cnm_223",
+    "strength": "hard",
+    "reason": "二次函数情形用判别式讨论"
+  },
+  {
+    "topicId": "cnm_325",
+    "prerequisiteId": "cnm_082",
+    "strength": "hard",
+    "reason": "求交点坐标要先会在平面直角坐标系中表示点的坐标"
+  },
+  {
+    "topicId": "cnm_325",
+    "prerequisiteId": "cnm_251",
+    "strength": "hard",
+    "reason": "求圆心坐标和弦的端点，要用垂径定理作垂线取中点"
+  },
+  {
+    "topicId": "cnm_325",
+    "prerequisiteId": "cnm_174",
+    "strength": "hard",
+    "reason": "已知半径和弦的一半，用勾股定理求交点的坐标"
+  },
+  {
+    "topicId": "cnm_326",
+    "prerequisiteId": "cnm_325",
+    "strength": "hard",
+    "reason": "先会求圆的交点与圆心"
+  },
+  {
+    "topicId": "cnm_326",
+    "prerequisiteId": "cnm_256",
+    "strength": "hard",
+    "reason": "求弧围成图形的周长，要先会用弧长公式计算弧长"
+  },
+  {
+    "topicId": "cnm_326",
+    "prerequisiteId": "cnm_244",
+    "strength": "soft",
+    "reason": "描述一个图形如何变成另一个，要会说明旋转的中心和角度"
+  },
+  {
+    "topicId": "cnm_327",
+    "prerequisiteId": "cnm_254",
+    "strength": "hard",
+    "reason": "直径所对的圆周角是直角"
+  },
+  {
+    "topicId": "cnm_327",
+    "prerequisiteId": "cnm_253",
+    "strength": "hard",
+    "reason": "同弧所对圆周角相等"
+  },
+  {
+    "topicId": "cnm_327",
+    "prerequisiteId": "cnm_259",
+    "strength": "hard",
+    "reason": "判断动点在圆上、圆内还是圆外，要用点与圆的位置关系"
+  },
+  {
+    "topicId": "cnm_328",
+    "prerequisiteId": "cnm_327",
+    "strength": "hard",
+    "reason": "动点在圆上运动的前提，是先找出隐含的圆"
+  },
+  {
+    "topicId": "cnm_328",
+    "prerequisiteId": "cnm_111",
+    "strength": "hard",
+    "reason": "三角形三边关系给出最值依据"
+  },
+  {
+    "topicId": "cnm_329",
+    "prerequisiteId": "cnm_320",
+    "strength": "hard",
+    "reason": "在勾股列方程的基础上加入相似"
+  },
+  {
+    "topicId": "cnm_329",
+    "prerequisiteId": "cnm_271",
+    "strength": "hard",
+    "reason": "需要判定并使用相似三角形"
+  },
+  {
+    "topicId": "cnm_330",
+    "prerequisiteId": "cnm_130",
+    "strength": "hard",
+    "reason": "类比探究常用全等与辅助线证明"
+  },
+  {
+    "topicId": "cnm_330",
+    "prerequisiteId": "cnm_271",
+    "strength": "hard",
+    "reason": "一般化后常转为相似关系"
+  },
+  {
+    "topicId": "cnm_330",
+    "prerequisiteId": "cnm_189",
+    "strength": "soft",
+    "reason": "特殊四边形性质是常见背景"
+  },
+  {
+    "topicId": "cnm_192",
+    "prerequisiteId": "cnm_319",
+    "strength": "hard",
+    "reason": "折叠题的第一步是找出折叠的对应关系，即对应点、对应边和对应角"
+  },
+  {
+    "topicId": "cnm_192",
+    "prerequisiteId": "cnm_320",
+    "strength": "hard",
+    "reason": "折叠综合题常设未知线段为 x，在直角三角形中用勾股定理列方程"
+  },
+  {
+    "topicId": "cnm_192",
+    "prerequisiteId": "cnm_329",
+    "strength": "hard",
+    "reason": "折叠后常出现新的相似或全等三角形，需要综合运用比例与对应边求解"
+  },
+  {
+    "topicId": "cnm_192",
+    "prerequisiteId": "cnm_322",
+    "strength": "hard",
+    "reason": "四边形中动点沿边运动时，需要按所在边分段讨论并写出关系式"
+  },
+  {
+    "topicId": "cnm_331",
+    "prerequisiteId": "cnm_279",
+    "strength": "hard",
+    "reason": "测量高度和距离常用仰角、俯角转化为直角三角形"
+  },
+  {
+    "topicId": "cnm_331",
+    "prerequisiteId": "cnm_274",
+    "strength": "hard",
+    "reason": "相似三角形的实际应用"
+  },
+  {
+    "topicId": "cnm_331",
+    "prerequisiteId": "cnm_262",
+    "strength": "soft",
+    "reason": "含圆的测量情境需要切线性质"
   }
 ]

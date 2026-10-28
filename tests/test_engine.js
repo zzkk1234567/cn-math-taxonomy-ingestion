@@ -609,14 +609,14 @@ function bfsAncestors(id) {
   return seen;
 }
 
-test('数据可加载：小学 242 + 初中 315 + 高中必修 143 + 选择性必修 128，没有外部节点；课标含第一学段', () => {
+test('数据可加载：小学 241 + 初中 331 + 高中必修 143 + 选择性必修 128，没有外部节点；课标含第一学段', () => {
   const mathTopics = topics.filter((t) => String(t.id).startsWith('cnm_'));
   const mathDeps = deps.filter((d) => String(d.topicId).startsWith('cnm_'));
-  assert.strictEqual(mathTopics.length, 828);
-  assert.strictEqual(mathDeps.length, 1366);
+  assert.strictEqual(mathTopics.length, 843);
+  assert.strictEqual(mathDeps.length, 1411);
   assert.strictEqual(topics.filter((t) => t.external).length, 0);
-  assert.strictEqual(mathTopics.filter((t) => t.grade <= 6).length, 242);
-  assert.strictEqual(mathTopics.filter((t) => t.grade >= 7 && t.grade <= 9).length, 315);
+  assert.strictEqual(mathTopics.filter((t) => t.grade <= 6).length, 241);
+  assert.strictEqual(mathTopics.filter((t) => t.grade >= 7 && t.grade <= 9).length, 331);
   assert.strictEqual(mathTopics.filter((t) => t.grade === 10 || t.grade === 11).length, 143);
   assert.strictEqual(mathTopics.filter((t) => t.grade >= 12).length, 128);
   assert.strictEqual(mathTopics.filter((t) => t.grade >= 10).length, 271);
@@ -624,6 +624,29 @@ test('数据可加载：小学 242 + 初中 315 + 高中必修 143 + 选择性�
   assert.ok(formal.every((t) => E.isTestable(RG, t.id)));
   assert.ok(stdFile.items.length > 200);
   assert.ok(stdFile.items[0].id.indexOf('cms-2022:1.') === 0);
+  // 新增：cnm_316 至 cnm_331 各出现一次
+  const NEW_MATH_IDS = [];
+  for (let i = 316; i <= 331; i++) NEW_MATH_IDS.push('cnm_' + i);
+  NEW_MATH_IDS.forEach((id) => assert.strictEqual(topics.filter((t) => t.id === id).length, 1, id + ' 应恰好出现一次'));
+  // 新增：cnm_192 的直接先修为 6 个且无重复（新节点 cnm_319、cnm_320、cnm_322、cnm_329 + 原有 cnm_176、cnm_191）
+  const dir192 = deps.filter((d) => d.topicId === 'cnm_192').map((d) => d.prerequisiteId);
+  assert.strictEqual(dir192.length, 6, 'cnm_192 直接先修应为 6 个');
+  assert.strictEqual(new Set(dir192).size, 6, 'cnm_192 直接先修有重复');
+  assert.deepStrictEqual(sorted(dir192), sorted(['cnm_176', 'cnm_191', 'cnm_319', 'cnm_320', 'cnm_322', 'cnm_329']));
+  // 新增：cnm_192 的先修集合（祖先）包含 4 个新节点
+  const anc192 = bfsAncestors('cnm_192');
+  ['cnm_319', 'cnm_320', 'cnm_322', 'cnm_329'].forEach((id) => assert.ok(anc192.has(id), 'cnm_192 先修集合应含 ' + id));
+  // 新增：每个新节点的先修子图以自身结尾，且每条先修边的先修排在后继之前（按数组位置）
+  NEW_MATH_IDS.forEach((id) => {
+    const order = E.subgraph(RG, [id]).nodes;
+    assert.strictEqual(order[order.length - 1], id, id + ' 的先修子图应以自身结尾');
+    const pos = new Map(order.map((x, i) => [x, i]));
+    deps.forEach((d) => {
+      if (!pos.has(d.topicId)) return;
+      assert.ok(pos.has(d.prerequisiteId), id + ' 的子图缺少先修 ' + d.prerequisiteId);
+      assert.ok(pos.get(d.prerequisiteId) < pos.get(d.topicId), d.prerequisiteId + ' 应排在 ' + d.topicId + ' 之前');
+    });
+  });
   assert.deepStrictEqual(mathTopics.map((t) => t.id + '\t' + t.name), topics.filter((t) => String(t.id).startsWith('cnm_')).map((t) => t.id + '\t' + t.name));
 });
 

@@ -1,0 +1,14 @@
+{
+  "comment": "入库前记录的受保护文件 SHA-256（draft-nodes-ingestion 任务 5.3）；exam-heat.json 为未跟踪文件，哈希取入库前工作区内容",
+  "algorithm": "sha256",
+  "files": {
+    "data/cn-curriculum-standards.json": "676cb951192d5fd782b3d249b8ca5f5d2e9a198351e65028454802588fd9b013",
+    "data/exam-heat.json": "b8714cfae3daee6f2ec591f6f020ba80cfb12a3b9bee31411c946afe0642eca2",
+    "exam-validation/build_heat.js": "e9372f5ab61d5e58816f633b4e988e983c78495397be7e11c1cd300b25b24119",
+    "exam-validation/bj2026_math_mapping.json": "84bf30a76892a4955d68e113f38be2f66c308fba63be81ea0084971a72cf2180",
+    "exam-validation/gx2025_math_mapping.json": "e8fb119222242a5fe1b74aa6a759856740e52f7c359f3d74a16a27cd72c49aa4",
+    "exam-validation/jx2025_math_mapping.json": "8408bcb2e76f990ccc6a37bbaf998b7fe48ec1067189aec95ea3847cc5f366a4",
+    "exam-validation/nm2025_math_mapping.json": "a3e00f382745c5326099ce301dabc83723175e93c7ec1501cc0bcdb08603cec8",
+    "exam-validation/zz2025_math_mapping.json": "78bfeca70dff9ac8a6d2732715fb3febd072f7bc13182c23424316b407c00655"
+  }
+}

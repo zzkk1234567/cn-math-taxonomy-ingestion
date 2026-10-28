@@ -369,6 +369,11 @@ def check_topics(topics):
     return ids
 
 
+def _is_junior_math(t):
+    g = t.get("grade")
+    return isinstance(g, int) and not isinstance(g, bool) and 7 <= g <= 9
+
+
 def check_deps(deps, ids):
     prereqs = defaultdict(list)   # topic -> [prerequisite]
     dependents = defaultdict(list)
@@ -422,6 +427,14 @@ def check_deps(deps, ids):
             ra, rb = physics_rank(ids[a]), physics_rank(ids[b])
             if ra is not None and rb is not None and rb > ra:
                 err("%s 物理先修年级或册次更晚：%s 依赖 %s" % (where, a, b))
+        if sa == "math" and sb == "math" and a in ids and b in ids:
+            ta, tb = ids[a], ids[b]
+            if _is_junior_math(ta) and _is_junior_math(tb):
+                ra, rb = volume_rank(ta), volume_rank(tb)
+                if ra is not None and rb is not None and rb > ra:
+                    err("%s 初中数学先修册次更晚：%s(%s%s) 依赖 %s(%s%s)"
+                        % (where, a, ta.get("grade"), ta.get("semester"),
+                           b, tb.get("grade"), tb.get("semester")))
         key = (a, b)
         if key in seen:
             err("%s 重复边：%s -> %s" % (where, a, b))
@@ -546,8 +559,8 @@ def report(ids, prereqs, dependents, n_hard, n_soft, n_en_hard, n_en_soft):
     total = n_hard + n_soft
     print("\n先修边：%d 条（hard %d，soft %d）" % (total, n_hard, n_soft))
     if en_core:
-        print("其中英语 %d 条（hard %d，soft %d），物理 %d 条，数学 %d 条" % (
-            n_en_hard + n_en_soft, n_en_hard, n_en_soft, N_PHY_EDGES, total - n_en_hard - n_en_soft - N_PHY_EDGES))
+        print("其中英语 %d 条（hard %d，soft %d），物理 %d 条，数学 %d 条，语文 %d 条" % (
+            n_en_hard + n_en_soft, n_en_hard, n_en_soft, N_PHY_EDGES, sum(len(v) for k, v in prereqs.items() if k.startswith("cnm_")), sum(len(v) for k, v in prereqs.items() if k.startswith("cnc_"))))
     roots = [t["id"] for t in core if not prereqs.get(t["id"])]
     leaves = [t["id"] for t in core if not dependents.get(t["id"])]
     print("带 root_reason 的根节点：%d；未被任何知识点依赖的末端节点：%d" % (len(roots), len(leaves)))

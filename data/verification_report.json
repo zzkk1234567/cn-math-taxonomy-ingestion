@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-10-25T15:37:13",
-  "source": "data/questions.json",
-  "total_questions": 9035,
+  "generated_at": "2026-10-27T19:55:17",
+  "source": "data\\questions.json",
+  "total_questions": 9099,
   "by_type": {
-    "numeric": 2669,
-    "choice": 6337,
+    "numeric": 2716,
+    "choice": 6354,
     "self": 6,
     "short": 23
   },
   "format_errors": [],
-  "auto_verified": 8503,
+  "auto_verified": 8554,
   "mismatch": 0,
-  "unverifiable": 532,
+  "unverifiable": 545,
   "unverifiable_by_type": {
-    "choice": 464,
+    "choice": 476,
     "self": 6,
     "short": 23,
-    "numeric": 39
+    "numeric": 40
   },
-  "numeric_choice_total": 9006,
-  "numeric_choice_auto_verified_share": 0.9441,
+  "numeric_choice_total": 9070,
+  "numeric_choice_auto_verified_share": 0.9431,
   "mismatches": [],
   "unverifiable_ids": [
     "cnm_001_q2",
@@ -553,7 +553,20 @@
     "cnm_314_q3",
     "cnm_314_q4",
     "cnm_315_q1",
-    "cnm_315_q4"
+    "cnm_315_q4",
+    "cnm_316_q2",
+    "cnm_317_q3",
+    "cnm_319_q1",
+    "cnm_319_q2",
+    "cnm_320_q2",
+    "cnm_321_q2",
+    "cnm_323_q3",
+    "cnm_324_q2",
+    "cnm_326_q4",
+    "cnm_327_q3",
+    "cnm_328_q2",
+    "cnm_329_q2",
+    "cnm_330_q2"
   ],
   "second_pass": {
     "method": "独立第二遍复核（盲解）：由 Claude 子任务在看不到 answer / explanation / verify / 原作者推导的情况下重新解题，答案用 scripts/second_pass.py compare 与题库逐题比对，不一致的由我用 Python 精确计算裁决；解题者的工具调用记录已核对，只读过自己的 blind 文件。",
@@ -603,6 +616,20 @@
         "questions": 512,
         "note": "答案由同一条 verify 表达式求值后写入，再被核验脚本比对，所以 mismatch 反映的是格式而不是另一遍独立解题。没有做初中 A/B 轮那种盲解。概念题的选项文字与 verify 返回的字符串相同。",
         "disagreements": 0
+      },
+      {
+        "name": "F：中考方法型节点题独立复核（second_pass.py --only，只读题干和选项，不读 answer / verify / explanation）",
+        "solvers": 2,
+        "questions": 24,
+        "scope": "没有 verify 自动核验的 numeric/choice/short 题 13 道 + 全部 advanced 12 道，两类重叠 1 道（cnm_326_q4）",
+        "by_type": {
+          "numeric": 11,
+          "choice": 13
+        },
+        "disagreements": 0,
+        "flagged_doubtful": 0,
+        "adjudication": "不一致的题逐条用精确算术裁决，见 method_nodes_adjudicated",
+        "note": "本批其余 40 道题只有 verify 表达式核验：answer 与 verify 由同一作者分别写出，属于“按两种写法比对”，不是盲解。"
       }
     ],
     "checked": 1401,
@@ -673,6 +700,8 @@
     "primary_checked": 864,
     "primary_disagreements": [],
     "high_school_checked_by_verify": 572,
-    "high_school_selective_checked_by_verify": 512
+    "high_school_selective_checked_by_verify": 512,
+    "method_nodes_checked": 24,
+    "method_nodes_adjudicated": []
   }
 }

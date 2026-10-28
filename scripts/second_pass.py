@@ -7,6 +7,9 @@
        对应 compare --prefix b 读 ans_b_NN.json。
        把 numeric / choice / short 题去掉 answer、explanation、verify、accept，只留题干和选项，
        分块写到 data/_second_pass/blind_NN.json（供“不看答案”的独立解题者使用）。
+       --only <题 id 正则>（须与 --prefix 同用，prepare / compare 都支持）：只处理 id 匹配的题，
+       范围恰为「id 匹配且（无 verify 或 advanced）的 numeric/choice/short 题」。例如第 c 轮（中考方法型节点）：
+       prepare --prefix c --only "^cnm_3(1[6-9]|2[0-9]|3[01])_" --chunk 12 ；compare 同参数。
   2) 解题者把自己的答案写到 data/_second_pass/ans_NN.json：{"题目id": "答案"}。
        numeric：数（整数/小数/分数 a/b/负数），多个答案用「，」；choice：选项字母；short：答案文字。
   3) python3 scripts/second_pass.py compare
@@ -38,9 +41,20 @@ def is_risky(q):
     return q["type"] in ("numeric", "choice", "short") and (not q.get("verify") or q["difficulty"] == "advanced")
 
 
-def prepare(chunk, prefix=""):
+def only_filter(only):
+    """--only：按题 id 正则（re.search）筛题；None 表示不筛。返回 q -> bool。
+    给了 --only 时范围恒为「id 匹配且 is_risky」，即「无 verify 或 advanced」的 numeric/choice/short 题。"""
+    if only is None:
+        return lambda q: True
+    rx = re.compile(only)
+    return lambda q: bool(rx.search(q["id"])) and is_risky(q)
+
+
+def prepare(chunk, prefix="", only=None):
     os.makedirs(DIR, exist_ok=True)
-    qs = [q for q in load_questions() if q["type"] in ("numeric", "choice", "short") and (not prefix or is_risky(q))]
+    keep = only_filter(only)
+    qs = [q for q in load_questions()
+          if q["type"] in ("numeric", "choice", "short") and (not prefix or is_risky(q)) and keep(q)]
     blind = []
     for q in qs:
         b = {"id": q["id"], "type": q["type"], "prompt": q["prompt"]}
@@ -68,10 +82,12 @@ def same_numeric(q, mine):
     return exp == got
 
 
-def compare(prefix=""):
+def compare(prefix="", only=None):
+    keep = only_filter(only)
     qs = {q["id"]: q for q in load_questions()}
     if prefix:
         qs = {k: v for k, v in qs.items() if is_risky(v)}
+    qs = {k: v for k, v in qs.items() if keep(v)}
     answers = {}
     pat = r"^ans_%s\d+\.json$" % (prefix and prefix + "_")
     for name in sorted(os.listdir(DIR)):
@@ -114,13 +130,29 @@ def compare(prefix=""):
     return 0 if not missing else 2
 
 
+def parse_only():
+    """读取 --only；给了 --only 却没给 --prefix 时拒绝（否则会按第一轮文件名 blind_NN / ans_NN 写出子集，覆盖已有各轮文件）。"""
+    if "--only" not in sys.argv:
+        return None
+    if "--prefix" not in sys.argv:
+        print("--only 必须与 --prefix 一起使用（避免覆盖第一轮的 blind_NN / ans_NN 文件）")
+        sys.exit(1)
+    pat = sys.argv[sys.argv.index("--only") + 1]
+    try:
+        re.compile(pat)
+    except re.error as e:
+        print("--only 不是合法正则：%s" % e)
+        sys.exit(1)
+    return pat
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "prepare":
         size = int(sys.argv[sys.argv.index("--chunk") + 1]) if "--chunk" in sys.argv else 90
-        prepare(size, sys.argv[sys.argv.index("--prefix") + 1] if "--prefix" in sys.argv else "")
+        prepare(size, sys.argv[sys.argv.index("--prefix") + 1] if "--prefix" in sys.argv else "", parse_only())
     elif cmd == "compare":
-        sys.exit(compare(sys.argv[sys.argv.index("--prefix") + 1] if "--prefix" in sys.argv else ""))
+        sys.exit(compare(sys.argv[sys.argv.index("--prefix") + 1] if "--prefix" in sys.argv else "", parse_only()))
     else:
         print(__doc__)
         sys.exit(1)

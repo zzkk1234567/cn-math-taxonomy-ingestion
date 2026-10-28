@@ -46,6 +46,20 @@
       "questions": 512,
       "note": "答案由同一条 verify 表达式求值后写入，再被核验脚本比对，所以 mismatch 反映的是格式而不是另一遍独立解题。没有做初中 A/B 轮那种盲解。概念题的选项文字与 verify 返回的字符串相同。",
       "disagreements": 0
+    },
+    {
+      "name": "F：中考方法型节点题独立复核（second_pass.py --only，只读题干和选项，不读 answer / verify / explanation）",
+      "solvers": 2,
+      "questions": 24,
+      "scope": "没有 verify 自动核验的 numeric/choice/short 题 13 道 + 全部 advanced 12 道，两类重叠 1 道（cnm_326_q4）",
+      "by_type": {
+        "numeric": 11,
+        "choice": 13
+      },
+      "disagreements": 0,
+      "flagged_doubtful": 0,
+      "adjudication": "不一致的题逐条用精确算术裁决，见 method_nodes_adjudicated",
+      "note": "本批其余 40 道题只有 verify 表达式核验：answer 与 verify 由同一作者分别写出，属于“按两种写法比对”，不是盲解。"
     }
   ],
   "checked": 1401,
@@ -116,5 +130,7 @@
   "primary_checked": 864,
   "primary_disagreements": [],
   "high_school_checked_by_verify": 572,
-  "high_school_selective_checked_by_verify": 512
+  "high_school_selective_checked_by_verify": 512,
+  "method_nodes_checked": 24,
+  "method_nodes_adjudicated": []
 }

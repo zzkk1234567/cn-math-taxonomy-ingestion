@@ -1,6 +1,6 @@
 # 题库说明（data/questions.json）
 
-给每个正式知识点建的小题库，供 `diagnose/` 诊断工具按「每个知识点最多 2 题」的规则出题。现在共 **828** 个知识点（小学 242 + 初中 315 + 高中必修 143 + 高中选择性必修 128），**3459** 题。三个学段一样出题。**题目与答案全部由 AI 生成，没有教师审核**；正确性靠下面的自动核验和独立复核尽量保证，但不等于权威答案。高中题只有自动核验，没有盲解。
+给每个正式知识点建的小题库，供 `diagnose/` 诊断工具按「每个知识点最多 2 题」的规则出题。现在共 **843** 个知识点（小学 241 + 初中 331 + 高中必修 143 + 高中选择性必修 128），数学题 **3519** 题。三个学段一样出题。**题目与答案全部由 AI 生成，没有教师审核**；正确性靠下面的自动核验和独立复核尽量保证，但不等于权威答案。高中题只有自动核验，没有盲解。
 
 下面「统计」「核验方法」里标成第五轮的数字只计当时的 1407 道初中题。全库和小学见文末「小学题（2026-10-19）」。
 
@@ -23,7 +23,7 @@
 | `explanation` | 是 | 1–3 句中文解析，答题后显示 |
 | `verify` | 否 | 一个 Python 表达式字符串，用于机器核验 `answer`（见下） |
 | `unordered` | 否 | numeric 且多个答案顺序无关时为 `true`（如方程的两个根）；没有这个字段的多答案题按顺序比较 |
-| `fixed_from_source` | 否 | 迁移 `diagnostic_question` 时补充了条件（原题有歧义）才有，写明原因。目前 3 题：`cnm_061_q1`、`cnm_070_q1`、`cnm_253_q1` |
+| `fixed_from_source` | 否 | 迁移 `diagnostic_question` 时补充了条件（原题有歧义）才有，写明原因。旧数据 3 题：`cnm_061_q1`、`cnm_070_q1`、`cnm_253_q1`；本批另有 9 题，见文末「中考方法型节点题」 |
 
 `topics.json` 里的 `diagnostic_question` 原样保留（兼容；题库缺失时诊断工具回退到它）。
 
@@ -152,3 +152,31 @@ E 轮和 D 轮一样：`scripts/hs_sel_build.py` 用同一条 `verify` 写出答
 ## 2026-10 英语新版教材
 
 按新版人教 PEP 和 Go for it! 新增 23 个知识点（小学 `cne_p198`–`cne_p208`，初中 `cne_j246`–`cne_j257`），每个 4 道选择题，共 92 题，干扰项是常见错误形式或近形词。全库现在 **6355** 题（数学 3459 + 英语 2896）。`verify_questions.py`：auto_verified **5823**，mismatch **0**，unverifiable **532**（没有变）。
+## 中考方法型节点题
+
+本批新增 16 个知识点、47 条先修边、64 道题。这 16 个节点（`cnm_316` 至 `cnm_331`）按中考考点归纳，不对应某一册教材的章节。
+
+题量：64 道，basic 20 / standard 32 / advanced 12；numeric 47，choice 17。9 道带 `fixed_from_source`（原题缺答题格式或题型，已补充说明，答案不变）；4 道带配图。
+
+### 核验步骤
+
+1. `python3 scripts/validate.py`：题库格式规则。输出 VALIDATION PASSED，全库 9099 题。
+2. `python3 scripts/verify_questions.py --file data/_qbatches/exam_method.json`：51 道带 `verify` 表达式的题与 `answer` 比对，auto_verified 51，mismatch 0，unverifiable 13（选择题 12、数值题 1）。
+3. `python3 scripts/check_figures.py`：配图检查，SVG 可解析，没有外网引用。全库 134 道带图题通过，本批 4 道在其中。
+4. 第二遍盲解：`scripts/second_pass.py` 的 F 轮，24 道题，2 位解题者。范围是没有 `verify` 的 13 道，加上全部 12 道 advanced 题，其中 1 道（`cnm_326_q4`）两类重叠。解题者只读题干和选项，看不到 `answer`、`explanation`、`verify`。
+5. 精确算术裁决：第二遍没有不一致，无需裁决。
+
+第二遍结果：题数 24，不一致 0 条，裁决无。
+
+其余 40 道题带 `verify`，但不在第二遍范围内。它们只做了表达式核验：answer 与 verify 由同一作者分别写出，再比对是否一致。这是「同一作者分别写出再比对」，强度低于上面的盲解，不能算作盲解。
+
+### 批次与脚本
+
+- 批次标识：`exam_method`，`data/_qbatches/exam_method.json`（64 条，JSON 数组）。
+- 生成脚本：`scripts/ing_build.py` 为入口，题目内容在 `scripts/ing_q1.py` 至 `scripts/ing_q4.py`。要改题请改这些脚本后重跑 `ing_build.py`，直接改 `data/questions.json` 里的条目会在下次重跑时被覆盖。
+
+### 声明
+
+本批新增 16 个知识点、47 条先修边、64 道题的内容由 AI 生成，没有经过教师审核。第二遍解题者与出题者是同一模型家族，若对某个知识点有相同误解，两边可能一起出错。第二遍没有分歧，不等于人工审核通过，也不保证题目无错。
+
+数字来源：`ing_build.py --facts` 报告（题量、难度、字段计数）、`verify_questions.py` 与 `validate.py` 的实际输出、`data/second_pass_log.json` 的 F 轮。

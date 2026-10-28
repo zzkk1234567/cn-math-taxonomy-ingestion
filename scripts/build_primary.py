@@ -254,8 +254,8 @@ def main():
     junior_topics = [t for t in topics_raw if is_junior_id(t.get("id"))]
     junior_snap = copy.deepcopy(junior_topics)
     junior_ids = {t["id"] for t in junior_topics}
-    if len(junior_topics) != 315:
-        raise SystemExit("初中正式知识点应是 315，实际 %d" % len(junior_topics))
+    if len(junior_topics) != 331:
+        raise SystemExit("初中正式知识点应是 331，实际 %d" % len(junior_topics))
 
     junior_deps = [d for d in deps_raw
                    if is_junior_id(d.get("topicId")) and is_junior_id(d.get("prerequisiteId"))]
