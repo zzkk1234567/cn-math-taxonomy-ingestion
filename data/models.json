@@ -1,0 +1,1367 @@
+{
+  "version": "2.1.0",
+  "description": "初中数学核心高频中考模型卡（Model Cards）与微技能Q矩阵体系（含非旋转函数最值、面积不变性、几何存在性及经典旋转变换）",
+  "total_models": 19,
+  "models": [
+    {
+      "model_id": "model_linear_function_extremum",
+      "id": "model_linear_function_extremum",
+      "name": "一次函数动点最值模型（将军饮马与轴对称）",
+      "category": "一次函数与几何最值综合",
+      "alias": "Linear Function Dynamic Extremum / Heron Model",
+      "description": "基于平面直角坐标系与一次函数直线轨迹，利用轴对称变换将折线段和/差转化为两点之间线段最短或三角形三边关系的最值模型",
+      "triggers": [
+        "动点P在一次函数直线或坐标轴上运动",
+        "求 PA+PB 最小值（两定点一动点线段和）",
+        "求 |PA-PB| 最大值（两定点一动点线段差）",
+        "求 PA+k*PB 或 AP+BP+CP 多折线周长极值",
+        "角平分线与双动点对称轴连线"
+      ],
+      "prerequisites": [
+        "cnm_131",
+        "cnm_132",
+        "cnm_135",
+        "cnm_136",
+        "cnm_201",
+        "cnm_202",
+        "cnm_205"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_m01_01",
+          "name": "识别两定点与动点直线同侧异侧位置关系",
+          "cognitive_dimension": "conceptual",
+          "description": "根据定点坐标与动点所在直线方程，准确判断两定点处于直线同侧还是异侧，确定是否需要作对称变换"
+        },
+        {
+          "skill_id": "cnm_m01_02",
+          "name": "作定点关于动点直线的轴对称点并计算坐标",
+          "cognitive_dimension": "procedural",
+          "description": "运用垂直且平分或直线对称点公式，求出定点关于坐标轴或一次函数斜直线的对称点坐标"
+        },
+        {
+          "skill_id": "cnm_m01_03",
+          "name": "利用两点之间线段最短求解线段和最小值",
+          "cognitive_dimension": "procedural",
+          "description": "连接对称点与另一定点，利用两点之间线段最短确定动点极值位置并求解最小值及动点坐标"
+        },
+        {
+          "skill_id": "cnm_m01_04",
+          "name": "利用三角形三边关系求解线段差绝对值最大值",
+          "cognitive_dimension": "inverse",
+          "description": "针对同侧两点求差最大或异侧两点对称后求差最大，利用三角形两边之差小于第三边当三点共线时取最大"
+        },
+        {
+          "skill_id": "cnm_m01_05",
+          "name": "联立直线方程与待定系数法求解极值交点",
+          "cognitive_dimension": "integrated",
+          "description": "联立对称连线与动点轨迹直线方程，精确求解取最值时动点的实际几何与代数坐标"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：当两定点本已位于动点直线异侧且求 PA+PB 最小值时，直接连结两定点即得线段最短，切勿多此一举作轴对称变换。",
+        "拒用边界2：求 |PA-PB| 最大值且两定点位于动点直线同侧时，直接连结两定点延长与直线相交即为最值点，若盲目作对称则转化为异侧求差反致错误。",
+        "拒用边界3：动点轨迹若为圆、抛物线或折线，不可直接套用单次直线轴对称公式，须结合圆轨迹最值或抛物线焦点准线性质。"
+      ],
+      "skills": [
+        "cnm_m01_01",
+        "cnm_m01_02",
+        "cnm_m01_03",
+        "cnm_m01_04",
+        "cnm_m01_05"
+      ],
+      "skill_count": 5
+    },
+    {
+      "model_id": "model_inverse_variation_area",
+      "id": "model_inverse_variation_area",
+      "name": "反比例函数面积不变性模型（k的几何意义与割补拆分）",
+      "category": "反比例函数与几何综合",
+      "alias": "Inverse Variation Area Invariance / Constant k Model",
+      "description": "依托双曲线 xy=k 的代数几何特征，利用垂线段乘积不变性、中心对称性及铅垂高水平宽割补法，解决面积不变性、几何图形倍数与动点面积综合题",
+      "triggers": [
+        "反比例函数 y=k/x 图象上的动点",
+        "双曲线上点向坐标轴引垂线构造矩形或直角三角形",
+        "一次函数与反比例函数交点围成的三角形/四边形面积",
+        "反比例函数中心对称原点与线段比例",
+        "阴影部分面积与未知参数 k 的求解"
+      ],
+      "prerequisites": [
+        "cnm_237",
+        "cnm_238",
+        "cnm_239",
+        "cnm_240",
+        "cnm_241"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_m02_01",
+          "name": "识别双曲线上任一点引坐标轴垂线构造面积|k|或|k|/2",
+          "cognitive_dimension": "conceptual",
+          "description": "识别过双曲线 y=k/x 上任意点向两坐标轴作垂线构成的矩形面积为 |k|，直角三角形面积为 |k|/2"
+        },
+        {
+          "skill_id": "cnm_m02_02",
+          "name": "运用反比例函数中心对称性转化坐标与图形面积",
+          "cognitive_dimension": "procedural",
+          "description": "利用双曲线关于原点中心对称特征，判定过原点割线交点关于原点对称，实现跨象限图形的等积平移转化"
+        },
+        {
+          "skill_id": "cnm_m02_03",
+          "name": "利用水平宽×铅垂高（铅锤法）割补计算函数交点三角形面积",
+          "cognitive_dimension": "procedural",
+          "description": "在双曲线与一次函数相交分割的斜向三角形中，通过坐标轴垂线将三角形割补为两个同底或同高三角形，用水平宽×铅垂高/2 快速求解"
+        },
+        {
+          "skill_id": "cnm_m02_04",
+          "name": "建立双曲线上动点坐标参数方程并表示图形面积代数式",
+          "cognitive_dimension": "inverse",
+          "description": "设双曲线上动点坐标为 (t, k/t)，将几何长度转化为参数 t 的代数表达式，化简求解动点面积关系与参数取值"
+        },
+        {
+          "skill_id": "cnm_m02_05",
+          "name": "结合相似比与平行线分线段成比例转化未知边界面积",
+          "cognitive_dimension": "integrated",
+          "description": "综合平行线截线段比例、面积比等于相似比平方等几何定理，联立反比例解析式解决多图形复合面积问题"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：双曲线上两点不在同一象限或涉及跨支时，矩形面积为常数仅在同支向两轴引垂线成立，跨支连线必须严格依坐标代数绝对值运算，切勿漏掉负号。",
+        "拒用边界2：非反比例函数点（如动点仅在一次函数或二次函数上）切勿误套 xy=k 的矩形面积恒定公式。",
+        "拒用边界3：倾斜三角形面积计算不能直接用底乘高（底高均倾斜难求），须采用铅垂高水平宽割补或外接矩形网格割补法。"
+      ],
+      "skills": [
+        "cnm_m02_01",
+        "cnm_m02_02",
+        "cnm_m02_03",
+        "cnm_m02_04",
+        "cnm_m02_05"
+      ],
+      "skill_count": 5
+    },
+    {
+      "model_id": "model_hidden_apollonius_circle",
+      "id": "model_hidden_apollonius_circle",
+      "name": "隐形圆与阿氏圆最值模型（定角定弦与定比轨迹）",
+      "category": "几何轨迹与圆最值综合",
+      "alias": "Hidden Circle & Apollonius Circle Model",
+      "description": "定点定长、定弦定角与阿波罗尼奥斯圆轨迹在几何最值中的综合应用模型，通过构造辅助圆将隐蔽动态几何关系转化为圆上动点到定点或直线的极值问题",
+      "triggers": [
+        "动点对定线段张角恒定（定弦定角）",
+        "动点到定点距离为定长（定点定长）",
+        "直角顶点与斜边定长动点（直角对直径）",
+        "动点到两定点距离之比为常数 PA:PB=k (k!=1)",
+        "求 PA+k*PB 或折线段最值",
+        "圆外一点引切线与最值"
+      ],
+      "prerequisites": [
+        "cnm_250",
+        "cnm_251",
+        "cnm_252",
+        "cnm_253",
+        "cnm_363",
+        "cnm_364",
+        "cnm_366"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_363",
+          "name": "识别定点定长产生隐形圆轨迹特征",
+          "cognitive_dimension": "conceptual",
+          "description": "从题目中识别一动点到某一固定点距离保持不变的特征，确认其轨迹为以该定点为圆心的圆弧或整圆"
+        },
+        {
+          "skill_id": "cnm_364",
+          "name": "识别定弦定角隐形圆并确定圆心与半径",
+          "cognitive_dimension": "procedural",
+          "description": "识别动点对固定线段的张角恒定，利用圆周角定理构造外接圆，通过正弦定理或等腰三角形求出隐形圆圆心和半径"
+        },
+        {
+          "skill_id": "cnm_365",
+          "name": "识别对角互补与同侧等角四点共圆",
+          "cognitive_dimension": "procedural",
+          "description": "通过四边形对角互补或线段同侧两角相等识别四点共圆，转化为圆内角与圆周角性质探究"
+        },
+        {
+          "skill_id": "cnm_366",
+          "name": "识别两定点距离比为常数的阿氏圆特征",
+          "cognitive_dimension": "conceptual",
+          "description": "识别动点P到两定点A、B的距离满足 PA/PB=k (k!=1) 的轨迹为阿波罗尼奥斯圆"
+        },
+        {
+          "skill_id": "cnm_367",
+          "name": "构造母子相似三角形转化阿氏圆线段比例",
+          "cognitive_dimension": "inverse",
+          "description": "在圆所在直线上构造特定比例点C，使得 △PAC 相似于 △PBO，将带系数线段 k*PB 转化为单一线段 PC"
+        },
+        {
+          "skill_id": "cnm_368",
+          "name": "利用两点之间线段最短求解隐形圆动点最值",
+          "cognitive_dimension": "integrated",
+          "description": "将转化后的线段和 AP+PC 利用三点共线（两点之间线段最短，最值为 AC）或点到圆的距离公式 d±r 求解最值"
+        },
+        {
+          "skill_id": "cnm_369",
+          "name": "隐形圆与切线长定理结合的极值分析",
+          "cognitive_dimension": "integrated",
+          "description": "在动直线与隐形圆相切时求解距离或角度的临界极限值"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：当两定点距离比 k=1 时（即 PA=PB），动点轨迹为定线段 AB 的垂直平分线（中垂线），绝非阿氏圆；只有当 k>0 且 k!=1 时才构成阿氏圆。",
+        "拒用边界2：定弦定角模型中，若动点张角为 90°，轨迹为以定线段为直径的圆（不含两端点）；若张角不是 90°，轨迹通常为弦一侧的优弧或劣弧，不能盲目按整圆处理，必须检查动点是否能跨越基准弦。",
+        "拒用边界3：如果折线段中没有比例系数（即 PA+PB）且动点在圆上，应用点到圆的距离公式，勿需构造阿氏圆母子相似。"
+      ],
+      "skills": [
+        "cnm_363",
+        "cnm_364",
+        "cnm_365",
+        "cnm_366",
+        "cnm_367",
+        "cnm_368",
+        "cnm_369"
+      ],
+      "skill_count": 7
+    },
+    {
+      "model_id": "model_quadratic_geometric_synthesis",
+      "id": "model_quadratic_geometric_synthesis",
+      "name": "二次函数抛物线几何综合模型（存在性直角/等腰/平行四边形）",
+      "category": "二次函数压轴综合",
+      "alias": "Quadratic Function Geometric Synthesis / Existence Model",
+      "description": "以抛物线为代数载体，综合分类讨论直角三角形、等腰三角形、平行四边形、菱形及特殊四边形存在性问题，结合铅垂高割补法与坐标方程联立的压轴模型",
+      "triggers": [
+        "抛物线上是否存在点P，使△PAB为直角三角形",
+        "抛物线上是否存在点P，使△PAB为等腰三角形",
+        "以A,B,C,P为顶点的四边形是以AB为边的平行四边形",
+        "是否存在点P使四边形面积最大或等于已知值",
+        "二次函数解析式与几何图形顶点存在性分类讨论"
+      ],
+      "prerequisites": [
+        "cnm_229",
+        "cnm_233",
+        "cnm_234",
+        "cnm_235",
+        "cnm_202"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_m04_01",
+          "name": "抛物线上动点坐标参数化及代数方程联立",
+          "cognitive_dimension": "procedural",
+          "description": "设定抛物线上动点坐标 P(m, am^2+bm+c)，将几何距离、斜率、垂直关系转化为参数 m 的一元代数方程"
+        },
+        {
+          "skill_id": "cnm_m04_02",
+          "name": "分类讨论直角三角形存在性（两线垂直斜率积为-1或勾股逆定理）",
+          "cognitive_dimension": "inverse",
+          "description": "分别以三个顶点作为 90° 直角进行三级分类讨论：利用勾股定理 a^2+b^2=c^2 或直角三角形两锐角顶点引水平竖直线构造 K 字型全等/相似建立方程"
+        },
+        {
+          "skill_id": "cnm_m04_03",
+          "name": "分类讨论等腰三角形存在性（两圆一线法）",
+          "cognitive_dimension": "inverse",
+          "description": "以已知两定点分别作为圆心作圆（两腰相等）以及作已知线段垂直平分线（底边垂直平分线），联立抛物线方程求解符合条件的动点"
+        },
+        {
+          "skill_id": "cnm_m04_04",
+          "name": "分类讨论平行四边形存在性（对角线中点重合公式）",
+          "cognitive_dimension": "procedural",
+          "description": "利用平行四边形对角线互相平分性质，建立中点坐标公式 x1+x3=x2+x4, y1+y3=y2+y4，分类讨论以哪条线段为对角线或边快速求解"
+        },
+        {
+          "skill_id": "cnm_m04_05",
+          "name": "运用铅锤高×水平宽割补法求解二次函数抛物线内接多边形面积极值",
+          "cognitive_dimension": "integrated",
+          "description": "过动点作平行于 y 轴的铅垂线交底边于点 Q，用动点纵坐标与直线点纵坐标之差表示铅垂高 h(m)，乘以水平宽 L/2 得到二次函数求最值"
+        },
+        {
+          "skill_id": "cnm_m04_06",
+          "name": "检验代数解与几何点重合、三点共线退化排除",
+          "cognitive_dimension": "conceptual",
+          "description": "对代数方程求得的 m 进行几何位置复验，剔除与已知点重合或导致三点共线无法围成三角形/四边形的退化伪解"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：讨论平行四边形时，若题目强调“以 A、B、C、P 为顶点的平行四边形”，需分类讨论以 AB、BC、AC 分别为对角线的三种情形；若题目明确“以 AB 为边”，则 AB 必为邻边，对角线只能是 AC 或 BP，不可多算把 AB 当对角线的情形。",
+        "拒用边界2：等腰三角形讨论求出参数后，必须检验动点 P 是否落在已知线段 AB 所在的直线上；若三点共线，虽代数满足距离相等但几何图形退化，必须坚决舍去。",
+        "拒用边界3：铅垂割补法中铅垂高必须严格沿平行于对称轴（y轴）方向取点坐标差；若直线斜率不存在或动点跨越交点左右区间，需对纵坐标差的绝对值分段讨论。"
+      ],
+      "skills": [
+        "cnm_m04_01",
+        "cnm_m04_02",
+        "cnm_m04_03",
+        "cnm_m04_04",
+        "cnm_m04_05",
+        "cnm_m04_06"
+      ],
+      "skill_count": 6
+    },
+    {
+      "model_id": "model_hand_in_hand",
+      "id": "model_hand_in_hand",
+      "name": "手拉手模型",
+      "category": "几何变换与全等相似",
+      "alias": "Hand-in-Hand Rotation Model",
+      "description": "共顶点的等腰三角形或等边三角形旋转产生的全等与垂直相似模型",
+      "triggers": [
+        "共顶点的两个等边三角形或等腰直角三角形",
+        "旋转产生的全等三角形对应边相等",
+        "对应边所在直线夹角等于旋转角",
+        "旋转全等与垂直相似"
+      ],
+      "prerequisites": [
+        "cnm_131",
+        "cnm_132",
+        "cnm_164",
+        "cnm_165"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_332",
+          "name": "识别共顶点等腰/等边三角形的手拉手模型特征",
+          "cognitive_dimension": "conceptual",
+          "description": "识别共顶点的旋转基本图形"
+        },
+        {
+          "skill_id": "cnm_333",
+          "name": "证明手拉手模型中的全等三角形",
+          "cognitive_dimension": "procedural",
+          "description": "通过SAS证明全等"
+        },
+        {
+          "skill_id": "cnm_334",
+          "name": "证明手拉手模型中的对应线段相等及夹角恒定",
+          "cognitive_dimension": "procedural",
+          "description": "对应边相等及交角等于旋转角"
+        },
+        {
+          "skill_id": "cnm_335",
+          "name": "利用手拉手模型解决线段垂直关系",
+          "cognitive_dimension": "procedural",
+          "description": "利用8字模型等证明垂直"
+        },
+        {
+          "skill_id": "cnm_336",
+          "name": "手拉手模型在共顶点相似三角形中的推广应用",
+          "cognitive_dimension": "inverse",
+          "description": "相似比与旋转相似"
+        },
+        {
+          "skill_id": "cnm_337",
+          "name": "手拉手模型中动点轨迹与最值分析",
+          "cognitive_dimension": "integrated",
+          "description": "结合轨迹分析极值"
+        },
+        {
+          "skill_id": "cnm_338",
+          "name": "构造手拉手辅助线解决旋转综合题",
+          "cognitive_dimension": "integrated",
+          "description": "自主构造等边或等腰辅助线"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：两三角形非共顶点时不可直接套用手拉手旋转全等结论，需先平移使之顶点重合。",
+        "拒用边界2：两三角形顶角不相等时，不能构成手拉手全等（若两边夹角不等无法用SAS），仅能在满足两组对应边成比例且夹角相等时构成旋转相似。"
+      ],
+      "skills": [
+        "cnm_332",
+        "cnm_333",
+        "cnm_334",
+        "cnm_335",
+        "cnm_336",
+        "cnm_337",
+        "cnm_338"
+      ],
+      "skill_count": 7
+    },
+    {
+      "model_id": "model_half_angle",
+      "id": "model_half_angle",
+      "name": "半角模型",
+      "category": "几何变换与全等相似",
+      "alias": "Half-Angle Rotation Model",
+      "description": "正方形或等腰直角三角形中含半角特征的旋转全等与线段和差截长补短模型",
+      "triggers": [
+        "正方形中含45度半角",
+        "等腰直角三角形中含45度半角",
+        "等边三角形中含60度的一半30度",
+        "线段截长补短与旋转重合"
+      ],
+      "prerequisites": [
+        "cnm_131",
+        "cnm_164",
+        "cnm_167"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_339",
+          "name": "识别正方形/等腰直角三角形中的半角特征",
+          "cognitive_dimension": "conceptual",
+          "description": "识别角的一半"
+        },
+        {
+          "skill_id": "cnm_340",
+          "name": "利用旋转法证明半角模型中的全等三角形",
+          "cognitive_dimension": "procedural",
+          "description": "旋转90度拼接"
+        },
+        {
+          "skill_id": "cnm_341",
+          "name": "证明半角模型中的线段和差数量关系",
+          "cognitive_dimension": "procedural",
+          "description": "截长补短求和差"
+        },
+        {
+          "skill_id": "cnm_342",
+          "name": "利用勾股定理建立半角模型中的代数方程",
+          "cognitive_dimension": "procedural",
+          "description": "代数化求线段长"
+        },
+        {
+          "skill_id": "cnm_343",
+          "name": "含半角的三角形周长最值与面积计算",
+          "cognitive_dimension": "integrated",
+          "description": "定周长与面积极值"
+        },
+        {
+          "skill_id": "cnm_344",
+          "name": "非正方形背景（菱形/一般等腰）下半角模型的推广构造",
+          "cognitive_dimension": "integrated",
+          "description": "推广到任意2α角"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：夹角不等于所在大角的一半时，旋转后无法拼出全等三角形，不可套用截长补短公式。",
+        "拒用边界2：两边不相等（如一般矩形而非正方形）时，旋转一边后与另一边无法重合，需改用相似比或代数坐标法。"
+      ],
+      "skills": [
+        "cnm_339",
+        "cnm_340",
+        "cnm_341",
+        "cnm_342",
+        "cnm_343",
+        "cnm_344"
+      ],
+      "skill_count": 6
+    },
+    {
+      "model_id": "model_three_equal_angles",
+      "id": "model_three_equal_angles",
+      "name": "一线三等角模型",
+      "category": "几何变换与全等相似",
+      "alias": "Three Equal Angles on a Line / K-Type Model",
+      "description": "直线上三个顶点角相等的全等或相似三角形（K字型）模型",
+      "triggers": [
+        "一条直线上有三个相等的角",
+        "一线三直角构造K字型全等/相似",
+        "动点在线段上滑动产生两直角三角形相似",
+        "坐标系中水平/铅垂线作K字辅助线"
+      ],
+      "prerequisites": [
+        "cnm_111",
+        "cnm_164",
+        "cnm_271"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_345",
+          "name": "识别直线上三个相等角的几何构型",
+          "cognitive_dimension": "conceptual",
+          "description": "识别一线三等角"
+        },
+        {
+          "skill_id": "cnm_346",
+          "name": "证明一线三等角中的三角形相似关系",
+          "cognitive_dimension": "procedural",
+          "description": "两角对应相等证明相似"
+        },
+        {
+          "skill_id": "cnm_347",
+          "name": "利用一线三等角相似比求解未知线段长度",
+          "cognitive_dimension": "procedural",
+          "description": "比例式方程求解"
+        },
+        {
+          "skill_id": "cnm_348",
+          "name": "在平面直角坐标系中构造K字形一线三直角辅助线",
+          "cognitive_dimension": "procedural",
+          "description": "作坐标轴垂线构造K字型"
+        },
+        {
+          "skill_id": "cnm_349",
+          "name": "一线三等角模型中的动点极值与函数关系建立",
+          "cognitive_dimension": "inverse",
+          "description": "建立二次函数或反比例函数"
+        },
+        {
+          "skill_id": "cnm_350",
+          "name": "构造一线三等角解决几何综合探究题",
+          "cognitive_dimension": "integrated",
+          "description": "综合探究题中的辅助线构造"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：三个角的顶点不在同一条直线上（有折角或曲折线），不能构成标准一线三等角模型，无法利用平角 180° 进行互余/互补角代换。",
+        "拒用边界2：三个角彼此不相等（如 30°、45°、60° 混杂），角转化失败无法得出三角形相似。"
+      ],
+      "skills": [
+        "cnm_345",
+        "cnm_346",
+        "cnm_347",
+        "cnm_348",
+        "cnm_349",
+        "cnm_350"
+      ],
+      "skill_count": 6
+    },
+    {
+      "model_id": "model_opposite_supplementary",
+      "id": "model_opposite_supplementary",
+      "name": "对角互补模型",
+      "category": "几何变换与全等相似",
+      "alias": "Opposite Angles Supplementary Model",
+      "description": "对角互补且邻边相等的四边形旋转全等、角平分线与共圆性质模型",
+      "triggers": [
+        "四边形中一组对角互补（和为180度）",
+        "对角互补且邻边相等",
+        "动角绕定点旋转",
+        "四点共圆性质转化"
+      ],
+      "prerequisites": [
+        "cnm_111",
+        "cnm_131",
+        "cnm_164"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_351",
+          "name": "识别四边形对角互补且邻边相等的特征",
+          "cognitive_dimension": "conceptual",
+          "description": "识别对角互补"
+        },
+        {
+          "skill_id": "cnm_352",
+          "name": "利用旋转法证明对角互补四边形中的线段关系",
+          "cognitive_dimension": "procedural",
+          "description": "绕公共顶点旋转全等"
+        },
+        {
+          "skill_id": "cnm_353",
+          "name": "对角互补模型结合角平分线与对称性质的判定",
+          "cognitive_dimension": "procedural",
+          "description": "角平分线与对称点"
+        },
+        {
+          "skill_id": "cnm_354",
+          "name": "对角互补模型中线段平方和与勾股定理的代数转化",
+          "cognitive_dimension": "inverse",
+          "description": "代数平方和转化"
+        },
+        {
+          "skill_id": "cnm_355",
+          "name": "利用四点共圆辅助圆分析对角互补极值",
+          "cognitive_dimension": "integrated",
+          "description": "外接圆与托勒密定理"
+        },
+        {
+          "skill_id": "cnm_356",
+          "name": "对角互补模型在梯形与一般多边形中的构造拓展",
+          "cognitive_dimension": "integrated",
+          "description": "推广到多边形拓展"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：对角不互补（如对角和为 150° 或 210°），不能旋转补成平角，旋转拼接法失效。",
+        "拒用边界2：两邻边不相等，旋转后两邻边无法完全重合，必须改用作垂线或四点共圆相似求解。"
+      ],
+      "skills": [
+        "cnm_351",
+        "cnm_352",
+        "cnm_353",
+        "cnm_354",
+        "cnm_355",
+        "cnm_356"
+      ],
+      "skill_count": 6
+    },
+    {
+      "model_id": "model_midpoint_rotation",
+      "id": "model_midpoint_rotation",
+      "name": "中点旋转模型",
+      "category": "几何变换与全等相似",
+      "alias": "Midpoint 180° Rotation / Doubled Median Model",
+      "description": "线段中点、倍长中线与180度中心对称构造平行四边形及线段转化模型",
+      "triggers": [
+        "三角形中线或线段中点",
+        "倍长中线构造全等或平行四边形",
+        "180度中心对称变换",
+        "两线段和差与中线取值范围"
+      ],
+      "prerequisites": [
+        "cnm_131",
+        "cnm_164",
+        "cnm_165"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_357",
+          "name": "识别线段中点并联想倍长中线辅助线",
+          "cognitive_dimension": "conceptual",
+          "description": "识别中点倍长"
+        },
+        {
+          "skill_id": "cnm_358",
+          "name": "利用倍长中线证明三角形全等",
+          "cognitive_dimension": "procedural",
+          "description": "SAS证明全等"
+        },
+        {
+          "skill_id": "cnm_359",
+          "name": "利用中点旋转180°构造平行四边形",
+          "cognitive_dimension": "procedural",
+          "description": "对角线平分性质构造"
+        },
+        {
+          "skill_id": "cnm_360",
+          "name": "求解三角形中线取值范围（三角形三边不等式）",
+          "cognitive_dimension": "procedural",
+          "description": "两边之差<2倍中线<两边之和"
+        },
+        {
+          "skill_id": "cnm_361",
+          "name": "中点模型在梯形中位线与斜边中线中的综合应用",
+          "cognitive_dimension": "inverse",
+          "description": "直角斜边中线与中位线"
+        },
+        {
+          "skill_id": "cnm_362",
+          "name": "倍长类中线构造辅助线解决中考几何压轴题",
+          "cognitive_dimension": "integrated",
+          "description": "综合压轴中的中点构造"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：已知点非中点（如三分之一点或比例分点），不能按倍长中线方式延长等长，需按比例延长或作平行线截分定理。",
+        "拒用边界2：直角三角形中求斜边中线，应直接使用“直角三角形斜边中线等于斜边一半”，无需盲目倍长繁琐证明。"
+      ],
+      "skills": [
+        "cnm_357",
+        "cnm_358",
+        "cnm_359",
+        "cnm_360",
+        "cnm_361",
+        "cnm_362"
+      ],
+      "skill_count": 6
+    },
+    {
+      "model_id": "model_figure8_dart",
+      "id": "model_figure8_dart",
+      "name": "8字模型与飞镖模型",
+      "category": "角与三角形基础模型",
+      "alias": "Figure-8 and Dart Angle Models",
+      "description": "相交线与凹四边形内角和定理衍生模型，用于复杂多边形或旋转图形中的角等量代换与角度证明",
+      "triggers": [
+        "两条线段相交构成对顶角且两端连接（8字形）",
+        "凹四边形或飞镖形求凹角大小",
+        "旋转变换中两条对应线段的夹角计算",
+        "角平分线与8字形组合求未知角"
+      ],
+      "prerequisites": [
+        "cnm_116",
+        "cnm_120",
+        "cnm_121"
+      ],
+      "theorems": [
+        "【8字模型结论】AB与CD相交于点O，连接AD、BC，则有 ∠A + ∠D = ∠B + ∠C。",
+        "【飞镖模型结论】凹四边形ABCD中，凹角 ∠BCD = ∠A + ∠B + ∠D。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_120",
+          "name": "识别8字形与对顶角三角形对角和相等关系",
+          "cognitive_dimension": "conceptual",
+          "description": "识别AB与CD相交构成的8字形角相等关系"
+        },
+        {
+          "skill_id": "cnm_121",
+          "name": "利用三角形外角性质证明飞镖模型凹角和",
+          "cognitive_dimension": "procedural",
+          "description": "连接顶点并延长，利用三角形外角和求凹角"
+        },
+        {
+          "skill_id": "cnm_122",
+          "name": "在复杂多边形与交线中抽取8字与飞镖基本构型",
+          "cognitive_dimension": "integrated",
+          "description": "在旋转或多线交织中提炼角转化骨架"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：若两条线段不共面相交或连接线未形成闭合角，不可盲目代入8字对角和。",
+        "拒用边界2：飞镖模型仅适用于凹四边形，凸四边形内角和为360度，两者不可混淆。"
+      ],
+      "skills": [
+        "cnm_120",
+        "cnm_121",
+        "cnm_122"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_figure8_dart_p500_x3390.jpeg",
+        "figures/geom_models/model_figure8_dart_p501_x3393.jpeg",
+        "figures/geom_models/model_figure8_dart_p501_x3394.jpeg",
+        "figures/geom_models/model_figure8_dart_p502_x3397.jpeg",
+        "figures/geom_models/model_figure8_dart_p502_x3398.jpeg",
+        "figures/geom_models/model_figure8_dart_p502_x3399.jpeg",
+        "figures/geom_models/model_figure8_dart_p503_x3402.jpeg",
+        "figures/geom_models/model_figure8_dart_p503_x3403.jpeg",
+        "figures/geom_models/model_figure8_dart_p504_x3406.jpeg",
+        "figures/geom_models/model_figure8_dart_p504_x3407.jpeg",
+        "figures/geom_models/model_figure8_dart_p506_x3431.jpeg",
+        "figures/geom_models/model_figure8_dart_p506_x3432.jpeg",
+        "figures/geom_models/model_figure8_dart_p507_x3435.jpeg",
+        "figures/geom_models/model_figure8_dart_p507_x3436.jpeg",
+        "figures/geom_models/model_figure8_dart_p508_x3439.jpeg",
+        "figures/geom_models/model_figure8_dart_p509_x3442.jpeg",
+        "figures/geom_models/model_figure8_dart_p509_x3443.jpeg",
+        "figures/geom_models/model_figure8_dart_p510_x3446.jpeg",
+        "figures/geom_models/model_figure8_dart_p510_x3447.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_angle_bisector",
+      "id": "model_angle_bisector",
+      "name": "角平分线三大模型（垂线/平行/对称）",
+      "category": "角与全等对称基础模型",
+      "alias": "Angle Bisector Core Models",
+      "description": "基于角平分线性质与对称轴特征，通过向两边作垂线、角平分线加平行线构等腰、或在两边截取等长线段构全等的辅助线模型",
+      "triggers": [
+        "题目给出角平分线且有垂直条件（角平分线+垂直构等腰）",
+        "角平分线加平行线（必出等腰三角形）",
+        "角平分线上一点向两边引垂线（垂线段相等）",
+        "角平分线两边截长取点构全等（翻折对称）"
+      ],
+      "prerequisites": [
+        "cnm_116",
+        "cnm_131",
+        "cnm_164"
+      ],
+      "theorems": [
+        "【模型一：向两边引垂线】角平分线上一点到角两边的距离相等，常用于求线段比或面积拆分。",
+        "【模型二：角平分线+垂线】从角平分线上一点向一边引垂线并延长，与另一边相交必构成等腰三角形且底边被平分。",
+        "【模型三：角平分线+平行线】角平分线与平行线相交，内错角相等转化为底角相等，必形成等腰三角形。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_131",
+          "name": "识别角平分线上点到两边距离相等的几何性质",
+          "cognitive_dimension": "conceptual",
+          "description": "作垂线段相等辅助线"
+        },
+        {
+          "skill_id": "cnm_132",
+          "name": "构造角平分线与平行线交汇的等腰三角形",
+          "cognitive_dimension": "procedural",
+          "description": "利用内错角与角平分线推导等角对等边"
+        },
+        {
+          "skill_id": "cnm_164",
+          "name": "沿角平分线轴对称翻折构造全等三角形",
+          "cognitive_dimension": "integrated",
+          "description": "利用角平分线作为对称轴完成全等转移"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：平行线若不与角平分线及角的一边同时相交，无法形成三线构等腰。",
+        "拒用边界2：外角平分线构等腰时需注意延长线交点落在三角形外部，不可混淆内外角平分线。"
+      ],
+      "skills": [
+        "cnm_131",
+        "cnm_132",
+        "cnm_164"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_angle_bisector_p512_x3472.jpeg",
+        "figures/geom_models/model_angle_bisector_p512_x3473.jpeg",
+        "figures/geom_models/model_angle_bisector_p512_x3474.jpeg",
+        "figures/geom_models/model_angle_bisector_p513_x3477.jpeg",
+        "figures/geom_models/model_angle_bisector_p513_x3478.jpeg",
+        "figures/geom_models/model_angle_bisector_p513_x3479.jpeg",
+        "figures/geom_models/model_angle_bisector_p514_x3482.jpeg",
+        "figures/geom_models/model_angle_bisector_p515_x3485.jpeg",
+        "figures/geom_models/model_angle_bisector_p515_x3486.jpeg",
+        "figures/geom_models/model_angle_bisector_p516_x3489.jpeg",
+        "figures/geom_models/model_angle_bisector_p516_x3490.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_intercept_extend",
+      "id": "model_intercept_extend",
+      "name": "截长补短模型",
+      "category": "线段和差证明模型",
+      "alias": "Intercept and Extension Line-Segment Sum Model",
+      "description": "用于证明线段数量和差关系（如 a=b+c 或 a+b=c）的经典辅助线构造法，包括在长线段上截取一段等于短线段（截长），或在短线段上延长补全（补短）",
+      "triggers": [
+        "求证线段等式形如 AB = CD + DE 或 a + b = c",
+        "含有45°、60°、120°等特殊角且伴随两线段和差",
+        "已知线段和差求角的度数或线段长度"
+      ],
+      "prerequisites": [
+        "cnm_131",
+        "cnm_164",
+        "cnm_165"
+      ],
+      "theorems": [
+        "【截长法】在较长线段AB上截取一段AM=CD，再证明剩余部分BM=DE。",
+        "【补短法】延长较短线段CD至M使得DM=DE，再证明整体线段CM=AB。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_164",
+          "name": "根据线段和差关系选取截长或补短方向",
+          "cognitive_dimension": "conceptual",
+          "description": "分析长短线段位置关系确定割补策略"
+        },
+        {
+          "skill_id": "cnm_165",
+          "name": "截取或补长后构造全等三角形完成线段代换",
+          "cognitive_dimension": "procedural",
+          "description": "利用SAS或AAS证明全等并传递边长"
+        },
+        {
+          "skill_id": "cnm_334",
+          "name": "结合特殊角与等腰三角形求解和差极值或角度",
+          "cognitive_dimension": "integrated",
+          "description": "综合特殊角旋转与截长补短突破难题"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：若题目线段关系为乘积或比例关系（如 ab=cd 或 a^2+b^2=c^2），应优先考虑相似或勾股定理，而非截长补短。",
+        "拒用边界2：截长点的位置必须明确处于线段内部，不可越界截取导致图形畸变。"
+      ],
+      "skills": [
+        "cnm_164",
+        "cnm_165",
+        "cnm_334"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_intercept_extend_p517_x3512.jpeg",
+        "figures/geom_models/model_intercept_extend_p517_x3513.jpeg",
+        "figures/geom_models/model_intercept_extend_p518_x3516.jpeg",
+        "figures/geom_models/model_intercept_extend_p519_x3519.jpeg",
+        "figures/geom_models/model_intercept_extend_p519_x3520.jpeg",
+        "figures/geom_models/model_intercept_extend_p519_x3521.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_midpoint_four",
+      "id": "model_midpoint_four",
+      "name": "中点四大模型（倍长中线/斜边中线/中位线/三线合一）",
+      "category": "中点与辅助线模型",
+      "alias": "Four Classical Midpoint Models",
+      "description": "以中点为核心的四大几何突破方向：倍长中线构造全等、直角三角形斜边中线等于斜边一半、三角形中位线平行且等于底边一半、等腰三角形三线合一",
+      "triggers": [
+        "三角形中给出中线或中点条件",
+        "直角三角形中出现斜边中点",
+        "两边同时出现中点（联想中位线）",
+        "等腰三角形底边中点"
+      ],
+      "prerequisites": [
+        "cnm_125",
+        "cnm_137",
+        "cnm_164",
+        "cnm_180"
+      ],
+      "theorems": [
+        "【模型一：倍长中线】延长AD至E使DE=AD，连接BE，必有 △ACD ≌ △EBD (SAS)，将分散的边角集中到同一个三角形中。",
+        "【模型二：直角三角形斜边中线】Rt△ABC中，若D为斜边AB中点，则 CD = 1/2 AB = AD = BD，产生两个等腰三角形。",
+        "【模型三：中位线】连接两边中点得中位线 DE // BC 且 DE = 1/2 BC。",
+        "【模型四：等腰三线合一】顶角平分线、底边上的中线、底边上的高三线合一。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_125",
+          "name": "熟练运用直角三角形斜边中线性质转化线段与角",
+          "cognitive_dimension": "conceptual",
+          "description": "斜边中线得等腰三角形"
+        },
+        {
+          "skill_id": "cnm_180",
+          "name": "倍长中线转移线段和角并构造中心对称全等",
+          "cognitive_dimension": "procedural",
+          "description": "延长中线构造平行四边形或全等三角形"
+        },
+        {
+          "skill_id": "cnm_183",
+          "name": "构造三角形或梯形中位线解决线段平行与倍半关系",
+          "cognitive_dimension": "procedural",
+          "description": "取第三边中点构造中位线"
+        },
+        {
+          "skill_id": "cnm_349",
+          "name": "双中点或动点轨迹中的中位线缩放平移综合",
+          "cognitive_dimension": "integrated",
+          "description": "动中点轨迹及最值综合突破"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：直角三角形斜边中线性质仅在直角顶点向斜边引中线时成立，锐角顶点引出的中线无此性质。",
+        "拒用边界2：倍长中线必须倍长到相等长度，切勿延长到任意长度破坏SAS全等条件。"
+      ],
+      "skills": [
+        "cnm_125",
+        "cnm_180",
+        "cnm_183",
+        "cnm_349"
+      ],
+      "skill_count": 4,
+      "figures": [
+        "figures/geom_models/model_midpoint_four_p520_x3543.jpeg",
+        "figures/geom_models/model_midpoint_four_p520_x3544.jpeg",
+        "figures/geom_models/model_midpoint_four_p520_x3545.jpeg",
+        "figures/geom_models/model_midpoint_four_p521_x3548.jpeg",
+        "figures/geom_models/model_midpoint_four_p522_x3551.jpeg",
+        "figures/geom_models/model_midpoint_four_p522_x3552.jpeg",
+        "figures/geom_models/model_midpoint_four_p522_x3553.jpeg",
+        "figures/geom_models/model_midpoint_four_p523_x3556.jpeg",
+        "figures/geom_models/model_midpoint_four_p523_x3557.jpeg",
+        "figures/geom_models/model_midpoint_four_p524_x3560.jpeg",
+        "figures/geom_models/model_midpoint_four_p524_x3561.jpeg",
+        "figures/geom_models/model_midpoint_four_p526_x3600.jpeg",
+        "figures/geom_models/model_midpoint_four_p526_x3602.jpeg",
+        "figures/geom_models/model_midpoint_four_p527_x3610.jpeg",
+        "figures/geom_models/model_midpoint_four_p527_x3611.jpeg",
+        "figures/geom_models/model_midpoint_four_p527_x3612.jpeg",
+        "figures/geom_models/model_midpoint_four_p528_x3620.jpeg",
+        "figures/geom_models/model_midpoint_four_p529_x3624.jpeg",
+        "figures/geom_models/model_midpoint_four_p529_x3626.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_three_perpendicular",
+      "id": "model_three_perpendicular",
+      "name": "三垂直模型（一线三等角/K字全等相似）",
+      "category": "全等与相似经典模型",
+      "alias": "Three Perpendicular / K-Shape Congruence & Similarity",
+      "description": "一直线上有三个直角顶点（或三个相等角），利用同角的余角相等（或外角性质）推导出两组直角三角形全等或相似，在平面直角坐标系动点与旋转中应用极广",
+      "triggers": [
+        "直线上有一个直角顶点且两侧有垂直于该直线的垂线（K字形）",
+        "平面直角坐标系中线段垂直（过端点向坐标轴作垂线）",
+        "正方形或矩形顶点在直线上滑动",
+        "一线三等角（60°/120°等角在同一直线上）"
+      ],
+      "prerequisites": [
+        "cnm_164",
+        "cnm_201",
+        "cnm_260",
+        "cnm_318"
+      ],
+      "theorems": [
+        "【K字全等】若 ∠AEC = 90° 且 AD⊥l，BC⊥l，且 AE=CE，则 △ADE ≌ △ECB，得 AD=BE, DE=BC。",
+        "【K字相似】若 AE 与 CE 不等，仍满足 △ADE ∽ △ECB，得对应边成比例 AD/EB = DE/BC = AE/CE。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_260",
+          "name": "识别同角余角相等并推导两三角形对应角相等",
+          "cognitive_dimension": "conceptual",
+          "description": "证明 ∠DAE = ∠CEB"
+        },
+        {
+          "skill_id": "cnm_318",
+          "name": "在坐标系中向坐标轴作垂线构造K字全等求动点坐标",
+          "cognitive_dimension": "procedural",
+          "description": "利用横纵坐标差值建立K字全等方程"
+        },
+        {
+          "skill_id": "cnm_319",
+          "name": "一线三等角相似在非90度角（60°/120°）中的类比推广",
+          "cognitive_dimension": "integrated",
+          "description": "等边三角形或任意定角的一线三等角相似"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：三个角必须在同一直线上且开口方向一致，若顶点不在同一直线上不能直接作为一线三等角套用。",
+        "拒用边界2：非等角（如一个80°一个90°）不可套用余角互补全等结论。"
+      ],
+      "skills": [
+        "cnm_260",
+        "cnm_318",
+        "cnm_319"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_three_perpendicular_p589_x4207.jpeg",
+        "figures/geom_models/model_three_perpendicular_p589_x4208.jpeg",
+        "figures/geom_models/model_three_perpendicular_p590_x4211.jpeg",
+        "figures/geom_models/model_three_perpendicular_p590_x4212.jpeg",
+        "figures/geom_models/model_three_perpendicular_p591_x4215.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_hu_bu_gui",
+      "id": "model_hu_bu_gui",
+      "name": "胡不归模型（PA + k*PB 最值）",
+      "category": "几何最值与动点模型",
+      "alias": "Hu Bu Gui Minimum Distance Model (PA + k*PB)",
+      "description": "求解 PA + k*PB (0 < k < 1) 动点在直线或射线上的线段和最值模型，利用构造含锐角 α (sin α = k) 的直角三角形，将折线系数 k*PB 转化为垂线段，化为两点之间线段最短或垂线段最短",
+      "triggers": [
+        "动点P在直线或线段上运动",
+        "目标式为 PA + k*PB 形式，且系数 0 < k < 1",
+        "涉及 1/2、根号2/2、根号3/2、3/5、4/5 等特殊三角函数比值系数"
+      ],
+      "prerequisites": [
+        "cnm_132",
+        "cnm_271",
+        "cnm_276",
+        "cnm_277"
+      ],
+      "theorems": [
+        "【胡不归核心转化】设 sin α = k，过动点所在直线引夹角为 α 的射线，过B向该射线作垂线BH，则在 Rt△PBH 中有 PH = PB · sin α = k · PB。",
+        "【最值结论】PA + k · PB = PA + PH ≥ AH (当A、P、H三点共线且 AH⊥射线时取最小值)。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_276",
+          "name": "根据系数k确定三角函数正弦值角α并构造辅助角",
+          "cognitive_dimension": "conceptual",
+          "description": "作 ∠ACD = α 使 sin α = k"
+        },
+        {
+          "skill_id": "cnm_277",
+          "name": "向辅助角射线作垂线将系数线段k*PB转化为垂线段",
+          "cognitive_dimension": "procedural",
+          "description": "完成折线向垂线的等量代换"
+        },
+        {
+          "skill_id": "cnm_278",
+          "name": "根据垂线段最短或两点间线段最短计算极值与点P坐标",
+          "cognitive_dimension": "integrated",
+          "description": "联立几何三角比与直线求出最小值"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：若系数 k = 1，则属于常规将军饮马轴对称问题，无需构造正弦角辅助线。",
+        "拒用边界2：若动点P的轨迹为圆而非直线，则应使用阿氏圆模型，不可混为胡不归。"
+      ],
+      "skills": [
+        "cnm_276",
+        "cnm_277",
+        "cnm_278"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_hu_bu_gui_p800_x5795.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p800_x5796.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p801_x5799.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p801_x5800.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p801_x5801.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p802_x5804.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p802_x5805.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p803_x5852.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p804_x5860.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p804_x5861.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p804_x5862.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p805_x5866.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p805_x5867.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p805_x5868.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p806_x5871.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p806_x5872.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p806_x5873.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p807_x5879.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p807_x5880.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p807_x5881.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p811_x5942.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p811_x5943.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p812_x5961.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p812_x5962.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p812_x5963.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p813_x5967.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p813_x5968.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p813_x5969.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p814_x5973.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p814_x5974.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p814_x5975.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p815_x5978.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p815_x5979.jpeg",
+        "figures/geom_models/model_hu_bu_gui_p815_x5980.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_apollonius_circle",
+      "id": "model_apollonius_circle",
+      "name": "阿氏圆模型（圆与定比动点 PA + k*PB 最值）",
+      "category": "几何最值与隐圆模型",
+      "alias": "Apollonius Circle Minimum Distance Model",
+      "description": "动点P在圆弧上运动，求解 PA + k*PB (k ≠ 1) 最值模型。利用圆的母子相似三角形性质，在圆所在射线上寻找反演定点C，使得 PC = k*PB，将问题转化为 AC 连线与圆相交的最值",
+      "triggers": [
+        "动点P在已知圆或隐形圆上运动",
+        "求线段和 PA + k*PB 的最值，系数 k ≠ 1",
+        "定点A在圆外（或圆内），另一定点B与圆心共线",
+        "阿波罗尼斯圆定比轨迹"
+      ],
+      "prerequisites": [
+        "cnm_252",
+        "cnm_260",
+        "cnm_363",
+        "cnm_364"
+      ],
+      "theorems": [
+        "【母子相似转化】设⊙O半径为r，在射线OB上取定点C，使得 OC · OB = r^2（即 OC/r = r/OB = k），则 △OCP ∽ △OPB，必有 PC/PB = k，即 k · PB = PC。",
+        "【最值结论】PA + k · PB = PA + PC ≥ AC（当A、P、C三点共线且P在AC线段上时取最小值，在延长线上时取最大值）。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_260",
+          "name": "利用反演公式 OC = r^2 / OB 定位相似转化定点C",
+          "cognitive_dimension": "conceptual",
+          "description": "根据半径与定点距离精确定位点C"
+        },
+        {
+          "skill_id": "cnm_363",
+          "name": "证明母子三角形相似 △OCP ∽ △OPB 并完成比例代换",
+          "cognitive_dimension": "procedural",
+          "description": "SAS公用角相似证明"
+        },
+        {
+          "skill_id": "cnm_364",
+          "name": "连接定点AC与圆求交点并计算两点间线段最短与极值",
+          "cognitive_dimension": "integrated",
+          "description": "结合勾股定理计算AC长度得出最小值"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：定点B若恰好为圆心O，则 PB = r 为定值，PA + k*r 仅需直接求 PA 的极值（圆外点到圆上点距离），无需构造相似点C。",
+        "拒用边界2：动点P若在直线而非圆上运动，应转用胡不归模型。"
+      ],
+      "skills": [
+        "cnm_260",
+        "cnm_363",
+        "cnm_364"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_apollonius_circle_p811_x5942.jpeg",
+        "figures/geom_models/model_apollonius_circle_p811_x5943.jpeg",
+        "figures/geom_models/model_apollonius_circle_p812_x5961.jpeg",
+        "figures/geom_models/model_apollonius_circle_p812_x5962.jpeg",
+        "figures/geom_models/model_apollonius_circle_p812_x5963.jpeg",
+        "figures/geom_models/model_apollonius_circle_p813_x5967.jpeg",
+        "figures/geom_models/model_apollonius_circle_p813_x5968.jpeg",
+        "figures/geom_models/model_apollonius_circle_p813_x5969.jpeg",
+        "figures/geom_models/model_apollonius_circle_p814_x5973.jpeg",
+        "figures/geom_models/model_apollonius_circle_p814_x5974.jpeg",
+        "figures/geom_models/model_apollonius_circle_p814_x5975.jpeg",
+        "figures/geom_models/model_apollonius_circle_p815_x5978.jpeg",
+        "figures/geom_models/model_apollonius_circle_p815_x5979.jpeg",
+        "figures/geom_models/model_apollonius_circle_p815_x5980.jpeg",
+        "figures/geom_models/model_apollonius_circle_p829_x6058.jpeg",
+        "figures/geom_models/model_apollonius_circle_p829_x6059.jpeg",
+        "figures/geom_models/model_apollonius_circle_p830_x6062.jpeg",
+        "figures/geom_models/model_apollonius_circle_p830_x6063.jpeg",
+        "figures/geom_models/model_apollonius_circle_p831_x6066.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_fermat_point",
+      "id": "model_fermat_point",
+      "name": "费马点模型（三顶点距离和最小）",
+      "category": "几何最值与旋转模型",
+      "alias": "Fermat Point Model (PA + PB + PC Minimum)",
+      "description": "在三角形内部寻找一点P，使得 PA + PB + PC 的距离之和最小。利用绕三角形顶点旋转60度将折线段拉直，当三内角均小于120°时，费马点对三边张角均为120°",
+      "triggers": [
+        "求三角形内动点到三个定点距离和 PA + PB + PC 最小值",
+        "涉及等边三角形构造与60°旋转",
+        "对边张角为120°的特殊极值点"
+      ],
+      "prerequisites": [
+        "cnm_130",
+        "cnm_131",
+        "cnm_165"
+      ],
+      "theorems": [
+        "【费马点性质】当△ABC每个内角都小于120°时，费马点P满足 ∠APB = ∠BPC = ∠CPA = 120°。",
+        "【旋转拉直证明】将 △ABP 绕点B逆时针旋转60°得到 △EBP'，则 △PBP' 为等边三角形，PP'=PB，且 AP=EP'，故 PA+PB+PC = EP'+P'P+PC ≥ EC（连接EC线段最短）。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_130",
+          "name": "识别三定点距离和最小问题的费马点模型特征",
+          "cognitive_dimension": "conceptual",
+          "description": "判断内角是否小于120度"
+        },
+        {
+          "skill_id": "cnm_165",
+          "name": "构造以边为底的等边三角形并旋转60度将三折线拉直",
+          "cognitive_dimension": "procedural",
+          "description": "利用旋转全等与等边三角形拉直折线"
+        },
+        {
+          "skill_id": "cnm_349",
+          "name": "利用余弦定理或特殊角直角三角形计算连接线段长度极值",
+          "cognitive_dimension": "integrated",
+          "description": "计算外接等边三角形顶点连线长度"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：若三角形中有一个内角大于或等于120°，则费马点即为该最大内角的顶点，此时三折线之和的最小值为另外两边之和，不可继续作120度张角。",
+        "拒用边界2：仅适用于三个定点求和，四定点距离和最小值应使用对角线交点模型。"
+      ],
+      "skills": [
+        "cnm_130",
+        "cnm_165",
+        "cnm_349"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_fermat_point_p832_x6088.jpeg",
+        "figures/geom_models/model_fermat_point_p832_x6089.jpeg",
+        "figures/geom_models/model_fermat_point_p832_x6090.jpeg",
+        "figures/geom_models/model_fermat_point_p833_x6093.jpeg",
+        "figures/geom_models/model_fermat_point_p834_x6096.jpeg",
+        "figures/geom_models/model_fermat_point_p834_x6097.jpeg",
+        "figures/geom_models/model_fermat_point_p834_x6098.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_melon_bean",
+      "id": "model_melon_bean",
+      "name": "瓜豆原理模型（主动点带动从动点轨迹）",
+      "category": "动点轨迹与几何变换模型",
+      "alias": "Melon-Bean Principle (Master-Slave Trajectory Scaling & Rotation)",
+      "description": "主动点（瓜）在已知轨迹（直线或圆）上运动，从动点（豆）与主动点及定点保持恒定旋转角和比例关系，从动点轨迹必为与主动点轨迹相似同类型的几何图形（线生线，圆生圆）",
+      "triggers": [
+        "双动点问题：点A在定直线或圆上运动，点B随点A运动",
+        "定点O、点A、点B构成形状不变的三角形（等边、等腰直角或相似）",
+        "求从动点B的运动轨迹路径长或最值"
+      ],
+      "prerequisites": [
+        "cnm_165",
+        "cnm_260",
+        "cnm_349",
+        "cnm_363"
+      ],
+      "theorems": [
+        "【线生线】主动点轨迹为直线，从动点轨迹亦为直线，两直线夹角等于旋转角，距定点距离比等于相似比。",
+        "【圆生圆】主动点轨迹为以O1为圆心、R为半径的圆，从动点轨迹亦为圆，新圆心O2由定点与原圆心O1经相同旋转与缩放生成，新半径 r = k · R。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_165",
+          "name": "锁定定点、主动点与从动点的旋转角与相似比例比k",
+          "cognitive_dimension": "conceptual",
+          "description": "提炼旋转中心与相似比"
+        },
+        {
+          "skill_id": "cnm_349",
+          "name": "利用旋转相似变换确定从动点轨迹圆心或直线方程",
+          "cognitive_dimension": "procedural",
+          "description": "构造手拉手相似定位从动点轨迹"
+        },
+        {
+          "skill_id": "cnm_363",
+          "name": "求从动点在轨迹上的极限位置、线段长或线段最值",
+          "cognitive_dimension": "integrated",
+          "description": "在新轨迹上求解点到点或点到线的最值"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：若主动点与从动点之间的对应比例或夹角随时间发生动态改变，无法构成定相似比与定角，不可直接套用瓜豆原理相似轨迹公式。",
+        "拒用边界2：必须准确找到不动的旋转中心定点，切勿选错动点作为参考系。"
+      ],
+      "skills": [
+        "cnm_165",
+        "cnm_349",
+        "cnm_363"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_melon_bean_p835_x6126.jpeg",
+        "figures/geom_models/model_melon_bean_p835_x6127.jpeg",
+        "figures/geom_models/model_melon_bean_p835_x6128.jpeg",
+        "figures/geom_models/model_melon_bean_p836_x6137.jpeg",
+        "figures/geom_models/model_melon_bean_p836_x6138.jpeg",
+        "figures/geom_models/model_melon_bean_p836_x6139.jpeg",
+        "figures/geom_models/model_melon_bean_p837_x6142.jpeg",
+        "figures/geom_models/model_melon_bean_p837_x6143.jpeg",
+        "figures/geom_models/model_melon_bean_p837_x6144.jpeg",
+        "figures/geom_models/model_melon_bean_p838_x6148.jpeg",
+        "figures/geom_models/model_melon_bean_p838_x6149.jpeg",
+        "figures/geom_models/model_melon_bean_p838_x6150.jpeg",
+        "figures/geom_models/model_melon_bean_p839_x6153.jpeg",
+        "figures/geom_models/model_melon_bean_p839_x6154.jpeg",
+        "figures/geom_models/model_melon_bean_p839_x6155.jpeg"
+      ]
+    },
+    {
+      "model_id": "model_arrow_heart",
+      "id": "model_arrow_heart",
+      "name": "一箭穿心求最值模型（点到圆上点距离极值）",
+      "category": "几何最值与圆模型",
+      "alias": "Arrow-Through-Heart Circle Extremum Model",
+      "description": "求定点到圆上动点的距离最大/最小值，或两条线段和差极值。连结定点与圆心（即箭穿心），交圆于两点，根据三边关系与圆半径性质，最大值为 d + r，最小值为 |d - r|",
+      "triggers": [
+        "动点P在圆或圆弧上运动",
+        "求点P到圆外/圆内定点A的距离 AP 的最值",
+        "求点P到某条直线的距离最值",
+        "圆上动点与定点构成的线段和差极值"
+      ],
+      "prerequisites": [
+        "cnm_252",
+        "cnm_363",
+        "cnm_364"
+      ],
+      "theorems": [
+        "【定点到圆的最值】设圆心为O，半径为r，定点A到圆心距离为 d = OA：",
+        "  1. A在圆外：最小值 AP_min = d - r，最大值 AP_max = d + r。",
+        "  2. A在圆内：最小值 AP_min = r - d，最大值 AP_max = r + d。",
+        "【直线到圆的最值】圆心O到直线l距离为 d，圆上点P到直线l的最小距离为 d - r，最大距离为 d + r。"
+      ],
+      "micro_skills": [
+        {
+          "skill_id": "cnm_252",
+          "name": "连接定点与圆心明确连心线与圆的两个极值交点",
+          "cognitive_dimension": "conceptual",
+          "description": "作OA连线交圆于极值点"
+        },
+        {
+          "skill_id": "cnm_363",
+          "name": "结合勾股定理或坐标距离公式计算连心线距离d",
+          "cognitive_dimension": "procedural",
+          "description": "精确计算OA长度并代入公式"
+        },
+        {
+          "skill_id": "cnm_364",
+          "name": "在动弦、切线或综合折线中挖掘一箭穿心隐藏构型",
+          "cognitive_dimension": "integrated",
+          "description": "结合隐形圆综合突破复杂最值"
+        }
+      ],
+      "non_examples": [
+        "拒用边界1：若圆心本身不是定点（即圆自身在滑动变化），必须先确定圆心的运动轨迹，不可直接作为固定圆心计算。",
+        "拒用边界2：若动点P仅在一段劣弧或优弧上运动，连心线交点若不落在弧上，极值点在弧的端点处取得，不可直接套用完整圆的最值公式。"
+      ],
+      "skills": [
+        "cnm_252",
+        "cnm_363",
+        "cnm_364"
+      ],
+      "skill_count": 3,
+      "figures": [
+        "figures/geom_models/model_arrow_heart_p881_x6509.jpeg",
+        "figures/geom_models/model_arrow_heart_p881_x6510.jpeg",
+        "figures/geom_models/model_arrow_heart_p881_x6511.jpeg",
+        "figures/geom_models/model_arrow_heart_p882_x6517.jpeg",
+        "figures/geom_models/model_arrow_heart_p882_x6520.jpeg",
+        "figures/geom_models/model_arrow_heart_p882_x6521.jpeg",
+        "figures/geom_models/model_arrow_heart_p883_x6522.jpeg",
+        "figures/geom_models/model_arrow_heart_p883_x6523.jpeg",
+        "figures/geom_models/model_arrow_heart_p883_x6528.jpeg"
+      ]
+    }
+  ],
+  "source": "初中几何模型资料合集（合并版2687页PDF与49讲讲义）穿透摄入"
+}

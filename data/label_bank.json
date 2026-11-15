@@ -1,0 +1,6677 @@
+{
+  "version": "1.3.0",
+  "schema_version": "https://cn-math-taxonomy.internal/schema/label_bank_v1_3_0.json",
+  "generated_at": "2026-11-13T00:00:00Z",
+  "metadata": {
+    "description": "Unified Closed Label Bank for Junior High Mathematics Reasoning (KP, EP, SK, MOD, Method, Misconception, Competency)",
+    "author": "Antigravity Math Reasoning Core Engine",
+    "framework": "MathNet-Aligned Semantic Labeling",
+    "counts": {
+      "KP": 385,
+      "EP": 12,
+      "SK": 72,
+      "MOD": 19,
+      "Method": 8,
+      "Misconception": 12,
+      "Competency": 6,
+      "total_entities": 514
+    }
+  },
+  "entities": {
+    "KP": [
+      {
+        "entity_type": "KP",
+        "id": "cnm_001",
+        "name": "正数与负数的概念",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：正数与负数的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_002",
+        "name": "用正负数表示相反意义的量",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：用正负数表示相反意义的量"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_003",
+        "name": "有理数的分类",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：有理数的分类"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_004",
+        "name": "数轴",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：数轴"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_005",
+        "name": "在数轴上表示有理数",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：在数轴上表示有理数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_006",
+        "name": "相反数",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：相反数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_007",
+        "name": "绝对值的概念与几何意义",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：绝对值的概念与几何意义"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_008",
+        "name": "绝对值的化简与计算",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：绝对值的化简与计算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_009",
+        "name": "有理数的大小比较",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：有理数的大小比较"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_010",
+        "name": "有理数的加法法则",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：有理数的加法法则"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_011",
+        "name": "加法运算律与简便运算",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：加法运算律与简便运算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_012",
+        "name": "有理数的减法法则",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：有理数的减法法则"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_013",
+        "name": "有理数的加减混合运算",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：有理数的加减混合运算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_014",
+        "name": "有理数的乘法法则",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：有理数的乘法法则"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_015",
+        "name": "乘法运算律与多个因数相乘",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：乘法运算律与多个因数相乘"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_016",
+        "name": "倒数",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：倒数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_017",
+        "name": "有理数的除法",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：有理数的除法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_018",
+        "name": "有理数的加减乘除混合运算",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：有理数的加减乘除混合运算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_019",
+        "name": "乘方的概念",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：乘方的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_020",
+        "name": "乘方的运算与符号规律",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：乘方的运算与符号规律"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_021",
+        "name": "含乘方的有理数混合运算",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：含乘方的有理数混合运算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_022",
+        "name": "科学记数法",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：科学记数法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_023",
+        "name": "近似数与有效数字",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：近似数与有效数字"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_024",
+        "name": "进位制的认识与探究",
+        "domain": "综合与实践",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：进位制的认识与探究"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_025",
+        "name": "用字母表示数",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：用字母表示数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_026",
+        "name": "代数式的概念与书写规范",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：代数式的概念与书写规范"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_027",
+        "name": "列代数式",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：列代数式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_028",
+        "name": "解释代数式的实际意义",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：解释代数式的实际意义"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_030",
+        "name": "用代数式表示规律",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：用代数式表示规律"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_029",
+        "name": "代数式的值",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：代数式的值"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_031",
+        "name": "单项式",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：单项式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_032",
+        "name": "多项式与整式",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：多项式与整式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_033",
+        "name": "同类项",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：同类项"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_034",
+        "name": "合并同类项",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：合并同类项"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_035",
+        "name": "去括号法则",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：去括号法则"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_036",
+        "name": "整式的加减",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：整式的加减"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_037",
+        "name": "整式化简求值",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：整式化简求值"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_038",
+        "name": "整式加减的应用",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：整式加减的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_039",
+        "name": "方程与方程的解",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：方程与方程的解"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_040",
+        "name": "等式的性质",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：等式的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_041",
+        "name": "一元一次方程的概念",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：一元一次方程的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_042",
+        "name": "移项与合并同类项解方程",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：移项与合并同类项解方程"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_043",
+        "name": "含括号的一元一次方程",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：含括号的一元一次方程"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_044",
+        "name": "含分母的一元一次方程",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：含分母的一元一次方程"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_045",
+        "name": "列一元一次方程解应用题的步骤",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：列一元一次方程解应用题的步骤"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_046",
+        "name": "配套与工程问题",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：配套与工程问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_047",
+        "name": "行程问题（相遇与追及）",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：行程问题（相遇与追及）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_048",
+        "name": "销售与利润问题",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：销售与利润问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_049",
+        "name": "分段计费与方案选择",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分段计费与方案选择"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_050",
+        "name": "立体图形与平面图形",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：立体图形与平面图形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_051",
+        "name": "从不同方向看与立体图形的展开图",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：从不同方向看与立体图形的展开图"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_052",
+        "name": "点、线、面、体",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：点、线、面、体"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_053",
+        "name": "直线、射线、线段",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：直线、射线、线段"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_054",
+        "name": "直线与线段的基本事实",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：直线与线段的基本事实"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_055",
+        "name": "线段的比较与运算",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：线段的比较与运算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_056",
+        "name": "角的概念与表示",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：角的概念与表示"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_057",
+        "name": "度、分、秒及其换算",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：度、分、秒及其换算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_058",
+        "name": "角的比较与运算（含角平分线）",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：角的比较与运算（含角平分线）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_059",
+        "name": "余角和补角",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：余角和补角"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_060",
+        "name": "同角（等角）的余角、补角相等",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：同角（等角）的余角、补角相等"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_061",
+        "name": "综合与实践：设计学校田径运动会比赛场地",
+        "domain": "综合与实践",
+        "grade": 7,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：设计学校田径运动会比赛场地"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_062",
+        "name": "邻补角",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：邻补角"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_063",
+        "name": "对顶角及其性质",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：对顶角及其性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_064",
+        "name": "垂线",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：垂线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_065",
+        "name": "垂线段最短与点到直线的距离",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：垂线段最短与点到直线的距离"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_066",
+        "name": "同位角、内错角、同旁内角",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：同位角、内错角、同旁内角"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_067",
+        "name": "平行线与平行公理",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平行线与平行公理"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_068",
+        "name": "平行线的判定",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平行线的判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_069",
+        "name": "平行线的性质",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平行线的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_070",
+        "name": "平行线判定与性质的综合应用",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平行线判定与性质的综合应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_071",
+        "name": "定义、命题与定理",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：定义、命题与定理"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_072",
+        "name": "平移的概念与性质",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平移的概念与性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_073",
+        "name": "平移作图",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平移作图"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_074",
+        "name": "平方根与算术平方根",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平方根与算术平方根"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_075",
+        "name": "开平方与平方根的求法",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：开平方与平方根的求法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_076",
+        "name": "立方根",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：立方根"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_077",
+        "name": "无理数",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：无理数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_078",
+        "name": "实数的分类与数轴表示",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：实数的分类与数轴表示"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_079",
+        "name": "算术平方根的估值与大小比较",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：算术平方根的估值与大小比较"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_080",
+        "name": "实数的运算",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：实数的运算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_081",
+        "name": "有序数对",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：有序数对"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_082",
+        "name": "平面直角坐标系与点的坐标",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平面直角坐标系与点的坐标"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_083",
+        "name": "象限与坐标轴上点的坐标特征",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：象限与坐标轴上点的坐标特征"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_084",
+        "name": "用坐标描述简单几何图形",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用坐标描述简单几何图形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_085",
+        "name": "用坐标表示地理位置",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用坐标表示地理位置"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_086",
+        "name": "用坐标表示平移",
+        "domain": "图形与几何",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用坐标表示平移"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_087",
+        "name": "二元一次方程及其解",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：二元一次方程及其解"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_088",
+        "name": "二元一次方程组及其解",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：二元一次方程组及其解"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_089",
+        "name": "代入消元法",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：代入消元法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_090",
+        "name": "加减消元法",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：加减消元法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_091",
+        "name": "列二元一次方程组解应用题",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：列二元一次方程组解应用题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_092",
+        "name": "方程组应用的常见类型",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：方程组应用的常见类型"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_093",
+        "name": "三元一次方程组",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：三元一次方程组"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_094",
+        "name": "不等式及其解集",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：不等式及其解集"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_095",
+        "name": "在数轴上表示不等式的解集",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：在数轴上表示不等式的解集"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_096",
+        "name": "不等式的性质",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：不等式的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_097",
+        "name": "一元一次不等式的解法",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一元一次不等式的解法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_098",
+        "name": "一元一次不等式的应用",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一元一次不等式的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_099",
+        "name": "一元一次不等式组的解法",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一元一次不等式组的解法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_100",
+        "name": "不等式组的应用",
+        "domain": "数与代数",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：不等式组的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_101",
+        "name": "综合与实践：低碳生活",
+        "domain": "综合与实践",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：低碳生活"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_300",
+        "name": "统计活动的基本过程",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：统计活动的基本过程"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_102",
+        "name": "全面调查与抽样调查",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：全面调查与抽样调查"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_292",
+        "name": "数据收集的方法：问卷调查、实验与查阅资料",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：数据收集的方法：问卷调查、实验与查阅资料"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_103",
+        "name": "总体、个体、样本与样本容量",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：总体、个体、样本与样本容量"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_104",
+        "name": "样本的代表性与随机抽样",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：样本的代表性与随机抽样"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_298",
+        "name": "简单随机抽样的实施（抽签法与随机数）",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：简单随机抽样的实施（抽签法与随机数）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_299",
+        "name": "用样本百分比估计总体数量",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用样本百分比估计总体数量"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_105",
+        "name": "扇形图、条形图与折线图",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：扇形图、条形图与折线图"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_293",
+        "name": "数据的分类整理与划记法、统计表",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：数据的分类整理与划记法、统计表"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_294",
+        "name": "条形图与折线图的绘制",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：条形图与折线图的绘制"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_295",
+        "name": "扇形图的绘制：百分比与圆心角的换算",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：扇形图的绘制：百分比与圆心角的换算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_296",
+        "name": "统计图的误导与偏差辨识",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：统计图的误导与偏差辨识"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_106",
+        "name": "频数分布表与数据分组",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：频数分布表与数据分组"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_107",
+        "name": "频数分布直方图",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：频数分布直方图"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_297",
+        "name": "频率（相对频数）的计算与意义",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：频率（相对频数）的计算与意义"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_301",
+        "name": "频数分布直方图的读图与分析",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：频数分布直方图的读图与分析"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_108",
+        "name": "趋势图",
+        "domain": "统计与概率",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：趋势图"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_109",
+        "name": "综合与实践：日昼时长规律的探究",
+        "domain": "综合与实践",
+        "grade": 7,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：日昼时长规律的探究"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_110",
+        "name": "三角形的概念与分类",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形的概念与分类"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_111",
+        "name": "三角形三边关系",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形三边关系"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_112",
+        "name": "三角形的高",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形的高"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_113",
+        "name": "三角形的中线",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形的中线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_114",
+        "name": "三角形的角平分线",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形的角平分线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_115",
+        "name": "三角形内角和定理",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形内角和定理"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_116",
+        "name": "直角三角形的两个锐角互余",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：直角三角形的两个锐角互余"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_117",
+        "name": "三角形的外角及其性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形的外角及其性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_118",
+        "name": "几何证明的基本格式",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：几何证明的基本格式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_119",
+        "name": "综合与实践：确定匀质薄板的重心位置",
+        "domain": "综合与实践",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：确定匀质薄板的重心位置"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_120",
+        "name": "全等图形与全等三角形",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：全等图形与全等三角形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_121",
+        "name": "全等三角形的性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：全等三角形的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_122",
+        "name": "全等判定：边边边（SSS）",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：全等判定：边边边（SSS）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_123",
+        "name": "全等判定：边角边（SAS）",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：全等判定：边角边（SAS）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_124",
+        "name": "全等判定：角边角（ASA）与角角边（AAS）",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：全等判定：角边角（ASA）与角角边（AAS）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_125",
+        "name": "全等判定：斜边、直角边（HL）",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：全等判定：斜边、直角边（HL）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_126",
+        "name": "综合运用全等判定与规范书写",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：综合运用全等判定与规范书写"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_127",
+        "name": "基本尺规作图：作等角与角平分线",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：基本尺规作图：作等角与角平分线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_128",
+        "name": "角平分线的性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：角平分线的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_129",
+        "name": "角平分线的判定",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：角平分线的判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_130",
+        "name": "全等三角形的常见辅助线与模型",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：全等三角形的常见辅助线与模型"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_131",
+        "name": "轴对称图形与两个图形成轴对称",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：轴对称图形与两个图形成轴对称"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_132",
+        "name": "轴对称的性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：轴对称的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_133",
+        "name": "线段垂直平分线的性质与判定",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：线段垂直平分线的性质与判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_134",
+        "name": "作线段的垂直平分线",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：作线段的垂直平分线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_135",
+        "name": "画轴对称图形",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：画轴对称图形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_136",
+        "name": "坐标系中的轴对称",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：坐标系中的轴对称"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_137",
+        "name": "等腰三角形的性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：等腰三角形的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_138",
+        "name": "等腰三角形的判定",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：等腰三角形的判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_139",
+        "name": "等边三角形的性质与判定",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：等边三角形的性质与判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_140",
+        "name": "含 30° 角的直角三角形的性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：含 30° 角的直角三角形的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_141",
+        "name": "综合与实践：最短路径问题",
+        "domain": "综合与实践",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：最短路径问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_316",
+        "name": "特殊角背景下的角度与线段关系探究",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：特殊角背景下的角度与线段关系探究"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_317",
+        "name": "几何中的分类讨论",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：几何中的分类讨论"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_142",
+        "name": "同底数幂的乘法",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：同底数幂的乘法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_143",
+        "name": "幂的乘方与积的乘方",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：幂的乘方与积的乘方"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_144",
+        "name": "单项式乘单项式",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：单项式乘单项式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_145",
+        "name": "单项式乘多项式",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：单项式乘多项式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_146",
+        "name": "多项式乘多项式",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：多项式乘多项式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_147",
+        "name": "平方差公式",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：平方差公式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_148",
+        "name": "完全平方公式",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：完全平方公式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_149",
+        "name": "乘法公式的综合运用",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：乘法公式的综合运用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_150",
+        "name": "因式分解的概念",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：因式分解的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_155",
+        "name": "因式分解的应用",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：因式分解的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_151",
+        "name": "提公因式法",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：提公因式法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_152",
+        "name": "公式法：平方差",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：公式法：平方差"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_153",
+        "name": "公式法：完全平方",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：公式法：完全平方"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_154",
+        "name": "综合运用因式分解",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：综合运用因式分解"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_156",
+        "name": "分式的概念",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_157",
+        "name": "分式的基本性质",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式的基本性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_158",
+        "name": "分式的约分与最简分式",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式的约分与最简分式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_159",
+        "name": "分式的通分",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式的通分"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_160",
+        "name": "分式的乘除",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式的乘除"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_161",
+        "name": "分式的加减",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式的加减"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_162",
+        "name": "分式的混合运算与化简求值",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式的混合运算与化简求值"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_163",
+        "name": "同底数幂的除法",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：同底数幂的除法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_164",
+        "name": "零指数幂、负整数指数幂与科学记数法",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：零指数幂、负整数指数幂与科学记数法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_165",
+        "name": "分式方程的解法与增根",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式方程的解法与增根"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_166",
+        "name": "分式方程的应用",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：分式方程的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_167",
+        "name": "二次根式的概念与有意义的条件",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：二次根式的概念与有意义的条件"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_168",
+        "name": "二次根式的性质",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：二次根式的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_169",
+        "name": "二次根式的乘法",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：二次根式的乘法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_170",
+        "name": "二次根式的除法",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：二次根式的除法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_171",
+        "name": "最简二次根式与分母有理化",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：最简二次根式与分母有理化"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_172",
+        "name": "二次根式的加减",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：二次根式的加减"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_173",
+        "name": "二次根式的混合运算",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：二次根式的混合运算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_174",
+        "name": "勾股定理",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：勾股定理"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_175",
+        "name": "勾股定理的证明",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：勾股定理的证明"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_176",
+        "name": "勾股定理的应用",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：勾股定理的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_179",
+        "name": "用勾股定理在数轴上表示无理数",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用勾股定理在数轴上表示无理数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_177",
+        "name": "勾股定理的逆定理",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：勾股定理的逆定理"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_178",
+        "name": "勾股定理逆定理的应用",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：勾股定理逆定理的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_318",
+        "name": "存在性问题与取值范围",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：存在性问题与取值范围"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_180",
+        "name": "多边形及其对角线",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：多边形及其对角线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_181",
+        "name": "多边形的内角和",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：多边形的内角和"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_182",
+        "name": "多边形的外角和",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：多边形的外角和"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_183",
+        "name": "平行四边形的性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平行四边形的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_184",
+        "name": "平行四边形的判定",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平行四边形的判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_185",
+        "name": "三角形的中位线",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：三角形的中位线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_186",
+        "name": "矩形的性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：矩形的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_187",
+        "name": "直角三角形斜边上的中线",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：直角三角形斜边上的中线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_188",
+        "name": "矩形的判定",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：矩形的判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_189",
+        "name": "菱形的性质",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：菱形的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_190",
+        "name": "菱形的判定",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：菱形的判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_191",
+        "name": "正方形的性质与判定",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：正方形的性质与判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_319",
+        "name": "折叠的对应关系",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：折叠的对应关系"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_320",
+        "name": "折叠中用勾股定理列方程",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：折叠中用勾股定理列方程"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_193",
+        "name": "变量与常量",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：变量与常量"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_194",
+        "name": "函数的概念",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：函数的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_195",
+        "name": "自变量的取值范围",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：自变量的取值范围"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_196",
+        "name": "函数值",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：函数值"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_197",
+        "name": "函数的图象",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：函数的图象"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_198",
+        "name": "函数的三种表示方法",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：函数的三种表示方法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_199",
+        "name": "用函数刻画实际变化规律",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用函数刻画实际变化规律"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_321",
+        "name": "真实情境中的数据读取、估算与方案比较",
+        "domain": "综合与实践",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：真实情境中的数据读取、估算与方案比较"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_200",
+        "name": "正比例函数",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：正比例函数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_201",
+        "name": "一次函数的概念",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一次函数的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_202",
+        "name": "一次函数的图象与画法",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一次函数的图象与画法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_203",
+        "name": "一次函数的性质",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一次函数的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_204",
+        "name": "一次函数图象的平移",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一次函数图象的平移"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_205",
+        "name": "待定系数法求一次函数解析式",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：待定系数法求一次函数解析式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_206",
+        "name": "一次函数与一元一次方程",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一次函数与一元一次方程"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_207",
+        "name": "一次函数与一元一次不等式",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一次函数与一元一次不等式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_208",
+        "name": "一次函数与二元一次方程组",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：一次函数与二元一次方程组"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_209",
+        "name": "实际问题与一次函数",
+        "domain": "数与代数",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：实际问题与一次函数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_210",
+        "name": "综合与实践：音乐与数学",
+        "domain": "综合与实践",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：音乐与数学"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_322",
+        "name": "四边形中的动点与分段讨论",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：四边形中的动点与分段讨论"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_211",
+        "name": "平均数",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平均数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_212",
+        "name": "加权平均数",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：加权平均数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_213",
+        "name": "中位数与众数",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：中位数与众数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_214",
+        "name": "集中趋势统计量的选择",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：集中趋势统计量的选择"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_302",
+        "name": "用样本平均数估计总体平均数",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用样本平均数估计总体平均数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_303",
+        "name": "极端值对平均数与中位数的影响",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：极端值对平均数与中位数的影响"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_215",
+        "name": "极差、方差与标准差",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：极差、方差与标准差"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_304",
+        "name": "用方差比较两组数据的稳定性",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用方差比较两组数据的稳定性"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_306",
+        "name": "用样本方差估计总体的稳定性",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用样本方差估计总体的稳定性"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_216",
+        "name": "数据的四分位数",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：数据的四分位数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_305",
+        "name": "箱线图的读取与比较",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：箱线图的读取与比较"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_217",
+        "name": "数据的分组与由分组数据估计平均数",
+        "domain": "统计与概率",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：数据的分组与由分组数据估计平均数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_218",
+        "name": "综合与实践：学生体质健康调查与分析",
+        "domain": "综合与实践",
+        "grade": 8,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：学生体质健康调查与分析"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_219",
+        "name": "一元二次方程的概念",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：一元二次方程的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_220",
+        "name": "直接开平方法",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：直接开平方法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_221",
+        "name": "配方法",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：配方法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_222",
+        "name": "公式法与求根公式",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：公式法与求根公式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_223",
+        "name": "根的判别式",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：根的判别式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_224",
+        "name": "因式分解法",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：因式分解法"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_225",
+        "name": "一元二次方程解法的选择",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：一元二次方程解法的选择"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_227",
+        "name": "增长率与传播问题",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：增长率与传播问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_228",
+        "name": "面积与销售利润问题",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：面积与销售利润问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_226",
+        "name": "一元二次方程根与系数的关系（拓展）",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：一元二次方程根与系数的关系（拓展）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_323",
+        "name": "读懂新定义并转化为已学模型",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：读懂新定义并转化为已学模型"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_324",
+        "name": "新定义函数：不动点类问题",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：新定义函数：不动点类问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_229",
+        "name": "二次函数的概念",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：二次函数的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_230",
+        "name": "y=ax² 的图象与性质",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：y=ax² 的图象与性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_231",
+        "name": "y=a(x-h)²+k 的图象与平移",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：y=a(x-h)²+k 的图象与平移"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_232",
+        "name": "y=ax²+bx+c 的图象与性质",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：y=ax²+bx+c 的图象与性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_233",
+        "name": "待定系数法求二次函数解析式",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：待定系数法求二次函数解析式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_234",
+        "name": "二次函数与一元二次方程",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：二次函数与一元二次方程"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_235",
+        "name": "二次函数的最值",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：二次函数的最值"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_236",
+        "name": "实际问题与二次函数",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：实际问题与二次函数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_237",
+        "name": "反比例函数的概念",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：反比例函数的概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_238",
+        "name": "反比例函数的图象与性质",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：反比例函数的图象与性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_239",
+        "name": "反比例函数中 k 的几何意义",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：反比例函数中 k 的几何意义"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_240",
+        "name": "待定系数法求反比例函数解析式",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：待定系数法求反比例函数解析式"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_241",
+        "name": "反比例函数与一次函数的综合",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：反比例函数与一次函数的综合"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_242",
+        "name": "实际问题与反比例函数",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：实际问题与反比例函数"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_243",
+        "name": "综合与实践：高铁列车运行中的数量关系",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：高铁列车运行中的数量关系"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_244",
+        "name": "图形的旋转",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：图形的旋转"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_245",
+        "name": "旋转的性质",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：旋转的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_246",
+        "name": "旋转作图",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：旋转作图"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_247",
+        "name": "旋转变换在证明与计算中的应用",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：旋转变换在证明与计算中的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_248",
+        "name": "中心对称与中心对称图形",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：中心对称与中心对称图形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_249",
+        "name": "关于原点对称的点的坐标",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：关于原点对称的点的坐标"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_250",
+        "name": "圆的有关概念",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：圆的有关概念"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_251",
+        "name": "垂径定理",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：垂径定理"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_252",
+        "name": "弧、弦、圆心角的关系",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：弧、弦、圆心角的关系"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_253",
+        "name": "圆周角定理",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：圆周角定理"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_254",
+        "name": "直径所对的圆周角",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：直径所对的圆周角"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_255",
+        "name": "圆内接四边形",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：圆内接四边形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_256",
+        "name": "弧长",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：弧长"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_257",
+        "name": "扇形面积",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：扇形面积"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_258",
+        "name": "圆锥的侧面积与全面积",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：圆锥的侧面积与全面积"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_325",
+        "name": "坐标系中圆的交点与圆心坐标",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：坐标系中圆的交点与圆心坐标"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_326",
+        "name": "坐标系中的弧长与图形变换描述",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：坐标系中的弧长与图形变换描述"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_259",
+        "name": "点与圆的位置关系",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：点与圆的位置关系"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_260",
+        "name": "直线与圆的位置关系",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：直线与圆的位置关系"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_261",
+        "name": "切线的判定",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：切线的判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_262",
+        "name": "切线的性质",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：切线的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_263",
+        "name": "切线长定理",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：切线长定理"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_264",
+        "name": "三角形的内切圆",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形的内切圆"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_265",
+        "name": "三角形的外接圆",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：三角形的外接圆"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_266",
+        "name": "正多边形与圆",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：正多边形与圆"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_267",
+        "name": "综合与实践：生活中的优化问题",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：生活中的优化问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_327",
+        "name": "定角定弦与隐圆",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：定角定弦与隐圆"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_328",
+        "name": "点与圆的最值",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：点与圆的最值"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_268",
+        "name": "成比例线段",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：成比例线段"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_269",
+        "name": "平行线分线段成比例",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平行线分线段成比例"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_270",
+        "name": "相似多边形",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：相似多边形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_271",
+        "name": "相似三角形的判定",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：相似三角形的判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_272",
+        "name": "相似三角形的性质",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：相似三角形的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_273",
+        "name": "相似三角形的基本模型",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：相似三角形的基本模型"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_274",
+        "name": "相似三角形的实际应用",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：相似三角形的实际应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_275",
+        "name": "位似",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：位似"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_329",
+        "name": "折叠后的相似与全等综合",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：折叠后的相似与全等综合"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_330",
+        "name": "类比探究：由特殊到一般",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：类比探究：由特殊到一般"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_192",
+        "name": "四边形中的折叠与动点问题",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：四边形中的折叠与动点问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_276",
+        "name": "锐角三角函数的定义",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：锐角三角函数的定义"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_277",
+        "name": "特殊角的三角函数值与计算",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：特殊角的三角函数值与计算"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_278",
+        "name": "解直角三角形",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：解直角三角形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_279",
+        "name": "仰角、俯角与方向角问题",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：仰角、俯角与方向角问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_280",
+        "name": "坡度与坡角问题",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：坡度与坡角问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_290",
+        "name": "综合与实践：停车设计问题",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：停车设计问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_331",
+        "name": "测量方案的数学建模",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：测量方案的数学建模"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_281",
+        "name": "平行投影与中心投影",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：平行投影与中心投影"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_282",
+        "name": "正投影",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：正投影"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_283",
+        "name": "三视图及由三视图想象立体图形",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：三视图及由三视图想象立体图形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_291",
+        "name": "综合与实践：建筑中的数学",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：建筑中的数学"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_284",
+        "name": "随机事件、必然事件与不可能事件",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：随机事件、必然事件与不可能事件"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_307",
+        "name": "事件发生可能性大小的比较与排序",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：事件发生可能性大小的比较与排序"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_285",
+        "name": "概率的意义与等可能事件的概率",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：概率的意义与等可能事件的概率"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_308",
+        "name": "概率的取值范围与概率的性质",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：概率的取值范围与概率的性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_309",
+        "name": "等可能性与古典概型的判断",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：等可能性与古典概型的判断"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_286",
+        "name": "用列举法求概率",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用列举法求概率"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_287",
+        "name": "用列表法与树状图求概率",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用列表法与树状图求概率"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_289",
+        "name": "概率的应用与游戏的公平性",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：概率的应用与游戏的公平性"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_310",
+        "name": "放回与不放回摸球问题的区分",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：放回与不放回摸球问题的区分"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_311",
+        "name": "三步及以上试验用树状图求概率",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：三步及以上试验用树状图求概率"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_313",
+        "name": "概率与统计图表综合问题",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：概率与统计图表综合问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_288",
+        "name": "用频率估计概率",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用频率估计概率"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_312",
+        "name": "用频率估计合格率、发芽率等实际概率",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：用频率估计合格率、发芽率等实际概率"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_314",
+        "name": "对概率意义的常见误解辨析",
+        "domain": "统计与概率",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：对概率意义的常见误解辨析"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_315",
+        "name": "综合与实践：用随机试验检验游戏的公平性（补充课题）",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "下",
+        "description": "义务教育数学初中阶段核心知识点：综合与实践：用随机试验检验游戏的公平性（补充课题）"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_332",
+        "name": "识别共顶点等腰或等边三角形旋转特征",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别共顶点等腰或等边三角形旋转特征"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_333",
+        "name": "识别共顶点等腰直角三角形产生全等",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别共顶点等腰直角三角形产生全等"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_334",
+        "name": "手拉手全等三角形判定与对应元素分析",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：手拉手全等三角形判定与对应元素分析"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_335",
+        "name": "手拉手模型中对应线段夹角与旋转角关系",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：手拉手模型中对应线段夹角与旋转角关系"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_336",
+        "name": "手拉手对应线段交点垂直性质判定",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：手拉手对应线段交点垂直性质判定"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_337",
+        "name": "手拉手旋转相似判定与线段比",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：手拉手旋转相似判定与线段比"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_338",
+        "name": "动态手拉手模型中的轨迹与最值探究",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：动态手拉手模型中的轨迹与最值探究"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_339",
+        "name": "识别正方形或等腰直角三角形中半角特征",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别正方形或等腰直角三角形中半角特征"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_340",
+        "name": "构造旋转全等辅助线解决半角问题",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：构造旋转全等辅助线解决半角问题"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_341",
+        "name": "半角模型中夹边三角形全等证明",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：半角模型中夹边三角形全等证明"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_342",
+        "name": "半角模型线段和差与截长补短推导",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：半角模型线段和差与截长补短推导"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_343",
+        "name": "半角模型中内切圆与三角形周长定值性质",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：半角模型中内切圆与三角形周长定值性质"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_344",
+        "name": "坐标系中半角模型结合勾股方程求解",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：坐标系中半角模型结合勾股方程求解"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_345",
+        "name": "识别直线上共线三等角结构",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别直线上共线三等角结构"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_346",
+        "name": "利用平角与内角和转化同角的余角相等",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：利用平角与内角和转化同角的余角相等"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_347",
+        "name": "一线三等角全等三角形判定(AAS/ASA)",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：一线三等角全等三角形判定(AAS/ASA)"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_348",
+        "name": "一线三等角相似三角形判定与线段比例",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：一线三等角相似三角形判定与线段比例"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_349",
+        "name": "构造垂线形成一线三直角辅助线",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：构造垂线形成一线三直角辅助线"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_350",
+        "name": "动点在线段上滑动的一线三等角函数建模",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：动点在线段上滑动的一线三等角函数建模"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_351",
+        "name": "识别四边形对角互补且含邻边相等特征",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别四边形对角互补且含邻边相等特征"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_352",
+        "name": "构造旋转全等辅助线补全等边或全等形",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：构造旋转全等辅助线补全等边或全等形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_353",
+        "name": "对角互补模型角平分线与轴对称性质推导",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：对角互补模型角平分线与轴对称性质推导"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_354",
+        "name": "对角互补模型中线段数量关系证明",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：对角互补模型中线段数量关系证明"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_355",
+        "name": "对角互补四边形四点共圆判定与圆周角转换",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：对角互补四边形四点共圆判定与圆周角转换"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_356",
+        "name": "对角互补模型在面积定值与最值中的应用",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：对角互补模型在面积定值与最值中的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_357",
+        "name": "识别线段中点与180度中心对称特征",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别线段中点与180度中心对称特征"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_358",
+        "name": "构造倍长中线辅助线产生全等三角形",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：构造倍长中线辅助线产生全等三角形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_359",
+        "name": "构造中位线辅助线转化平行与比例",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：构造中位线辅助线转化平行与比例"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_360",
+        "name": "中点旋转构造中心对称平行四边形",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：中点旋转构造中心对称平行四边形"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_361",
+        "name": "垂直平分线与中点旋转结合的线段转化",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：垂直平分线与中点旋转结合的线段转化"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_362",
+        "name": "中点旋转模型在三边取值范围与最值中的应用",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：中点旋转模型在三边取值范围与最值中的应用"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_363",
+        "name": "识别定点定长产生隐形圆轨迹特征",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别定点定长产生隐形圆轨迹特征"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_364",
+        "name": "识别定弦定角隐形圆",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别定弦定角隐形圆"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_365",
+        "name": "识别对角互补与同侧等角四点共圆",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别对角互补与同侧等角四点共圆"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_366",
+        "name": "识别两定点距离比为常数的阿氏圆特征",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：识别两定点距离比为常数的阿氏圆特征"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_367",
+        "name": "构造相似三角形转化阿氏圆线段比例",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：构造相似三角形转化阿氏圆线段比例"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_368",
+        "name": "利用两点之间线段最短求解隐形圆动点最值",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：利用两点之间线段最短求解隐形圆动点最值"
+      },
+      {
+        "entity_type": "KP",
+        "id": "cnm_369",
+        "name": "隐形圆与切线长定理结合的极值分析",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "义务教育数学初中阶段核心知识点：隐形圆与切线长定理结合的极值分析"
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_192a",
+        "name": "折叠的对应关系",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "理解折叠就是轴对称：折痕是对称轴，对应点连线被折痕垂直平分，对应边相等、对应角相等。",
+        "mastery_criteria": [
+          "能在折叠图中标出对应点、对应边、对应角",
+          "能说出折痕与对应点连线的位置关系"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_132",
+            "strength": "hard",
+            "reason": "折叠的性质就是轴对称的性质"
+          },
+          {
+            "id": "cnm_121",
+            "strength": "hard",
+            "reason": "对应边角相等来自全等三角形的性质"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_192b",
+        "name": "折叠中用勾股定理列方程",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "折叠后把未知线段设为 x，把相等的线段转到同一个直角三角形里，用勾股定理列方程求解。",
+        "mastery_criteria": [
+          "能设未知数并用折叠相等关系表示直角三角形三边",
+          "能列出并解出勾股方程"
+        ],
+        "prerequisites": [
+          {
+            "id": "draft_192a",
+            "strength": "hard",
+            "reason": "先要找出折叠产生的相等线段"
+          },
+          {
+            "id": "cnm_176",
+            "strength": "hard",
+            "reason": "用勾股定理建立方程"
+          },
+          {
+            "id": "cnm_042",
+            "strength": "soft",
+            "reason": "解一元一次方程"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_192c",
+        "name": "折叠后的相似与全等综合",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "上",
+        "description": "折叠产生直角或等角后，识别新出现的相似三角形或全等三角形，用比例或对应边求线段。",
+        "mastery_criteria": [
+          "能从折叠中找出新的直角、等角",
+          "能用相似比或勾股方程求线段长"
+        ],
+        "prerequisites": [
+          {
+            "id": "draft_192b",
+            "strength": "hard",
+            "reason": "在勾股列方程的基础上加入相似"
+          },
+          {
+            "id": "cnm_271",
+            "strength": "hard",
+            "reason": "需要判定并使用相似三角形"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_192d",
+        "name": "四边形中的动点与分段讨论",
+        "domain": "图形与几何",
+        "grade": 8,
+        "semester": "下",
+        "description": "动点沿四边形边运动时，用时间表示线段，按动点所在边分段写出面积或线段关系式。",
+        "mastery_criteria": [
+          "能用时间 t 表示动点经过的线段",
+          "能按动点位置分段并写出关系式及 t 的范围"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_191",
+            "strength": "hard",
+            "reason": "在特殊四边形背景下讨论"
+          },
+          {
+            "id": "cnm_209",
+            "strength": "hard",
+            "reason": "用函数关系式刻画随时间的变化"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G1a",
+        "name": "读懂新定义并转化为已学模型",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "下",
+        "description": "面对陌生的定义或符号规则，先用具体数验证理解，再把条件翻译成方程、不等式或已学的几何关系。",
+        "mastery_criteria": [
+          "能用一个具体例子检验自己对新定义的理解",
+          "能把新定义的条件翻译成已学过的数学关系"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_071",
+            "strength": "hard",
+            "reason": "需要理解定义、命题的含义"
+          },
+          {
+            "id": "cnm_029",
+            "strength": "soft",
+            "reason": "代入求值是检验理解的常用手段"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G1b",
+        "name": "新定义函数：不动点类问题",
+        "domain": "数与代数",
+        "grade": 9,
+        "semester": "下",
+        "description": "把“函数值等于自变量”这类新定义转化为方程，对一次函数、二次函数讨论解的个数与参数条件。",
+        "mastery_criteria": [
+          "能把新定义转化为方程并求解",
+          "能用判别式讨论二次函数的相应交点个数"
+        ],
+        "prerequisites": [
+          {
+            "id": "draft_G1a",
+            "strength": "hard",
+            "reason": "先具备读懂新定义的能力"
+          },
+          {
+            "id": "cnm_205",
+            "strength": "hard",
+            "reason": "一次函数解析式与方程联立"
+          },
+          {
+            "id": "cnm_223",
+            "strength": "hard",
+            "reason": "二次函数情形用判别式讨论"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G6a",
+        "name": "类比探究：由特殊到一般",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "先在正方形等特殊图形中发现结论，再把条件一般化（如改成菱形、改变角度），判断结论是否仍成立并说明理由。",
+        "mastery_criteria": [
+          "能在特殊情形中归纳结论",
+          "能改变条件后判断结论是否变化并给出理由"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_130",
+            "strength": "hard",
+            "reason": "类比探究常用全等与辅助线证明"
+          },
+          {
+            "id": "cnm_271",
+            "strength": "hard",
+            "reason": "一般化后常转为相似关系"
+          },
+          {
+            "id": "cnm_189",
+            "strength": "soft",
+            "reason": "特殊四边形性质是常见背景"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G6b",
+        "name": "特殊角背景下的角度与线段关系探究",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "在含 30°、60°、120° 等特殊角，且有中点、垂线的图形中，借助垂直平分线、含30°角的直角三角形和全等证明线段与角度的关系。",
+        "mastery_criteria": [
+          "能识别垂直平分线、30°直角三角形等基本图形",
+          "能作垂线或连线构造全等并完成证明"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_140",
+            "strength": "hard",
+            "reason": "含30°角的直角三角形性质"
+          },
+          {
+            "id": "cnm_133",
+            "strength": "hard",
+            "reason": "线段垂直平分线的性质"
+          },
+          {
+            "id": "cnm_125",
+            "strength": "hard",
+            "reason": "作垂线后用 HL 证全等"
+          },
+          {
+            "id": "cnm_130",
+            "strength": "soft",
+            "reason": "辅助线与全等模型"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G3a",
+        "name": "几何中的分类讨论",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "条件没有唯一图形时，按位置、夹角或哪条边作腰等标准分类，逐类求解并检验是否合理。",
+        "mastery_criteria": [
+          "能找出需要分类的条件",
+          "能分别画图求解并检验、合并结果"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_137",
+            "strength": "hard",
+            "reason": "等腰三角形是最常见的分类背景"
+          },
+          {
+            "id": "cnm_115",
+            "strength": "hard",
+            "reason": "用内角和求角"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G3b",
+        "name": "存在性问题与取值范围",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "判断满足条件的点或参数是否存在：设坐标或字母，列方程或不等式，求出后检验，并给出范围。",
+        "mastery_criteria": [
+          "能设元并列出等量或不等关系",
+          "能解出后检验存在性并写出范围"
+        ],
+        "prerequisites": [
+          {
+            "id": "draft_G3a",
+            "strength": "hard",
+            "reason": "需要先会分类讨论"
+          },
+          {
+            "id": "cnm_174",
+            "strength": "hard",
+            "reason": "坐标系中用勾股表示距离"
+          },
+          {
+            "id": "cnm_099",
+            "strength": "soft",
+            "reason": "范围问题常转为不等式组"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G13a",
+        "name": "定角定弦与隐圆",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "动点对定线段所张的角为定值时（如直角），该动点在某个圆上；先找出圆心与半径，再用圆的性质解题。",
+        "mastery_criteria": [
+          "能从定角（含直角）判断动点轨迹是圆",
+          "能确定圆心与半径"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_254",
+            "strength": "hard",
+            "reason": "直径所对的圆周角是直角"
+          },
+          {
+            "id": "cnm_253",
+            "strength": "hard",
+            "reason": "同弧所对圆周角相等"
+          },
+          {
+            "id": "cnm_259",
+            "strength": "hard",
+            "reason": "点与圆的位置关系"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G13b",
+        "name": "点与圆的最值",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "动点在圆上运动时，定点到动点距离的最大值、最小值分别是定点到圆心的距离加、减半径。",
+        "mastery_criteria": [
+          "能画出过圆心的直线确定最近点与最远点",
+          "能用“到圆心距离±半径”求最值"
+        ],
+        "prerequisites": [
+          {
+            "id": "draft_G13a",
+            "strength": "hard",
+            "reason": "先找出隐含的圆"
+          },
+          {
+            "id": "cnm_111",
+            "strength": "hard",
+            "reason": "三角形三边关系给出最值依据"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G7a",
+        "name": "坐标系中圆的交点与圆心坐标",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "在直角坐标系中，用半径、垂径定理和勾股定理求圆与坐标轴、直线或另一个圆交点的坐标。",
+        "mastery_criteria": [
+          "能用半径与勾股定理表示交点坐标",
+          "能结合对称性判断另一个交点"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_082",
+            "strength": "hard",
+            "reason": "坐标系与点的坐标"
+          },
+          {
+            "id": "cnm_251",
+            "strength": "hard",
+            "reason": "垂径定理"
+          },
+          {
+            "id": "cnm_174",
+            "strength": "hard",
+            "reason": "勾股定理求坐标"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G7b",
+        "name": "坐标系中的弧长与图形变换描述",
+        "domain": "图形与几何",
+        "grade": 9,
+        "semester": "下",
+        "description": "在坐标系中求由弧围成图形的弧长、周长，并用平移、旋转、轴对称描述一个图形如何变成另一个。",
+        "mastery_criteria": [
+          "能由圆心角与半径算弧长",
+          "能用变换语言描述两个图形的位置关系"
+        ],
+        "prerequisites": [
+          {
+            "id": "draft_G7a",
+            "strength": "hard",
+            "reason": "先会求圆的交点与圆心"
+          },
+          {
+            "id": "cnm_256",
+            "strength": "hard",
+            "reason": "弧长公式"
+          },
+          {
+            "id": "cnm_244",
+            "strength": "soft",
+            "reason": "描述图形变换"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G5a",
+        "name": "测量方案的数学建模",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "下",
+        "description": "把不可直接测量的长度转化为可测量的量，抽象出直角三角形或相似三角形模型，计算后判断是否符合要求。",
+        "mastery_criteria": [
+          "能画出示意图并抽象出几何模型",
+          "能用三角函数或相似计算，并与要求比较作出判断"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_279",
+            "strength": "hard",
+            "reason": "仰角、俯角问题"
+          },
+          {
+            "id": "cnm_274",
+            "strength": "hard",
+            "reason": "相似三角形的实际应用"
+          },
+          {
+            "id": "cnm_262",
+            "strength": "soft",
+            "reason": "含圆的测量情境需要切线性质"
+          }
+        ]
+      },
+      {
+        "entity_type": "KP",
+        "id": "draft_G5b",
+        "name": "真实情境中的数据读取、估算与方案比较",
+        "domain": "综合与实践",
+        "grade": 9,
+        "semester": "下",
+        "description": "从表格、图象和文字中提取数据，补全或估读图象，建立关系式比较方案，答案可以不唯一。",
+        "mastery_criteria": [
+          "能从表格与图象读取并描点画图",
+          "能建立不等式或函数比较方案并说明理由"
+        ],
+        "prerequisites": [
+          {
+            "id": "cnm_198",
+            "strength": "hard",
+            "reason": "函数的表格、图象、解析式表示"
+          },
+          {
+            "id": "cnm_197",
+            "strength": "hard",
+            "reason": "读图象"
+          },
+          {
+            "id": "cnm_098",
+            "strength": "soft",
+            "reason": "方案比较常转为不等式"
+          }
+        ]
+      }
+    ],
+    "EP": [
+      {
+        "entity_type": "EP",
+        "id": "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS",
+        "name": "一元二次方程根的判别式代数展开与双负根分布",
+        "chapter": "一元二次方程",
+        "question_ref": "Q20(1)(2)",
+        "error_rate": 0.8,
+        "score_rate": 0.2,
+        "model_id": "model_quadratic_geometric_synthesis",
+        "skills": [
+          "cnm_221",
+          "cnm_222",
+          "cnm_223",
+          "cnm_226"
+        ],
+        "misconception": "展开判别式时将 -4m - 4m 想当然抵消为 0 得出假正确结果；求两负根条件时漏联立韦达定理判别式与符号充要条件",
+        "keywords": {
+          "knowledge": [
+            "判别式",
+            "一元二次方程",
+            "根与系数",
+            "韦达定理",
+            "完全平方"
+          ],
+          "technique": [
+            "符号化简",
+            "去括号变号",
+            "负根条件判定",
+            "因式分解"
+          ]
+        },
+        "description": "中考期中重点切片考点：一元二次方程根的判别式代数展开与双负根分布，关联模型 model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.GEOM.THREE_PERP_MIDLINE",
+        "name": "几何旋转压轴手拉手全等、截长补短与倍长中线模型",
+        "chapter": "图形的旋转与几何证明",
+        "question_ref": "Q27",
+        "error_rate": 1.0,
+        "score_rate": 0.0,
+        "model_id": "model_hand_in_hand",
+        "skills": [
+          "cnm_113",
+          "cnm_130",
+          "cnm_334",
+          "cnm_335",
+          "cnm_342",
+          "cnm_354"
+        ],
+        "misconception": "静态全等可识别，但在等腰直角旋转到一般位置时无法抽取手拉手主干骨架；第(2)(3)问倍长中线与截长补短辅助线推导断裂",
+        "keywords": {
+          "knowledge": [
+            "全等",
+            "手拉手",
+            "中线",
+            "倍长中线",
+            "等腰直角三角形",
+            "旋转"
+          ],
+          "technique": [
+            "截长补短",
+            "倍长中线",
+            "辅助线构造",
+            "共顶点旋转"
+          ]
+        },
+        "description": "中考期中重点切片考点：几何旋转压轴手拉手全等、截长补短与倍长中线模型，关联模型 model_hand_in_hand"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+        "name": "二次函数配方法变形与限定区间最值取值范围",
+        "chapter": "二次函数",
+        "question_ref": "Q21(1)(3)",
+        "error_rate": 0.7,
+        "score_rate": 0.3,
+        "model_id": "model_quadratic_geometric_synthesis",
+        "skills": [
+          "cnm_221",
+          "cnm_231",
+          "cnm_232",
+          "cnm_235"
+        ],
+        "misconception": "配方提取二次项系数后常数项平衡失误；自变量给定区间 [-3, 0) 时未结合对称轴位置与端点开闭状态分析极值",
+        "keywords": {
+          "knowledge": [
+            "二次函数",
+            "抛物线",
+            "顶点",
+            "对称轴",
+            "面积极值",
+            "最值"
+          ],
+          "technique": [
+            "配方法",
+            "区间单调性",
+            "端点值分析",
+            "开闭区间辨析"
+          ]
+        },
+        "description": "中考期中重点切片考点：二次函数配方法变形与限定区间最值取值范围，关联模型 model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.GEOM.ROTATION_PYTHAGORAS",
+        "name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+        "chapter": "图形的旋转",
+        "question_ref": "Q7",
+        "error_rate": 1.0,
+        "score_rate": 0.0,
+        "model_id": "model_hand_in_hand",
+        "skills": [
+          "cnm_130",
+          "cnm_132",
+          "cnm_244"
+        ],
+        "misconception": "图形旋转后对应线段长度求解未主动构造等腰三角形底边垂线或勾股方程辅助线",
+        "keywords": {
+          "knowledge": [
+            "旋转",
+            "等腰三角形",
+            "轴对称",
+            "全等"
+          ],
+          "technique": [
+            "作高线",
+            "三线合一",
+            "勾股定理",
+            "方程思想"
+          ]
+        },
+        "description": "中考期中重点切片考点：旋转变换线段求解与等腰三角形勾股辅助线模型，关联模型 model_hand_in_hand"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+        "name": "一元二次方程根的判别式不等式求解与不等号反转",
+        "chapter": "一元二次方程",
+        "question_ref": "Q6",
+        "error_rate": 1.0,
+        "score_rate": 0.0,
+        "model_id": "model_quadratic_geometric_synthesis",
+        "skills": [
+          "cnm_223",
+          "cnm_100"
+        ],
+        "misconception": "求判别式 delta 不等式两边同除以负系数时漏变不等号方向",
+        "keywords": {
+          "knowledge": [
+            "判别式",
+            "一元二次方程",
+            "不等式"
+          ],
+          "technique": [
+            "系数为负不等号反转",
+            "去括号变号"
+          ]
+        },
+        "description": "中考期中重点切片考点：一元二次方程根的判别式不等式求解与不等号反转，关联模型 model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.FUNC.INVERSE_LINEAR_INTERSECT",
+        "name": "反比例与一次函数交点及三角形面积分割计算",
+        "chapter": "反比例函数",
+        "question_ref": "Q8, Q24(2)",
+        "error_rate": 0.95,
+        "score_rate": 0.05,
+        "model_id": "model_inverse_variation_area",
+        "skills": [
+          "cnm_237",
+          "cnm_238",
+          "cnm_239"
+        ],
+        "misconception": "未能熟练应用 k 的几何意义进行铅垂高割补面积运算；线段长度转化为不等式求解时受阻",
+        "keywords": {
+          "knowledge": [
+            "反比例",
+            "k的几何意义",
+            "一次函数",
+            "三角形面积"
+          ],
+          "technique": [
+            "割补法",
+            "铅垂高水平宽",
+            "图象交点法"
+          ]
+        },
+        "description": "中考期中重点切片考点：反比例与一次函数交点及三角形面积分割计算，关联模型 model_inverse_variation_area"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+        "name": "二次函数抛物线对称性与方程根的区间分布",
+        "chapter": "二次函数",
+        "question_ref": "Q15, Q16",
+        "error_rate": 1.0,
+        "score_rate": 0.0,
+        "model_id": "model_quadratic_geometric_synthesis",
+        "skills": [
+          "cnm_230",
+          "cnm_232",
+          "cnm_234"
+        ],
+        "misconception": "点距对称轴远近与函数值大小对应不清；含参方程根的区间判定未画图草测导致误选",
+        "keywords": {
+          "knowledge": [
+            "二次函数",
+            "抛物线",
+            "对称轴",
+            "顶点",
+            "零点分布"
+          ],
+          "technique": [
+            "对称性比较大小",
+            "数形结合",
+            "零点存在性"
+          ]
+        },
+        "description": "中考期中重点切片考点：二次函数抛物线对称性与方程根的区间分布，关联模型 model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+        "name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+        "chapter": "图形的旋转",
+        "question_ref": "Q19(3)",
+        "error_rate": 0.8,
+        "score_rate": 0.2,
+        "model_id": "model_hand_in_hand",
+        "skills": [
+          "cnm_244",
+          "cnm_344"
+        ],
+        "misconception": "坐标轴定点计算线段长度取绝对值时漏解负半轴坐标点",
+        "keywords": {
+          "knowledge": [
+            "旋转",
+            "网格",
+            "全等"
+          ],
+          "technique": [
+            "绝对值方程多解",
+            "负半轴分类讨论"
+          ]
+        },
+        "description": "中考期中重点切片考点：网格旋转变换中的面积定点与坐标轴分类讨论，关联模型 model_hand_in_hand"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+        "name": "二次函数实际问题喷水车区间范围参数求解",
+        "chapter": "二次函数",
+        "question_ref": "Q25(3)",
+        "error_rate": 0.9,
+        "score_rate": 0.1,
+        "model_id": "model_quadratic_geometric_synthesis",
+        "skills": [
+          "cnm_235",
+          "cnm_236"
+        ],
+        "misconception": "物理情境转化为代数区间时自变量边界定义不清，参数不等式组漏条件",
+        "keywords": {
+          "knowledge": [
+            "二次函数",
+            "实际问题",
+            "最值",
+            "抛物线"
+          ],
+          "technique": [
+            "建模转化",
+            "参数不等式组",
+            "定义域约束"
+          ]
+        },
+        "description": "中考期中重点切片考点：二次函数实际问题喷水车区间范围参数求解，关联模型 model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+        "name": "新定义友好点动点轨迹与等边三角形旋转压轴",
+        "chapter": "压轴综合与新定义",
+        "question_ref": "Q28",
+        "error_rate": 1.0,
+        "score_rate": 0.0,
+        "model_id": "model_hidden_apollonius_circle",
+        "skills": [
+          "cnm_323",
+          "cnm_276",
+          "cnm_338"
+        ],
+        "misconception": "新定义概念阅读超载，未能转化为定角定弦隐形圆轨迹与等边三角形旋转手拉手模型；考场完全放弃",
+        "keywords": {
+          "knowledge": [
+            "新定义",
+            "动点",
+            "隐形圆",
+            "等边三角形"
+          ],
+          "technique": [
+            "定角定弦",
+            "阿氏圆",
+            "手拉手模型转化"
+          ]
+        },
+        "description": "中考期中重点切片考点：新定义友好点动点轨迹与等边三角形旋转压轴，关联模型 model_hidden_apollonius_circle"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+        "name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+        "chapter": "一元二次方程",
+        "question_ref": "Q23(2)",
+        "error_rate": 0.5,
+        "score_rate": 0.5,
+        "model_id": "model_quadratic_geometric_synthesis",
+        "skills": [
+          "cnm_221",
+          "cnm_225"
+        ],
+        "misconception": "列出单件利润与销量关系方程并求出双解后，忽视题设尽快售完的实际现实约束导致选错根",
+        "keywords": {
+          "knowledge": [
+            "一元二次方程",
+            "应用题",
+            "利润模型",
+            "销量与售价"
+          ],
+          "technique": [
+            "等量关系建模",
+            "现实情境双解检验",
+            "极值筛选"
+          ]
+        },
+        "description": "中考期中重点切片考点：一元二次方程商业利润应用题建模与现实条件极值筛选，关联模型 model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "EP",
+        "id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+        "name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+        "chapter": "二次函数",
+        "question_ref": "Q26(1)(2)",
+        "error_rate": 1.0,
+        "score_rate": 0.0,
+        "model_id": "model_quadratic_geometric_synthesis",
+        "skills": [
+          "cnm_230",
+          "cnm_232",
+          "cnm_234",
+          "cnm_235"
+        ],
+        "misconception": "对称轴含参导致做题节奏受阻；求动点到抛物线对称轴距离时未建立绝对值几何距离法则",
+        "keywords": {
+          "knowledge": [
+            "二次函数",
+            "抛物线",
+            "对称轴",
+            "动点距离",
+            "动态区间"
+          ],
+          "technique": [
+            "对称轴几何意义",
+            "绝对值距离方程",
+            "端点分类讨论"
+          ]
+        },
+        "description": "中考期中重点切片考点：二次函数含参对称轴动态区间几何意义与距离极值分析，关联模型 model_quadratic_geometric_synthesis"
+      }
+    ],
+    "SK": [
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m01_01",
+        "raw_id": "cnm_m01_01",
+        "kp_id": null,
+        "name": "识别两定点与动点直线同侧异侧位置关系",
+        "cognitive_dimension": "conceptual",
+        "description": "根据定点坐标与动点所在直线方程，准确判断两定点处于直线同侧还是异侧，确定是否需要作对称变换",
+        "model_id": "model_linear_function_extremum"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m01_02",
+        "raw_id": "cnm_m01_02",
+        "kp_id": null,
+        "name": "作定点关于动点直线的轴对称点并计算坐标",
+        "cognitive_dimension": "procedural",
+        "description": "运用垂直且平分或直线对称点公式，求出定点关于坐标轴或一次函数斜直线的对称点坐标",
+        "model_id": "model_linear_function_extremum"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m01_03",
+        "raw_id": "cnm_m01_03",
+        "kp_id": null,
+        "name": "利用两点之间线段最短求解线段和最小值",
+        "cognitive_dimension": "procedural",
+        "description": "连接对称点与另一定点，利用两点之间线段最短确定动点极值位置并求解最小值及动点坐标",
+        "model_id": "model_linear_function_extremum"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m01_04",
+        "raw_id": "cnm_m01_04",
+        "kp_id": null,
+        "name": "利用三角形三边关系求解线段差绝对值最大值",
+        "cognitive_dimension": "inverse",
+        "description": "针对同侧两点求差最大或异侧两点对称后求差最大，利用三角形两边之差小于第三边当三点共线时取最大",
+        "model_id": "model_linear_function_extremum"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m01_05",
+        "raw_id": "cnm_m01_05",
+        "kp_id": null,
+        "name": "联立直线方程与待定系数法求解极值交点",
+        "cognitive_dimension": "integrated",
+        "description": "联立对称连线与动点轨迹直线方程，精确求解取最值时动点的实际几何与代数坐标",
+        "model_id": "model_linear_function_extremum"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m02_01",
+        "raw_id": "cnm_m02_01",
+        "kp_id": null,
+        "name": "识别双曲线上任一点引坐标轴垂线构造面积|k|或|k|/2",
+        "cognitive_dimension": "conceptual",
+        "description": "识别过双曲线 y=k/x 上任意点向两坐标轴作垂线构成的矩形面积为 |k|，直角三角形面积为 |k|/2",
+        "model_id": "model_inverse_variation_area"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m02_02",
+        "raw_id": "cnm_m02_02",
+        "kp_id": null,
+        "name": "运用反比例函数中心对称性转化坐标与图形面积",
+        "cognitive_dimension": "procedural",
+        "description": "利用双曲线关于原点中心对称特征，判定过原点割线交点关于原点对称，实现跨象限图形的等积平移转化",
+        "model_id": "model_inverse_variation_area"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m02_03",
+        "raw_id": "cnm_m02_03",
+        "kp_id": null,
+        "name": "利用水平宽×铅垂高（铅锤法）割补计算函数交点三角形面积",
+        "cognitive_dimension": "procedural",
+        "description": "在双曲线与一次函数相交分割的斜向三角形中，通过坐标轴垂线将三角形割补为两个同底或同高三角形，用水平宽×铅垂高/2 快速求解",
+        "model_id": "model_inverse_variation_area"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m02_04",
+        "raw_id": "cnm_m02_04",
+        "kp_id": null,
+        "name": "建立双曲线上动点坐标参数方程并表示图形面积代数式",
+        "cognitive_dimension": "inverse",
+        "description": "设双曲线上动点坐标为 (t, k/t)，将几何长度转化为参数 t 的代数表达式，化简求解动点面积关系与参数取值",
+        "model_id": "model_inverse_variation_area"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m02_05",
+        "raw_id": "cnm_m02_05",
+        "kp_id": null,
+        "name": "结合相似比与平行线分线段成比例转化未知边界面积",
+        "cognitive_dimension": "integrated",
+        "description": "综合平行线截线段比例、面积比等于相似比平方等几何定理，联立反比例解析式解决多图形复合面积问题",
+        "model_id": "model_inverse_variation_area"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_363",
+        "raw_id": "cnm_363",
+        "kp_id": "cnm_363",
+        "name": "识别定点定长产生隐形圆轨迹特征",
+        "cognitive_dimension": "conceptual",
+        "description": "从题目中识别一动点到某一固定点距离保持不变的特征，确认其轨迹为以该定点为圆心的圆弧或整圆",
+        "model_id": "model_hidden_apollonius_circle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_364",
+        "raw_id": "cnm_364",
+        "kp_id": "cnm_364",
+        "name": "识别定弦定角隐形圆并确定圆心与半径",
+        "cognitive_dimension": "procedural",
+        "description": "识别动点对固定线段的张角恒定，利用圆周角定理构造外接圆，通过正弦定理或等腰三角形求出隐形圆圆心和半径",
+        "model_id": "model_hidden_apollonius_circle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_365",
+        "raw_id": "cnm_365",
+        "kp_id": "cnm_365",
+        "name": "识别对角互补与同侧等角四点共圆",
+        "cognitive_dimension": "procedural",
+        "description": "通过四边形对角互补或线段同侧两角相等识别四点共圆，转化为圆内角与圆周角性质探究",
+        "model_id": "model_hidden_apollonius_circle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_366",
+        "raw_id": "cnm_366",
+        "kp_id": "cnm_366",
+        "name": "识别两定点距离比为常数的阿氏圆特征",
+        "cognitive_dimension": "conceptual",
+        "description": "识别动点P到两定点A、B的距离满足 PA/PB=k (k!=1) 的轨迹为阿波罗尼奥斯圆",
+        "model_id": "model_hidden_apollonius_circle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_367",
+        "raw_id": "cnm_367",
+        "kp_id": "cnm_367",
+        "name": "构造母子相似三角形转化阿氏圆线段比例",
+        "cognitive_dimension": "inverse",
+        "description": "在圆所在直线上构造特定比例点C，使得 △PAC 相似于 △PBO，将带系数线段 k*PB 转化为单一线段 PC",
+        "model_id": "model_hidden_apollonius_circle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_368",
+        "raw_id": "cnm_368",
+        "kp_id": "cnm_368",
+        "name": "利用两点之间线段最短求解隐形圆动点最值",
+        "cognitive_dimension": "integrated",
+        "description": "将转化后的线段和 AP+PC 利用三点共线（两点之间线段最短，最值为 AC）或点到圆的距离公式 d±r 求解最值",
+        "model_id": "model_hidden_apollonius_circle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_369",
+        "raw_id": "cnm_369",
+        "kp_id": "cnm_369",
+        "name": "隐形圆与切线长定理结合的极值分析",
+        "cognitive_dimension": "integrated",
+        "description": "在动直线与隐形圆相切时求解距离或角度的临界极限值",
+        "model_id": "model_hidden_apollonius_circle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m04_01",
+        "raw_id": "cnm_m04_01",
+        "kp_id": null,
+        "name": "抛物线上动点坐标参数化及代数方程联立",
+        "cognitive_dimension": "procedural",
+        "description": "设定抛物线上动点坐标 P(m, am^2+bm+c)，将几何距离、斜率、垂直关系转化为参数 m 的一元代数方程",
+        "model_id": "model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m04_02",
+        "raw_id": "cnm_m04_02",
+        "kp_id": null,
+        "name": "分类讨论直角三角形存在性（两线垂直斜率积为-1或勾股逆定理）",
+        "cognitive_dimension": "inverse",
+        "description": "分别以三个顶点作为 90° 直角进行三级分类讨论：利用勾股定理 a^2+b^2=c^2 或直角三角形两锐角顶点引水平竖直线构造 K 字型全等/相似建立方程",
+        "model_id": "model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m04_03",
+        "raw_id": "cnm_m04_03",
+        "kp_id": null,
+        "name": "分类讨论等腰三角形存在性（两圆一线法）",
+        "cognitive_dimension": "inverse",
+        "description": "以已知两定点分别作为圆心作圆（两腰相等）以及作已知线段垂直平分线（底边垂直平分线），联立抛物线方程求解符合条件的动点",
+        "model_id": "model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m04_04",
+        "raw_id": "cnm_m04_04",
+        "kp_id": null,
+        "name": "分类讨论平行四边形存在性（对角线中点重合公式）",
+        "cognitive_dimension": "procedural",
+        "description": "利用平行四边形对角线互相平分性质，建立中点坐标公式 x1+x3=x2+x4, y1+y3=y2+y4，分类讨论以哪条线段为对角线或边快速求解",
+        "model_id": "model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m04_05",
+        "raw_id": "cnm_m04_05",
+        "kp_id": null,
+        "name": "运用铅锤高×水平宽割补法求解二次函数抛物线内接多边形面积极值",
+        "cognitive_dimension": "integrated",
+        "description": "过动点作平行于 y 轴的铅垂线交底边于点 Q，用动点纵坐标与直线点纵坐标之差表示铅垂高 h(m)，乘以水平宽 L/2 得到二次函数求最值",
+        "model_id": "model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_m04_06",
+        "raw_id": "cnm_m04_06",
+        "kp_id": null,
+        "name": "检验代数解与几何点重合、三点共线退化排除",
+        "cognitive_dimension": "conceptual",
+        "description": "对代数方程求得的 m 进行几何位置复验，剔除与已知点重合或导致三点共线无法围成三角形/四边形的退化伪解",
+        "model_id": "model_quadratic_geometric_synthesis"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_332",
+        "raw_id": "cnm_332",
+        "kp_id": "cnm_332",
+        "name": "识别共顶点等腰/等边三角形的手拉手模型特征",
+        "cognitive_dimension": "conceptual",
+        "description": "识别共顶点的旋转基本图形",
+        "model_id": "model_hand_in_hand"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_333",
+        "raw_id": "cnm_333",
+        "kp_id": "cnm_333",
+        "name": "证明手拉手模型中的全等三角形",
+        "cognitive_dimension": "procedural",
+        "description": "通过SAS证明全等",
+        "model_id": "model_hand_in_hand"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_334",
+        "raw_id": "cnm_334",
+        "kp_id": "cnm_334",
+        "name": "证明手拉手模型中的对应线段相等及夹角恒定",
+        "cognitive_dimension": "procedural",
+        "description": "对应边相等及交角等于旋转角",
+        "model_id": "model_hand_in_hand"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_335",
+        "raw_id": "cnm_335",
+        "kp_id": "cnm_335",
+        "name": "利用手拉手模型解决线段垂直关系",
+        "cognitive_dimension": "procedural",
+        "description": "利用8字模型等证明垂直",
+        "model_id": "model_hand_in_hand"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_336",
+        "raw_id": "cnm_336",
+        "kp_id": "cnm_336",
+        "name": "手拉手模型在共顶点相似三角形中的推广应用",
+        "cognitive_dimension": "inverse",
+        "description": "相似比与旋转相似",
+        "model_id": "model_hand_in_hand"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_337",
+        "raw_id": "cnm_337",
+        "kp_id": "cnm_337",
+        "name": "手拉手模型中动点轨迹与最值分析",
+        "cognitive_dimension": "integrated",
+        "description": "结合轨迹分析极值",
+        "model_id": "model_hand_in_hand"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_338",
+        "raw_id": "cnm_338",
+        "kp_id": "cnm_338",
+        "name": "构造手拉手辅助线解决旋转综合题",
+        "cognitive_dimension": "integrated",
+        "description": "自主构造等边或等腰辅助线",
+        "model_id": "model_hand_in_hand"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_339",
+        "raw_id": "cnm_339",
+        "kp_id": "cnm_339",
+        "name": "识别正方形/等腰直角三角形中的半角特征",
+        "cognitive_dimension": "conceptual",
+        "description": "识别角的一半",
+        "model_id": "model_half_angle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_340",
+        "raw_id": "cnm_340",
+        "kp_id": "cnm_340",
+        "name": "利用旋转法证明半角模型中的全等三角形",
+        "cognitive_dimension": "procedural",
+        "description": "旋转90度拼接",
+        "model_id": "model_half_angle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_341",
+        "raw_id": "cnm_341",
+        "kp_id": "cnm_341",
+        "name": "证明半角模型中的线段和差数量关系",
+        "cognitive_dimension": "procedural",
+        "description": "截长补短求和差",
+        "model_id": "model_half_angle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_342",
+        "raw_id": "cnm_342",
+        "kp_id": "cnm_342",
+        "name": "利用勾股定理建立半角模型中的代数方程",
+        "cognitive_dimension": "procedural",
+        "description": "代数化求线段长",
+        "model_id": "model_half_angle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_343",
+        "raw_id": "cnm_343",
+        "kp_id": "cnm_343",
+        "name": "含半角的三角形周长最值与面积计算",
+        "cognitive_dimension": "integrated",
+        "description": "定周长与面积极值",
+        "model_id": "model_half_angle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_344",
+        "raw_id": "cnm_344",
+        "kp_id": "cnm_344",
+        "name": "非正方形背景（菱形/一般等腰）下半角模型的推广构造",
+        "cognitive_dimension": "integrated",
+        "description": "推广到任意2α角",
+        "model_id": "model_half_angle"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_345",
+        "raw_id": "cnm_345",
+        "kp_id": "cnm_345",
+        "name": "识别直线上三个相等角的几何构型",
+        "cognitive_dimension": "conceptual",
+        "description": "识别一线三等角",
+        "model_id": "model_three_equal_angles"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_346",
+        "raw_id": "cnm_346",
+        "kp_id": "cnm_346",
+        "name": "证明一线三等角中的三角形相似关系",
+        "cognitive_dimension": "procedural",
+        "description": "两角对应相等证明相似",
+        "model_id": "model_three_equal_angles"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_347",
+        "raw_id": "cnm_347",
+        "kp_id": "cnm_347",
+        "name": "利用一线三等角相似比求解未知线段长度",
+        "cognitive_dimension": "procedural",
+        "description": "比例式方程求解",
+        "model_id": "model_three_equal_angles"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_348",
+        "raw_id": "cnm_348",
+        "kp_id": "cnm_348",
+        "name": "在平面直角坐标系中构造K字形一线三直角辅助线",
+        "cognitive_dimension": "procedural",
+        "description": "作坐标轴垂线构造K字型",
+        "model_id": "model_three_equal_angles"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_349",
+        "raw_id": "cnm_349",
+        "kp_id": "cnm_349",
+        "name": "一线三等角模型中的动点极值与函数关系建立",
+        "cognitive_dimension": "inverse",
+        "description": "建立二次函数或反比例函数",
+        "model_id": "model_three_equal_angles"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_350",
+        "raw_id": "cnm_350",
+        "kp_id": "cnm_350",
+        "name": "构造一线三等角解决几何综合探究题",
+        "cognitive_dimension": "integrated",
+        "description": "综合探究题中的辅助线构造",
+        "model_id": "model_three_equal_angles"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_351",
+        "raw_id": "cnm_351",
+        "kp_id": "cnm_351",
+        "name": "识别四边形对角互补且邻边相等的特征",
+        "cognitive_dimension": "conceptual",
+        "description": "识别对角互补",
+        "model_id": "model_opposite_supplementary"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_352",
+        "raw_id": "cnm_352",
+        "kp_id": "cnm_352",
+        "name": "利用旋转法证明对角互补四边形中的线段关系",
+        "cognitive_dimension": "procedural",
+        "description": "绕公共顶点旋转全等",
+        "model_id": "model_opposite_supplementary"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_353",
+        "raw_id": "cnm_353",
+        "kp_id": "cnm_353",
+        "name": "对角互补模型结合角平分线与对称性质的判定",
+        "cognitive_dimension": "procedural",
+        "description": "角平分线与对称点",
+        "model_id": "model_opposite_supplementary"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_354",
+        "raw_id": "cnm_354",
+        "kp_id": "cnm_354",
+        "name": "对角互补模型中线段平方和与勾股定理的代数转化",
+        "cognitive_dimension": "inverse",
+        "description": "代数平方和转化",
+        "model_id": "model_opposite_supplementary"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_355",
+        "raw_id": "cnm_355",
+        "kp_id": "cnm_355",
+        "name": "利用四点共圆辅助圆分析对角互补极值",
+        "cognitive_dimension": "integrated",
+        "description": "外接圆与托勒密定理",
+        "model_id": "model_opposite_supplementary"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_356",
+        "raw_id": "cnm_356",
+        "kp_id": "cnm_356",
+        "name": "对角互补模型在梯形与一般多边形中的构造拓展",
+        "cognitive_dimension": "integrated",
+        "description": "推广到多边形拓展",
+        "model_id": "model_opposite_supplementary"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_357",
+        "raw_id": "cnm_357",
+        "kp_id": "cnm_357",
+        "name": "识别线段中点并联想倍长中线辅助线",
+        "cognitive_dimension": "conceptual",
+        "description": "识别中点倍长",
+        "model_id": "model_midpoint_rotation"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_358",
+        "raw_id": "cnm_358",
+        "kp_id": "cnm_358",
+        "name": "利用倍长中线证明三角形全等",
+        "cognitive_dimension": "procedural",
+        "description": "SAS证明全等",
+        "model_id": "model_midpoint_rotation"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_359",
+        "raw_id": "cnm_359",
+        "kp_id": "cnm_359",
+        "name": "利用中点旋转180°构造平行四边形",
+        "cognitive_dimension": "procedural",
+        "description": "对角线平分性质构造",
+        "model_id": "model_midpoint_rotation"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_360",
+        "raw_id": "cnm_360",
+        "kp_id": "cnm_360",
+        "name": "求解三角形中线取值范围（三角形三边不等式）",
+        "cognitive_dimension": "procedural",
+        "description": "两边之差<2倍中线<两边之和",
+        "model_id": "model_midpoint_rotation"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_361",
+        "raw_id": "cnm_361",
+        "kp_id": "cnm_361",
+        "name": "中点模型在梯形中位线与斜边中线中的综合应用",
+        "cognitive_dimension": "inverse",
+        "description": "直角斜边中线与中位线",
+        "model_id": "model_midpoint_rotation"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_362",
+        "raw_id": "cnm_362",
+        "kp_id": "cnm_362",
+        "name": "倍长类中线构造辅助线解决中考几何压轴题",
+        "cognitive_dimension": "integrated",
+        "description": "综合压轴中的中点构造",
+        "model_id": "model_midpoint_rotation"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_120",
+        "raw_id": "cnm_120",
+        "kp_id": "cnm_120",
+        "name": "识别8字形与对顶角三角形对角和相等关系",
+        "cognitive_dimension": "conceptual",
+        "description": "识别AB与CD相交构成的8字形角相等关系",
+        "model_id": "model_figure8_dart"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_121",
+        "raw_id": "cnm_121",
+        "kp_id": "cnm_121",
+        "name": "利用三角形外角性质证明飞镖模型凹角和",
+        "cognitive_dimension": "procedural",
+        "description": "连接顶点并延长，利用三角形外角和求凹角",
+        "model_id": "model_figure8_dart"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_122",
+        "raw_id": "cnm_122",
+        "kp_id": "cnm_122",
+        "name": "在复杂多边形与交线中抽取8字与飞镖基本构型",
+        "cognitive_dimension": "integrated",
+        "description": "在旋转或多线交织中提炼角转化骨架",
+        "model_id": "model_figure8_dart"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_131",
+        "raw_id": "cnm_131",
+        "kp_id": "cnm_131",
+        "name": "识别角平分线上点到两边距离相等的几何性质",
+        "cognitive_dimension": "conceptual",
+        "description": "作垂线段相等辅助线",
+        "model_id": "model_angle_bisector"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_132",
+        "raw_id": "cnm_132",
+        "kp_id": "cnm_132",
+        "name": "构造角平分线与平行线交汇的等腰三角形",
+        "cognitive_dimension": "procedural",
+        "description": "利用内错角与角平分线推导等角对等边",
+        "model_id": "model_angle_bisector"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_164",
+        "raw_id": "cnm_164",
+        "kp_id": "cnm_164",
+        "name": "沿角平分线轴对称翻折构造全等三角形",
+        "cognitive_dimension": "integrated",
+        "description": "利用角平分线作为对称轴完成全等转移",
+        "model_id": "model_angle_bisector"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_165",
+        "raw_id": "cnm_165",
+        "kp_id": "cnm_165",
+        "name": "截取或补长后构造全等三角形完成线段代换",
+        "cognitive_dimension": "procedural",
+        "description": "利用SAS或AAS证明全等并传递边长",
+        "model_id": "model_intercept_extend"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_125",
+        "raw_id": "cnm_125",
+        "kp_id": "cnm_125",
+        "name": "熟练运用直角三角形斜边中线性质转化线段与角",
+        "cognitive_dimension": "conceptual",
+        "description": "斜边中线得等腰三角形",
+        "model_id": "model_midpoint_four"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_180",
+        "raw_id": "cnm_180",
+        "kp_id": "cnm_180",
+        "name": "倍长中线转移线段和角并构造中心对称全等",
+        "cognitive_dimension": "procedural",
+        "description": "延长中线构造平行四边形或全等三角形",
+        "model_id": "model_midpoint_four"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_183",
+        "raw_id": "cnm_183",
+        "kp_id": "cnm_183",
+        "name": "构造三角形或梯形中位线解决线段平行与倍半关系",
+        "cognitive_dimension": "procedural",
+        "description": "取第三边中点构造中位线",
+        "model_id": "model_midpoint_four"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_260",
+        "raw_id": "cnm_260",
+        "kp_id": "cnm_260",
+        "name": "识别同角余角相等并推导两三角形对应角相等",
+        "cognitive_dimension": "conceptual",
+        "description": "证明 ∠DAE = ∠CEB",
+        "model_id": "model_three_perpendicular"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_318",
+        "raw_id": "cnm_318",
+        "kp_id": "cnm_318",
+        "name": "在坐标系中向坐标轴作垂线构造K字全等求动点坐标",
+        "cognitive_dimension": "procedural",
+        "description": "利用横纵坐标差值建立K字全等方程",
+        "model_id": "model_three_perpendicular"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_319",
+        "raw_id": "cnm_319",
+        "kp_id": "cnm_319",
+        "name": "一线三等角相似在非90度角（60°/120°）中的类比推广",
+        "cognitive_dimension": "integrated",
+        "description": "等边三角形或任意定角的一线三等角相似",
+        "model_id": "model_three_perpendicular"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_276",
+        "raw_id": "cnm_276",
+        "kp_id": "cnm_276",
+        "name": "根据系数k确定三角函数正弦值角α并构造辅助角",
+        "cognitive_dimension": "conceptual",
+        "description": "作 ∠ACD = α 使 sin α = k",
+        "model_id": "model_hu_bu_gui"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_277",
+        "raw_id": "cnm_277",
+        "kp_id": "cnm_277",
+        "name": "向辅助角射线作垂线将系数线段k*PB转化为垂线段",
+        "cognitive_dimension": "procedural",
+        "description": "完成折线向垂线的等量代换",
+        "model_id": "model_hu_bu_gui"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_278",
+        "raw_id": "cnm_278",
+        "kp_id": "cnm_278",
+        "name": "根据垂线段最短或两点间线段最短计算极值与点P坐标",
+        "cognitive_dimension": "integrated",
+        "description": "联立几何三角比与直线求出最小值",
+        "model_id": "model_hu_bu_gui"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_130",
+        "raw_id": "cnm_130",
+        "kp_id": "cnm_130",
+        "name": "识别三定点距离和最小问题的费马点模型特征",
+        "cognitive_dimension": "conceptual",
+        "description": "判断内角是否小于120度",
+        "model_id": "model_fermat_point"
+      },
+      {
+        "entity_type": "SK",
+        "id": "SK.cnm_252",
+        "raw_id": "cnm_252",
+        "kp_id": "cnm_252",
+        "name": "连接定点与圆心明确连心线与圆的两个极值交点",
+        "cognitive_dimension": "conceptual",
+        "description": "作OA连线交圆于极值点",
+        "model_id": "model_arrow_heart"
+      }
+    ],
+    "MOD": [
+      {
+        "entity_type": "MOD",
+        "id": "model_linear_function_extremum",
+        "name": "一次函数动点最值模型（将军饮马与轴对称）",
+        "category": "一次函数与几何最值综合",
+        "alias": "Linear Function Dynamic Extremum / Heron Model",
+        "description": "基于平面直角坐标系与一次函数直线轨迹，利用轴对称变换将折线段和/差转化为两点之间线段最短或三角形三边关系的最值模型",
+        "triggers": [
+          "动点P在一次函数直线或坐标轴上运动",
+          "求 PA+PB 最小值（两定点一动点线段和）",
+          "求 |PA-PB| 最大值（两定点一动点线段差）",
+          "求 PA+k*PB 或 AP+BP+CP 多折线周长极值",
+          "角平分线与双动点对称轴连线"
+        ],
+        "prerequisites": [
+          "cnm_131",
+          "cnm_132",
+          "cnm_135",
+          "cnm_136",
+          "cnm_201",
+          "cnm_202",
+          "cnm_205"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_m01_01",
+            "name": "识别两定点与动点直线同侧异侧位置关系",
+            "cognitive_dimension": "conceptual",
+            "description": "根据定点坐标与动点所在直线方程，准确判断两定点处于直线同侧还是异侧，确定是否需要作对称变换"
+          },
+          {
+            "skill_id": "cnm_m01_02",
+            "name": "作定点关于动点直线的轴对称点并计算坐标",
+            "cognitive_dimension": "procedural",
+            "description": "运用垂直且平分或直线对称点公式，求出定点关于坐标轴或一次函数斜直线的对称点坐标"
+          },
+          {
+            "skill_id": "cnm_m01_03",
+            "name": "利用两点之间线段最短求解线段和最小值",
+            "cognitive_dimension": "procedural",
+            "description": "连接对称点与另一定点，利用两点之间线段最短确定动点极值位置并求解最小值及动点坐标"
+          },
+          {
+            "skill_id": "cnm_m01_04",
+            "name": "利用三角形三边关系求解线段差绝对值最大值",
+            "cognitive_dimension": "inverse",
+            "description": "针对同侧两点求差最大或异侧两点对称后求差最大，利用三角形两边之差小于第三边当三点共线时取最大"
+          },
+          {
+            "skill_id": "cnm_m01_05",
+            "name": "联立直线方程与待定系数法求解极值交点",
+            "cognitive_dimension": "integrated",
+            "description": "联立对称连线与动点轨迹直线方程，精确求解取最值时动点的实际几何与代数坐标"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：当两定点本已位于动点直线异侧且求 PA+PB 最小值时，直接连结两定点即得线段最短，切勿多此一举作轴对称变换。",
+          "拒用边界2：求 |PA-PB| 最大值且两定点位于动点直线同侧时，直接连结两定点延长与直线相交即为最值点，若盲目作对称则转化为异侧求差反致错误。",
+          "拒用边界3：动点轨迹若为圆、抛物线或折线，不可直接套用单次直线轴对称公式，须结合圆轨迹最值或抛物线焦点准线性质。"
+        ],
+        "skills": [
+          "cnm_m01_01",
+          "cnm_m01_02",
+          "cnm_m01_03",
+          "cnm_m01_04",
+          "cnm_m01_05"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_perpendicular_shortest",
+            "confusing_model_name": "垂线段最短模型",
+            "discrimination_dimension": "动点数与距离形式（双线段折线和/差 vs 单点到直线单一垂线段）",
+            "positive_features": "两个定点、一条定直线、一个动点在直线上运动，求 PA+PB 最小值或 |PA-PB| 最大值。",
+            "negative_features": "动点到直线的单一距离 d 最小，或定点到动点轨迹的距离，无需作对称点。",
+            "decision_rule": "遇两定点求和差折线最值作对称（两点之间线段最短）；遇点到线单一距离直接作垂线（垂线段最短）。"
+          },
+          {
+            "confusing_model": "model_hu_bu_gui",
+            "confusing_model_name": "胡不归模型 (PA + k*PB)",
+            "discrimination_dimension": "线段系数比（系数为 1 vs 系数 k!=1 且 0<k<1）",
+            "positive_features": "PA 与 PB 系数均为 1，直接关于直线作对称点连接。",
+            "negative_features": "线段带有非 1 系数形如 PA + k*PB (0<k<1)，动点在直线上。",
+            "decision_rule": "系数相等为将军饮马；系数不等构造三角函数辅助角转化为垂线段（胡不归）。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_inverse_variation_area",
+        "name": "反比例函数面积不变性模型（k的几何意义与割补拆分）",
+        "category": "反比例函数与几何综合",
+        "alias": "Inverse Variation Area Invariance / Constant k Model",
+        "description": "依托双曲线 xy=k 的代数几何特征，利用垂线段乘积不变性、中心对称性及铅垂高水平宽割补法，解决面积不变性、几何图形倍数与动点面积综合题",
+        "triggers": [
+          "反比例函数 y=k/x 图象上的动点",
+          "双曲线上点向坐标轴引垂线构造矩形或直角三角形",
+          "一次函数与反比例函数交点围成的三角形/四边形面积",
+          "反比例函数中心对称原点与线段比例",
+          "阴影部分面积与未知参数 k 的求解"
+        ],
+        "prerequisites": [
+          "cnm_237",
+          "cnm_238",
+          "cnm_239",
+          "cnm_240",
+          "cnm_241"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_m02_01",
+            "name": "识别双曲线上任一点引坐标轴垂线构造面积|k|或|k|/2",
+            "cognitive_dimension": "conceptual",
+            "description": "识别过双曲线 y=k/x 上任意点向两坐标轴作垂线构成的矩形面积为 |k|，直角三角形面积为 |k|/2"
+          },
+          {
+            "skill_id": "cnm_m02_02",
+            "name": "运用反比例函数中心对称性转化坐标与图形面积",
+            "cognitive_dimension": "procedural",
+            "description": "利用双曲线关于原点中心对称特征，判定过原点割线交点关于原点对称，实现跨象限图形的等积平移转化"
+          },
+          {
+            "skill_id": "cnm_m02_03",
+            "name": "利用水平宽×铅垂高（铅锤法）割补计算函数交点三角形面积",
+            "cognitive_dimension": "procedural",
+            "description": "在双曲线与一次函数相交分割的斜向三角形中，通过坐标轴垂线将三角形割补为两个同底或同高三角形，用水平宽×铅垂高/2 快速求解"
+          },
+          {
+            "skill_id": "cnm_m02_04",
+            "name": "建立双曲线上动点坐标参数方程并表示图形面积代数式",
+            "cognitive_dimension": "inverse",
+            "description": "设双曲线上动点坐标为 (t, k/t)，将几何长度转化为参数 t 的代数表达式，化简求解动点面积关系与参数取值"
+          },
+          {
+            "skill_id": "cnm_m02_05",
+            "name": "结合相似比与平行线分线段成比例转化未知边界面积",
+            "cognitive_dimension": "integrated",
+            "description": "综合平行线截线段比例、面积比等于相似比平方等几何定理，联立反比例解析式解决多图形复合面积问题"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：双曲线上两点不在同一象限或涉及跨支时，矩形面积为常数仅在同支向两轴引垂线成立，跨支连线必须严格依坐标代数绝对值运算，切勿漏掉负号。",
+          "拒用边界2：非反比例函数点（如动点仅在一次函数或二次函数上）切勿误套 xy=k 的矩形面积恒定公式。",
+          "拒用边界3：倾斜三角形面积计算不能直接用底乘高（底高均倾斜难求），须采用铅垂高水平宽割补或外接矩形网格割补法。"
+        ],
+        "skills": [
+          "cnm_m02_01",
+          "cnm_m02_02",
+          "cnm_m02_03",
+          "cnm_m02_04",
+          "cnm_m02_05"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_linear_function_triangle_area",
+            "confusing_model_name": "一次函数截距面积模型",
+            "discrimination_dimension": "面积恒定性（常数不变性 vs 坐标截距依赖）",
+            "positive_features": "双曲线 y=k/x 上动点向坐标轴引垂线，矩形面积为 |k|，直角三角形面积为 1/2|k|，与动点位置无关。",
+            "negative_features": "直线与两坐标轴围成的直角三角形面积依赖截距乘积 1/2|x_0 * y_0|，位置变动面积随之改变。",
+            "decision_rule": "动点在双曲线上向轴引垂线直接利用 |k| 恒定性割补；直线围成面积需先联立待定系数求交点坐标。"
+          },
+          {
+            "confusing_model": "model_quadratic_vertical_horizontal_area",
+            "confusing_model_name": "二次函数铅垂高水平宽求面积模型",
+            "discrimination_dimension": "几何曲线类型与极值特征（反比例面积不变 vs 抛物线割补二次函数极值）",
+            "positive_features": "反比例函数分支上的四边形或三角形面积平移拆分，代数乘积 xy=k 抵消。",
+            "negative_features": "抛物线上动点形成的弦长三角形，需过动点作 y 轴平行线求铅垂高 h(x)，建立二次函数求最值。",
+            "decision_rule": "双曲线问题利用恒等式 xy=k；抛物线动点面积问题立足铅垂高水平宽构建二次函数解析式。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_hidden_apollonius_circle",
+        "name": "隐形圆与阿氏圆最值模型（定角定弦与定比轨迹）",
+        "category": "几何轨迹与圆最值综合",
+        "alias": "Hidden Circle & Apollonius Circle Model",
+        "description": "定点定长、定弦定角与阿波罗尼奥斯圆轨迹在几何最值中的综合应用模型，通过构造辅助圆将隐蔽动态几何关系转化为圆上动点到定点或直线的极值问题",
+        "triggers": [
+          "动点对定线段张角恒定（定弦定角）",
+          "动点到定点距离为定长（定点定长）",
+          "直角顶点与斜边定长动点（直角对直径）",
+          "动点到两定点距离之比为常数 PA:PB=k (k!=1)",
+          "求 PA+k*PB 或折线段最值",
+          "圆外一点引切线与最值"
+        ],
+        "prerequisites": [
+          "cnm_250",
+          "cnm_251",
+          "cnm_252",
+          "cnm_253",
+          "cnm_363",
+          "cnm_364",
+          "cnm_366"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_363",
+            "name": "识别定点定长产生隐形圆轨迹特征",
+            "cognitive_dimension": "conceptual",
+            "description": "从题目中识别一动点到某一固定点距离保持不变的特征，确认其轨迹为以该定点为圆心的圆弧或整圆"
+          },
+          {
+            "skill_id": "cnm_364",
+            "name": "识别定弦定角隐形圆并确定圆心与半径",
+            "cognitive_dimension": "procedural",
+            "description": "识别动点对固定线段的张角恒定，利用圆周角定理构造外接圆，通过正弦定理或等腰三角形求出隐形圆圆心和半径"
+          },
+          {
+            "skill_id": "cnm_365",
+            "name": "识别对角互补与同侧等角四点共圆",
+            "cognitive_dimension": "procedural",
+            "description": "通过四边形对角互补或线段同侧两角相等识别四点共圆，转化为圆内角与圆周角性质探究"
+          },
+          {
+            "skill_id": "cnm_366",
+            "name": "识别两定点距离比为常数的阿氏圆特征",
+            "cognitive_dimension": "conceptual",
+            "description": "识别动点P到两定点A、B的距离满足 PA/PB=k (k!=1) 的轨迹为阿波罗尼奥斯圆"
+          },
+          {
+            "skill_id": "cnm_367",
+            "name": "构造母子相似三角形转化阿氏圆线段比例",
+            "cognitive_dimension": "inverse",
+            "description": "在圆所在直线上构造特定比例点C，使得 △PAC 相似于 △PBO，将带系数线段 k*PB 转化为单一线段 PC"
+          },
+          {
+            "skill_id": "cnm_368",
+            "name": "利用两点之间线段最短求解隐形圆动点最值",
+            "cognitive_dimension": "integrated",
+            "description": "将转化后的线段和 AP+PC 利用三点共线（两点之间线段最短，最值为 AC）或点到圆的距离公式 d±r 求解最值"
+          },
+          {
+            "skill_id": "cnm_369",
+            "name": "隐形圆与切线长定理结合的极值分析",
+            "cognitive_dimension": "integrated",
+            "description": "在动直线与隐形圆相切时求解距离或角度的临界极限值"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：当两定点距离比 k=1 时（即 PA=PB），动点轨迹为定线段 AB 的垂直平分线（中垂线），绝非阿氏圆；只有当 k>0 且 k!=1 时才构成阿氏圆。",
+          "拒用边界2：定弦定角模型中，若动点张角为 90°，轨迹为以定线段为直径的圆（不含两端点）；若张角不是 90°，轨迹通常为弦一侧的优弧或劣弧，不能盲目按整圆处理，必须检查动点是否能跨越基准弦。",
+          "拒用边界3：如果折线段中没有比例系数（即 PA+PB）且动点在圆上，应用点到圆的距离公式，勿需构造阿氏圆母子相似。"
+        ],
+        "skills": [
+          "cnm_363",
+          "cnm_364",
+          "cnm_365",
+          "cnm_366",
+          "cnm_367",
+          "cnm_368",
+          "cnm_369"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_fixed_length_sweep",
+            "confusing_model_name": "定长线段扫过区域模型",
+            "discrimination_dimension": "轨迹形态（圆周/圆弧 vs 平行四边形/环形区域）",
+            "positive_features": "定点定长（OP=R）、定弦定角（圆周角定理）、直角对直径，动点轨迹为严格圆弧。",
+            "negative_features": "线段平行移动或平移翻转扫过的多边形区域，轨迹边界为平行线或直线段。",
+            "decision_rule": "发现固定直角（90°）或固定夹角对定弦，动点必在隐形圆上；单纯平移滑动动点轨迹为直线段。"
+          },
+          {
+            "confusing_model": "model_apollonius_circle",
+            "confusing_model_name": "阿氏圆模型 (定比圆)",
+            "discrimination_dimension": "轨迹约束几何条件（定角/定点距 vs 动点到两定点距离之比为常数）",
+            "positive_features": "动点到单一固定圆心距离恒定，或定弦对定角，直接画外接圆即可确定圆心与半径。",
+            "negative_features": "动点 P 满足 PA/PB = k (k != 1)，轨迹为阿氏圆，圆心不在两定点中点。",
+            "decision_rule": "定角定弦画外接圆；定比动点需找内分点与外分点或母子相似化简比例线段。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_quadratic_geometric_synthesis",
+        "name": "二次函数抛物线几何综合模型（存在性直角/等腰/平行四边形）",
+        "category": "二次函数压轴综合",
+        "alias": "Quadratic Function Geometric Synthesis / Existence Model",
+        "description": "以抛物线为代数载体，综合分类讨论直角三角形、等腰三角形、平行四边形、菱形及特殊四边形存在性问题，结合铅垂高割补法与坐标方程联立的压轴模型",
+        "triggers": [
+          "抛物线上是否存在点P，使△PAB为直角三角形",
+          "抛物线上是否存在点P，使△PAB为等腰三角形",
+          "以A,B,C,P为顶点的四边形是以AB为边的平行四边形",
+          "是否存在点P使四边形面积最大或等于已知值",
+          "二次函数解析式与几何图形顶点存在性分类讨论"
+        ],
+        "prerequisites": [
+          "cnm_229",
+          "cnm_233",
+          "cnm_234",
+          "cnm_235",
+          "cnm_202"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_m04_01",
+            "name": "抛物线上动点坐标参数化及代数方程联立",
+            "cognitive_dimension": "procedural",
+            "description": "设定抛物线上动点坐标 P(m, am^2+bm+c)，将几何距离、斜率、垂直关系转化为参数 m 的一元代数方程"
+          },
+          {
+            "skill_id": "cnm_m04_02",
+            "name": "分类讨论直角三角形存在性（两线垂直斜率积为-1或勾股逆定理）",
+            "cognitive_dimension": "inverse",
+            "description": "分别以三个顶点作为 90° 直角进行三级分类讨论：利用勾股定理 a^2+b^2=c^2 或直角三角形两锐角顶点引水平竖直线构造 K 字型全等/相似建立方程"
+          },
+          {
+            "skill_id": "cnm_m04_03",
+            "name": "分类讨论等腰三角形存在性（两圆一线法）",
+            "cognitive_dimension": "inverse",
+            "description": "以已知两定点分别作为圆心作圆（两腰相等）以及作已知线段垂直平分线（底边垂直平分线），联立抛物线方程求解符合条件的动点"
+          },
+          {
+            "skill_id": "cnm_m04_04",
+            "name": "分类讨论平行四边形存在性（对角线中点重合公式）",
+            "cognitive_dimension": "procedural",
+            "description": "利用平行四边形对角线互相平分性质，建立中点坐标公式 x1+x3=x2+x4, y1+y3=y2+y4，分类讨论以哪条线段为对角线或边快速求解"
+          },
+          {
+            "skill_id": "cnm_m04_05",
+            "name": "运用铅锤高×水平宽割补法求解二次函数抛物线内接多边形面积极值",
+            "cognitive_dimension": "integrated",
+            "description": "过动点作平行于 y 轴的铅垂线交底边于点 Q，用动点纵坐标与直线点纵坐标之差表示铅垂高 h(m)，乘以水平宽 L/2 得到二次函数求最值"
+          },
+          {
+            "skill_id": "cnm_m04_06",
+            "name": "检验代数解与几何点重合、三点共线退化排除",
+            "cognitive_dimension": "conceptual",
+            "description": "对代数方程求得的 m 进行几何位置复验，剔除与已知点重合或导致三点共线无法围成三角形/四边形的退化伪解"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：讨论平行四边形时，若题目强调“以 A、B、C、P 为顶点的平行四边形”，需分类讨论以 AB、BC、AC 分别为对角线的三种情形；若题目明确“以 AB 为边”，则 AB 必为邻边，对角线只能是 AC 或 BP，不可多算把 AB 当对角线的情形。",
+          "拒用边界2：等腰三角形讨论求出参数后，必须检验动点 P 是否落在已知线段 AB 所在的直线上；若三点共线，虽代数满足距离相等但几何图形退化，必须坚决舍去。",
+          "拒用边界3：铅垂割补法中铅垂高必须严格沿平行于对称轴（y轴）方向取点坐标差；若直线斜率不存在或动点跨越交点左右区间，需对纵坐标差的绝对值分段讨论。"
+        ],
+        "skills": [
+          "cnm_m04_01",
+          "cnm_m04_02",
+          "cnm_m04_03",
+          "cnm_m04_04",
+          "cnm_m04_05",
+          "cnm_m04_06"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_pure_geometric_construction",
+            "confusing_model_name": "纯几何无坐标综合题",
+            "discrimination_dimension": "解题方法范式（代数函数解析式设参联立 vs 纯综合几何辅助线）",
+            "positive_features": "抛物线已知解析式，动点在抛物线上，求直角三角形/等腰三角形/平行四边形存在性。",
+            "negative_features": "无坐标系或抛物线条件，纯三角形全等、相似或圆定理推导。",
+            "decision_rule": "动点在抛物线上必设坐标 (t, at^2+bt+c)，用代数距离公式或斜率垂直关系列方程求解并分类讨论。"
+          },
+          {
+            "confusing_model": "model_quadratic_algebraic_vieta",
+            "confusing_model_name": "纯代数一元二次方程根系模型",
+            "discrimination_dimension": "几何直观与图形依存度（抛物线几何图形存在性 vs 纯代数判别式与韦达定理）",
+            "positive_features": "问题核心是平面内点的几何构型（菱形、直角、面积等）与抛物线交点。",
+            "negative_features": "不涉及几何图形与抛物线图像，纯代数方程根的符号、整数根分布。",
+            "decision_rule": "几何图形存在性立足图形顶点分类；纯代数根分布立足 Delta、两根之和、两根之积。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_hand_in_hand",
+        "name": "手拉手模型",
+        "category": "几何变换与全等相似",
+        "alias": "Hand-in-Hand Rotation Model",
+        "description": "共顶点的等腰三角形或等边三角形旋转产生的全等与垂直相似模型",
+        "triggers": [
+          "共顶点的两个等边三角形或等腰直角三角形",
+          "旋转产生的全等三角形对应边相等",
+          "对应边所在直线夹角等于旋转角",
+          "旋转全等与垂直相似"
+        ],
+        "prerequisites": [
+          "cnm_131",
+          "cnm_132",
+          "cnm_164",
+          "cnm_165"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_332",
+            "name": "识别共顶点等腰/等边三角形的手拉手模型特征",
+            "cognitive_dimension": "conceptual",
+            "description": "识别共顶点的旋转基本图形"
+          },
+          {
+            "skill_id": "cnm_333",
+            "name": "证明手拉手模型中的全等三角形",
+            "cognitive_dimension": "procedural",
+            "description": "通过SAS证明全等"
+          },
+          {
+            "skill_id": "cnm_334",
+            "name": "证明手拉手模型中的对应线段相等及夹角恒定",
+            "cognitive_dimension": "procedural",
+            "description": "对应边相等及交角等于旋转角"
+          },
+          {
+            "skill_id": "cnm_335",
+            "name": "利用手拉手模型解决线段垂直关系",
+            "cognitive_dimension": "procedural",
+            "description": "利用8字模型等证明垂直"
+          },
+          {
+            "skill_id": "cnm_336",
+            "name": "手拉手模型在共顶点相似三角形中的推广应用",
+            "cognitive_dimension": "inverse",
+            "description": "相似比与旋转相似"
+          },
+          {
+            "skill_id": "cnm_337",
+            "name": "手拉手模型中动点轨迹与最值分析",
+            "cognitive_dimension": "integrated",
+            "description": "结合轨迹分析极值"
+          },
+          {
+            "skill_id": "cnm_338",
+            "name": "构造手拉手辅助线解决旋转综合题",
+            "cognitive_dimension": "integrated",
+            "description": "自主构造等边或等腰辅助线"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：两三角形非共顶点时不可直接套用手拉手旋转全等结论，需先平移使之顶点重合。",
+          "拒用边界2：两三角形顶角不相等时，不能构成手拉手全等（若两边夹角不等无法用SAS），仅能在满足两组对应边成比例且夹角相等时构成旋转相似。"
+        ],
+        "skills": [
+          "cnm_332",
+          "cnm_333",
+          "cnm_334",
+          "cnm_335",
+          "cnm_336",
+          "cnm_337",
+          "cnm_338"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_three_equal_angles",
+            "confusing_model_name": "一线三等角模型",
+            "discrimination_dimension": "几何顶点拓扑（共公共顶点旋转 vs 共共线直线三顶点）",
+            "positive_features": "两等顶角的等腰三角形（或等边、等腰直角）共顶点，绕公共顶点旋转产生全等。",
+            "negative_features": "三个相等的角顶点共线排布在同一条直线上，利用平角互补产生内角相等传递相似/全等。",
+            "decision_rule": "共顶点旋转为手拉手（对应连线相等且夹角等于旋转角）；共线排列为一线三等角（K字型）。"
+          },
+          {
+            "confusing_model": "model_half_angle",
+            "confusing_model_name": "半角模型",
+            "discrimination_dimension": "角的大小关系与旋转辅助线（两等角旋转全等 vs 角含半角旋转拼合）",
+            "positive_features": "两个共顶点的完整等角图形（如两个等腰直角三角板共直角顶点），无倍角关系。",
+            "negative_features": "从公共顶点引出一个角恰为大角的一半（如正方形中含 45°角），需将外侧三角形旋转拼合。",
+            "decision_rule": "两等腰旋转对应边全等为手拉手；半角在中间需旋转外角补成对称全等为半角模型。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_half_angle",
+        "name": "半角模型",
+        "category": "几何变换与全等相似",
+        "alias": "Half-Angle Rotation Model",
+        "description": "正方形或等腰直角三角形中含半角特征的旋转全等与线段和差截长补短模型",
+        "triggers": [
+          "正方形中含45度半角",
+          "等腰直角三角形中含45度半角",
+          "等边三角形中含60度的一半30度",
+          "线段截长补短与旋转重合"
+        ],
+        "prerequisites": [
+          "cnm_131",
+          "cnm_164",
+          "cnm_167"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_339",
+            "name": "识别正方形/等腰直角三角形中的半角特征",
+            "cognitive_dimension": "conceptual",
+            "description": "识别角的一半"
+          },
+          {
+            "skill_id": "cnm_340",
+            "name": "利用旋转法证明半角模型中的全等三角形",
+            "cognitive_dimension": "procedural",
+            "description": "旋转90度拼接"
+          },
+          {
+            "skill_id": "cnm_341",
+            "name": "证明半角模型中的线段和差数量关系",
+            "cognitive_dimension": "procedural",
+            "description": "截长补短求和差"
+          },
+          {
+            "skill_id": "cnm_342",
+            "name": "利用勾股定理建立半角模型中的代数方程",
+            "cognitive_dimension": "procedural",
+            "description": "代数化求线段长"
+          },
+          {
+            "skill_id": "cnm_343",
+            "name": "含半角的三角形周长最值与面积计算",
+            "cognitive_dimension": "integrated",
+            "description": "定周长与面积极值"
+          },
+          {
+            "skill_id": "cnm_344",
+            "name": "非正方形背景（菱形/一般等腰）下半角模型的推广构造",
+            "cognitive_dimension": "integrated",
+            "description": "推广到任意2α角"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：夹角不等于所在大角的一半时，旋转后无法拼出全等三角形，不可套用截长补短公式。",
+          "拒用边界2：两边不相等（如一般矩形而非正方形）时，旋转一边后与另一边无法重合，需改用相似比或代数坐标法。"
+        ],
+        "skills": [
+          "cnm_339",
+          "cnm_340",
+          "cnm_341",
+          "cnm_342",
+          "cnm_343",
+          "cnm_344"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_hand_in_hand",
+            "confusing_model_name": "手拉手模型",
+            "discrimination_dimension": "半角倍半特征（90°含45°或120°含60°旋转拼大角 vs 双全等图形同角旋转）",
+            "positive_features": "顶点处大角固定，内部夹着其一半大小的旋转角，辅助线必为将一侧三角形旋转至另一侧重合。",
+            "negative_features": "无半角关系，单纯两个独立等腰三角形共顶点旋转。",
+            "decision_rule": "看到 90°含45°或 120°含60°且动角两边交外侧两边，必用半角模型旋转拼角。"
+          },
+          {
+            "confusing_model": "model_opposite_supplementary",
+            "confusing_model_name": "对角互补模型",
+            "discrimination_dimension": "四边形内角条件（对角互补对边相等 vs 单顶点内角含半角）",
+            "positive_features": "单顶点处有一个半角，主要考查折线段和展开（如 EF=BE+DF）。",
+            "negative_features": "凸四边形两对角和为 180°，且邻边相等，通过作垂线或绕顶点旋转转化。",
+            "decision_rule": "半角在内旋转翻折求线段和为半角模型；四边形对角互补作双垂线或四点共圆为对角互补模型。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_three_equal_angles",
+        "name": "一线三等角模型",
+        "category": "几何变换与全等相似",
+        "alias": "Three Equal Angles on a Line / K-Type Model",
+        "description": "直线上三个顶点角相等的全等或相似三角形（K字型）模型",
+        "triggers": [
+          "一条直线上有三个相等的角",
+          "一线三直角构造K字型全等/相似",
+          "动点在线段上滑动产生两直角三角形相似",
+          "坐标系中水平/铅垂线作K字辅助线"
+        ],
+        "prerequisites": [
+          "cnm_111",
+          "cnm_164",
+          "cnm_271"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_345",
+            "name": "识别直线上三个相等角的几何构型",
+            "cognitive_dimension": "conceptual",
+            "description": "识别一线三等角"
+          },
+          {
+            "skill_id": "cnm_346",
+            "name": "证明一线三等角中的三角形相似关系",
+            "cognitive_dimension": "procedural",
+            "description": "两角对应相等证明相似"
+          },
+          {
+            "skill_id": "cnm_347",
+            "name": "利用一线三等角相似比求解未知线段长度",
+            "cognitive_dimension": "procedural",
+            "description": "比例式方程求解"
+          },
+          {
+            "skill_id": "cnm_348",
+            "name": "在平面直角坐标系中构造K字形一线三直角辅助线",
+            "cognitive_dimension": "procedural",
+            "description": "作坐标轴垂线构造K字型"
+          },
+          {
+            "skill_id": "cnm_349",
+            "name": "一线三等角模型中的动点极值与函数关系建立",
+            "cognitive_dimension": "inverse",
+            "description": "建立二次函数或反比例函数"
+          },
+          {
+            "skill_id": "cnm_350",
+            "name": "构造一线三等角解决几何综合探究题",
+            "cognitive_dimension": "integrated",
+            "description": "综合探究题中的辅助线构造"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：三个角的顶点不在同一条直线上（有折角或曲折线），不能构成标准一线三等角模型，无法利用平角 180° 进行互余/互补角代换。",
+          "拒用边界2：三个角彼此不相等（如 30°、45°、60° 混杂），角转化失败无法得出三角形相似。"
+        ],
+        "skills": [
+          "cnm_345",
+          "cnm_346",
+          "cnm_347",
+          "cnm_348",
+          "cnm_349",
+          "cnm_350"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_hand_in_hand",
+            "confusing_model_name": "手拉手全等模型",
+            "discrimination_dimension": "基准线与顶点分布（一条直线上三个等角 vs 一个公共旋转顶点）",
+            "positive_features": "三个等角的顶点全都在同一直线上，通过两角互补传递内角相等，证明两端三角形相似或全等。",
+            "negative_features": "两等腰三角形共用一个顶点，顶点非同一直线上的三点排列。",
+            "decision_rule": "三个顶点都在直线上是一线三等角；一个定点旋转是手拉手。"
+          },
+          {
+            "confusing_model": "model_three_perpendicular",
+            "confusing_model_name": "三垂直模型（K字模型）",
+            "discrimination_dimension": "等角角度类型（任意锐角/钝角 alpha vs 特化为 90° 直角）",
+            "positive_features": "三个等角为任意角（如 60°、120° 或锐角 alpha），三角形通常为相似关系。",
+            "negative_features": "三个等角严格为 90° 直角，形成经典 K 字型直角三角形全等或相似。",
+            "decision_rule": "角度为 90° 时直接使用三垂直K字全等（横平竖直坐标投影）；非 90° 时利用相似比。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_opposite_supplementary",
+        "name": "对角互补模型",
+        "category": "几何变换与全等相似",
+        "alias": "Opposite Angles Supplementary Model",
+        "description": "对角互补且邻边相等的四边形旋转全等、角平分线与共圆性质模型",
+        "triggers": [
+          "四边形中一组对角互补（和为180度）",
+          "对角互补且邻边相等",
+          "动角绕定点旋转",
+          "四点共圆性质转化"
+        ],
+        "prerequisites": [
+          "cnm_111",
+          "cnm_131",
+          "cnm_164"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_351",
+            "name": "识别四边形对角互补且邻边相等的特征",
+            "cognitive_dimension": "conceptual",
+            "description": "识别对角互补"
+          },
+          {
+            "skill_id": "cnm_352",
+            "name": "利用旋转法证明对角互补四边形中的线段关系",
+            "cognitive_dimension": "procedural",
+            "description": "绕公共顶点旋转全等"
+          },
+          {
+            "skill_id": "cnm_353",
+            "name": "对角互补模型结合角平分线与对称性质的判定",
+            "cognitive_dimension": "procedural",
+            "description": "角平分线与对称点"
+          },
+          {
+            "skill_id": "cnm_354",
+            "name": "对角互补模型中线段平方和与勾股定理的代数转化",
+            "cognitive_dimension": "inverse",
+            "description": "代数平方和转化"
+          },
+          {
+            "skill_id": "cnm_355",
+            "name": "利用四点共圆辅助圆分析对角互补极值",
+            "cognitive_dimension": "integrated",
+            "description": "外接圆与托勒密定理"
+          },
+          {
+            "skill_id": "cnm_356",
+            "name": "对角互补模型在梯形与一般多边形中的构造拓展",
+            "cognitive_dimension": "integrated",
+            "description": "推广到多边形拓展"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：对角不互补（如对角和为 150° 或 210°），不能旋转补成平角，旋转拼接法失效。",
+          "拒用边界2：两邻边不相等，旋转后两邻边无法完全重合，必须改用作垂线或四点共圆相似求解。"
+        ],
+        "skills": [
+          "cnm_351",
+          "cnm_352",
+          "cnm_353",
+          "cnm_354",
+          "cnm_355",
+          "cnm_356"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_cyclic_quadrilateral",
+            "confusing_model_name": "圆内接四边形托勒密定理模型",
+            "discrimination_dimension": "初中几何解法规范（旋转/双垂线初中通法 vs 高中圆内接托勒密定理）",
+            "positive_features": "四边形对角互补且有一组邻边相等，辅助线作法为绕公共顶点旋转或作两角平分线垂线段。",
+            "negative_features": "四边形邻边不相等，仅对角互补，属于四点共圆角平分线定理或相似。",
+            "decision_rule": "对角互补且有邻边相等必用旋转法或双垂线法；邻边不等则利用圆周角同弧性质。"
+          },
+          {
+            "confusing_model": "model_angle_bisector",
+            "confusing_model_name": "角平分线对称模型",
+            "discrimination_dimension": "对称轴类型（对角互补旋转对称 vs 角平分线轴对称）",
+            "positive_features": "四边形两不相邻角和为 180°，通过旋转将互补角补成平角（180°直线）。",
+            "negative_features": "已知一条射线平分一个角，向两边作垂线或沿角平分线翻折。",
+            "decision_rule": "两个内角互补补成一条直线用对角互补；一个角被平分用角平分线性质。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_midpoint_rotation",
+        "name": "中点旋转模型",
+        "category": "几何变换与全等相似",
+        "alias": "Midpoint 180° Rotation / Doubled Median Model",
+        "description": "线段中点、倍长中线与180度中心对称构造平行四边形及线段转化模型",
+        "triggers": [
+          "三角形中线或线段中点",
+          "倍长中线构造全等或平行四边形",
+          "180度中心对称变换",
+          "两线段和差与中线取值范围"
+        ],
+        "prerequisites": [
+          "cnm_131",
+          "cnm_164",
+          "cnm_165"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_357",
+            "name": "识别线段中点并联想倍长中线辅助线",
+            "cognitive_dimension": "conceptual",
+            "description": "识别中点倍长"
+          },
+          {
+            "skill_id": "cnm_358",
+            "name": "利用倍长中线证明三角形全等",
+            "cognitive_dimension": "procedural",
+            "description": "SAS证明全等"
+          },
+          {
+            "skill_id": "cnm_359",
+            "name": "利用中点旋转180°构造平行四边形",
+            "cognitive_dimension": "procedural",
+            "description": "对角线平分性质构造"
+          },
+          {
+            "skill_id": "cnm_360",
+            "name": "求解三角形中线取值范围（三角形三边不等式）",
+            "cognitive_dimension": "procedural",
+            "description": "两边之差<2倍中线<两边之和"
+          },
+          {
+            "skill_id": "cnm_361",
+            "name": "中点模型在梯形中位线与斜边中线中的综合应用",
+            "cognitive_dimension": "inverse",
+            "description": "直角斜边中线与中位线"
+          },
+          {
+            "skill_id": "cnm_362",
+            "name": "倍长类中线构造辅助线解决中考几何压轴题",
+            "cognitive_dimension": "integrated",
+            "description": "综合压轴中的中点构造"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：已知点非中点（如三分之一点或比例分点），不能按倍长中线方式延长等长，需按比例延长或作平行线截分定理。",
+          "拒用边界2：直角三角形中求斜边中线，应直接使用“直角三角形斜边中线等于斜边一半”，无需盲目倍长繁琐证明。"
+        ],
+        "skills": [
+          "cnm_357",
+          "cnm_358",
+          "cnm_359",
+          "cnm_360",
+          "cnm_361",
+          "cnm_362"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_midpoint_double_median",
+            "confusing_model_name": "倍长中线模型",
+            "discrimination_dimension": "图形运动类型（围绕中点刚体旋转定角 vs 沿中线反向延长等长）",
+            "positive_features": "含有线段中点，同时存在 90° 或特殊角度的垂直/旋转条件，以中点为中心旋转构造全等。",
+            "negative_features": "三角形中只有一条中线或中点，无旋转角条件，沿中线延长一倍构造平行四边形全等。",
+            "decision_rule": "有中点且有特殊旋转角（如直角）选中点旋转；仅有中点且求线段和差取值范围选倍长中线。"
+          },
+          {
+            "confusing_model": "model_central_symmetry_drawing",
+            "confusing_model_name": "中心对称几何作图",
+            "discrimination_dimension": "考查重点（动态综合证明计算 vs 基础作图对称中心求坐标）",
+            "positive_features": "综合证明题，中点为旋转中心，带动动点或折线旋转构造几何关系。",
+            "negative_features": "网格或坐标系基础作图题，求对应点坐标或对称中心坐标。",
+            "decision_rule": "求坐标与作图为中心对称；综合几何证明线段相等与垂直为中点旋转模型。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_figure8_dart",
+        "name": "8字模型与飞镖模型",
+        "category": "角与三角形基础模型",
+        "alias": "Figure-8 and Dart Angle Models",
+        "description": "相交线与凹四边形内角和定理衍生模型，用于复杂多边形或旋转图形中的角等量代换与角度证明",
+        "triggers": [
+          "两条线段相交构成对顶角且两端连接（8字形）",
+          "凹四边形或飞镖形求凹角大小",
+          "旋转变换中两条对应线段的夹角计算",
+          "角平分线与8字形组合求未知角"
+        ],
+        "prerequisites": [
+          "cnm_116",
+          "cnm_120",
+          "cnm_121"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_120",
+            "name": "识别8字形与对顶角三角形对角和相等关系",
+            "cognitive_dimension": "conceptual",
+            "description": "识别AB与CD相交构成的8字形角相等关系"
+          },
+          {
+            "skill_id": "cnm_121",
+            "name": "利用三角形外角性质证明飞镖模型凹角和",
+            "cognitive_dimension": "procedural",
+            "description": "连接顶点并延长，利用三角形外角和求凹角"
+          },
+          {
+            "skill_id": "cnm_122",
+            "name": "在复杂多边形与交线中抽取8字与飞镖基本构型",
+            "cognitive_dimension": "integrated",
+            "description": "在旋转或多线交织中提炼角转化骨架"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：若两条线段不共面相交或连接线未形成闭合角，不可盲目代入8字对角和。",
+          "拒用边界2：飞镖模型仅适用于凹四边形，凸四边形内角和为360度，两者不可混淆。"
+        ],
+        "skills": [
+          "cnm_120",
+          "cnm_121",
+          "cnm_122"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_x_similarity",
+            "confusing_model_name": "X字型相似模型",
+            "discrimination_dimension": "几何维度（角度和差守恒 vs 线段比例与相似三角形）",
+            "positive_features": "仅涉及三角形内外角和与对顶角性质（角A+角B=角C+角D），用于快速导角与角度转移。",
+            "negative_features": "涉及平行线或线段成比例（OA/OD=OB/OC），用于求解线段长度。",
+            "decision_rule": "纯角转移用 8 字角/飞镖模型（外角定理）；求线段长用 X 字相似。"
+          },
+          {
+            "confusing_model": "model_triangle_exterior_angle",
+            "confusing_model_name": "单三角形外角性质题",
+            "discrimination_dimension": "图形复合度（双三角形对顶相交/凹四边形 vs 单一三角形外角）",
+            "positive_features": "两相交线段形成 8 字形或凹四边形飞镖，多角传递关系。",
+            "negative_features": "单个三角形的一条边延长形成外角，直接等于不相邻两内角和。",
+            "decision_rule": "复合交错图形用 8 字模型；单一三角形外角直接用外角定理。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_angle_bisector",
+        "name": "角平分线三大模型（垂线/平行/对称）",
+        "category": "角与全等对称基础模型",
+        "alias": "Angle Bisector Core Models",
+        "description": "基于角平分线性质与对称轴特征，通过向两边作垂线、角平分线加平行线构等腰、或在两边截取等长线段构全等的辅助线模型",
+        "triggers": [
+          "题目给出角平分线且有垂直条件（角平分线+垂直构等腰）",
+          "角平分线加平行线（必出等腰三角形）",
+          "角平分线上一点向两边引垂线（垂线段相等）",
+          "角平分线两边截长取点构全等（翻折对称）"
+        ],
+        "prerequisites": [
+          "cnm_116",
+          "cnm_131",
+          "cnm_164"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_131",
+            "name": "识别角平分线上点到两边距离相等的几何性质",
+            "cognitive_dimension": "conceptual",
+            "description": "作垂线段相等辅助线"
+          },
+          {
+            "skill_id": "cnm_132",
+            "name": "构造角平分线与平行线交汇的等腰三角形",
+            "cognitive_dimension": "procedural",
+            "description": "利用内错角与角平分线推导等角对等边"
+          },
+          {
+            "skill_id": "cnm_164",
+            "name": "沿角平分线轴对称翻折构造全等三角形",
+            "cognitive_dimension": "integrated",
+            "description": "利用角平分线作为对称轴完成全等转移"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：平行线若不与角平分线及角的一边同时相交，无法形成三线构等腰。",
+          "拒用边界2：外角平分线构等腰时需注意延长线交点落在三角形外部，不可混淆内外角平分线。"
+        ],
+        "skills": [
+          "cnm_131",
+          "cnm_132",
+          "cnm_164"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_perpendicular_bisector",
+            "confusing_model_name": "线段垂直平分线模型",
+            "discrimination_dimension": "几何研究对象（角的对称轴 vs 线段的对称轴）",
+            "positive_features": "已知一条射线平分一个角，性质：角平分线上的点到角两边的距离相等。",
+            "negative_features": "已知一条直线垂直且平分一条线段，性质：垂直平分线上的点到线段两端点距离相等。",
+            "decision_rule": "到角两边距离相等判定角平分线；到线段两端距离相等判定垂直平分线。"
+          },
+          {
+            "confusing_model": "model_median_area_bisector",
+            "confusing_model_name": "中线面积等分模型",
+            "discrimination_dimension": "等分目标（等分角 vs 等分线段与面积）",
+            "positive_features": "从顶点出发将内角平分为两个相等的角，不一定平分对边或面积（除非等腰）。",
+            "negative_features": "从顶点出发连接对边中点，平分对边且平分三角形面积，不一定平分内角。",
+            "decision_rule": "角平分线不等于中线，切勿在非等腰三角形中把角平分线当作对边中线使用。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_intercept_extend",
+        "name": "截长补短模型",
+        "category": "线段和差证明模型",
+        "alias": "Intercept and Extension Line-Segment Sum Model",
+        "description": "用于证明线段数量和差关系（如 a=b+c 或 a+b=c）的经典辅助线构造法，包括在长线段上截取一段等于短线段（截长），或在短线段上延长补全（补短）",
+        "triggers": [
+          "求证线段等式形如 AB = CD + DE 或 a + b = c",
+          "含有45°、60°、120°等特殊角且伴随两线段和差",
+          "已知线段和差求角的度数或线段长度"
+        ],
+        "prerequisites": [
+          "cnm_131",
+          "cnm_164",
+          "cnm_165"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_164",
+            "name": "根据线段和差关系选取截长或补短方向",
+            "cognitive_dimension": "conceptual",
+            "description": "分析长短线段位置关系确定割补策略"
+          },
+          {
+            "skill_id": "cnm_165",
+            "name": "截取或补长后构造全等三角形完成线段代换",
+            "cognitive_dimension": "procedural",
+            "description": "利用SAS或AAS证明全等并传递边长"
+          },
+          {
+            "skill_id": "cnm_334",
+            "name": "结合特殊角与等腰三角形求解和差极值或角度",
+            "cognitive_dimension": "integrated",
+            "description": "综合特殊角旋转与截长补短突破难题"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：若题目线段关系为乘积或比例关系（如 ab=cd 或 a^2+b^2=c^2），应优先考虑相似或勾股定理，而非截长补短。",
+          "拒用边界2：截长点的位置必须明确处于线段内部，不可越界截取导致图形畸变。"
+        ],
+        "skills": [
+          "cnm_164",
+          "cnm_165",
+          "cnm_334"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_midpoint_double_median",
+            "confusing_model_name": "倍长中线模型",
+            "discrimination_dimension": "辅助线出发点与条件（无中点但有线段和差关系 vs 有明确中点）",
+            "positive_features": "结论为线段和差形如 a+b=c，题目无中点条件，在较长线段截取一段等于较短线段构造全等。",
+            "negative_features": "题目明确给出中点或中线，沿中线反向延长相等长度构造对顶全等。",
+            "decision_rule": "看到 a+b=c 且无中点用截长补短；看到中点或中线用倍长中线。"
+          },
+          {
+            "confusing_model": "model_pythagorean_algebra",
+            "confusing_model_name": "勾股定理代数方程求线段",
+            "discrimination_dimension": "求解策略（纯几何全等构造线段转化 vs 设未知数列勾股方程）",
+            "positive_features": "通过在图形内部截取或外部延长直接构造全等三角形完成线段代换证明。",
+            "negative_features": "在直角三角形中设未知数 x，利用勾股定理列出一元二次方程求解数值。",
+            "decision_rule": "证明线段和差恒等式优先截长补短；计算特定未知线段长度优先设参列方程。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_midpoint_four",
+        "name": "中点四大模型（倍长中线/斜边中线/中位线/三线合一）",
+        "category": "中点与辅助线模型",
+        "alias": "Four Classical Midpoint Models",
+        "description": "以中点为核心的四大几何突破方向：倍长中线构造全等、直角三角形斜边中线等于斜边一半、三角形中位线平行且等于底边一半、等腰三角形三线合一",
+        "triggers": [
+          "三角形中给出中线或中点条件",
+          "直角三角形中出现斜边中点",
+          "两边同时出现中点（联想中位线）",
+          "等腰三角形底边中点"
+        ],
+        "prerequisites": [
+          "cnm_125",
+          "cnm_137",
+          "cnm_164",
+          "cnm_180"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_125",
+            "name": "熟练运用直角三角形斜边中线性质转化线段与角",
+            "cognitive_dimension": "conceptual",
+            "description": "斜边中线得等腰三角形"
+          },
+          {
+            "skill_id": "cnm_180",
+            "name": "倍长中线转移线段和角并构造中心对称全等",
+            "cognitive_dimension": "procedural",
+            "description": "延长中线构造平行四边形或全等三角形"
+          },
+          {
+            "skill_id": "cnm_183",
+            "name": "构造三角形或梯形中位线解决线段平行与倍半关系",
+            "cognitive_dimension": "procedural",
+            "description": "取第三边中点构造中位线"
+          },
+          {
+            "skill_id": "cnm_349",
+            "name": "双中点或动点轨迹中的中位线缩放平移综合",
+            "cognitive_dimension": "integrated",
+            "description": "动中点轨迹及最值综合突破"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：直角三角形斜边中线性质仅在直角顶点向斜边引中线时成立，锐角顶点引出的中线无此性质。",
+          "拒用边界2：倍长中线必须倍长到相等长度，切勿延长到任意长度破坏SAS全等条件。"
+        ],
+        "skills": [
+          "cnm_125",
+          "cnm_180",
+          "cnm_183",
+          "cnm_349"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_intercept_extend",
+            "confusing_model_name": "截长补短模型",
+            "discrimination_dimension": "已知条件标志（明确存在中点中位线 vs 只有线段长度关系）",
+            "positive_features": "条件明确出现中点（斜边中点、底边中点、两边中点、中线），直接调用中点四大招。",
+            "negative_features": "题目无中点，仅有角平分线和线段和差，需自行构造全等。",
+            "decision_rule": "中点四大招：倍长中线、斜边中线、中位线、三线合一；无中点勿强行取中点。"
+          },
+          {
+            "confusing_model": "model_trapezoid_parallel_shift",
+            "confusing_model_name": "梯形平移腰与高辅助线模型",
+            "discrimination_dimension": "图形特征（任意三角形中点 vs 梯形上下底平行辅助线）",
+            "positive_features": "三角形或四边形中有中点，通过连接或延长中点构造全等或中位线。",
+            "negative_features": "四边形两底平行且两腰不平行，通过平移一腰或作两条高解决。",
+            "decision_rule": "中点连线构中位线；梯形腰平移构平行四边形与三角形。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_three_perpendicular",
+        "name": "三垂直模型（一线三等角/K字全等相似）",
+        "category": "全等与相似经典模型",
+        "alias": "Three Perpendicular / K-Shape Congruence & Similarity",
+        "description": "一直线上有三个直角顶点（或三个相等角），利用同角的余角相等（或外角性质）推导出两组直角三角形全等或相似，在平面直角坐标系动点与旋转中应用极广",
+        "triggers": [
+          "直线上有一个直角顶点且两侧有垂直于该直线的垂线（K字形）",
+          "平面直角坐标系中线段垂直（过端点向坐标轴作垂线）",
+          "正方形或矩形顶点在直线上滑动",
+          "一线三等角（60°/120°等角在同一直线上）"
+        ],
+        "prerequisites": [
+          "cnm_164",
+          "cnm_201",
+          "cnm_260",
+          "cnm_318"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_260",
+            "name": "识别同角余角相等并推导两三角形对应角相等",
+            "cognitive_dimension": "conceptual",
+            "description": "证明 ∠DAE = ∠CEB"
+          },
+          {
+            "skill_id": "cnm_318",
+            "name": "在坐标系中向坐标轴作垂线构造K字全等求动点坐标",
+            "cognitive_dimension": "procedural",
+            "description": "利用横纵坐标差值建立K字全等方程"
+          },
+          {
+            "skill_id": "cnm_319",
+            "name": "一线三等角相似在非90度角（60°/120°）中的类比推广",
+            "cognitive_dimension": "integrated",
+            "description": "等边三角形或任意定角的一线三等角相似"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：三个角必须在同一直线上且开口方向一致，若顶点不在同一直线上不能直接作为一线三等角套用。",
+          "拒用边界2：非等角（如一个80°一个90°）不可套用余角互补全等结论。"
+        ],
+        "skills": [
+          "cnm_260",
+          "cnm_318",
+          "cnm_319"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_three_equal_angles",
+            "confusing_model_name": "一线三等角一般模型",
+            "discrimination_dimension": "直角特化与坐标投影（严格 90° 直角 K字型全等 vs 任意非直角三等角相似）",
+            "positive_features": "平角直线上三个角均为 90°，两直角三角形全等，具有极强的坐标系横纵坐标投影直观。",
+            "negative_features": "平角直线上三个角为非 90°（如 60° 或 120°），两三角形相似但对应边不垂直坐标轴。",
+            "decision_rule": "直角三垂直可直接利用水平宽与铅垂高互换求坐标；斜角三等角需列相似比乘积。"
+          },
+          {
+            "confusing_model": "model_double_perpendicular_projection",
+            "confusing_model_name": "双垂直母子相似模型（射影定理）",
+            "discrimination_dimension": "几何构型与共线平角（三顶点共线平角 vs 直角三角形斜边上的高）",
+            "positive_features": "三个直角顶点共线，位于直线的同侧形成 K 字型，两直角三角形并列。",
+            "negative_features": "一个大直角三角形，从直角顶点向斜边作垂线，母子两直角三角形嵌套包含。",
+            "decision_rule": "并列并排直角共线为三垂直（K字型）；直角三角形高线嵌套为双垂直（母子相似）。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_hu_bu_gui",
+        "name": "胡不归模型（PA + k*PB 最值）",
+        "category": "几何最值与动点模型",
+        "alias": "Hu Bu Gui Minimum Distance Model (PA + k*PB)",
+        "description": "求解 PA + k*PB (0 < k < 1) 动点在直线或射线上的线段和最值模型，利用构造含锐角 α (sin α = k) 的直角三角形，将折线系数 k*PB 转化为垂线段，化为两点之间线段最短或垂线段最短",
+        "triggers": [
+          "动点P在直线或线段上运动",
+          "目标式为 PA + k*PB 形式，且系数 0 < k < 1",
+          "涉及 1/2、根号2/2、根号3/2、3/5、4/5 等特殊三角函数比值系数"
+        ],
+        "prerequisites": [
+          "cnm_132",
+          "cnm_271",
+          "cnm_276",
+          "cnm_277"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_276",
+            "name": "根据系数k确定三角函数正弦值角α并构造辅助角",
+            "cognitive_dimension": "conceptual",
+            "description": "作 ∠ACD = α 使 sin α = k"
+          },
+          {
+            "skill_id": "cnm_277",
+            "name": "向辅助角射线作垂线将系数线段k*PB转化为垂线段",
+            "cognitive_dimension": "procedural",
+            "description": "完成折线向垂线的等量代换"
+          },
+          {
+            "skill_id": "cnm_278",
+            "name": "根据垂线段最短或两点间线段最短计算极值与点P坐标",
+            "cognitive_dimension": "integrated",
+            "description": "联立几何三角比与直线求出最小值"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：若系数 k = 1，则属于常规将军饮马轴对称问题，无需构造正弦角辅助线。",
+          "拒用边界2：若动点P的轨迹为圆而非直线，则应使用阿氏圆模型，不可混为胡不归。"
+        ],
+        "skills": [
+          "cnm_276",
+          "cnm_277",
+          "cnm_278"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_linear_function_extremum",
+            "confusing_model_name": "将军饮马轴对称模型",
+            "discrimination_dimension": "线段系数比（系数为 1 vs 系数 0<k<1）",
+            "positive_features": "求 PA + k*PB 最小值，0 < k < 1，动点 P 在定直线上，必须构造辅助角将 k*PB 转化为垂线段。",
+            "negative_features": "求 PA + PB 最小值，两线段系数均为 1，直接作轴对称点连线。",
+            "decision_rule": "系数不等（带小于1系数）构造角胡不归；系数全为1对称连线将军饮马。"
+          },
+          {
+            "confusing_model": "model_apollonius_circle",
+            "confusing_model_name": "阿氏圆模型",
+            "discrimination_dimension": "动点运动轨迹（定直线 vs 定圆周）",
+            "positive_features": "动点 P 的轨迹为定直线，通过作辅助角 sin/cos theta = k 将折线化垂线段最短。",
+            "negative_features": "动点 P 的轨迹为圆周，通过圆内/圆外母子相似点转化线段比。",
+            "decision_rule": "动点在直线上且求 PA+k*PB 选胡不归；动点在圆上且求 PA+k*PB 选阿氏圆。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_apollonius_circle",
+        "name": "阿氏圆模型（圆与定比动点 PA + k*PB 最值）",
+        "category": "几何最值与隐圆模型",
+        "alias": "Apollonius Circle Minimum Distance Model",
+        "description": "动点P在圆弧上运动，求解 PA + k*PB (k ≠ 1) 最值模型。利用圆的母子相似三角形性质，在圆所在射线上寻找反演定点C，使得 PC = k*PB，将问题转化为 AC 连线与圆相交的最值",
+        "triggers": [
+          "动点P在已知圆或隐形圆上运动",
+          "求线段和 PA + k*PB 的最值，系数 k ≠ 1",
+          "定点A在圆外（或圆内），另一定点B与圆心共线",
+          "阿波罗尼斯圆定比轨迹"
+        ],
+        "prerequisites": [
+          "cnm_252",
+          "cnm_260",
+          "cnm_363",
+          "cnm_364"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_260",
+            "name": "利用反演公式 OC = r^2 / OB 定位相似转化定点C",
+            "cognitive_dimension": "conceptual",
+            "description": "根据半径与定点距离精确定位点C"
+          },
+          {
+            "skill_id": "cnm_363",
+            "name": "证明母子三角形相似 △OCP ∽ △OPB 并完成比例代换",
+            "cognitive_dimension": "procedural",
+            "description": "SAS公用角相似证明"
+          },
+          {
+            "skill_id": "cnm_364",
+            "name": "连接定点AC与圆求交点并计算两点间线段最短与极值",
+            "cognitive_dimension": "integrated",
+            "description": "结合勾股定理计算AC长度得出最小值"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：定点B若恰好为圆心O，则 PB = r 为定值，PA + k*r 仅需直接求 PA 的极值（圆外点到圆上点距离），无需构造相似点C。",
+          "拒用边界2：动点P若在直线而非圆上运动，应转用胡不归模型。"
+        ],
+        "skills": [
+          "cnm_260",
+          "cnm_363",
+          "cnm_364"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_hu_bu_gui",
+            "confusing_model_name": "胡不归模型",
+            "discrimination_dimension": "动点运动轨迹形态（圆周轨迹 vs 直线轨迹）",
+            "positive_features": "动点在圆周上运动，求 PA + k*PB 或 |PA - k*PB| 最值，构造相似比求基准点转换线段。",
+            "negative_features": "动点在直线上运动，作辅助角转化垂线段。",
+            "decision_rule": "圆上动点带系数最值必为阿氏圆；直线上动点带系数最值为胡不归。"
+          },
+          {
+            "confusing_model": "model_hidden_apollonius_circle",
+            "confusing_model_name": "定角定弦隐形圆模型",
+            "discrimination_dimension": "动点生成几何定义（到两定点距离比为常数 vs 动角顶点对定弦圆周角）",
+            "positive_features": "条件直接给出 PA:PB=k，或通过动点与两定点比例约束确定轨迹为圆。",
+            "negative_features": "条件给出定弦对定角（如 ∠APB=45°），利用圆周角定理确定外接圆轨迹。",
+            "decision_rule": "定角对定弦是圆周角隐形圆；距离之比为常数（非1）是阿氏圆。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_fermat_point",
+        "name": "费马点模型（三顶点距离和最小）",
+        "category": "几何最值与旋转模型",
+        "alias": "Fermat Point Model (PA + PB + PC Minimum)",
+        "description": "在三角形内部寻找一点P，使得 PA + PB + PC 的距离之和最小。利用绕三角形顶点旋转60度将折线段拉直，当三内角均小于120°时，费马点对三边张角均为120°",
+        "triggers": [
+          "求三角形内动点到三个定点距离和 PA + PB + PC 最小值",
+          "涉及等边三角形构造与60°旋转",
+          "对边张角为120°的特殊极值点"
+        ],
+        "prerequisites": [
+          "cnm_130",
+          "cnm_131",
+          "cnm_165"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_130",
+            "name": "识别三定点距离和最小问题的费马点模型特征",
+            "cognitive_dimension": "conceptual",
+            "description": "判断内角是否小于120度"
+          },
+          {
+            "skill_id": "cnm_165",
+            "name": "构造以边为底的等边三角形并旋转60度将三折线拉直",
+            "cognitive_dimension": "procedural",
+            "description": "利用旋转全等与等边三角形拉直折线"
+          },
+          {
+            "skill_id": "cnm_349",
+            "name": "利用余弦定理或特殊角直角三角形计算连接线段长度极值",
+            "cognitive_dimension": "integrated",
+            "description": "计算外接等边三角形顶点连线长度"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：若三角形中有一个内角大于或等于120°，则费马点即为该最大内角的顶点，此时三折线之和的最小值为另外两边之和，不可继续作120度张角。",
+          "拒用边界2：仅适用于三个定点求和，四定点距离和最小值应使用对角线交点模型。"
+        ],
+        "skills": [
+          "cnm_130",
+          "cnm_165",
+          "cnm_349"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_linear_function_extremum",
+            "confusing_model_name": "将军饮马双动点模型",
+            "discrimination_dimension": "动点约束与求和对象（动点在平面内任意自由运动到三定点距离和 vs 动点在定线上）",
+            "positive_features": "动点 P 在三角形内部自由移动，求 PA+PB+PC 最小值，通过绕顶点旋转 60° 转化为四点共线。",
+            "negative_features": "动点 P 限制在直线上或多边形边上运动，求折线距离和。",
+            "decision_rule": "平面内自由动点到三定点距离和最小为费马点（旋转60°）；动点受直线约束为将军饮马。"
+          },
+          {
+            "confusing_model": "model_triangle_centroid_orthocenter",
+            "confusing_model_name": "三角形重心/垂心性质",
+            "discrimination_dimension": "几何优化极值点 vs 基础几何三角形五心交点",
+            "positive_features": "距离和最值极值优化问题，各角小于 120° 时对三边张角均为 120°。",
+            "negative_features": "三条中线的交点（重心）或三条高的交点（垂心），不具备距离和最小值性质。",
+            "decision_rule": "三距离和最小是费马点（旋转60°共线）；平分面积中线交点是重心。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_melon_bean",
+        "name": "瓜豆原理模型（主动点带动从动点轨迹）",
+        "category": "动点轨迹与几何变换模型",
+        "alias": "Melon-Bean Principle (Master-Slave Trajectory Scaling & Rotation)",
+        "description": "主动点（瓜）在已知轨迹（直线或圆）上运动，从动点（豆）与主动点及定点保持恒定旋转角和比例关系，从动点轨迹必为与主动点轨迹相似同类型的几何图形（线生线，圆生圆）",
+        "triggers": [
+          "双动点问题：点A在定直线或圆上运动，点B随点A运动",
+          "定点O、点A、点B构成形状不变的三角形（等边、等腰直角或相似）",
+          "求从动点B的运动轨迹路径长或最值"
+        ],
+        "prerequisites": [
+          "cnm_165",
+          "cnm_260",
+          "cnm_349",
+          "cnm_363"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_165",
+            "name": "锁定定点、主动点与从动点的旋转角与相似比例比k",
+            "cognitive_dimension": "conceptual",
+            "description": "提炼旋转中心与相似比"
+          },
+          {
+            "skill_id": "cnm_349",
+            "name": "利用旋转相似变换确定从动点轨迹圆心或直线方程",
+            "cognitive_dimension": "procedural",
+            "description": "构造手拉手相似定位从动点轨迹"
+          },
+          {
+            "skill_id": "cnm_363",
+            "name": "求从动点在轨迹上的极限位置、线段长或线段最值",
+            "cognitive_dimension": "integrated",
+            "description": "在新轨迹上求解点到点或点到线的最值"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：若主动点与从动点之间的对应比例或夹角随时间发生动态改变，无法构成定相似比与定角，不可直接套用瓜豆原理相似轨迹公式。",
+          "拒用边界2：必须准确找到不动的旋转中心定点，切勿选错动点作为参考系。"
+        ],
+        "skills": [
+          "cnm_165",
+          "cnm_349",
+          "cnm_363"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_midpoint_rotation",
+            "confusing_model_name": "中点旋转轨迹模型",
+            "discrimination_dimension": "主动点-从动点联动映射（相似定比旋转放缩 vs 刚体全等中心对称）",
+            "positive_features": "主动点在定线/圆上移动，从动点与主动点连线绕定点旋转固定角度且长度成固定比例（定角定比），轨迹相似。",
+            "negative_features": "旋转比例严格为 1（等长），且为 180° 中心对称，属于特殊全等变换。",
+            "decision_rule": "从动点由定角定比联动生成为瓜豆原理（直变直、圆变圆）；无定角定比仅中点用中点旋转。"
+          },
+          {
+            "confusing_model": "model_quadratic_algebraic_parameter_elimination",
+            "confusing_model_name": "代数参数消元轨迹法",
+            "discrimination_dimension": "解题范式（几何位似旋转直观判定 vs 代数列动点坐标参数方程消参）",
+            "positive_features": "主从动点几何图形形态固定，直接由主动点轨迹推导从动点轨迹线/圆特征参数。",
+            "negative_features": "动点坐标依赖代数函数表达式，通过消去参数 t 得到 y 关于 x 的二次方程。",
+            "decision_rule": "几何旋转放缩联动直接用瓜豆确定圆心半径；坐标代数关联设参消元。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      },
+      {
+        "entity_type": "MOD",
+        "id": "model_arrow_heart",
+        "name": "一箭穿心求最值模型（点到圆上点距离极值）",
+        "category": "几何最值与圆模型",
+        "alias": "Arrow-Through-Heart Circle Extremum Model",
+        "description": "求定点到圆上动点的距离最大/最小值，或两条线段和差极值。连结定点与圆心（即箭穿心），交圆于两点，根据三边关系与圆半径性质，最大值为 d + r，最小值为 |d - r|",
+        "triggers": [
+          "动点P在圆或圆弧上运动",
+          "求点P到圆外/圆内定点A的距离 AP 的最值",
+          "求点P到某条直线的距离最值",
+          "圆上动点与定点构成的线段和差极值"
+        ],
+        "prerequisites": [
+          "cnm_252",
+          "cnm_363",
+          "cnm_364"
+        ],
+        "micro_skills": [
+          {
+            "skill_id": "cnm_252",
+            "name": "连接定点与圆心明确连心线与圆的两个极值交点",
+            "cognitive_dimension": "conceptual",
+            "description": "作OA连线交圆于极值点"
+          },
+          {
+            "skill_id": "cnm_363",
+            "name": "结合勾股定理或坐标距离公式计算连心线距离d",
+            "cognitive_dimension": "procedural",
+            "description": "精确计算OA长度并代入公式"
+          },
+          {
+            "skill_id": "cnm_364",
+            "name": "在动弦、切线或综合折线中挖掘一箭穿心隐藏构型",
+            "cognitive_dimension": "integrated",
+            "description": "结合隐形圆综合突破复杂最值"
+          }
+        ],
+        "non_examples": [
+          "拒用边界1：若圆心本身不是定点（即圆自身在滑动变化），必须先确定圆心的运动轨迹，不可直接作为固定圆心计算。",
+          "拒用边界2：若动点P仅在一段劣弧或优弧上运动，连心线交点若不落在弧上，极值点在弧的端点处取得，不可直接套用完整圆的最值公式。"
+        ],
+        "skills": [
+          "cnm_252",
+          "cnm_363",
+          "cnm_364"
+        ],
+        "negative_cases": [
+          {
+            "confusing_model": "model_circle_tangent_length",
+            "confusing_model_name": "切线长定理模型",
+            "discrimination_dimension": "极值方向与切线状态（连心线割线极值距离 vs 切线垂径直角三角形）",
+            "positive_features": "圆外定点 A 到圆上动点 P 距离，连结 AO 交圆于两点，最小值 AO-R，最大值 AO+R（一箭穿心）。",
+            "negative_features": "从圆外一点向圆引两条切线，切线长相等，构成以切线与半径为直角边的直角三角形。",
+            "decision_rule": "求圆外点到圆上点极值距离连心线一箭穿心；涉及相切条件连半径得垂直利用切线长。"
+          },
+          {
+            "confusing_model": "model_hidden_apollonius_circle",
+            "confusing_model_name": "隐形圆定弦最值",
+            "discrimination_dimension": "题目已知约束（圆为显式已知定圆 vs 动点隐式轨迹构造圆）",
+            "positive_features": "圆心与半径已经完全确定，动点在圆上，求到定点的距离极值。",
+            "negative_features": "题目未明确给出圆，需要根据定角定弦或直角直径首先构造出隐形圆。",
+            "decision_rule": "已知圆求点圆距离极值连心线一箭穿心；未见圆先找定角对定弦作隐形圆。"
+          }
+        ],
+        "standard_solving_flow": [],
+        "auxiliary_lines": []
+      }
+    ],
+    "Method": [
+      {
+        "entity_type": "Method",
+        "id": "METHOD.COORDINATE_GEOMETRY",
+        "name": "待定系数与建系坐标法",
+        "category": "数形结合",
+        "core_idea": "建立平面直角坐标系，将几何点、线、图形的位置与最值关系转化为代数坐标与函数方程运算求解。",
+        "applicable_scenarios": [
+          "一次函数与反比例函数交点综合",
+          "二次函数抛物线存在性问题",
+          "几何旋转新定义动点轨迹"
+        ]
+      },
+      {
+        "entity_type": "Method",
+        "id": "METHOD.CASE_ANALYSIS",
+        "name": "分类讨论思想",
+        "category": "逻辑推理",
+        "core_idea": "当几何图形顶点位置、旋转方向或代数参数取值不确定时，根据本质区别分门别类，逐一求解并检验自洽性。",
+        "applicable_scenarios": [
+          "等腰三角形腰与底分类",
+          "直角三角形直角顶点分类",
+          "二次函数对称轴与区间相对位置分类",
+          "网格旋转方向顺逆讨论"
+        ]
+      },
+      {
+        "entity_type": "Method",
+        "id": "METHOD.FUNCTION_EQUATION",
+        "name": "方程与函数思想",
+        "category": "代数综合",
+        "core_idea": "设未知数建立几何量或实际变量之间的等量关系与函数关系，利用方程求根或函数性质求取极值区间。",
+        "applicable_scenarios": [
+          "一元二次方程实际商业利润应用题",
+          "二次函数射程与高度范围建模",
+          "几何线段比例列方程求解"
+        ]
+      },
+      {
+        "entity_type": "Method",
+        "id": "METHOD.TRANSFORMATION",
+        "name": "转化与化归思想",
+        "category": "通法思想",
+        "core_idea": "将未知转化为已知、复杂转化为简单、折线转化为直线、立体转化为平面、非特殊角转化为特殊角。",
+        "applicable_scenarios": [
+          "将军饮马轴对称折线化直",
+          "旋转变换构造全等三角形",
+          "胡不归构造三角函数辅助角转化为垂线段"
+        ]
+      },
+      {
+        "entity_type": "Method",
+        "id": "METHOD.SPECIAL_VALUE",
+        "name": "特值检验与排除法",
+        "category": "选择填空速解",
+        "core_idea": "在选择题与多结论判定中，选取符合题设条件的干净特殊参数（如顶点、特殊角、特殊坐标）快速排除错误选项并确认唯一真值。",
+        "applicable_scenarios": [
+          "二次函数含参不等式与结论判定",
+          "代数恒等式与字母取值选择题",
+          "几何极端位置验证"
+        ]
+      },
+      {
+        "entity_type": "Method",
+        "id": "METHOD.DOUBLE_EXTEND",
+        "name": "倍长中线与中位线构造法",
+        "category": "几何辅助线通法",
+        "core_idea": "见中点倍长中线构造中心对称全等，转移线段与角，将分散条件集中到同一个三角形中。",
+        "applicable_scenarios": [
+          "三角形中线最值与范围证明",
+          "几何压轴题中点旋转全等",
+          "梯形与四边形中点综合"
+        ]
+      },
+      {
+        "entity_type": "Method",
+        "id": "METHOD.INTERCEPT_EXTEND",
+        "name": "截长补短全等构造法",
+        "category": "几何辅助线通法",
+        "core_idea": "证明线段和差关系 a+b=c 时，在长线段上截取一段等于短线段（截长）或在短线段上延长一段（补短），构造全等三角形证明。",
+        "applicable_scenarios": [
+          "几何旋转线段和证明",
+          "角平分线与等腰三角形和差证明",
+          "四边形对边和关系"
+        ]
+      },
+      {
+        "entity_type": "Method",
+        "id": "METHOD.PARAMETRIC_BOUNDS",
+        "name": "含参不等式穿根与轴动区间分析法",
+        "category": "代数与函数分析",
+        "core_idea": "利用一元二次不等式根分布、二次函数对称轴动态滑动与区间端点几何距离，严密确定参数取值范围与极值。",
+        "applicable_scenarios": [
+          "二次函数轴动区间距离极值",
+          "二次函数实际问题喷水车区间参数求解",
+          "一元二次方程判别式不等式求解"
+        ]
+      }
+    ],
+    "Misconception": [
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.QUAD_EQ.SIGN_EXPANSION_ERROR",
+        "name": "展开判别式时负号分配律错误",
+        "trigger_pattern": "计算一元二次方程根的判别式 Delta = b^2 - 4ac，当系数含负号时",
+        "erroneous_belief": "展开判别式时将 -4m - 4m 想当然抵消为 0 得出假正确结果，或去括号时漏乘导致符号反转",
+        "counter_strategy": "严格加括号规范：Delta = (b)^2 - 4(a)(c)，先去括号逐项化简，代入特值核算验证。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.QUAD_EQ.OMIT_ROOT_EXISTENCE",
+        "name": "双负根或实根分布漏联立判别式非负条件",
+        "trigger_pattern": "已知一元二次方程有两实数根且满足特定符号（如两负根、一正一负）",
+        "erroneous_belief": "仅联立韦达定理 x1+x2<0 与 x1*x2>0，遗漏核心前提 Delta >= 0 导致解集扩大",
+        "counter_strategy": "实数根三步闭环：① a!=0; ② Delta >= 0; ③ 韦达定理符号联合求解。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.QUAD_FUNC.ENDPOINT_EQUALITY_CONFUSION",
+        "name": "二次函数限定区间最值端点取值范围等号漏判",
+        "trigger_pattern": "已知自变量取值开闭区间 x1 <= x < x2，求因变量 y 的取值范围",
+        "erroneous_belief": "盲目将两端点值作为 y 的最大最小值，或未结合抛物线顶点是否在区间内，导致开闭区间等号错判",
+        "counter_strategy": "数形结合三步法：① 标出对称轴位置；② 画出抛物线在限定区间内的实线轨迹；③ 观察最高点与最低点（开区间端点取不到时因变量不得加等号）。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.GEOM_ROT.ROTATION_DIRECTION_CONFUSION",
+        "name": "旋转变换顺逆时针混淆导致坐标符号颠倒",
+        "trigger_pattern": "将线段或图形绕原点或定点顺时针/逆时针旋转 90°",
+        "erroneous_belief": "顺时针与逆时针旋转公式混同，将顺时针旋转 90° 的 (x, y) -> (y, -x) 误算为 (-y, x)",
+        "counter_strategy": "十字辅助线与象限投影自检法：在草稿纸上画出第一象限基准点，顺时针旋转必入第四象限 (x>0, y<0)，逆时针必入第二象限 (x<0, y>0)。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.GEOM_EXTREMUM.REFLECT_TO_FIXED_POINT",
+        "name": "将军饮马动点在定线上却误对称到定点",
+        "trigger_pattern": "求动点 P 在定直线 l 上运动时 PA+PB 的最小值",
+        "erroneous_belief": "把对称轴搞混，误将定点关于另一定点作中心对称，或者将动点直线关于定点翻折",
+        "counter_strategy": "对称口诀：对称轴永远是动点所在的轨迹直线！作定点关于动点直线的轴对称点，连结对称点与另一定点。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.FUNC_AREA.RECT_TRIANGLE_FACTOR_OMIT",
+        "name": "反比例函数面积漏乘二分之一或漏加绝对值",
+        "trigger_pattern": "双曲线 y=k/x 上点向坐标轴引垂线求三角形面积",
+        "erroneous_belief": "将直角三角形面积误算为矩形面积 |k|，漏乘 1/2；或忽略 k<0 时面积必须为正数漏绝对值",
+        "counter_strategy": "双曲线面积公式：直角三角形 S = 1/2|k|；矩形 S = |k|；凡求面积几何量必加绝对值。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.GEOM.OVERLOOK_CASE_DISCUSSIONS",
+        "name": "直角或等腰三角形存在性遗漏分类讨论分支",
+        "trigger_pattern": "探究在抛物线或坐标轴上是否存在点 P 使得三点构成等腰或直角三角形",
+        "erroneous_belief": "只画出图中最显眼的一种直角或等腰情形，遗漏其他两个顶点为直角顶点或另一底角的分支",
+        "counter_strategy": "分类穷举口诀：直角三角形三顶点轮流为直角顶点（三种情况）；等腰三角形两腰相等两两配对（三圆一线共三类四点）。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.ALGEBRA.INEQUALITY_SIGN_REVERSAL",
+        "name": "不等式两边同除以负数时遗漏不等号方向反转",
+        "trigger_pattern": "解形如 -4k > -12 或 (a-1)x > b 含负系数的一元一次不等式",
+        "erroneous_belief": "除以负系数时习惯性保持大于号不变，导致不等式解集方向完全颠倒",
+        "counter_strategy": "红笔高亮警示：不等式两边同乘或同除以负数，不等号方向必须立即反转（>变<，<变>）。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.WORD_PROBLEM.PRACTICAL_DOMAIN_IGNORE",
+        "name": "商业利润应用题忽略自变量整数与成本进价现实边界",
+        "trigger_pattern": "一元二次方程商业利润销售定价应用题",
+        "erroneous_belief": "求出两个方程根后直接全选，未检验售价不得低于进价、利润率限制、尽快销售等实际题干约束",
+        "counter_strategy": "现实双重门禁：① 售价 x > 进价；② 结合“尽快售出”、“减少库存”锁定较小或较大合理根。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.NEW_DEF.MISREAD_SET_MEMBERSHIP",
+        "name": "坐标几何新定义动点混淆主动点与满足条件点的充要性",
+        "trigger_pattern": "压轴题给出新概念（如友好点、关联点、距离倍数点）",
+        "erroneous_belief": "直接将新定义与现成几何定理等同，忽略新定义给出的充要条件必须双向成立",
+        "counter_strategy": "新定义拆解法则：① 画出概念基本示意图；② 提炼定义代数不等式/几何距离判据；③ 结合极限位置确定参数范围。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.AUX_LINE.BLIND_PARALLEL_OVER_CONGRUENCE",
+        "name": "几何旋转压轴题盲目作平行线破坏原有旋转角等腰性质",
+        "trigger_pattern": "题目包含共顶点旋转与等腰三角形背景",
+        "erroneous_belief": "一看到线段关系习惯性作平行线截比例，结果破坏了旋转的刚体全等性，无法找到对应边",
+        "counter_strategy": "旋转辅助线优先级：优先找旋转中心与旋转角（手拉手/一线三垂直/倍长中线），慎作无旋转关联的平行线。"
+      },
+      {
+        "entity_type": "Misconception",
+        "id": "MISCONCEPTION.TRIG.INVALID_THEOREM_USAGE",
+        "name": "非直角三角形中未作高直接套用锐角三角函数定义",
+        "trigger_pattern": "在普通斜三角形中已知一边一角，直接写 sin A = 对边/斜边",
+        "erroneous_belief": "忽略初中锐角三角函数仅在直角三角形中成立的严格前提，误将任意边当作斜边计算",
+        "counter_strategy": "三角函数前置门禁：无直角先造直角！过顶点作对边的垂线构造直角三角形，再运用锐角三角函数。"
+      }
+    ],
+    "Competency": [
+      {
+        "entity_type": "Competency",
+        "id": "COMPETENCY.MATHEMATICAL_ABSTRACTION",
+        "name": "数学抽象",
+        "dimension": "思维素养",
+        "description": "从数量与位置关系中抽取数学研究对象，用数学语言符号化表达现实生活中的数量与几何关系。",
+        "performance_indicators": [
+          "能从喷水车轨迹中抽象出抛物线函数模型",
+          "能从实际销售利润中抽象出一元二次方程模型",
+          "能用字母符号严密表示动点坐标"
+        ]
+      },
+      {
+        "entity_type": "Competency",
+        "id": "COMPETENCY.LOGICAL_REASONING",
+        "name": "逻辑推理",
+        "dimension": "推理素养",
+        "description": "从事实与前提出发，依据数学规则推导出结论，形成论证严密的证明链条。",
+        "performance_indicators": [
+          "能运用一线三垂直与全等三角形性质进行几何逻辑演绎证明",
+          "能对含参二次函数与存在性问题进行完备分类讨论",
+          "能通过反例有效排除伪结论"
+        ]
+      },
+      {
+        "entity_type": "Competency",
+        "id": "COMPETENCY.MATHEMATICAL_MODELING",
+        "name": "数学建模",
+        "dimension": "应用素养",
+        "description": "针对实际情境建立数学模型，求解模型并在现实背景中检验与解释结果。",
+        "performance_indicators": [
+          "能针对商业定价建立利润二次函数或一元二次方程模型",
+          "能建立物理射程轨迹的二次函数不等式模型",
+          "能根据实际现实约束对解进行合理取舍"
+        ]
+      },
+      {
+        "entity_type": "Competency",
+        "id": "COMPETENCY.SPATIAL_IMAGINATION",
+        "name": "直观想象",
+        "dimension": "几何素养",
+        "description": "借助几何直观和空间想象感知事物的形态与变化，利用图形理解和解决数学问题。",
+        "performance_indicators": [
+          "能准确想象图形绕定点旋转的刚体运动轨迹",
+          "能画出折叠、中心对称与轴对称的辅助线",
+          "能结合抛物线图象直观判断函数增减性与最值"
+        ]
+      },
+      {
+        "entity_type": "Competency",
+        "id": "COMPETENCY.MATHEMATICAL_COMPUTATION",
+        "name": "数学运算",
+        "dimension": "代数素养",
+        "description": "根据运算法则进行准确、迅速、灵活的代数运算与变形，寻求合理简洁的运算途径。",
+        "performance_indicators": [
+          "能准确展开一元二次方程根的判别式并因式分解",
+          "能熟练运用待定系数法联立方程组求函数解析式",
+          "能运用特值法迅速计算并校验表达式真值"
+        ]
+      },
+      {
+        "entity_type": "Competency",
+        "id": "COMPETENCY.DATA_ANALYSIS",
+        "name": "数据分析",
+        "dimension": "统计素养",
+        "description": "从数据中提取信息、发现规律，形成基于客观数据的科学推断与决策。",
+        "performance_indicators": [
+          "能解读平面直角坐标系中散点与轨迹规律",
+          "能根据实验测量或表格数据归纳函数变化趋势",
+          "能利用频数分布合理进行学情诊断与错题定位"
+        ]
+      }
+    ]
+  }
+}

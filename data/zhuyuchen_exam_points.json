@@ -1,0 +1,420 @@
+{
+  "student_info": {
+    "name": "STUDENT_G09_MID_001",
+    "grade": "初三",
+    "class": "CLASS_REDACTED",
+    "exam_name": "2026-2027学年度秋季学期阶段性学业水平诊断（九年级期中数学）",
+    "total_score": 100,
+    "actual_score": 58.0,
+    "score_range": "58",
+    "diagnostic_date": "2026-11-13",
+    "privacy_note": "真实姓名与班级已依 PIPL 化名（该文件经 api_server /data 静态挂载对 HTTP 暴露，且作为子模块推送至远程）"
+  },
+  "exam_points": [
+    {
+      "id": "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS",
+      "name": "一元二次方程根的判别式代数展开与双负根分布",
+      "question_ref": "Q20(1)(2)",
+      "chapter": "一元二次方程",
+      "chapter_name": "一元二次方程",
+      "error_rate": 0.8,
+      "score_rate": 0.2,
+      "frequency": 3,
+      "skills": [
+        "cnm_221",
+        "cnm_222",
+        "cnm_223",
+        "cnm_226"
+      ],
+      "model_id": "model_quadratic_geometric_synthesis",
+      "misconception": "展开判别式时将 -4m - 4m 想当然抵消为 0 得出假正确结果；求两负根条件时漏联立韦达定理判别式与符号充要条件",
+      "keywords": {
+        "knowledge": [
+          "判别式",
+          "一元二次方程",
+          "根与系数",
+          "韦达定理",
+          "完全平方"
+        ],
+        "technique": [
+          "符号化简",
+          "去括号变号",
+          "负根条件判定",
+          "因式分解"
+        ]
+      },
+      "target_slice_ids": [
+        "sliced_q20_step1_expand_sign_error",
+        "sliced_q20_step2_discriminant_identity",
+        "sliced_q20_step3_discriminant_complete_square",
+        "sliced_q20_step4_vieta_negative_roots_system"
+      ],
+      "recommended_slice_ids": [
+        "sliced_q20_step1_expand_sign_error",
+        "sliced_q20_step2_discriminant_identity",
+        "sliced_q20_step3_discriminant_complete_square",
+        "sliced_q20_step4_vieta_negative_roots_system"
+      ]
+    },
+    {
+      "id": "EP.GEOM.THREE_PERP_MIDLINE",
+      "name": "几何旋转压轴手拉手全等、截长补短与倍长中线模型",
+      "question_ref": "Q27",
+      "chapter": "图形的旋转与几何证明",
+      "chapter_name": "图形的性质与变换",
+      "error_rate": 1.0,
+      "score_rate": 0.0,
+      "frequency": 3,
+      "skills": [
+        "cnm_113",
+        "cnm_130",
+        "cnm_334",
+        "cnm_335",
+        "cnm_342",
+        "cnm_354"
+      ],
+      "model_id": "model_hand_in_hand",
+      "misconception": "静态全等可识别，但在等腰直角旋转到一般位置时无法抽取手拉手主干骨架；第(2)(3)问倍长中线与截长补短辅助线推导断裂",
+      "keywords": {
+        "knowledge": [
+          "全等",
+          "手拉手",
+          "中线",
+          "倍长中线",
+          "等腰直角三角形",
+          "旋转"
+        ],
+        "technique": [
+          "截长补短",
+          "倍长中线",
+          "辅助线构造",
+          "共顶点旋转"
+        ]
+      },
+      "target_slice_ids": [
+        "sliced_q27_step1_hand_in_hand_skeleton",
+        "sliced_q27_step2_hand_in_hand_perpendicular",
+        "sliced_q27_step3_midpoint_rotation_doubled_median",
+        "sliced_q27_step4_intercept_supplementary_he"
+      ],
+      "recommended_slice_ids": [
+        "sliced_q27_step1_hand_in_hand_skeleton",
+        "sliced_q27_step2_hand_in_hand_perpendicular",
+        "sliced_q27_step3_midpoint_rotation_doubled_median",
+        "sliced_q27_step4_intercept_supplementary_he"
+      ]
+    },
+    {
+      "id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "name": "二次函数配方法变形与限定区间最值取值范围",
+      "question_ref": "Q21(1)(3)",
+      "chapter": "二次函数",
+      "chapter_name": "二次函数",
+      "error_rate": 0.7,
+      "score_rate": 0.3,
+      "frequency": 2,
+      "skills": [
+        "cnm_221",
+        "cnm_231",
+        "cnm_232",
+        "cnm_235"
+      ],
+      "model_id": "model_quadratic_geometric_synthesis",
+      "misconception": "配方提取二次项系数后常数项平衡失误；自变量给定区间 [-3, 0) 时未结合对称轴位置与端点开闭状态分析极值",
+      "keywords": {
+        "knowledge": [
+          "二次函数",
+          "抛物线",
+          "顶点",
+          "对称轴",
+          "面积极值",
+          "最值"
+        ],
+        "technique": [
+          "配方法",
+          "区间单调性",
+          "端点值分析",
+          "开闭区间辨析"
+        ]
+      }
+    },
+    {
+      "id": "EP.GEOM.ROTATION_PYTHAGORAS",
+      "name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+      "question_ref": "Q7",
+      "chapter": "图形的旋转",
+      "chapter_name": "图形的性质与变换",
+      "error_rate": 1.0,
+      "score_rate": 0.0,
+      "frequency": 2,
+      "skills": [
+        "cnm_130",
+        "cnm_132",
+        "cnm_244"
+      ],
+      "model_id": "model_hand_in_hand",
+      "misconception": "图形旋转后对应线段长度求解未主动构造等腰三角形底边垂线或勾股方程辅助线",
+      "keywords": {
+        "knowledge": [
+          "旋转",
+          "等腰三角形",
+          "轴对称",
+          "全等"
+        ],
+        "technique": [
+          "作高线",
+          "三线合一",
+          "勾股定理",
+          "方程思想"
+        ]
+      }
+    },
+    {
+      "id": "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "name": "一元二次方程根的判别式不等式求解与不等号反转",
+      "question_ref": "Q6",
+      "chapter": "一元二次方程",
+      "chapter_name": "一元二次方程",
+      "error_rate": 1.0,
+      "score_rate": 0.0,
+      "frequency": 2,
+      "skills": [
+        "cnm_223",
+        "cnm_100"
+      ],
+      "model_id": "model_quadratic_geometric_synthesis",
+      "misconception": "求判别式 delta 不等式两边同除以负系数时漏变不等号方向",
+      "keywords": {
+        "knowledge": [
+          "判别式",
+          "一元二次方程",
+          "不等式"
+        ],
+        "technique": [
+          "系数为负不等号反转",
+          "去括号变号"
+        ]
+      }
+    },
+    {
+      "id": "EP.FUNC.INVERSE_LINEAR_INTERSECT",
+      "name": "反比例与一次函数交点及三角形面积分割计算",
+      "question_ref": "Q8, Q24(2)",
+      "chapter": "反比例函数",
+      "chapter_name": "反比例函数",
+      "error_rate": 0.95,
+      "score_rate": 0.05,
+      "frequency": 2,
+      "skills": [
+        "cnm_237",
+        "cnm_238",
+        "cnm_239"
+      ],
+      "model_id": "model_inverse_variation_area",
+      "misconception": "未能熟练应用 k 的几何意义进行铅垂高割补面积运算；线段长度转化为不等式求解时受阻",
+      "keywords": {
+        "knowledge": [
+          "反比例",
+          "k的几何意义",
+          "一次函数",
+          "三角形面积"
+        ],
+        "technique": [
+          "割补法",
+          "铅垂高水平宽",
+          "图象交点法"
+        ]
+      }
+    },
+    {
+      "id": "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "name": "二次函数抛物线对称性与方程根的区间分布",
+      "question_ref": "Q15, Q16",
+      "chapter": "二次函数",
+      "chapter_name": "二次函数",
+      "error_rate": 1.0,
+      "score_rate": 0.0,
+      "frequency": 2,
+      "skills": [
+        "cnm_230",
+        "cnm_232",
+        "cnm_234"
+      ],
+      "model_id": "model_quadratic_geometric_synthesis",
+      "misconception": "点距对称轴远近与函数值大小对应不清；含参方程根的区间判定未画图草测导致误选",
+      "keywords": {
+        "knowledge": [
+          "二次函数",
+          "抛物线",
+          "对称轴",
+          "顶点",
+          "零点分布"
+        ],
+        "technique": [
+          "对称性比较大小",
+          "数形结合",
+          "零点存在性"
+        ]
+      }
+    },
+    {
+      "id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+      "name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+      "question_ref": "Q19(3)",
+      "chapter": "图形的旋转",
+      "chapter_name": "图形的性质与变换",
+      "error_rate": 0.8,
+      "score_rate": 0.2,
+      "frequency": 1,
+      "skills": [
+        "cnm_244",
+        "cnm_344"
+      ],
+      "model_id": "model_hand_in_hand",
+      "misconception": "坐标轴定点计算线段长度取绝对值时漏解负半轴坐标点",
+      "keywords": {
+        "knowledge": [
+          "旋转",
+          "网格",
+          "全等"
+        ],
+        "technique": [
+          "绝对值方程多解",
+          "负半轴分类讨论"
+        ]
+      }
+    },
+    {
+      "id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "name": "二次函数实际问题喷水车区间范围参数求解",
+      "question_ref": "Q25(3)",
+      "chapter": "二次函数",
+      "chapter_name": "二次函数",
+      "error_rate": 0.9,
+      "score_rate": 0.1,
+      "frequency": 1,
+      "skills": [
+        "cnm_235",
+        "cnm_236"
+      ],
+      "model_id": "model_quadratic_geometric_synthesis",
+      "misconception": "物理情境转化为代数区间时自变量边界定义不清，参数不等式组漏条件",
+      "keywords": {
+        "knowledge": [
+          "二次函数",
+          "实际问题",
+          "最值",
+          "抛物线"
+        ],
+        "technique": [
+          "建模转化",
+          "参数不等式组",
+          "定义域约束"
+        ]
+      }
+    },
+    {
+      "id": "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "name": "新定义友好点动点轨迹与等边三角形旋转压轴",
+      "question_ref": "Q28",
+      "chapter": "压轴综合与新定义",
+      "chapter_name": "中考压轴探究",
+      "error_rate": 1.0,
+      "score_rate": 0.0,
+      "frequency": 1,
+      "skills": [
+        "cnm_323",
+        "cnm_276",
+        "cnm_338"
+      ],
+      "model_id": "model_hidden_apollonius_circle",
+      "misconception": "新定义概念阅读超载，未能转化为定角定弦隐形圆轨迹与等边三角形旋转手拉手模型；考场完全放弃",
+      "keywords": {
+        "knowledge": [
+          "新定义",
+          "动点",
+          "隐形圆",
+          "等边三角形"
+        ],
+        "technique": [
+          "定角定弦",
+          "阿氏圆",
+          "手拉手模型转化"
+        ]
+      },
+      "target_slice_ids": [
+        "sliced_q28_step1_equilateral_rotate_coords",
+        "sliced_q28_step2_friendly_points_boundary",
+        "sliced_q28_step3_hidden_circle_diameter",
+        "sliced_q28_step4_trajectory_coverage_critical"
+      ],
+      "recommended_slice_ids": [
+        "sliced_q28_step1_equilateral_rotate_coords",
+        "sliced_q28_step2_friendly_points_boundary",
+        "sliced_q28_step3_hidden_circle_diameter",
+        "sliced_q28_step4_trajectory_coverage_critical"
+      ]
+    },
+    {
+      "id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+      "name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+      "question_ref": "Q23(2)",
+      "chapter": "一元二次方程",
+      "chapter_name": "一元二次方程",
+      "error_rate": 0.5,
+      "score_rate": 0.5,
+      "frequency": 1,
+      "skills": [
+        "cnm_221",
+        "cnm_225"
+      ],
+      "model_id": "model_quadratic_geometric_synthesis",
+      "misconception": "列出单件利润与销量关系方程并求出双解后，忽视题设尽快售完的实际现实约束导致选错根",
+      "keywords": {
+        "knowledge": [
+          "一元二次方程",
+          "应用题",
+          "利润模型",
+          "销量与售价"
+        ],
+        "technique": [
+          "等量关系建模",
+          "现实情境双解检验",
+          "极值筛选"
+        ]
+      }
+    },
+    {
+      "id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+      "question_ref": "Q26(1)(2)",
+      "chapter": "二次函数",
+      "chapter_name": "二次函数",
+      "error_rate": 1.0,
+      "score_rate": 0.0,
+      "frequency": 1,
+      "skills": [
+        "cnm_230",
+        "cnm_232",
+        "cnm_234",
+        "cnm_235"
+      ],
+      "model_id": "model_quadratic_geometric_synthesis",
+      "misconception": "对称轴含参导致做题节奏受阻；求动点到抛物线对称轴距离时未建立绝对值几何距离法则",
+      "keywords": {
+        "knowledge": [
+          "二次函数",
+          "抛物线",
+          "对称轴",
+          "动点距离",
+          "动态区间"
+        ],
+        "technique": [
+          "对称轴几何意义",
+          "绝对值距离方程",
+          "端点分类讨论"
+        ]
+      }
+    }
+  ]
+}
