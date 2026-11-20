@@ -20998,5 +20998,419 @@
     "prerequisiteId": "cnm_262",
     "strength": "soft",
     "reason": "含圆的测量情境需要切线性质"
+  },
+  {
+    "topicId": "cnm_332",
+    "prerequisiteId": "cnm_244",
+    "strength": "hard",
+    "reason": "旋转基本概念"
+  },
+  {
+    "topicId": "cnm_332",
+    "prerequisiteId": "cnm_130",
+    "strength": "soft",
+    "reason": "全等几何模型基础"
+  },
+  {
+    "topicId": "cnm_333",
+    "prerequisiteId": "cnm_332",
+    "strength": "hard",
+    "reason": "共顶点等腰三角形识别"
+  },
+  {
+    "topicId": "cnm_333",
+    "prerequisiteId": "cnm_123",
+    "strength": "hard",
+    "reason": "全等判定SAS"
+  },
+  {
+    "topicId": "cnm_334",
+    "prerequisiteId": "cnm_333",
+    "strength": "hard",
+    "reason": "共顶点等腰直角三角形全等"
+  },
+  {
+    "topicId": "cnm_334",
+    "prerequisiteId": "cnm_126",
+    "strength": "soft",
+    "reason": "规范几何证明书写"
+  },
+  {
+    "topicId": "cnm_335",
+    "prerequisiteId": "cnm_334",
+    "strength": "hard",
+    "reason": "手拉手对应角分析"
+  },
+  {
+    "topicId": "cnm_335",
+    "prerequisiteId": "cnm_121",
+    "strength": "soft",
+    "reason": "全等三角形性质"
+  },
+  {
+    "topicId": "cnm_336",
+    "prerequisiteId": "cnm_335",
+    "strength": "hard",
+    "reason": "对应线段夹角与旋转角关系"
+  },
+  {
+    "topicId": "cnm_337",
+    "prerequisiteId": "cnm_334",
+    "strength": "hard",
+    "reason": "手拉手全等分析"
+  },
+  {
+    "topicId": "cnm_337",
+    "prerequisiteId": "cnm_247",
+    "strength": "soft",
+    "reason": "旋转变换证明应用"
+  },
+  {
+    "topicId": "cnm_338",
+    "prerequisiteId": "cnm_335",
+    "strength": "hard",
+    "reason": "线段夹角性质"
+  },
+  {
+    "topicId": "cnm_338",
+    "prerequisiteId": "cnm_337",
+    "strength": "soft",
+    "reason": "手拉手旋转相似"
+  },
+  {
+    "topicId": "cnm_339",
+    "prerequisiteId": "cnm_244",
+    "strength": "hard",
+    "reason": "旋转概念"
+  },
+  {
+    "topicId": "cnm_339",
+    "prerequisiteId": "cnm_191",
+    "strength": "soft",
+    "reason": "正方形性质"
+  },
+  {
+    "topicId": "cnm_340",
+    "prerequisiteId": "cnm_339",
+    "strength": "hard",
+    "reason": "半角特征识别"
+  },
+  {
+    "topicId": "cnm_340",
+    "prerequisiteId": "cnm_246",
+    "strength": "hard",
+    "reason": "旋转作图"
+  },
+  {
+    "topicId": "cnm_341",
+    "prerequisiteId": "cnm_340",
+    "strength": "hard",
+    "reason": "半角旋转辅助线"
+  },
+  {
+    "topicId": "cnm_341",
+    "prerequisiteId": "cnm_123",
+    "strength": "hard",
+    "reason": "SAS全等判定"
+  },
+  {
+    "topicId": "cnm_342",
+    "prerequisiteId": "cnm_341",
+    "strength": "hard",
+    "reason": "半角夹边全等证明"
+  },
+  {
+    "topicId": "cnm_343",
+    "prerequisiteId": "cnm_342",
+    "strength": "hard",
+    "reason": "半角线段和差推导"
+  },
+  {
+    "topicId": "cnm_344",
+    "prerequisiteId": "cnm_342",
+    "strength": "hard",
+    "reason": "半角线段和差推导"
+  },
+  {
+    "topicId": "cnm_344",
+    "prerequisiteId": "cnm_175",
+    "strength": "hard",
+    "reason": "勾股定理应用"
+  },
+  {
+    "topicId": "cnm_345",
+    "prerequisiteId": "cnm_244",
+    "strength": "hard",
+    "reason": "几何变换基础"
+  },
+  {
+    "topicId": "cnm_345",
+    "prerequisiteId": "cnm_120",
+    "strength": "soft",
+    "reason": "全等图形概念"
+  },
+  {
+    "topicId": "cnm_346",
+    "prerequisiteId": "cnm_345",
+    "strength": "hard",
+    "reason": "三等角结构识别"
+  },
+  {
+    "topicId": "cnm_346",
+    "prerequisiteId": "cnm_024",
+    "strength": "soft",
+    "reason": "余角与补角性质"
+  },
+  {
+    "topicId": "cnm_347",
+    "prerequisiteId": "cnm_346",
+    "strength": "hard",
+    "reason": "角转化与余角相等"
+  },
+  {
+    "topicId": "cnm_347",
+    "prerequisiteId": "cnm_124",
+    "strength": "hard",
+    "reason": "AAS/ASA全等判定"
+  },
+  {
+    "topicId": "cnm_348",
+    "prerequisiteId": "cnm_346",
+    "strength": "hard",
+    "reason": "角转化与余角相等"
+  },
+  {
+    "topicId": "cnm_348",
+    "prerequisiteId": "cnm_247",
+    "strength": "soft",
+    "reason": "几何综合应用"
+  },
+  {
+    "topicId": "cnm_349",
+    "prerequisiteId": "cnm_347",
+    "strength": "hard",
+    "reason": "一线三直角全等判定"
+  },
+  {
+    "topicId": "cnm_350",
+    "prerequisiteId": "cnm_348",
+    "strength": "hard",
+    "reason": "一线三等角相似比例"
+  },
+  {
+    "topicId": "cnm_351",
+    "prerequisiteId": "cnm_244",
+    "strength": "hard",
+    "reason": "旋转基础"
+  },
+  {
+    "topicId": "cnm_351",
+    "prerequisiteId": "cnm_182",
+    "strength": "soft",
+    "reason": "四边形性质"
+  },
+  {
+    "topicId": "cnm_352",
+    "prerequisiteId": "cnm_351",
+    "strength": "hard",
+    "reason": "对角互补特征识别"
+  },
+  {
+    "topicId": "cnm_352",
+    "prerequisiteId": "cnm_246",
+    "strength": "hard",
+    "reason": "旋转作图"
+  },
+  {
+    "topicId": "cnm_353",
+    "prerequisiteId": "cnm_352",
+    "strength": "hard",
+    "reason": "对角互补旋转辅助线"
+  },
+  {
+    "topicId": "cnm_354",
+    "prerequisiteId": "cnm_353",
+    "strength": "hard",
+    "reason": "对角互补性质推导"
+  },
+  {
+    "topicId": "cnm_354",
+    "prerequisiteId": "cnm_132",
+    "strength": "soft",
+    "reason": "等腰等边三角形判定"
+  },
+  {
+    "topicId": "cnm_355",
+    "prerequisiteId": "cnm_351",
+    "strength": "hard",
+    "reason": "对角互补特征识别"
+  },
+  {
+    "topicId": "cnm_355",
+    "prerequisiteId": "cnm_327",
+    "strength": "soft",
+    "reason": "隐圆概念"
+  },
+  {
+    "topicId": "cnm_356",
+    "prerequisiteId": "cnm_352",
+    "strength": "hard",
+    "reason": "旋转拼合辅助线"
+  },
+  {
+    "topicId": "cnm_356",
+    "prerequisiteId": "cnm_354",
+    "strength": "soft",
+    "reason": "线段数量关系证明"
+  },
+  {
+    "topicId": "cnm_357",
+    "prerequisiteId": "cnm_244",
+    "strength": "hard",
+    "reason": "旋转概念"
+  },
+  {
+    "topicId": "cnm_357",
+    "prerequisiteId": "cnm_245",
+    "strength": "hard",
+    "reason": "中心对称性质"
+  },
+  {
+    "topicId": "cnm_358",
+    "prerequisiteId": "cnm_357",
+    "strength": "hard",
+    "reason": "中点旋转识别"
+  },
+  {
+    "topicId": "cnm_358",
+    "prerequisiteId": "cnm_123",
+    "strength": "hard",
+    "reason": "SAS全等判定"
+  },
+  {
+    "topicId": "cnm_359",
+    "prerequisiteId": "cnm_357",
+    "strength": "hard",
+    "reason": "中点特征识别"
+  },
+  {
+    "topicId": "cnm_359",
+    "prerequisiteId": "cnm_183",
+    "strength": "hard",
+    "reason": "中位线性质"
+  },
+  {
+    "topicId": "cnm_360",
+    "prerequisiteId": "cnm_358",
+    "strength": "hard",
+    "reason": "倍长中线全等构造"
+  },
+  {
+    "topicId": "cnm_360",
+    "prerequisiteId": "cnm_182",
+    "strength": "hard",
+    "reason": "平行四边形判定"
+  },
+  {
+    "topicId": "cnm_361",
+    "prerequisiteId": "cnm_358",
+    "strength": "hard",
+    "reason": "倍长中线构造"
+  },
+  {
+    "topicId": "cnm_361",
+    "prerequisiteId": "cnm_134",
+    "strength": "soft",
+    "reason": "垂直平分线性质"
+  },
+  {
+    "topicId": "cnm_362",
+    "prerequisiteId": "cnm_358",
+    "strength": "hard",
+    "reason": "倍长中线构造"
+  },
+  {
+    "topicId": "cnm_362",
+    "prerequisiteId": "cnm_120",
+    "strength": "soft",
+    "reason": "三角形三边关系"
+  },
+  {
+    "topicId": "cnm_363",
+    "prerequisiteId": "cnm_244",
+    "strength": "hard",
+    "reason": "旋转与圆基础"
+  },
+  {
+    "topicId": "cnm_363",
+    "prerequisiteId": "cnm_327",
+    "strength": "soft",
+    "reason": "隐圆基础概念"
+  },
+  {
+    "topicId": "cnm_364",
+    "prerequisiteId": "cnm_363",
+    "strength": "hard",
+    "reason": "定点定长隐形圆"
+  },
+  {
+    "topicId": "cnm_364",
+    "prerequisiteId": "cnm_327",
+    "strength": "hard",
+    "reason": "定角定弦与隐圆"
+  },
+  {
+    "topicId": "cnm_365",
+    "prerequisiteId": "cnm_364",
+    "strength": "hard",
+    "reason": "定角定弦隐形圆"
+  },
+  {
+    "topicId": "cnm_365",
+    "prerequisiteId": "cnm_355",
+    "strength": "soft",
+    "reason": "对角互补共圆"
+  },
+  {
+    "topicId": "cnm_366",
+    "prerequisiteId": "cnm_363",
+    "strength": "hard",
+    "reason": "定点定长隐圆"
+  },
+  {
+    "topicId": "cnm_366",
+    "prerequisiteId": "cnm_328",
+    "strength": "soft",
+    "reason": "点与圆的最值"
+  },
+  {
+    "topicId": "cnm_367",
+    "prerequisiteId": "cnm_366",
+    "strength": "hard",
+    "reason": "阿氏圆特征识别"
+  },
+  {
+    "topicId": "cnm_367",
+    "prerequisiteId": "cnm_348",
+    "strength": "soft",
+    "reason": "相似三角形比例"
+  },
+  {
+    "topicId": "cnm_368",
+    "prerequisiteId": "cnm_367",
+    "strength": "hard",
+    "reason": "阿氏圆线段转化"
+  },
+  {
+    "topicId": "cnm_368",
+    "prerequisiteId": "cnm_328",
+    "strength": "hard",
+    "reason": "点与圆的最值"
+  },
+  {
+    "topicId": "cnm_369",
+    "prerequisiteId": "cnm_368",
+    "strength": "hard",
+    "reason": "动点最值求解"
   }
 ]

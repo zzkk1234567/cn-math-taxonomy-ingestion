@@ -1,0 +1,2321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中考数学自适应三轨动态测评系统 · Hybrid Diagnostic Engine</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill%3D%22%230f6e62%22%20d%3D%22M4%2016%20L16%204%20L28%2016%20L16%2028%20Z%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+:root {
+  --primary: #0f6e62;
+  --primary-light: #e6f4f1;
+  --primary-dark: #09473f;
+  --weak-color: #e65100;
+  --weak-bg: #fff3e0;
+  --unseen-color: #0277bd;
+  --unseen-bg: #e1f5fe;
+  --maint-color: #2e7d32;
+  --maint-bg: #e8f5e9;
+  --bg-card: #ffffff;
+  --border-color: #e0e6e5;
+  --text-main: #2c3e50;
+  --text-muted: #607d8b;
+  --radius: 10px;
+}
+/* 信心评级选择条与延迟反馈开关样式 */
+.confidence-container {
+  margin-bottom: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.confidence-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.confidence-btn-group {
+  display: flex;
+  gap: 10px;
+}
+@media (max-width: 600px) {
+  .confidence-btn-group { flex-direction: column; }
+}
+.conf-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #475569;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.conf-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+.conf-btn.active[data-val="1"] {
+  border-color: #f97316;
+  background: #fff7ed;
+  color: #c2410c;
+  font-weight: 700;
+  box-shadow: 0 0 0 1px #f97316;
+}
+.conf-btn.active[data-val="2"] {
+  border-color: #0284c7;
+  background: #f0f9ff;
+  color: #0369a1;
+  font-weight: 700;
+  box-shadow: 0 0 0 1px #0284c7;
+}
+.conf-btn.active[data-val="3"] {
+  border-color: #059669;
+  background: #ecfdf5;
+  color: #047857;
+  font-weight: 700;
+  box-shadow: 0 0 0 1px #059669;
+}
+.toggle-switch-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  background: #f1f5f9;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #334155;
+  user-select: none;
+  transition: all 0.2s;
+}
+.toggle-switch-label:hover {
+  background: #e2e8f0;
+}
+.toggle-switch-label input {
+  display: none;
+}
+.switch-ui {
+  position: relative;
+  display: inline-block;
+  width: 32px;
+  height: 18px;
+  background-color: #cbd5e1;
+  border-radius: 18px;
+  transition: background-color 0.25s;
+}
+.switch-ui::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  transition: transform 0.25s;
+}
+.toggle-switch-label input:checked + .switch-ui {
+  background-color: #0f6e62;
+}
+.toggle-switch-label input:checked + .switch-ui::after {
+  transform: translateX(14px);
+}
+/* P1-2: 监护人隐私知情同意弹窗与会话擦除按钮样式 */
+.privacy-modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 16px;
+}
+.privacy-modal-overlay.open {
+  display: flex;
+}
+.privacy-dialog {
+  background: #ffffff;
+  border-radius: 12px;
+  max-width: 660px;
+  width: 100%;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  animation: modalFadeIn 0.25s ease-out;
+}
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+.privacy-header {
+  background: linear-gradient(135deg, #0f6e62, #0d5c52);
+  color: white;
+  padding: 16px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.privacy-header h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+.privacy-badge {
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  border-radius: 12px;
+}
+.privacy-body {
+  padding: 18px 22px;
+  max-height: 55vh;
+  overflow-y: auto;
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: #334155;
+}
+.privacy-body h4 {
+  font-size: 0.92rem;
+  color: #0f172a;
+  margin: 12px 0 4px;
+}
+.privacy-callout {
+  background: #f0fdf4;
+  border-left: 4px solid #10b981;
+  padding: 10px 12px;
+  border-radius: 4px;
+  margin: 10px 0;
+  font-size: 0.82rem;
+  color: #065f46;
+}
+.privacy-footer {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  padding: 14px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.consent-check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: #1e293b;
+  cursor: pointer;
+  user-select: none;
+}
+.consent-check-row input {
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+.privacy-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.btn-erase {
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  color: #be123c;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.2s;
+}
+.btn-erase:hover {
+  background: #ffe4e6;
+  border-color: #fda4af;
+  color: #9f1239;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #f7faf9;
+  color: var(--text-main);
+  line-height: 1.6;
+  padding-bottom: 60px;
+}
+.header-bar {
+  background: #fff;
+  border-bottom: 1px solid var(--border-color);
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+}
+.api-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  background: var(--primary-light);
+  color: var(--primary);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+.api-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 0% { opacity: 0.4; } 50% { opacity: 1; } 100% { opacity: 0.4; } }
+
+.container {
+  max-width: 1080px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* 顶部三轨排程看板 */
+.trio-track-panel {
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.panel-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.track-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+@media (max-width: 768px) {
+  .track-grid { grid-template-columns: 1fr; }
+}
+.track-card {
+  border-radius: 8px;
+  padding: 14px 16px;
+  border: 1.5px solid transparent;
+  transition: all 0.2s;
+  position: relative;
+}
+.track-card.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+.track-weak { background: var(--weak-bg); border-color: #ffcc80; }
+.track-weak.active { border-color: var(--weak-color); }
+.track-unseen { background: var(--unseen-bg); border-color: #90caf9; }
+.track-unseen.active { border-color: var(--unseen-color); }
+.track-maint { background: var(--maint-bg); border-color: #a5d6a7; }
+.track-maint.active { border-color: var(--maint-color); }
+
+.track-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.track-weak .track-name { color: var(--weak-color); }
+.track-unseen .track-name { color: var(--unseen-color); }
+.track-maint .track-name { color: var(--maint-color); }
+
+.track-progress-bar {
+  height: 6px;
+  background: rgba(0,0,0,0.08);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+.track-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+.track-weak .track-fill { background: var(--weak-color); }
+.track-unseen .track-fill { background: var(--unseen-color); }
+.track-maint .track-fill { background: var(--maint-color); }
+
+/* 主答题工作区 */
+.workspace-grid {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr;
+  gap: 24px;
+}
+@media (max-width: 900px) {
+  .workspace-grid { grid-template-columns: 1fr; }
+}
+
+.question-box {
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+.q-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.badge {
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.badge-topic { background: #eceff1; color: #37474f; }
+.badge-diff-basic { background: #e8f5e9; color: #2e7d32; }
+.badge-diff-standard { background: #e3f2fd; color: #1565c0; }
+.badge-diff-advanced { background: #fbe9e7; color: #d84315; }
+.badge-track { padding: 4px 10px; border-radius: 12px; font-weight: 700; }
+
+.q-prompt {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #1e293b;
+  margin-bottom: 24px;
+  white-space: pre-wrap;
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary);
+}
+
+/* 题目配图与解答辅助线图样式 */
+.q-figure-container {
+  margin: 14px 0 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.q-figure-wrap {
+  text-align: center;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.q-figure-img {
+  max-width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  border-radius: 4px;
+  cursor: zoom-in;
+  transition: transform 0.2s;
+  background: #ffffff;
+}
+.q-figure-img:hover {
+  transform: scale(1.01);
+}
+.q-figure-caption {
+  font-size: 0.78rem;
+  color: #64748b;
+  margin-top: 6px;
+  font-weight: 500;
+}
+.solution-figure-box {
+  background: #eff6ff;
+  border: 1px dashed #3b82f6;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.solution-toggle-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.solution-toggle-btn:hover {
+  background: #1d4ed8;
+}
+
+/* H0-H4 阶梯微提示区 */
+.hints-container {
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.hints-header {
+  background: #f1f5f9;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hint-btn-group {
+  display: flex;
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+  overflow-x: auto;
+}
+.hint-tab-btn {
+  flex: 1;
+  min-width: 80px;
+  padding: 8px 4px;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  color: #64748b;
+  transition: all 0.2s;
+}
+.hint-tab-btn.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+  background: #f0fdf4;
+}
+.hint-content-box {
+  padding: 14px 16px;
+  background: #ffffff;
+  font-size: 0.9rem;
+  color: #334155;
+  min-height: 50px;
+  line-height: 1.6;
+}
+
+/* 作答控制区 */
+.action-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 16px;
+}
+.answer-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  font-family: inherit;
+}
+.btn-row {
+  display: flex;
+  gap: 10px;
+}
+.btn {
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-success { background: #10b981; color: #fff; }
+.btn-success:hover { background: #059669; }
+.btn-danger { background: #ef4444; color: #fff; }
+.btn-danger:hover { background: #dc2626; }
+.btn-outline { background: #fff; border: 1px solid #cbd5e1; color: #475569; }
+.btn-outline:hover { background: #f1f5f9; }
+
+/* 首错归因卡片 */
+.attribution-panel {
+  display: none;
+  margin-top: 14px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+}
+.attribution-panel.show { display: block; }
+.attribution-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #b91c1c;
+  margin-bottom: 8px;
+}
+.skill-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.skill-radio-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+/* 侧边仪表盘区 */
+.dashboard-box {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.side-card {
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  padding: 18px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+.side-card-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.skill-radar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+.skill-item-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.skill-item-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.skill-bar-wrap {
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.skill-bar-inner {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s;
+}
+
+/* 复测队列 */
+.review-tag {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  margin: 4px 4px 0 0;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+}
+
+/* 模态框 */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+.modal-overlay.open { display: flex; }
+.modal-dialog {
+  background: #fff;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.modal-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+}
+.modal-body {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+.modal-footer {
+  padding: 12px 20px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* ==================== 拖拽试卷考点直出 35 分钟巩固卷专属卡片样式 ==================== */
+.exam-analyzer-card {
+  background: linear-gradient(180deg, #f0f7ff 0%, #ffffff 100%);
+  border: 1.5px solid #93c5fd;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.08);
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.exam-analyzer-card.highlight {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.35), 0 8px 24px rgba(37, 99, 235, 0.2);
+  border-color: #2563eb;
+  transform: translateY(-2px);
+}
+.exam-dropzone {
+  border: 2px dashed #93c5fd;
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 16px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+.exam-dropzone:hover {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+.exam-dropzone.dragover {
+  border-color: #2563eb;
+  background: #dbeafe;
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+.dropzone-icon {
+  font-size: 1.8rem;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.dropzone-text {
+  font-size: 0.82rem;
+  color: #334155;
+  font-weight: 500;
+}
+.exam-preview-panel {
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-top: 10px;
+}
+.weak-point-tag {
+  display: inline-flex;
+  align-items: center;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e40af;
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 4px;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.weak-point-tag.high-freq {
+  background: #fff7ed;
+  border-color: #fed7aa;
+  color: #c2410c;
+  font-weight: 600;
+}
+.pack-action-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  background: #ffffff;
+  border: 1px solid #d1fae5;
+  border-radius: 6px;
+  font-size: 0.78rem;
+}
+.pack-item-title {
+  font-weight: 600;
+  color: #065f46;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.pack-btn-group {
+  display: flex;
+  gap: 4px;
+}
+.btn-pack-dl {
+  background: #059669;
+  color: #ffffff;
+  border: none;
+  padding: 3px 7px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+.btn-pack-dl:hover {
+  background: #047857;
+}
+.btn-pack-dl.md-type {
+  background: #0284c7;
+}
+.btn-pack-dl.md-type:hover {
+  background: #0369a1;
+}
+.btn-pack-view {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  padding: 3px 7px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.btn-pack-view:hover {
+  background: #e2e8f0;
+}
+@keyframes spinSlow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.spinner-icon {
+  display: inline-block;
+  animation: spinSlow 1s linear infinite;
+}
+</style>
+</head>
+<body>
+
+<header class="header-bar">
+  <a class="brand-title" href="./">
+    <svg width="24" height="24" viewBox="0 0 32 32"><path fill="#0f6e62" d="M6.6 4.8H17L27.4 15.2V25Q27.4 27.4 25.2 27.4H6.6Q4.4 27.4 4.4 25.2V7Q4.4 4.8 6.6 4.8Z"/></svg>
+    中考数学母题切片 · 自适应三轨测评
+  </a>
+  <div style="display: flex; align-items: center; gap: 10px;">
+    <!-- P1-2: 监护人隐私授权入口与会话一键擦除按钮 -->
+    <button class="btn-erase" id="btn-erase-session" onclick="confirmEraseSession()" title="物理级擦除当前会话的所有答题流水、贝叶斯后验与本地缓存">
+      🗑️ 擦除会话数据
+    </button>
+    <button class="btn btn-outline" style="padding: 5px 10px; font-size: 0.8rem;" onclick="openPrivacyModal(false)" title="查看未成年人个人信息保护与监护人知情同意协议">
+      🔒 监护人授权
+    </button>
+    <!-- 行动项 3: 交错练习延迟反馈模式 Toggle -->
+    <label class="toggle-switch-label" title="开启后先完成整组测评，提交后一次性展示答题报告与解锁解析">
+      <input type="checkbox" id="chk-delayed-mode" onchange="toggleDelayedMode(this.checked)">
+      <span class="switch-ui"></span>
+      <span class="switch-text">🔀 交错延迟反馈模式</span>
+    </label>
+    <!-- Action 3: 试卷考点直出 35 分钟巩固卷快捷导航 -->
+    <button class="btn btn-outline" style="padding: 5px 10px; font-size: 0.8rem; background: #eff6ff; border-color: #93c5fd; color: #1d4ed8; font-weight: 600;" onclick="focusExamAnalyzerCard()" title="拖拽试卷分析结果（exam_points.json）直出 35 分钟巩固卷">
+      📑 考点直出卷
+    </button>
+    <span class="api-badge"><span class="api-dot"></span> 混合动力引擎运行中</span>
+    <a href="./" class="btn btn-outline" style="padding: 5px 12px; font-size: 0.8rem;">返回图谱</a>
+  </div>
+</header>
+
+<main class="container">
+  <!-- 顶部三轨排程看板 -->
+  <section class="trio-track-panel">
+    <div class="panel-header">
+      <div class="panel-title">
+        <span>⚡ 三轨自适应动态排程监控 (Trio-Track Scheduler)</span>
+      </div>
+      <div id="session-progress" style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">
+        进度：第 0 / 15 题
+      </div>
+    </div>
+    <div class="track-grid">
+      <div class="track-card track-weak" id="card-track-weak">
+        <div class="track-name">
+          <span>🎯 靶向补弱 (Weak Track)</span>
+          <span id="weak-stats">0 题 (0%)</span>
+        </div>
+        <div style="font-size: 0.75rem; color: #8d4004;">目标定额 50% · 贝叶斯薄弱微技能深度突破</div>
+        <div class="track-progress-bar"><div class="track-fill" id="fill-track-weak" style="width: 0%;"></div></div>
+      </div>
+
+      <div class="track-card track-unseen" id="card-track-unseen">
+        <div class="track-name">
+          <span>🧭 盲区覆盖 (Unseen Track)</span>
+          <span id="unseen-stats">0 题 (0%)</span>
+        </div>
+        <div style="font-size: 0.75rem; color: #02598b;">目标定额 30% · 核心母题与目标知识点拓扑探测</div>
+        <div class="track-progress-bar"><div class="track-fill" id="fill-track-unseen" style="width: 0%;"></div></div>
+      </div>
+
+      <div class="track-card track-maint" id="card-track-maint">
+        <div class="track-name">
+          <span>🛡️ 间隔防遗忘 (Maintenance)</span>
+          <span id="maint-stats">0 题 (0%)</span>
+        </div>
+        <div style="font-size: 0.75rem; color: #1e5922;">目标定额 20% · 祖先置信度累积与艾宾浩斯交叉复测</div>
+        <div class="track-progress-bar"><div class="track-fill" id="fill-track-maint" style="width: 0%;"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工作区 -->
+  <div class="workspace-grid">
+    <!-- 题目卡片 -->
+    <section class="question-box">
+      <div class="q-meta-row">
+        <span class="badge badge-track" id="q-track-badge">当前轨道：盲区覆盖</span>
+        <span class="badge badge-topic" id="q-topic-badge">微技能：加载中...</span>
+        <span class="badge badge-diff-standard" id="q-diff-badge">标准难度</span>
+        <span class="badge badge-topic" id="q-variation-badge">变式探究</span>
+        <span class="badge" id="q-timer-badge" style="background:#e0f2fe; color:#0369a1; font-weight:600;">⏱️ 用时: 00:00</span>
+      </div>
+
+      <div class="q-prompt" id="q-prompt-text">
+        正在初始化中考母题切片自适应会话，请稍候……
+      </div>
+
+      <!-- 题目配图与解答辅助线图区 -->
+      <div id="q-figure-container" class="q-figure-container" style="display:none;">
+        <div id="q-figure-main" class="q-figure-wrap" style="display:none;">
+          <img id="q-main-img" class="q-figure-img" src="" alt="题干配图" onclick="window.open(this.src, '_blank')">
+          <div class="q-figure-caption">📐 题干配图（点击可查看原图大图）</div>
+        </div>
+        <div id="q-figure-solution" class="solution-figure-box" style="display:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <span style="font-size:0.82rem; font-weight:600; color:#1d4ed8;">🔍 解题辅助线与解析图</span>
+            <button type="button" class="solution-toggle-btn" id="btn-toggle-sol-fig" onclick="toggleSolutionFigure()">展开辅助线图</button>
+          </div>
+          <div id="sol-fig-content" style="display:none; text-align:center;">
+            <img id="q-sol-img" class="q-figure-img" src="" alt="辅助线解析图" onclick="window.open(this.src, '_blank')">
+            <div class="q-figure-caption" style="color:#1d4ed8;">💡 辅助线几何构造与推导演示（点击看大图）</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- H0-H4 阶梯微提示 -->
+      <div class="hints-container">
+        <div class="hints-header">
+          <span>🪜 H0-H4 阶梯微提示系统 (Cognitive Ladder)</span>
+          <span id="hint-guard-status" style="font-size: 0.75rem; font-weight: normal; color: #64748b;">按需解锁 · 未点击防剧透</span>
+        </div>
+        <div id="delayed-hint-lock" style="display:none; padding:12px 14px; background:#f8fafc; border:1px dashed #64748b; border-radius:6px; color:#475569; font-size:0.85rem; margin-top:8px;">
+          🔒 <strong>交错延迟反馈进行中</strong>：当前处于交错测验模式，微提示与参考答案已锁定。请独立完成整组测验，提交后将统一解锁全部微提示、答案与诊断报告。
+        </div>
+        <div class="hint-btn-group" id="hint-btn-group">
+          <button type="button" class="hint-tab-btn" data-h="H0" onclick="toggleHint('H0')">H0 题眼模型</button>
+          <button type="button" class="hint-tab-btn" data-h="H1" onclick="toggleHint('H1')">H1 条件转化</button>
+          <button type="button" class="hint-tab-btn" data-h="H2" onclick="toggleHint('H2')">H2 解题口诀</button>
+          <button type="button" class="hint-tab-btn" data-h="H3" onclick="toggleHint('H3')">H3 关键运算</button>
+          <button type="button" class="hint-tab-btn" data-h="H4" onclick="toggleHint('H4')">H4 参考解答</button>
+        </div>
+        <div class="hint-content-box" id="hint-box">
+          <span style="color:#94a3b8;">💡 默认收起防剧透：点击上方阶梯按钮按需展开提示，再次点击可折叠</span>
+        </div>
+      </div>
+
+      <!-- 作答区 -->
+      <div class="action-box">
+        <input type="text" class="answer-input" id="user-ans-input" placeholder="输入您的作答思路或计算结果（可选）……">
+        
+        <!-- 行动项 3: 3 档作答信心评级条 -->
+        <div class="confidence-container">
+          <div class="confidence-title">
+            <span>🎯 作答把握与信心评级：</span>
+            <span id="conf-desc" style="font-size: 0.75rem; color: #64748b; font-weight: normal;">已选择：较有把握 (🌟🌟)</span>
+          </div>
+          <div class="confidence-btn-group">
+            <button type="button" class="conf-btn" data-val="1" id="conf-btn-1" onclick="selectConfidence(1)">🌟 1 纯猜 / 直觉</button>
+            <button type="button" class="conf-btn active" data-val="2" id="conf-btn-2" onclick="selectConfidence(2)">🌟🌟 2 较有把握</button>
+            <button type="button" class="conf-btn" data-val="3" id="conf-btn-3" onclick="selectConfidence(3)">🌟🌟🌟 3 十拿九稳 / 确定</button>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-success" onclick="handleAnswer('correct')">✓ 掌握 / 回答正确</button>
+          <button class="btn btn-danger" onclick="triggerWrongAttribution()">✗ 出现失误 / 答错</button>
+          <button class="btn btn-outline" onclick="handleAnswer('skip')">? 不确定 / 跳过</button>
+        </div>
+
+        <!-- 首错归因卡片 -->
+        <div class="attribution-panel" id="attr-panel">
+          <div class="attribution-title">🎯 认知诊断：请选择您产生解题失误的首个关键节点（第一错误归因）：</div>
+          <div class="skill-radio-group" id="attr-skill-list">
+            <!-- 动态生成本题关联的微技能 -->
+          </div>
+          <div style="margin-top: 10px; display: flex; justify-content: flex-end; gap: 8px;">
+            <button class="btn btn-outline" style="padding: 6px 12px; font-size: 0.8rem;" onclick="cancelAttribution()">取消</button>
+            <button class="btn btn-danger" style="padding: 6px 14px; font-size: 0.8rem;" onclick="confirmWrongSubmission()">确认归因并提交</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 侧边监控区 -->
+    <aside class="dashboard-box">
+      <!-- 📑 试卷分析直出 35 分钟巩固卷卡片 (Exam Analyzer Quick Pack) -->
+      <div class="side-card exam-analyzer-card" id="card-exam-analyzer">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+          <div style="font-weight: 700; color: #1e40af; font-size: 0.92rem; display: flex; align-items: center; gap: 6px;">
+            <span>📑 试卷考点直出 35 分钟巩固卷</span>
+          </div>
+          <span style="font-size: 0.7rem; background: #dbeafe; color: #1d4ed8; padding: 2px 6px; border-radius: 4px; font-weight: 600;">Action 3</span>
+        </div>
+        <div style="font-size: 0.76rem; color: #475569; margin-bottom: 10px; line-height: 1.4;">
+          拖入 <code>exam_points.json</code> 分析文件，秒级靶向甄别薄弱点并智能匹配母题切片，一键直出五段式巩固卷。
+        </div>
+
+        <!-- 拖拽与点击上传区 -->
+        <div class="exam-dropzone" id="exam-dropzone">
+          <input type="file" id="exam-file-input" accept=".json,application/json" style="display:none">
+          <div class="dropzone-icon" id="dropzone-icon">📥</div>
+          <div class="dropzone-text" id="dropzone-text">
+            <strong>拖拽 exam_points.json 到此处</strong>
+            <div style="font-size: 0.72rem; color: #64748b; margin-top: 2px;">或点击浏览本地文件</div>
+          </div>
+        </div>
+
+        <!-- 考点实时解析预览面板 -->
+        <div class="exam-preview-panel" id="exam-preview-panel" style="display: none;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+            <span style="font-size: 0.78rem; font-weight: 700; color: #1e3a8a;" id="preview-points-title">🎯 识别考点</span>
+            <button type="button" class="btn btn-outline" style="padding: 1px 6px; font-size: 0.7rem;" onclick="clearExamFile(event)">重选文件</button>
+          </div>
+          <div id="preview-weak-tags" style="display: flex; flex-wrap: wrap; gap: 4px; max-height: 110px; overflow-y: auto;">
+            <!-- 动态填充薄弱考点标签 -->
+          </div>
+        </div>
+
+        <!-- 卷型配置与时间预算 -->
+        <div style="margin-top: 10px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 8px;">
+          <div>
+            <label style="font-size: 0.72rem; color: #334155; font-weight: 600; display: block; margin-bottom: 3px;">中考卷型标准：</label>
+            <select id="exam-profile-select" style="width: 100%; font-size: 0.78rem; padding: 5px 6px; border: 1px solid #cbd5e1; border-radius: 4px; background: #fff;">
+              <option value="beijing_100" selected>北京中考 (100分制)</option>
+              <option value="national_120">全国通用 (120分制)</option>
+              <option value="provinces_150">大省冲刺 (150分制)</option>
+            </select>
+          </div>
+          <div>
+            <label style="font-size: 0.72rem; color: #334155; font-weight: 600; display: block; margin-bottom: 3px;">练习时间预算：</label>
+            <select id="exam-time-budget" style="width: 100%; font-size: 0.78rem; padding: 5px 6px; border: 1px solid #cbd5e1; border-radius: 4px; background: #fff;">
+              <option value="35" selected>⏱️ 35 分钟 (5段式)</option>
+              <option value="25">⏱️ 25 分钟 (精炼版)</option>
+              <option value="45">⏱️ 45 分钟 (攻坚版)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 一键生成按钮 -->
+        <button class="btn btn-primary" id="btn-generate-exam-pack" style="width: 100%; margin-top: 10px; background: #2563eb; border-color: #1d4ed8;" onclick="generateExamAnalyzerPack()">
+          ⚡ 一键直出 35 分钟巩固卷
+        </button>
+
+        <!-- 加载与状态提示 -->
+        <div id="exam-pack-status" style="display: none; font-size: 0.75rem; margin-top: 6px; text-align: center; color: #2563eb; font-weight: 500;"></div>
+
+        <!-- 生成成功后的三件套下载与在线预览专区 -->
+        <div id="exam-pack-result" style="display: none; margin-top: 12px; padding: 10px; background: #ecfdf5; border: 1.5px solid #a7f3d0; border-radius: 8px;">
+          <div style="font-weight: 700; color: #065f46; font-size: 0.82rem; margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between;">
+            <span>🎉 巩固卷三件套生成就绪！</span>
+            <span style="font-size: 0.68rem; background: #d1fae5; color: #047857; padding: 1px 5px; border-radius: 4px;" id="result-profile-badge">北京 100 分</span>
+          </div>
+          <div style="font-size: 0.72rem; color: #047857; margin-bottom: 8px;" id="result-summary-text">
+            已针对核心薄弱考点命中 5 道靶向变式题，预计耗时 35 分钟。
+          </div>
+
+          <!-- 三件套文件操作行 -->
+          <div style="display: flex; flex-direction: column; gap: 6px;">
+            <!-- 学生版 -->
+            <div class="pack-action-item">
+              <span class="pack-item-title">📄 学生实战留白卷</span>
+              <div class="pack-btn-group">
+                <button type="button" class="btn-pack-dl" onclick="downloadAnalyzerFile('student_html')" title="直接下载学生版练习 HTML">📥 HTML</button>
+                <button type="button" class="btn-pack-dl md-type" onclick="downloadAnalyzerFile('student_md')" title="直接下载学生版 Markdown">📥 MD</button>
+                <button type="button" class="btn-pack-view" onclick="previewAnalyzerFile('student')" title="在弹窗中在线预览">👁️ 预览</button>
+              </div>
+            </div>
+            <!-- 教师版 -->
+            <div class="pack-action-item">
+              <span class="pack-item-title">📋 教师错因导学案</span>
+              <div class="pack-btn-group">
+                <button type="button" class="btn-pack-dl" onclick="downloadAnalyzerFile('teacher_html')" title="直接下载教师导学案 HTML">📥 HTML</button>
+                <button type="button" class="btn-pack-dl md-type" onclick="downloadAnalyzerFile('teacher_md')" title="直接下载教师导学案 Markdown">📥 MD</button>
+                <button type="button" class="btn-pack-view" onclick="previewAnalyzerFile('teacher')" title="在弹窗中在线预览">👁️ 预览</button>
+              </div>
+            </div>
+            <!-- 看板版 -->
+            <div class="pack-action-item">
+              <span class="pack-item-title">📊 认知追踪看板</span>
+              <div class="pack-btn-group">
+                <button type="button" class="btn-pack-dl" onclick="downloadAnalyzerFile('dashboard_html')" title="直接下载学情看板 HTML">📥 HTML</button>
+                <button type="button" class="btn-pack-dl md-type" onclick="downloadAnalyzerFile('dashboard_md')" title="直接下载学情看板 Markdown">📥 MD</button>
+                <button type="button" class="btn-pack-view" onclick="previewAnalyzerFile('dashboard')" title="在弹窗中在线预览">👁️ 预览</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 全部批量下载按钮 -->
+          <div style="margin-top: 8px; display: flex; gap: 6px;">
+            <button type="button" class="btn btn-outline" style="flex: 1; padding: 4px 6px; font-size: 0.72rem; color: #065f46; border-color: #a7f3d0; background: #ffffff;" onclick="downloadAllAnalyzerFiles()">
+              📦 一键下载全部三件套 (HTML)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 微技能后验雷达/掌握度 -->
+      <div class="side-card">
+        <div class="side-card-title">
+          <span>📊 微技能掌握率动态追踪</span>
+          <span style="font-size: 0.75rem; color: var(--primary);" id="accuracy-stat">正确率: 0%</span>
+        </div>
+        <div class="skill-radar-list" id="skills-radar-container">
+          <p style="font-size: 0.8rem; color: #94a3b8; text-align: center; padding: 20px 0;">作答后将实时呈现 DINA 贝叶斯后验概率变化</p>
+        </div>
+      </div>
+
+      <!-- 艾宾浩斯复测队列 -->
+      <div class="side-card">
+        <div class="side-card-title">
+          <span>📅 间隔复测队列 (Spacing Queue)</span>
+        </div>
+        <div style="font-size: 0.8rem; font-weight: 600; color: #b45309; margin-bottom: 4px;">Day 2 靶向攻坚 (48h 内重测):</div>
+        <div id="day2-queue-box" style="margin-bottom: 12px;">
+          <span style="font-size: 0.75rem; color: #94a3b8;">暂无薄弱失误节点</span>
+        </div>
+
+        <div style="font-size: 0.8rem; font-weight: 600; color: #15803d; margin-bottom: 4px;">Day 7 防遗忘验证 (7天后验证):</div>
+        <div id="day7-queue-box">
+          <span style="font-size: 0.75rem; color: #94a3b8;">暂无待锁定祖先节点</span>
+        </div>
+      </div>
+
+      <!-- 导出自适应三件套 -->
+      <div class="side-card" style="background: #f0fdf4; border-color: #bbf7d0;">
+        <div style="font-weight: 700; color: #166534; font-size: 0.95rem; margin-bottom: 6px;">
+          📦 自适应训练三件套
+        </div>
+        <div style="font-size: 0.8rem; color: #14532d; margin-bottom: 12px;">
+          实时依据当前错题、首错归因与三轨出题记录，一键生成全套教研产物（学生端留白训练包、教师端错因诊断解析、7天防遗忘复测计划）。
+        </div>
+        <button class="btn btn-primary" style="width: 100%;" onclick="exportAdaptivePacks()">
+          一键导出自适应三件套
+        </button>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<!-- 模态框：预览三件套 -->
+<div class="modal-overlay" id="export-modal">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <span id="modal-title">🎉 自适应三件套导出完成</span>
+      <button onclick="closeModal()" style="border:none;background:none;font-size:1.2rem;cursor:pointer;">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div style="margin-bottom: 14px; font-size: 0.85rem; color: #475569;">
+        已自动在服务器保存至目录：<code id="export-dir-path" style="background:#f1f5f9;padding:2px 6px;border-radius:4px;"></code>
+      </div>
+      <div style="display: flex; gap: 8px; margin-bottom: 14px;">
+        <button class="btn btn-outline" id="btn-view-student" onclick="showExportTab('student')">查看学生版</button>
+        <button class="btn btn-outline" id="btn-view-teacher" onclick="showExportTab('teacher')">查看教师解析版</button>
+        <button class="btn btn-outline" id="btn-view-dash" onclick="showExportTab('dashboard')">查看看板版</button>
+      </div>
+      <iframe id="preview-iframe" style="width:100%; height:420px; border:1px solid #cbd5e1; border-radius:6px;"></iframe>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" id="btn-modal-dl-current" onclick="downloadCurrentModalFile()" style="margin-right: auto; display: inline-flex; align-items: center; gap: 4px;">📥 下载当前版本 HTML</button>
+      <button class="btn btn-primary" onclick="closeModal()">关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 行动项 3: 模态框：交错延迟反馈整组结算报告 -->
+<div class="modal-overlay" id="delayed-report-modal">
+  <div class="modal-dialog" style="max-width: 920px;">
+    <div class="modal-header">
+      <span>📊 交错练习整组答题诊断报告 (Delayed Feedback Report)</span>
+      <button onclick="closeDelayedReportModal()" style="border:none;background:none;font-size:1.2rem;cursor:pointer;">&times;</button>
+    </div>
+    <div class="modal-body" id="delayed-report-body">
+      <!-- 动态生成批次报告、高信心错误警告、逐题解析与微提示 -->
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" onclick="closeDelayedReportModal()">返回测验</button>
+      <button class="btn btn-primary" onclick="exportAdaptivePacks(); closeDelayedReportModal();">一键导出完整三件套</button>
+    </div>
+  </div>
+</div>
+
+<!-- P1-2: 模态框：未成年人监护人隐私知情同意与数据授权弹窗 -->
+<div class="privacy-modal-overlay" id="guardian-privacy-modal">
+  <div class="privacy-dialog">
+    <div class="privacy-header">
+      <h3>🛡️ 未成年人监护人隐私知情同意与数据授权书</h3>
+      <span class="privacy-badge">遵循《个保法》第31条</span>
+    </div>
+    <div class="privacy-body">
+      <div class="privacy-callout">
+        <strong>【法定监护人须知】</strong>：本测评系统面向初中阶段学生（含不满 14 周岁的未成年人）。根据《中华人民共和国个人信息保护法》与《未成年人网络保护条例》，处理不满十四周岁未成年人个人信息，必须取得其父母或其他监护人的知情同意。
+      </div>
+
+      <h4>一、数据最小化原则 (Data Minimization)</h4>
+      <p>
+        本系统严格遵循最小必要原则，<strong>绝不收集</strong>学生的真实姓名、身份证号码、人脸生物特征、家庭住址或就读学校等个人身份识别信息（PII）。系统仅在本地分配匿名会话标识（Session ID），仅记录用于学情诊断的<strong>客观解题步骤文本、选择选项、作答用时、自评信心等级及微技能失误归因</strong>。
+      </p>
+
+      <h4>二、大模型启发式答疑隐私保护 (G6 Guardrail)</h4>
+      <p>
+        在开启 AI 互动启发式答疑或步骤首错检测时，系统严格执行 <strong>G6 AI 硬门禁契约</strong>：
+        1. 仅将去标识化后的几何/代数题目文本与当前做题草稿输入大模型；
+        2. 绝不收集或向上游模型传输任何未成年人身份隐私；
+        3. 答疑内容仅限于思维引导与概念提问，不沉淀任何用户画像用于商业推送。
+      </p>
+
+      <h4>三、数据被遗忘权与一键彻底擦除 (Right to Erasure)</h4>
+      <p>
+        监护人与学生拥有完全的数据自主控制权。您可以随时点击界面顶部的<strong>「🗑️ 擦除会话数据」</strong>按钮，系统将立即从服务器数据库（SQLite）及客户端本地缓存（LocalStorage）中<strong>永久物理擦除</strong>所有答题流水、贝叶斯后验概率与诊断历史，不留任何隐蔽备份。
+      </p>
+
+      <h4>四、监护人单独授权与确认</h4>
+      <p>
+        若您同意学生使用本自适应诊断系统进行初中数学认知诊断与变式训练，请勾选下方确认项并点击同意按钮。
+      </p>
+    </div>
+    <div class="privacy-footer">
+      <label class="consent-check-row">
+        <input type="checkbox" id="chk-guardian-consent" onchange="onConsentCheckChange(this.checked)">
+        <span>
+          我已认真阅读并充分理解上述条款，<strong>确认我是该学生的法定监护人</strong>，知情并同意系统基于自适应认知诊断之目的处理上述最小必要作答数据。
+        </span>
+      </label>
+      <div class="privacy-btn-row">
+        <button class="btn btn-outline" id="btn-privacy-decline" onclick="onDeclineConsent()">暂不同意</button>
+        <button class="btn btn-primary" id="btn-privacy-agree" onclick="onAcceptConsent()" disabled style="opacity: 0.5; cursor: not-allowed;">
+          同意并开启自适应测评
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+let currentSessionId = null;
+let currentQuestionData = null;
+let exportDataCache = null;
+
+// 行动项 3 状态字段
+let questionStartTime = Date.now();
+let timerInterval = null;
+let currentConfidence = 2;
+let isDelayedMode = false;
+let delayedBatchHistory = [];
+
+function resetQuestionTimer() {
+  clearInterval(timerInterval);
+  questionStartTime = Date.now();
+  updateTimerDisplay();
+  timerInterval = setInterval(updateTimerDisplay, 1000);
+}
+
+function updateTimerDisplay() {
+  const elapsedSec = Math.max(0, Math.floor((Date.now() - questionStartTime) / 1000));
+  const mm = String(Math.floor(elapsedSec / 60)).padStart(2, '0');
+  const ss = String(elapsedSec % 60).padStart(2, '0');
+  const el = document.getElementById('q-timer-badge');
+  if (el) el.textContent = `⏱️ 用时: ${mm}:${ss}`;
+}
+
+function getElapsedSeconds() {
+  return Math.max(1, Math.round((Date.now() - questionStartTime) / 1000));
+}
+
+function selectConfidence(val) {
+  currentConfidence = val;
+  [1, 2, 3].forEach(v => {
+    const btn = document.getElementById(`conf-btn-${v}`);
+    if (btn) btn.classList.toggle('active', v === val);
+  });
+  const desc = document.getElementById('conf-desc');
+  if (desc) {
+    if (val === 1) desc.textContent = '已选择：纯猜 / 直觉 (🌟 1档)';
+    else if (val === 2) desc.textContent = '已选择：较有把握 (🌟🌟 2档)';
+    else desc.textContent = '已选择：十拿九稳 / 确定 (🌟🌟🌟 3档)';
+  }
+}
+
+function toggleDelayedMode(checked) {
+  isDelayedMode = checked;
+  const lockEl = document.getElementById('delayed-hint-lock');
+  const btnGroup = document.getElementById('hint-btn-group');
+  const hintBox = document.getElementById('hint-box');
+  if (isDelayedMode) {
+    if (lockEl) lockEl.style.display = 'block';
+    if (btnGroup) btnGroup.style.display = 'none';
+    if (hintBox) hintBox.style.display = 'none';
+  } else {
+    if (lockEl) lockEl.style.display = 'none';
+    if (btnGroup) btnGroup.style.display = 'flex';
+    if (hintBox) hintBox.style.display = 'block';
+    resetHintsView();
+  }
+}
+
+function showDelayedReport() {
+  const container = document.getElementById('delayed-report-body');
+  if (!container) return;
+
+  const total = delayedBatchHistory.length;
+  const correctCount = delayedBatchHistory.filter(x => x.result === 'correct').length;
+  const hceList = delayedBatchHistory.filter(x => x.is_high_confidence_error);
+  const totalTimeSec = delayedBatchHistory.reduce((acc, x) => acc + (x.duration_sec || 0), 0);
+  const accPct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+
+  let html = `
+    <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; margin-bottom:16px;">
+      <div style="background:#f0fdf4; border:1px solid #bbf7d0; padding:12px; border-radius:8px; text-align:center;">
+        <div style="font-size:0.75rem; color:#166534;">整组正确率</div>
+        <div style="font-size:1.4rem; font-weight:700; color:#15803d;">${accPct}%</div>
+      </div>
+      <div style="background:#f8fafc; border:1px solid #e2e8f0; padding:12px; border-radius:8px; text-align:center;">
+        <div style="font-size:0.75rem; color:#475569;">完成题数</div>
+        <div style="font-size:1.4rem; font-weight:700; color:#1e293b;">${total} 题</div>
+      </div>
+      <div style="background:#eff6ff; border:1px solid #bfdbfe; padding:12px; border-radius:8px; text-align:center;">
+        <div style="font-size:0.75rem; color:#1e40af;">累计用时</div>
+        <div style="font-size:1.4rem; font-weight:700; color:#1d4ed8;">${Math.round(totalTimeSec)}秒</div>
+      </div>
+      <div style="background:${hceList.length > 0 ? '#fff1f2' : '#f8fafc'}; border:1px solid ${hceList.length > 0 ? '#fecdd3' : '#e2e8f0'}; padding:12px; border-radius:8px; text-align:center;">
+        <div style="font-size:0.75rem; color:${hceList.length > 0 ? '#9f1239' : '#475569'};">高信心顽固错误</div>
+        <div style="font-size:1.4rem; font-weight:700; color:${hceList.length > 0 ? '#be123c' : '#1e293b'};">${hceList.length} 处</div>
+      </div>
+    </div>
+  `;
+
+  if (hceList.length > 0) {
+    html += `
+      <div style="background:#fff1f2; border:1px solid #f43f5e; border-radius:8px; padding:14px; margin-bottom:16px;">
+        <div style="font-weight:700; color:#be123c; margin-bottom:6px;">⚠️ 检测到顽固错误图式 (高信心错误)：</div>
+        <div style="font-size:0.85rem; color:#881337;">
+          您在以下试题中作答时选择了「十拿九稳/确定」，但判定结果有误。该现象说明存在认知盲区或公式反向混淆图式，系统已自动施加 <strong>2.0 倍补弱排程权重</strong>，并在 Day 2 队列安排变式重测：
+        </div>
+        <ul style="margin: 8px 0 0 20px; font-size:0.85rem; color:#9f1239;">
+          ${hceList.map(item => `<li>试题 [${item.question_id}]：${item.topic_name} (归因: ${item.first_error_skill || '运算突破'}) - 用时 ${item.duration_sec} 秒</li>`).join('')}
+        </ul>
+      </div>
+    `;
+  }
+
+  html += `
+    <div style="margin-bottom:12px; font-weight:700; font-size:0.95rem; color:#1e293b;">
+      📋 批次逐题对错归因与阶梯解析 (已全量解锁)：
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px;">
+  `;
+
+  delayedBatchHistory.forEach((it, idx) => {
+    const isOk = (it.result === 'correct');
+    const confStars = it.confidence === 1 ? '🌟 纯猜' : (it.confidence === 2 ? '🌟🌟 把握' : '🌟🌟🌟 确定');
+    html += `
+      <div style="background:#ffffff; border:1px solid ${isOk ? '#bbf7d0' : '#fecdd3'}; border-radius:8px; padding:14px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div>
+            <span style="font-weight:700;">第 ${idx + 1} 题</span> 
+            <span style="color:#64748b; font-size:0.85rem;">[${it.topic_name}] (${it.track === 'weak' ? '🎯 补弱' : (it.track === 'unseen' ? '🧭 盲区' : '🛡️ 防遗忘')})</span>
+          </div>
+          <div>
+            <span style="padding:2px 8px; border-radius:4px; font-size:0.8rem; background:${isOk ? '#dcfce7' : '#fee2e2'}; color:${isOk ? '#15803d' : '#b91c1c'}; font-weight:700;">
+              ${isOk ? '✓ 掌握' : '✗ 失误'}
+            </span>
+            <span style="font-size:0.8rem; color:#64748b; margin-left:8px;">用时 ${it.duration_sec}s | 信心: ${confStars}</span>
+          </div>
+        </div>
+        <div style="font-size:0.9rem; color:#1f2937; margin-bottom:8px; background:#f8fafc; padding:8px; border-radius:4px;">
+          ${it.question.prompt || ''}
+        </div>
+        <div style="font-size:0.85rem; color:#0f766e; background:#f0fdfa; padding:8px; border-radius:4px; margin-bottom:6px;">
+          <strong>【参考解答】</strong>：${it.question.explanation || it.question.answer || '详见试题解析'}
+        </div>
+        ${it.first_error_skill ? `<div style="font-size:0.8rem; color:#b91c1c;">首错归因微技能：<code>${it.first_error_skill}</code></div>` : ''}
+      </div>
+    `;
+  });
+
+  html += `</div>`;
+  container.innerHTML = html;
+  document.getElementById('delayed-report-modal').classList.add('open');
+}
+
+function closeDelayedReportModal() {
+  document.getElementById('delayed-report-modal').classList.remove('open');
+}
+
+// 初始化会话
+async function initSession() {
+  delayedBatchHistory = [];
+  try {
+    const res = await fetch('/api/session/start', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        targets: ['cnm_229', 'cnm_235', 'cnm_201', 'cnm_238', 'cnm_250', 'cnm_164'],
+        limit: 15,
+        mode: 'sliced_mother'
+      })
+    });
+    const data = await res.json();
+    currentSessionId = data.session_id;
+    console.log('Session initialized:', currentSessionId);
+    await loadNextQuestion();
+  } catch (err) {
+    console.error('Failed to init session:', err);
+    document.getElementById('q-prompt-text').textContent = '连接后端引擎失败，请确保本地 api_server 正在 8088 端口运行。';
+  }
+}
+
+// 加载下一题
+async function loadNextQuestion() {
+  if (!currentSessionId) return;
+  cancelAttribution();
+  document.getElementById('user-ans-input').value = '';
+  resetQuestionTimer();
+  selectConfidence(2);
+  toggleDelayedMode(isDelayedMode);
+
+  try {
+    const res = await fetch(`/api/session/next?session_id=${currentSessionId}`);
+    const data = await res.json();
+    currentQuestionData = data;
+
+    if (data.is_completed) {
+      document.getElementById('q-prompt-text').innerHTML = '<strong>🏆 恭喜！本次自适应三轨动态测评已全部顺利完成！</strong><br><br>您可以在右侧看板查看微技能掌握率雷达，或点击下方按钮导出三件套教学训练包。';
+      document.getElementById('user-ans-input').style.display = 'none';
+      await updateDashboard();
+      if (isDelayedMode && delayedBatchHistory.length > 0) {
+        showDelayedReport();
+      }
+      return;
+    }
+
+    // 渲染题目信息
+    document.getElementById('session-progress').textContent = `进度：第 ${data.progress.current} / ${data.progress.total} 题`;
+    
+    // 渲染三轨高亮与徽章
+    updateTrackDisplay(data.track, data.track_stats);
+    
+    document.getElementById('q-topic-badge').textContent = `知识点: ${data.topic_name}`;
+    document.getElementById('q-diff-badge').textContent = data.question.difficulty === 'basic' ? '基础铺垫' : (data.question.difficulty === 'standard' ? '变式探究' : '综合拓展');
+    document.getElementById('q-variation-badge').textContent = data.question.variation_type === 'conceptual' ? '概念性变式' : (data.question.variation_type === 'procedural' ? '过程性变式' : '综合策略变式');
+    
+    // 渲染配图
+    renderQuestionFigures(data.question);
+
+    // 清理 prompt 中的 markdown 标记（如果有），让文本更干净
+    let displayPrompt = data.question.prompt || '';
+    displayPrompt = displayPrompt.replace(/!\[.*?\]\((.*?)\)/g, '').trim();
+    document.getElementById('q-prompt-text').textContent = displayPrompt;
+
+    // 默认防剧透：未点击时不展开任何提示
+    resetHintsView();
+
+    // 更新右侧监控看板
+    await updateDashboard();
+  } catch (err) {
+    console.error('Failed to load next question:', err);
+  }
+}
+
+// 规范化图片访问 URL
+function normalizeFigureUrl(url) {
+  if (!url) return '';
+  url = url.trim();
+  if (url.startsWith('http://') || url.startsWith('https://')) return url;
+  if (url.startsWith('/')) return url;
+  if (url.startsWith('data/')) return '/' + url;
+  if (url.startsWith('figures/')) return '/' + url;
+  return '/' + url;
+}
+
+// HTML 安全转义辅助函数
+function escapeHtml(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#039;');
+}
+
+// 自适应渲染微任务切片题目配图与解答辅助线图
+function renderQuestionFigures(q) {
+  const figContainer = document.getElementById('q-figure-container');
+  const figMain = document.getElementById('q-figure-main');
+  const mainImg = document.getElementById('q-main-img');
+  const figSol = document.getElementById('q-figure-solution');
+  const solImg = document.getElementById('q-sol-img');
+  const solContent = document.getElementById('sol-fig-content');
+  const toggleBtn = document.getElementById('btn-toggle-sol-fig');
+
+  if (!figContainer || !figMain || !mainImg) return;
+
+  let mainUrl = '';
+  if (q.figure) {
+    mainUrl = typeof q.figure === 'string' ? q.figure : q.figure[0];
+  } else if (q.figures && q.figures.length > 0) {
+    mainUrl = q.figures[0];
+  } else if (q.image) {
+    mainUrl = typeof q.image === 'string' ? q.image : q.image[0];
+  }
+
+  // 检查 prompt 中是否内嵌 markdown 图片格式 ![...](url)
+  if (!mainUrl && q.prompt) {
+    const mdImgMatch = q.prompt.match(/!\[.*?\]\((.*?)\)/);
+    if (mdImgMatch) {
+      mainUrl = mdImgMatch[1];
+    }
+  }
+
+  let solUrl = q.solution_figure || q.solution_image || '';
+  if (!solUrl && q.figures && q.figures.length > 1) {
+    solUrl = q.figures[1];
+  }
+
+  let hasAnyFig = false;
+  if (mainUrl) {
+    mainImg.src = normalizeFigureUrl(mainUrl);
+    figMain.style.display = 'block';
+    hasAnyFig = true;
+  } else {
+    figMain.style.display = 'none';
+  }
+
+  if (solUrl) {
+    solImg.src = normalizeFigureUrl(solUrl);
+    figSol.style.display = 'block';
+    if (solContent) solContent.style.display = 'none';
+    if (toggleBtn) toggleBtn.textContent = '展开辅助线图';
+    hasAnyFig = true;
+  } else {
+    figSol.style.display = 'none';
+  }
+
+  figContainer.style.display = hasAnyFig ? 'flex' : 'none';
+}
+
+// 辅助线图折叠切换
+function toggleSolutionFigure() {
+  const solContent = document.getElementById('sol-fig-content');
+  const toggleBtn = document.getElementById('btn-toggle-sol-fig');
+  if (!solContent) return;
+  if (solContent.style.display === 'none') {
+    solContent.style.display = 'block';
+    if (toggleBtn) toggleBtn.textContent = '收起辅助线图';
+  } else {
+    solContent.style.display = 'none';
+    if (toggleBtn) toggleBtn.textContent = '展开辅助线图';
+  }
+}
+
+// 提示区域当前激活等级与防剧透状态
+let activeHintLevel = null;
+
+// 重置阶梯提示为未激活防剧透状态
+function resetHintsView() {
+  activeHintLevel = null;
+  document.querySelectorAll('.hint-tab-btn').forEach(btn => btn.classList.remove('active'));
+  const hintBox = document.getElementById('hint-box');
+  if (hintBox) {
+    hintBox.innerHTML = '<span style="color:#94a3b8;">💡 默认收起防剧透：点击上方阶梯按钮按需展开提示，再次点击可折叠</span>';
+  }
+}
+
+// 交互式阶梯提示切换与折叠
+function toggleHint(level) {
+  if (isDelayedMode) return;
+
+  const hintBox = document.getElementById('hint-box');
+  if (activeHintLevel === level) {
+    // 再次点击同一按钮：平滑折叠收起
+    resetHintsView();
+    return;
+  }
+
+  activeHintLevel = level;
+  document.querySelectorAll('.hint-tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-h') === level);
+  });
+
+  if (currentQuestionData && currentQuestionData.question && currentQuestionData.question.hints) {
+    const hintText = currentQuestionData.question.hints[level] || '暂无此等级提示';
+    let alertHtml = '';
+    if (level === 'H3' || level === 'H4') {
+      alertHtml = '<div style="margin-top:10px; font-size:0.78rem; color:#b45309; background:#fffbeb; padding:6px 10px; border-radius:4px; border:1px solid #fef3c7;">⚠️ 提示：索取关键运算(H3)或参考解答(H4)已记录为启发辅导状态，本次作答不计入独立掌握。</div>';
+      // 联动：如果有辅助线图，自动展开辅助线图以配合理解
+      const solContent = document.getElementById('sol-fig-content');
+      const toggleBtn = document.getElementById('btn-toggle-sol-fig');
+      if (solContent && solContent.parentElement && solContent.parentElement.style.display !== 'none') {
+        solContent.style.display = 'block';
+        if (toggleBtn) toggleBtn.textContent = '收起辅助线图';
+      }
+    }
+    hintBox.innerHTML = `<div style="white-space: pre-wrap; color:#1e293b; font-size:0.92rem; line-height:1.6;">${escapeHtml(hintText)}</div>${alertHtml}`;
+  }
+}
+
+// 兼容别名
+function showHint(level) {
+  toggleHint(level);
+}
+
+// 触发首错归因
+function triggerWrongAttribution() {
+  const panel = document.getElementById('attr-panel');
+  panel.classList.add('show');
+  const listEl = document.getElementById('attr-skill-list');
+  listEl.innerHTML = '';
+
+  const skills = currentQuestionData ? (currentQuestionData.related_skills || []) : [];
+  if (skills.length === 0) {
+    skills.push({ skill_id: currentQuestionData.topic_id, skill_name: currentQuestionData.topic_name });
+  }
+
+  skills.forEach((sk, idx) => {
+    const label = document.createElement('label');
+    label.className = 'skill-radio-item';
+    label.innerHTML = `
+      <input type="radio" name="first_error_skill" value="${sk.skill_id}" ${idx === 0 ? 'checked' : ''}>
+      <span>步骤关联微技能 [${sk.skill_id}]：<strong>${sk.skill_name}</strong></span>
+    `;
+    listEl.appendChild(label);
+  });
+}
+
+function cancelAttribution() {
+  document.getElementById('attr-panel').classList.remove('show');
+}
+
+// 确认提交错误作答（带首错归因）
+async function confirmWrongSubmission() {
+  const selectedRadio = document.querySelector('input[name="first_error_skill"]:checked');
+  const feSkill = selectedRadio ? selectedRadio.value : null;
+  await handleAnswer('wrong', feSkill);
+}
+
+// 提交作答 (携带 confidence 与 duration_sec)
+async function handleAnswer(result, firstErrorSkill = null) {
+  if (!currentSessionId || !currentQuestionData) return;
+
+  const userAns = document.getElementById('user-ans-input').value;
+  const durationSec = getElapsedSeconds();
+
+  try {
+    const res = await fetch('/api/session/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        session_id: currentSessionId,
+        topic_id: currentQuestionData.topic_id,
+        question_id: currentQuestionData.question.id,
+        result: result,
+        first_error_skill: firstErrorSkill,
+        user_answer: userAns,
+        confidence: currentConfidence,
+        duration_sec: durationSec
+      })
+    });
+    const subRes = await res.json();
+    console.log('Answer submitted:', subRes);
+
+    if (isDelayedMode) {
+      delayedBatchHistory.push({
+        question: currentQuestionData.question,
+        question_id: currentQuestionData.question.id,
+        topic_name: currentQuestionData.topic_name,
+        track: currentQuestionData.track,
+        result: result,
+        confidence: currentConfidence,
+        duration_sec: durationSec,
+        first_error_skill: firstErrorSkill,
+        is_high_confidence_error: subRes.is_high_confidence_error
+      });
+    }
+
+    await loadNextQuestion();
+  } catch (err) {
+    console.error('Failed to submit answer:', err);
+  }
+}
+
+// 刷新右侧仪表盘与复测队列
+async function updateDashboard() {
+  if (!currentSessionId) return;
+  try {
+    const res = await fetch(`/api/session/dashboard?session_id=${currentSessionId}`);
+    const data = await res.json();
+
+    document.getElementById('accuracy-stat').textContent = `正确率: ${Math.round(data.accuracy * 100)}% (${data.total_answered}题)`;
+
+    // 渲染微技能雷达列表
+    const radarContainer = document.getElementById('skills-radar-container');
+    radarContainer.innerHTML = '';
+    data.skills_mastery_radar.forEach(sk => {
+      const itemEl = document.createElement('div');
+      itemEl.className = 'skill-item-bar';
+      const pct = Math.round(sk.probability * 100);
+      const color = sk.status === 'mastered' ? '#10b981' : (sk.status === 'tentative' ? '#3b82f6' : '#f59e0b');
+      const tagText = sk.status === 'mastered' ? '已掌握' : (sk.status === 'tentative' ? '先验累积' : '薄弱待补');
+      
+      itemEl.innerHTML = `
+        <div class="skill-item-info">
+          <span>${sk.skill_name}</span>
+          <span style="color:${color}; font-weight:700;">${pct}% (${tagText})</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-inner" style="width:${pct}%; background:${color};"></div>
+        </div>
+      `;
+      radarContainer.appendChild(itemEl);
+    });
+
+    // 渲染复测队列
+    const d2Box = document.getElementById('day2-queue-box');
+    d2Box.innerHTML = '';
+    if (data.review_queue.day2.length === 0) {
+      d2Box.innerHTML = '<span style="font-size: 0.75rem; color: #94a3b8;">暂无薄弱失误节点</span>';
+    } else {
+      data.review_queue.day2.forEach(q => {
+        const span = document.createElement('span');
+        span.className = 'review-tag';
+        span.style.background = '#fef3c7';
+        span.style.borderColor = '#fde68a';
+        span.style.color = '#92400e';
+        span.textContent = `${q.topic_name} (首错攻坚)`;
+        d2Box.appendChild(span);
+      });
+    }
+
+    const d7Box = document.getElementById('day7-queue-box');
+    d7Box.innerHTML = '';
+    if (data.review_queue.day7.length === 0) {
+      d7Box.innerHTML = '<span style="font-size: 0.75rem; color: #94a3b8;">暂无待锁定祖先节点</span>';
+    } else {
+      data.review_queue.day7.forEach(q => {
+        const span = document.createElement('span');
+        span.className = 'review-tag';
+        span.style.background = '#dcfce7';
+        span.style.borderColor = '#bbf7d0';
+        span.style.color = '#166534';
+        span.textContent = `${q.topic_name} (防遗忘)`;
+        d7Box.appendChild(span);
+      });
+    }
+
+  } catch (err) {
+    console.error('Failed to update dashboard:', err);
+  }
+}
+
+// 导出自适应三件套
+async function exportAdaptivePacks() {
+  if (!currentSessionId) return;
+  try {
+    const res = await fetch(`/api/session/export?session_id=${currentSessionId}`, { method: 'POST' });
+    const data = await res.json();
+    exportDataCache = data;
+
+    document.getElementById('export-dir-path').textContent = data.output_dir;
+    showExportTab('student');
+    document.getElementById('export-modal').classList.add('open');
+  } catch (err) {
+    console.error('Failed to export adaptive packs:', err);
+    alert('导出三件套失败，请检查网络或后端日志。');
+  }
+}
+
+let currentModalTab = 'student';
+
+function showExportTab(tab) {
+  if (!exportDataCache) return;
+  currentModalTab = tab;
+  const iframe = document.getElementById('preview-iframe');
+  
+  // 更新选项卡高亮样式
+  const btnSt = document.getElementById('btn-view-student');
+  const btnTc = document.getElementById('btn-view-teacher');
+  const btnDb = document.getElementById('btn-view-dash');
+  [btnSt, btnTc, btnDb].forEach(b => {
+    if (b) {
+      b.style.background = '#ffffff';
+      b.style.color = '#475569';
+      b.style.borderColor = '#cbd5e1';
+    }
+  });
+
+  if (tab === 'student') {
+    iframe.srcdoc = exportDataCache.student_html;
+    document.getElementById('modal-title').textContent = '📄 自适应训练三件套：01 学生训练留白版';
+    if (btnSt) { btnSt.style.background = '#0f6e62'; btnSt.style.color = '#ffffff'; btnSt.style.borderColor = '#0f6e62'; }
+  } else if (tab === 'teacher') {
+    iframe.srcdoc = exportDataCache.teacher_html;
+    document.getElementById('modal-title').textContent = '📋 自适应训练三件套：02 教师错因诊断与解析版';
+    if (btnTc) { btnTc.style.background = '#0f6e62'; btnTc.style.color = '#ffffff'; btnTc.style.borderColor = '#0f6e62'; }
+  } else {
+    iframe.srcdoc = exportDataCache.dashboard_html;
+    document.getElementById('modal-title').textContent = '📊 自适应训练三件套：03 学生学情追踪看板版';
+    if (btnDb) { btnDb.style.background = '#0f6e62'; btnDb.style.color = '#ffffff'; btnDb.style.borderColor = '#0f6e62'; }
+  }
+}
+
+function closeModal() {
+  document.getElementById('export-modal').classList.remove('open');
+}
+
+// ==================== Action 3: 试卷考点直出 35 分钟巩固卷核心逻辑 ====================
+let cachedExamPointsFile = null;
+let cachedExamPointsData = null;
+let analyzerExportResultCache = null;
+
+// 顶部快捷导航：平滑滚动并高亮聚焦考点导出卡片
+function focusExamAnalyzerCard() {
+  const card = document.getElementById('card-exam-analyzer');
+  if (!card) return;
+  card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  card.classList.add('highlight');
+  setTimeout(() => {
+    card.classList.remove('highlight');
+  }, 1800);
+}
+
+// 初始化拖拽上传与文件选择监听
+function initExamDropZone() {
+  const dropzone = document.getElementById('exam-dropzone');
+  const fileInput = document.getElementById('exam-file-input');
+  if (!dropzone || !fileInput) return;
+
+  // 点击触发浏览文件
+  dropzone.addEventListener('click', (e) => {
+    if (e.target !== fileInput) {
+      fileInput.click();
+    }
+  });
+
+  fileInput.addEventListener('change', (e) => {
+    if (e.target.files && e.target.files.length > 0) {
+      handleExamFileSelect(e.target.files[0]);
+    }
+  });
+
+  // 阻止默认拖拽行为
+  ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+    dropzone.addEventListener(eventName, (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+    }, false);
+  });
+
+  // 悬停视觉反馈
+  ['dragenter', 'dragover'].forEach(eventName => {
+    dropzone.addEventListener(eventName, () => {
+      dropzone.classList.add('dragover');
+    }, false);
+  });
+
+  ['dragleave', 'drop'].forEach(eventName => {
+    dropzone.addEventListener(eventName, () => {
+      dropzone.classList.remove('dragover');
+    }, false);
+  });
+
+  // 处理文件释放放置
+  dropzone.addEventListener('drop', (e) => {
+    const dt = e.dataTransfer;
+    if (dt && dt.files && dt.files.length > 0) {
+      handleExamFileSelect(dt.files[0]);
+    }
+  });
+}
+
+// 处理选中的 exam_points.json 文件
+function handleExamFileSelect(file) {
+  if (!file) return;
+  if (!file.name.toLowerCase().endsWith('.json')) {
+    alert('请选择以 .json 结尾的试卷考点分析文件 (如 exam_points.json)！');
+    return;
+  }
+
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const parsed = JSON.parse(e.target.result);
+      cachedExamPointsData = parsed;
+      cachedExamPointsFile = file;
+      renderExamPointsPreview(file.name, parsed);
+    } catch (err) {
+      console.error('Failed to parse exam_points.json:', err);
+      alert('文件内容不是合法的 JSON 格式，请检查试卷考点分析文件！');
+    }
+  };
+  reader.onerror = function() {
+    alert('读取文件失败，请重新选择！');
+  };
+  reader.readAsText(file, 'utf-8');
+}
+
+// 实时提取并预览薄弱考点列表
+function renderExamPointsPreview(fileName, data) {
+  const dropzoneText = document.getElementById('dropzone-text');
+  const previewPanel = document.getElementById('exam-preview-panel');
+  const pointsTitle = document.getElementById('preview-points-title');
+  const tagsContainer = document.getElementById('preview-weak-tags');
+  const btnGen = document.getElementById('btn-generate-exam-pack');
+
+  // 结构化抽取考点
+  let extracted = [];
+  if (data && typeof data === 'object') {
+    if (Array.isArray(data.chapters)) {
+      data.chapters.forEach(ch => {
+        const chName = ch.chapter_name || ch.name || '';
+        if (Array.isArray(ch.exam_points)) {
+          ch.exam_points.forEach(ep => {
+            extracted.push({ ...ep, chapter_name: chName });
+          });
+        }
+      });
+    } else if (Array.isArray(data.exam_points)) {
+      extracted = [...data.exam_points];
+    } else if (Array.isArray(data.weak_points)) {
+      extracted = [...data.weak_points];
+    } else if (Array.isArray(data)) {
+      extracted = [...data];
+    }
+  }
+
+  const count = extracted.length;
+  const fileSizeKb = cachedExamPointsFile ? (cachedExamPointsFile.size / 1024).toFixed(1) : '0';
+  dropzoneText.innerHTML = `
+    <span style="color:#1e40af; font-weight:700;">📄 ${fileName}</span>
+    <div style="font-size:0.72rem; color:#059669; margin-top:2px;">✅ 考点解析就绪 (${fileSizeKb} KB)</div>
+  `;
+
+  previewPanel.style.display = 'block';
+  pointsTitle.textContent = `🎯 已识别 ${count} 处细化考点与薄弱点`;
+
+  // 排序考点：高频与高错误率优先
+  extracted.sort((a, b) => {
+    const errA = a.error_rate || (a.score_rate != null ? (1 - a.score_rate) : 0);
+    const errB = b.error_rate || (b.score_rate != null ? (1 - b.score_rate) : 0);
+    const freqA = a.frequency || 1;
+    const freqB = b.frequency || 1;
+    return (errB * 50 + freqB * 10) - (errA * 50 + freqA * 10);
+  });
+
+  tagsContainer.innerHTML = '';
+  if (extracted.length === 0) {
+    tagsContainer.innerHTML = '<span style="font-size:0.75rem; color:#94a3b8;">未检测到显式考点，出卷时将自动匹配初中核心母题。</span>';
+  } else {
+    // 呈现前 6 个核心考点
+    const topList = extracted.slice(0, 6);
+    topList.forEach(pt => {
+      const tag = document.createElement('span');
+      const isHigh = (pt.frequency && pt.frequency > 1) || (pt.error_rate && pt.error_rate > 0.4);
+      tag.className = `weak-point-tag ${isHigh ? 'high-freq' : ''}`;
+      const name = pt.name || pt.title || '核心考点';
+      const freqText = pt.frequency ? ` (${pt.frequency}次)` : '';
+      tag.textContent = `🎯 ${name}${freqText}`;
+      tag.title = `${pt.chapter || pt.chapter_name || ''} - ${name}`;
+      tagsContainer.appendChild(tag);
+    });
+    if (extracted.length > 6) {
+      const more = document.createElement('span');
+      more.className = 'weak-point-tag';
+      more.style.background = '#f1f5f9';
+      more.style.color = '#64748b';
+      more.textContent = `+${extracted.length - 6} 更多考点`;
+      tagsContainer.appendChild(more);
+    }
+  }
+
+  btnGen.disabled = false;
+  btnGen.style.opacity = '1';
+  btnGen.innerHTML = '⚡ 一键直出 35 分钟巩固卷';
+}
+
+// 清除选择的考点文件
+function clearExamFile(event) {
+  if (event) event.stopPropagation();
+  cachedExamPointsFile = null;
+  cachedExamPointsData = null;
+  document.getElementById('exam-file-input').value = '';
+  document.getElementById('dropzone-text').innerHTML = `
+    <strong>拖拽 exam_points.json 到此处</strong>
+    <div style="font-size: 0.72rem; color: #64748b; margin-top: 2px;">或点击浏览本地文件</div>
+  `;
+  document.getElementById('exam-preview-panel').style.display = 'none';
+  document.getElementById('exam-pack-result').style.display = 'none';
+  const statusEl = document.getElementById('exam-pack-status');
+  statusEl.style.display = 'none';
+}
+
+// 触发生成 35 分钟变式巩固试卷三件套
+async function generateExamAnalyzerPack() {
+  if (!cachedExamPointsFile && !cachedExamPointsData) {
+    alert('请先拖拽或上传 math-exam-analyzer 输出的 exam_points.json 文件！');
+    const dropzone = document.getElementById('exam-dropzone');
+    dropzone.classList.add('dragover');
+    setTimeout(() => dropzone.classList.remove('dragover'), 1000);
+    return;
+  }
+
+  const profile = document.getElementById('exam-profile-select').value;
+  const timeBudget = document.getElementById('exam-time-budget').value;
+  const btn = document.getElementById('btn-generate-exam-pack');
+  const statusEl = document.getElementById('exam-pack-status');
+  const resultPanel = document.getElementById('exam-pack-result');
+
+  btn.disabled = true;
+  btn.style.opacity = '0.7';
+  btn.innerHTML = '<span class="spinner-icon">⏳</span> 正在靶向组卷并生成三件套...';
+
+  statusEl.style.display = 'block';
+  statusEl.style.color = '#2563eb';
+  statusEl.innerHTML = '🔄 步骤 1/3: 甄别试卷高频薄弱考点 → 步骤 2/3: 匹配 1600+ 题库五段式变式母题 → 步骤 3/3: 渲染三件套文档...';
+
+  try {
+    const formData = new FormData();
+    if (cachedExamPointsFile) {
+      formData.append('file', cachedExamPointsFile);
+    } else {
+      formData.append('exam_points', JSON.stringify(cachedExamPointsData));
+    }
+    formData.append('profile', profile);
+    formData.append('time_budget_minutes', timeBudget);
+
+    const res = await fetch(`/api/exam-analyzer/export-pack?profile=${encodeURIComponent(profile)}`, {
+      method: 'POST',
+      body: formData
+    });
+
+    if (!res.ok) {
+      const errJson = await res.json().catch(() => ({}));
+      throw new Error(errJson.detail || `HTTP 错误 ${res.status}`);
+    }
+
+    const data = await res.json();
+    analyzerExportResultCache = data;
+    exportDataCache = data; // 兼容全局三件套模态框
+
+    // 呈现成功结果
+    statusEl.style.display = 'block';
+    statusEl.style.color = '#059669';
+    statusEl.textContent = '✅ 生成成功！三件套已安全就绪，支持一键下载与在线预览。';
+
+    resultPanel.style.display = 'block';
+    const profileNames = {
+      'beijing_100': '北京 100 分',
+      'national_120': '全国通用 120 分',
+      'provinces_150': '大省 150 分'
+    };
+    document.getElementById('result-profile-badge').textContent = profileNames[profile] || profile;
+    const qCount = (data.selected_questions && data.selected_questions.length) || 5;
+    document.getElementById('result-summary-text').textContent =
+      `已针对核心薄弱考点生成 ${qCount} 道靶向变式题，耗时预计 ${data.time_budget_minutes || 35} 分钟。`;
+
+    btn.disabled = false;
+    btn.style.opacity = '1';
+    btn.innerHTML = '⚡ 重新生成巩固卷';
+
+  } catch (err) {
+    console.error('Failed to export analyzer pack:', err);
+    statusEl.style.display = 'block';
+    statusEl.style.color = '#dc2626';
+    statusEl.textContent = `❌ 出卷失败: ${err.message}`;
+    btn.disabled = false;
+    btn.style.opacity = '1';
+    btn.innerHTML = '⚡ 重试生成巩固卷';
+  }
+}
+
+// 下载三件套中指定文件
+function downloadAnalyzerFile(fileKey) {
+  if (!analyzerExportResultCache) {
+    alert('暂无生成的试卷文件，请先点击生成！');
+    return;
+  }
+  const dlLinks = analyzerExportResultCache.download_links || {};
+  let targetUrl = dlLinks[fileKey];
+
+  if (!targetUrl && analyzerExportResultCache.files) {
+    const relPath = analyzerExportResultCache.files[fileKey];
+    if (relPath) {
+      targetUrl = `/api/export-pack/download?file=${encodeURIComponent(relPath)}`;
+    }
+  }
+
+  if (!targetUrl) {
+    alert(`未能找到 ${fileKey} 的下载链接！`);
+    return;
+  }
+
+  triggerBrowserDownload(targetUrl);
+}
+
+// 触发浏览器静默/原生下载
+function triggerBrowserDownload(url) {
+  const link = document.createElement('a');
+  link.href = url;
+  link.setAttribute('download', '');
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}
+
+// 一键下载全部三件套 (HTML 格式)
+function downloadAllAnalyzerFiles() {
+  if (!analyzerExportResultCache) return;
+  const keys = ['student_html', 'teacher_html', 'dashboard_html'];
+  keys.forEach((k, idx) => {
+    setTimeout(() => {
+      downloadAnalyzerFile(k);
+    }, idx * 300);
+  });
+}
+
+// 预览试卷分析直出的三件套版本
+function previewAnalyzerFile(tab) {
+  if (!analyzerExportResultCache) return;
+  currentModalTab = tab;
+  exportDataCache = analyzerExportResultCache;
+
+  document.getElementById('export-dir-path').textContent = analyzerExportResultCache.output_dir || 'output/adaptive_packs';
+  showExportTab(tab);
+  document.getElementById('export-modal').classList.add('open');
+}
+
+// 模态框底部“下载当前文件”
+function downloadCurrentModalFile() {
+  if (!exportDataCache) return;
+  const mapKey = `${currentModalTab}_html`;
+  if (analyzerExportResultCache && analyzerExportResultCache === exportDataCache) {
+    downloadAnalyzerFile(mapKey);
+  } else if (exportDataCache.download_links && exportDataCache.download_links[mapKey]) {
+    triggerBrowserDownload(exportDataCache.download_links[mapKey]);
+  } else if (exportDataCache.files && exportDataCache.files[mapKey]) {
+    triggerBrowserDownload(`/api/export-pack/download?file=${encodeURIComponent(exportDataCache.files[mapKey])}`);
+  } else {
+    // 兜底下载当前 iframe 内容
+    const iframe = document.getElementById('preview-iframe');
+    const content = iframe.srcdoc;
+    if (content) {
+      const blob = new Blob([content], { type: 'text/html;charset=utf-8' });
+      const blobUrl = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = blobUrl;
+      link.download = `${currentModalTab}_practice_pack.html`;
+      link.click();
+      URL.revokeObjectURL(blobUrl);
+    }
+  }
+}
+
+// ------------------ P1-2: 监护人隐私授权与会话数据擦除逻辑 ------------------
+let isPrivacyModalMandatory = false;
+
+function openPrivacyModal(mandatory = false) {
+  isPrivacyModalMandatory = mandatory;
+  const modal = document.getElementById('guardian-privacy-modal');
+  const chk = document.getElementById('chk-guardian-consent');
+  const btn = document.getElementById('btn-privacy-agree');
+  const hasConsented = localStorage.getItem('cn_math_guardian_consent') === 'true';
+
+  chk.checked = hasConsented;
+  onConsentCheckChange(hasConsented);
+
+  modal.classList.add('open');
+}
+
+function closePrivacyModal() {
+  document.getElementById('guardian-privacy-modal').classList.remove('open');
+}
+
+function onConsentCheckChange(isChecked) {
+  const btn = document.getElementById('btn-privacy-agree');
+  if (isChecked) {
+    btn.disabled = false;
+    btn.style.opacity = '1';
+    btn.style.cursor = 'pointer';
+  } else {
+    btn.disabled = true;
+    btn.style.opacity = '0.5';
+    btn.style.cursor = 'not-allowed';
+  }
+}
+
+async function onAcceptConsent() {
+  const chk = document.getElementById('chk-guardian-consent');
+  if (!chk.checked) return;
+
+  const nowIso = new Date().toISOString();
+  localStorage.setItem('cn_math_guardian_consent', 'true');
+  localStorage.setItem('cn_math_guardian_consent_time', nowIso);
+
+  // 向后端登记知情同意记录
+  try {
+    await fetch('/api/privacy/consent', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        session_id: currentSessionId,
+        guardian_name: '法定监护人',
+        agreed_terms_version: '2026.1',
+        is_guardian_confirmed: true,
+        timestamp: nowIso
+      })
+    });
+  } catch (err) {
+    console.warn('Privacy consent remote record notice:', err);
+  }
+
+  closePrivacyModal();
+
+  // 若尚未初始化测评，立即开启
+  if (!currentSessionId) {
+    await initSession();
+  }
+}
+
+function onDeclineConsent() {
+  if (isPrivacyModalMandatory) {
+    alert('根据《个人信息保护法》不满 14 周岁未成年人特别保护要求，开启认知自适应测评必须由法定监护人知情同意。\n\n如暂不同意，测评将处于待机状态，您可随时点击右上角「🔒 监护人授权」重新开启。');
+    closePrivacyModal();
+    document.getElementById('q-prompt-text').textContent = '⚠️ 测评待机中：未取得监护人隐私授权，无法记录作答与诊断数据。请点击右上角「🔒 监护人授权」完成授权后开始测评。';
+  } else {
+    closePrivacyModal();
+  }
+}
+
+// 一键物理擦除当前会话数据
+async function confirmEraseSession() {
+  const confirmMsg = 
+    '【⚠️ 物理级数据擦除确认】\n\n' +
+    '您确定要彻底擦除当前会话的全部数据吗？\n' +
+    '1. 本地存储的所有答题流水、微技能做题记录将彻底清空；\n' +
+    '2. 服务器数据库（SQLite）中的贝叶斯后验概率与诊断历史将被物理销毁；\n' +
+    '3. 此操作不可撤销，完全保障未成年人被遗忘权与数据删除权。\n\n' +
+    '点击「确定」立即执行物理擦除。';
+
+  if (!confirm(confirmMsg)) return;
+
+  try {
+    if (currentSessionId) {
+      await fetch('/api/privacy/erase', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          session_id: currentSessionId,
+          erase_exported_files: true
+        })
+      });
+    }
+
+    // 清理本地前端缓存
+    localStorage.removeItem('cn_math_current_session');
+    delayedBatchHistory = [];
+    currentQuestionData = null;
+    currentSessionId = null;
+    clearInterval(timerInterval);
+
+    alert('✅ 会话数据已完成物理级彻底擦除！系统即将为您初始化全新、清洁的自适应测评环境。');
+    await initSession();
+  } catch (err) {
+    console.error('Failed to erase session data:', err);
+    alert('擦除请求异常，请检查网络或后端服务连接状态。');
+  }
+}
+
+// 页面加载入口：优先进行监护人隐私授权核验，并初始化考点拖拽卡片
+function checkAndInitApp() {
+  initExamDropZone();
+  const hasConsented = localStorage.getItem('cn_math_guardian_consent') === 'true';
+  if (!hasConsented) {
+    openPrivacyModal(true);
+  } else {
+    initSession();
+  }
+}
+
+window.addEventListener('DOMContentLoaded', checkAndInitApp);
+</script>
+</body>
+</html>

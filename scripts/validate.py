@@ -24,6 +24,7 @@ TOPICS_PATH = os.path.join(ROOT, "data", "topics.json")
 DEPS_PATH = os.path.join(ROOT, "data", "dependencies.json")
 STANDARDS_PATH = os.path.join(ROOT, "data", "cn-curriculum-standards.json")
 QUESTIONS_PATH = os.path.join(ROOT, "data", "questions.json")
+SLICED_PATH = os.path.join(ROOT, "data", "sliced_mother_questions.json")
 STRICT_STANDARDS = os.environ.get("STRICT_STANDARDS") == "1"
 
 MATH_DOMAINS = {"数与代数", "图形与几何", "统计与概率", "综合与实践"}
@@ -855,8 +856,10 @@ def report_standards(ids, std_items, cited, empty_core):
 
 Q_DIFFICULTIES = ("basic", "standard", "advanced")
 Q_TYPES = ("numeric", "choice", "short", "self")
+Q_VARIATION_TYPES = ("conceptual", "procedural", "inverse", "integrated")
 Q_FIELDS = {"id", "topicId", "difficulty", "type", "prompt", "answer", "choices", "accept",
-            "explanation", "verify", "unordered", "fixed_from_source", "figure", "hideChoiceText", "percent"}
+            "explanation", "verify", "unordered", "fixed_from_source", "figure", "hideChoiceText", "percent",
+            "skills", "variation_type"}
 Q_ID_RE = re.compile(r"^((?:cnm_(?:p|h)?|cne_[pjh]|cnp_h?|cnc_p)\d{3,})_q([1-9]\d*)$")
 NUM_RE = re.compile(r"^-?\d+(?:\.\d+)?(?:/\d+(?:\.\d+)?)?$")
 MIN_QUESTIONS_PER_TOPIC = 3
@@ -927,6 +930,14 @@ def question_errors(questions, topics_by_id, require_coverage=True):
             errs.append("%s difficulty 取值非法：%r" % (w, diff))
         if nonempty_str(typ) and typ not in Q_TYPES:
             errs.append("%s type 取值非法：%r" % (w, typ))
+        if "variation_type" in q:
+            vt = q["variation_type"]
+            if not nonempty_str(vt) or vt not in Q_VARIATION_TYPES:
+                errs.append("%s variation_type 取值非法：%r（应为 %s 之一）" % (w, vt, " / ".join(Q_VARIATION_TYPES)))
+        if "skills" in q:
+            sks = q["skills"]
+            if not (isinstance(sks, list) and len(sks) > 0 and all(nonempty_str(x) for x in sks)):
+                errs.append("%s skills 必须是非空字符串数组" % w)
         if "accept" in q:
             acc = q["accept"]
             if not (isinstance(acc, list) and all(nonempty_str(x) for x in acc)):
@@ -1054,6 +1065,83 @@ def check_aliases(ids):
             err("别名 %s 缺少原名称 name" % key)
 
 
+def check_sliced_questions(ids):
+    if not os.path.exists(SLICED_PATH):
+        print("\n切片母题库：未找到 data/sliced_mother_questions.json，跳过")
+        return
+    data = load(SLICED_PATH)
+    if data is None:
+        err("切片母题库：无法解析 data/sliced_mother_questions.json")
+        return
+    items = data.get("items", [])
+    if not items:
+        err("切片母题库：items 列表为空")
+        return
+
+    valid_variation_types = {"conceptual", "procedural", "inverse", "integrated"}
+    valid_difficulties = {"basic", "standard", "advanced"}
+    required_hints = {"H0", "H1", "H2", "H3", "H4"}
+
+    timed_count = 0
+    for idx, item in enumerate(items):
+        qid = item.get("id")
+        if not qid:
+            err("切片母题库：第 %d 项缺少 id" % idx)
+        skills = item.get("skills")
+        if not skills or not isinstance(skills, list):
+            err("切片母题库：%s 缺少有效 skills 列表" % qid)
+        var_type = item.get("variation_type")
+        if var_type not in valid_variation_types:
+            err("切片母题库：%s variation_type=%s 非法，应为 %s" % (qid, var_type, valid_variation_types))
+        diff = item.get("difficulty")
+        if diff not in valid_difficulties:
+            err("切片母题库：%s difficulty=%s 非法，应为 %s" % (qid, diff, valid_difficulties))
+        hints = item.get("hints", {})
+        missing_hints = required_hints - set(hints.keys())
+        if missing_hints:
+            err("切片母题库：%s 缺少提示阶梯: %s" % (qid, missing_hints))
+        if not item.get("prompt"):
+            err("切片母题库：%s prompt 为空" % qid)
+        if "time_limit_sec" in item:
+            timed_count += 1
+            if not isinstance(item["time_limit_sec"], (int, float)) or item["time_limit_sec"] <= 0:
+                err("切片母题库：%s time_limit_sec 非法: %s" % (qid, item["time_limit_sec"]))
+
+    # 题库质量提升方案 WP0：以真实质量分布替代原“100% 合规”计数结论（原结论只核验了字段存在性）
+    n_ph = sum(1 for it in items if it.get("content_quality") == "placeholder")
+    print("\n切片母题库（旧结构）：共 %d 条，字段存在性检查完成（skills / 难度 / 变式 / H0-H4 / prompt），"
+          "含 %d 道限时题；其中 placeholder %d 条（默认排除）。注意：本项不核验答案正确性。" % (
+              len(items), timed_count, n_ph))
+    check_sliced_questions_v3()
+
+
+def check_sliced_questions_v3():
+    """WP0：若已生成 data/sliced_questions_v3.json，则按 schemas/slice.schema.json 逐条校验并与旧库对账。"""
+    v3_path = os.path.join(ROOT, "data", "sliced_questions_v3.json")
+    if not os.path.exists(v3_path):
+        print("切片题库 v3：未生成（运行 scripts/migrate_slices_v3.py），跳过逐条校验")
+        return
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import validate_slices
+    except Exception as e:  # 校验脚本缺失不应拖垮其余检查
+        print("切片题库 v3：无法加载 validate_slices（%s），跳过" % e)
+        return
+    r = validate_slices.validate_file(v3_path=v3_path, legacy_path=SLICED_PATH)
+    for e in r["errors"][:50]:
+        err("切片题库 v3：%s" % e)
+    if len(r["errors"]) > 50:
+        err("切片题库 v3：其余 %d 条结构错误省略，运行 scripts/validate_slices.py 查看" % (len(r["errors"]) - 50))
+    for w in r["warnings"]:
+        print("切片题库 v3 警告：%s" % w)
+    s = r["stats"]
+    st = s["by_status"]
+    print("切片题库 v3：逐条 Schema 校验 %d 条，错误 %d；retired %d / draft %d / usable %d / verified %d；"
+          "活跃池 %d 条中无阻断问题 %d 条，可自动判分 %d 条。" % (
+              s["total"], len(r["errors"]), st.get("retired", 0), st.get("draft", 0), st.get("usable", 0),
+              st.get("verified", 0), s["active"], s["clean_active"], s["gradable"]))
+
+
 def main():
     topics = load(TOPICS_PATH)
     deps = load(DEPS_PATH)
@@ -1090,6 +1178,7 @@ def main():
             report_questions(qstats, ids)
     else:
         print("\n题库：未找到 data/questions.json，跳过")
+    check_sliced_questions(ids)
     print()
     if errors:
         for e in errors:

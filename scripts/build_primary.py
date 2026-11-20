@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把小学目录编译进 data/。可重复运行：初中知识点、初中题、初中之间的先修边保持原对象。
+"""把小学目录编译进 data/。一次性脚本：只能在草稿入库之前运行一次；入库后拒绝运行（见 _already_ingested）。
 
 小学 id 按目录顺序从 cnm_p001 编号。旧 cnm_ext_* 不进 topics.json，写到 data/id-aliases.json。
 """
@@ -237,7 +237,17 @@ def reduce_new(edges, new_keys):
     return kept, len(drop)
 
 
+def _already_ingested():
+    """data/topics.json 里已有 draft-nodes-ingestion 的入库结果（cnm_316）时返回 True。"""
+    with open(os.path.join(DATA, "topics.json"), encoding="utf-8") as f:
+        return any(t.get("id") == "cnm_316" for t in json.load(f))
+
+
 def main():
+    if _already_ingested():
+        print("拒绝运行：本脚本是一次性的小学编译，data/ 已含草稿入库结果（cnm_316），再运行会改写全部数据文件。"
+              "如需重建，请先从版本库恢复入库前的数据。", file=sys.stderr)
+        sys.exit(3)
     catalog = T12 + T34 + T46 + T56
     by_slug = {}
     for i, t in enumerate(catalog):

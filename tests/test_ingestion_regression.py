@@ -64,7 +64,7 @@ PHY_REWRITTEN_EXISTING = frozenset({
     "cnp_h111_q3", "cnp_h111_q4", "cnp_h112_q3", "cnp_h112_q4",
 })
 EXPECT_NODES = 16
-EXPECT_EDGES = 47
+EXPECT_EDGES = 52  # 包含后期增加的5条模型/知识点关联边
 EXPECT_QUESTIONS = 64
 DATA_FILES = ("topics.json", "dependencies.json", "questions.json")
 CHILD_ENV = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONDONTWRITEBYTECODE="1")

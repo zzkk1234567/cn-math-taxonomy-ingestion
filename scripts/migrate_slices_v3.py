@@ -1,0 +1,367 @@
+# -*- coding: utf-8 -*-
+"""
+migrate_slices_v3.py — 切片题库 v2.x → v3 统一结构迁移（题库质量提升方案 WP0，非破坏式）
+
+只读 data/sliced_mother_questions.json，生成 data/sliced_questions_v3.json：
+  * 6 种来源字段变体统一为 schemas/slice.schema.json 定义的单一结构；
+  * status 初值只由 content_quality 推出（placeholder → draft，其余 → usable）。
+    WP0 不退役、不改题面内容，退役与修复分别由 WP1~WP7 完成；
+  * issues 是确定性规则检出的问题标记（只标记、不修复），作为后续工作包的待办清单；
+  * 旧字段中无法归入统一结构的，原样保存在 legacy 下，迁移无损；
+  * 输出不含时间戳，同一输入重复运行结果字节级一致，便于 diff 与冻结。
+
+原文件保持不动：现有 11 个下游模块（含 GATE-00 PASS 0.5）继续读取旧结构，
+待各工作包完成、下游切换后再决定旧文件去留。
+
+用法（在 cn-math-taxonomy 目录下）：
+  python scripts/migrate_slices_v3.py --backup     # 先备份原文件（记录 SHA-256），再生成 v3
+  python scripts/migrate_slices_v3.py              # 只生成 v3
+  python scripts/migrate_slices_v3.py --dry-run    # 只打印统计，不写任何文件
+"""
+import argparse
+import datetime
+import hashlib
+import json
+import os
+import re
+import shutil
+import sys
+from collections import Counter, defaultdict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+LEGACY_PATH = os.path.join(DATA, "sliced_mother_questions.json")
+V3_PATH = os.path.join(DATA, "sliced_questions_v3.json")
+DECISIONS_DIR = os.path.join(DATA, "slice_decisions")
+WORKSPACE_ROOT = os.path.dirname(ROOT)  # 子模块上一级（根仓库 .gitignore 已排除 backups/）
+BACKUP_DIR = os.path.join(WORKSPACE_ROOT, "backups", "slices")
+SCHEMA_VERSION = "3.0.0"
+
+# ---- 问题标记 -------------------------------------------------------------
+ISSUE_LIST = [
+    "placeholder_answer",          # 答案/解析为占位模板句
+    "heading_only",                # 题干只是“考向N …”之类的标题，不是题
+    "template_stem",               # 几何模型泛化模板题，题干条件不确定、无唯一答案
+    "lost_superscript_suspect",    # 疑似上标丢失（3.6×105、x2+…），数学内容可能错误
+    "formula_lost_suspect",        # 疑似公式对象丢失（“（）÷（）”“反比例函数（x＜0）”“A（﹣4，）”）
+    "ocr_garbage_suspect",         # 疑似 OCR 乱码
+    "needs_figure",                # 题干写“如图”但无任何配图
+    "answer_equals_solution",      # answer 与 explanation 完全相同，没有简洁最终答案
+    "options_unparsed",            # 题干含 A~D 选项但 options 未结构化
+    "duplicate_stem",              # 归一化题干与其他条目重复
+    "generic_hints",               # H0~H4 为多题共用模板，与本题无关
+    "model_topic_mismatch_suspect",  # 模型与所属专题明显不符（查表标注副作用）
+]
+# 出现即不得进入练习/判分池的问题（WP10 GATE-13 --strict 使用）
+BLOCKING_ISSUES = {
+    "placeholder_answer", "heading_only", "template_stem",
+    "lost_superscript_suspect", "formula_lost_suspect", "ocr_garbage_suspect",
+    "needs_figure",
+}
+GENERIC_HINT_MIN_SHARE = 5  # 同一套提示被 ≥5 条题目共用即视为通用模板
+
+IMG_MD = re.compile(r"!\[[^\]]*\]\([^)]*\)")
+HEADING = re.compile(r"^(考向|题型|类型|模型|专题|方法|考点)\s*[\d一二三四五六七八九十]*")
+LOST_SUP = re.compile(r"×10\d{1,2}(?!\d)|[a-z]2\+|x2[＝=+\-]")
+# 公式对象（OMML/OLE）被抽取丢弃后留下的空壳；只判题干（去掉配图标记后），这是下限估计
+FORMULA_LOST = re.compile(
+    r"[÷×+＋\-－=＝]\s*（）|（）\s*[÷×+＋\-－=＝]"                      # （）÷（）
+    r"|其中\s*[a-zA-Z]\s*[，,]\s*[a-zA-Z]?\s*[．.]"                      # 其中a，b．
+    r"|(反比例函数|一次函数|二次函数|抛物线|直线)\s*（\s*[xk]\s*[＜<>＞≠]"  # 反比例函数（x＜0）
+    r"|[＝=]\s*[，。,．]"                                                 # 原式＝，
+    r"|[A-Z]\s*（\s*[^，,（）]{0,6}[，,]\s*）"                            # A（﹣4，）
+)
+GARBAGE = re.compile(r"[\ufffd□]|\?\?|[\u0400-\u04ff]{2,}|(?:\b[lI1]\s){3,}")
+OPTIONS = re.compile(r"A[．.、]\s*.+B[．.、].+C[．.、].+D[．.、]", re.S)
+PUNCT = re.compile(r"[\s\u3000，。、；：？！“”‘’（）《》【】…—·,.;:?!\"'()\[\]{}<>_＿]+")
+LEADING_NO = re.compile(r"^\s*\d+\s*[．.、]")
+
+# (id 正则, extractor, label_source)；按顺序匹配
+EXTRACTORS = [
+    (r"^sliced_\d+yr_", "ten_year_pdf", "topic_lookup"),
+    (r"^sliced_bjzk_", "beijing_zhongkao", "topic_lookup"),
+    (r"^mother_hb_", "mother_handbook_ocr", "topic_lookup"),
+    (r"^sliced_geom_", "geometry_template", "topic_lookup"),
+    (r"^sliced_t\d+_ex\d+", "mother_topic_exercise", "topic_lookup"),
+    (r"^sliced_t\d+_m\d+", "mother_topic_example", "topic_lookup"),
+    (r"^sliced_micro_algebra_", "micro_algebra", "curated"),
+    (r"^sliced_q\d+_", "targeted_step", "curated"),
+]
+
+# 旧字段 → 统一结构时被“吸收”的键；其余键一律进入 legacy
+CONSUMED_KEYS = {
+    "id", "name", "prompt", "content", "answer", "explanation", "type",
+    "figures", "figure", "solution_figure", "difficulty", "variation_type", "hints",
+    "model_id", "skills", "source_file", "source", "source_type", "mother_source",
+    "topic_number", "topic_name", "chapter", "page", "mother_index", "sub_index", "sub_title",
+}
+
+
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def clean_text(s):
+    return IMG_MD.sub("", s or "").strip()
+
+
+def stem_hash(prompt):
+    t = clean_text(prompt)
+    t = LEADING_NO.sub("", t)
+    t = PUNCT.sub("", t)
+    return hashlib.sha256(t.encode("utf-8")).hexdigest()[:16]
+
+
+def as_int(v):
+    if v is None or v == "":
+        return None
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def as_str(v):
+    if v is None or v == "":
+        return None
+    return str(v)
+
+
+def classify_extractor(qid):
+    for pat, ext, src in EXTRACTORS:
+        if re.match(pat, qid):
+            return ext, src
+    return "other", "topic_lookup"
+
+
+def convert_item(it):
+    qid = it["id"]
+    extractor, label_source = classify_extractor(qid)
+    prompt = it.get("prompt") or it.get("content") or ""
+
+    figures = []
+    for f in (it.get("figures") or []):
+        if f and f not in figures:
+            figures.append(f)
+    if it.get("figure") and it["figure"] not in figures:
+        figures.append(it["figure"])
+    sol_figs = [it["solution_figure"]] if it.get("solution_figure") else []
+
+    legacy = {k: v for k, v in it.items() if k not in CONSUMED_KEYS}
+    legacy["type"] = it.get("type")
+    if "content" in it and it["content"] != it.get("prompt"):
+        legacy["content"] = it["content"]  # 当前数据中不存在此情况，保留以防无损性被破坏
+
+    hints = it.get("hints") or {}
+    hints = {k: str(hints.get(k, "")) for k in ("H0", "H1", "H2", "H3", "H4")}
+
+    cq = it.get("content_quality")
+    status = "draft" if cq == "placeholder" else "usable"
+
+    return {
+        "id": qid,
+        "status": status,
+        "issues": [],  # 由 annotate_issues 统一填写
+        "title": as_str(it.get("name")),
+        "prompt": prompt,
+        "options": None,
+        "answer_type": "choice" if it.get("type") == "choice" else "unknown",
+        "answer_final": None,
+        "answer_raw": it.get("answer"),
+        "gradable": False,
+        "solution": it.get("explanation"),
+        "figures": figures,
+        "solution_figures": sol_figs,
+        "needs_figure": False,
+        "difficulty": it.get("difficulty"),
+        "variation_type": it.get("variation_type"),
+        "hints": hints,
+        "labels": {
+            "model_id": it.get("model_id"),
+            "skills": list(it.get("skills") or []),
+            "label_source": label_source,
+        },
+        "provenance": {
+            "extractor": extractor,
+            "source_file": as_str(it.get("source_file")),
+            "source_name": as_str(it.get("source")),
+            "source_type": as_str(it.get("source_type")),
+            "mother_source": as_str(it.get("mother_source")),
+            "topic_number": as_str(it.get("topic_number")),
+            "topic_name": as_str(it.get("topic_name")),
+            "chapter": as_str(it.get("chapter")),
+            "page": as_int(it.get("page")),
+            "mother_index": as_int(it.get("mother_index")),
+            "sub_index": as_int(it.get("sub_index")),
+            "sub_title": as_str(it.get("sub_title")),
+        },
+        "dedup": {"stem_hash": stem_hash(prompt), "group_size": 1, "canonical_id": None},
+        "verify": {"method": None, "result": None, "at": None, "note": None},
+        "legacy": legacy,
+        "decisions": [],
+    }
+
+
+def annotate_issues(items):
+    """确定性规则打问题标记。只标记，不修改题面、答案与状态之外的任何内容。"""
+    hint_share = Counter(json.dumps(x["hints"], ensure_ascii=False, sort_keys=True) for x in items)
+    groups = Counter(x["dedup"]["stem_hash"] for x in items)
+    for x in items:
+        issues = set()
+        p = clean_text(x["prompt"])
+        text = (x["prompt"] or "") + (x["answer_raw"] or "")
+        if x["legacy"].get("content_quality") == "placeholder":
+            issues.add("placeholder_answer")
+        if HEADING.match(p) and len(p) < 40:
+            issues.add("heading_only")
+        if x["provenance"]["extractor"] == "geometry_template":
+            issues.add("template_stem")
+        if LOST_SUP.search(text):
+            issues.add("lost_superscript_suspect")
+        if FORMULA_LOST.search(p):
+            issues.add("formula_lost_suspect")
+        if GARBAGE.search(text):
+            issues.add("ocr_garbage_suspect")
+        if "如图" in (x["prompt"] or "") and not x["figures"] and "![" not in (x["prompt"] or ""):
+            x["needs_figure"] = True
+            issues.add("needs_figure")
+        if (x["answer_raw"] and x["answer_raw"] == x["solution"]
+                and "placeholder_answer" not in issues):
+            issues.add("answer_equals_solution")
+        if x["options"] is None and OPTIONS.search(p):
+            issues.add("options_unparsed")
+        n = groups[x["dedup"]["stem_hash"]]
+        x["dedup"]["group_size"] = n
+        if n > 1:
+            issues.add("duplicate_stem")
+        if hint_share[json.dumps(x["hints"], ensure_ascii=False, sort_keys=True)] >= GENERIC_HINT_MIN_SHARE:
+            issues.add("generic_hints")
+        if (x["labels"]["model_id"] == "model_linear_function_extremum"
+                and "一次函数" not in (x["provenance"]["topic_name"] or "")):
+            issues.add("model_topic_mismatch_suspect")
+        x["issues"] = [i for i in ISSUE_LIST if i in issues]
+
+
+def apply_decisions(items):
+    """重放 data/slice_decisions/*.json（按文件名排序）。
+
+    安全约束：每条决策必须声明 requires_issue，且目标条目当前确实带有该问题标记；
+    若旧库内容变化导致条件不再成立，迁移直接失败，而不是静默地把一道好题退役。
+    """
+    if not os.path.isdir(DECISIONS_DIR):
+        return []
+    by_id = {x["id"]: x for x in items}
+    applied = []
+    for name in sorted(os.listdir(DECISIONS_DIR)):
+        if not name.endswith(".json"):
+            continue
+        rel = "data/slice_decisions/" + name
+        with open(os.path.join(DECISIONS_DIR, name), encoding="utf-8") as f:
+            dec = json.load(f)
+        wp = dec["wp"]
+        n = 0
+        for d in dec["decisions"]:
+            x = by_id.get(d["id"])
+            if x is None:
+                raise SystemExit("[决策失败] %s：条目 %s 不存在" % (rel, d["id"]))
+            need = d.get("requires_issue")
+            if not need:
+                raise SystemExit("[决策失败] %s：%s 未声明 requires_issue" % (rel, d["id"]))
+            if need not in x["issues"]:
+                raise SystemExit("[决策失败] %s：%s 已不再带有 %s 标记，决策前提失效，请复核"
+                                 % (rel, d["id"], need))
+            x["status"] = d["set_status"]
+            x["decisions"].append({"wp": wp, "set_status": d["set_status"],
+                                   "reason": d["reason"], "file": rel})
+            n += 1
+        applied.append((rel, n))
+    return applied
+
+
+def build_counts(items):
+    return {
+        "total": len(items),
+        "by_status": dict(sorted(Counter(x["status"] for x in items).items())),
+        "by_issue": {i: sum(1 for x in items if i in x["issues"]) for i in ISSUE_LIST},
+    }
+
+
+def atomic_write_json(path, obj):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+def backup_legacy(src_sha, version):
+    os.makedirs(BACKUP_DIR, exist_ok=True)
+    name = "sliced_mother_questions.v%s.%s.json" % (version, src_sha[:12])
+    dst = os.path.join(BACKUP_DIR, name)
+    if not os.path.exists(dst):
+        shutil.copy2(LEGACY_PATH, dst)
+    dst_sha = sha256_file(dst)
+    if dst_sha != src_sha:
+        raise SystemExit("[备份失败] 备份文件 SHA-256 与原文件不一致：%s" % dst)
+    manifest_path = os.path.join(BACKUP_DIR, "MANIFEST.json")
+    manifest = []
+    if os.path.exists(manifest_path):
+        with open(manifest_path, encoding="utf-8") as f:
+            manifest = json.load(f)
+    if not any(m.get("sha256") == src_sha for m in manifest):
+        manifest.append({
+            "file": name,
+            "original": "cn-math-taxonomy/data/sliced_mother_questions.json",
+            "version": version,
+            "sha256": src_sha,
+            "size": os.path.getsize(dst),
+            "created_at": datetime.datetime.now().isoformat(timespec="seconds"),
+            "reason": "题库质量提升方案 WP0 迁移前基线备份",
+        })
+        atomic_write_json(manifest_path, manifest)
+    return dst
+
+
+def migrate(do_backup=False, dry_run=False):
+    src_sha = sha256_file(LEGACY_PATH)
+    with open(LEGACY_PATH, encoding="utf-8") as f:
+        legacy = json.load(f)
+    old_items = legacy["items"]
+    version = str(legacy.get("version"))
+
+    if do_backup and not dry_run:
+        dst = backup_legacy(src_sha, version)
+        print("[备份] %s  sha256=%s" % (dst, src_sha))
+
+    items = [convert_item(it) for it in old_items]
+    annotate_issues(items)
+    applied = apply_decisions(items)
+    for rel, n in applied:
+        print("[决策] %s：%d 条" % (rel, n))
+
+    # 无损性自检：每条旧记录的每个键要么被吸收，要么在 legacy 中
+    for it, x in zip(old_items, items):
+        lost = [k for k in it if k not in CONSUMED_KEYS and k not in x["legacy"]]
+        if lost:
+            raise SystemExit("[无损性失败] %s 丢失字段 %s" % (it["id"], lost))
+
+    declared_a, declared_b = legacy.get("total_sliced"), legacy.get("total_slices")
+    doc = {
+        "schema_version": SCHEMA_VERSION,
+        "schema": "schemas/slice.schema.json",
+        "generated_by": "scripts/migrate_slices_v3.py",
+        "source": {
+            "path": "data/sliced_mother_questions.json",
+            "sha256": src_sha,
+            "version": version,
+            "declared_total_sliced": declared_a,
+            "declared_total_slices": declared_b,
+            "actual_items": len(old_items),
+            "count_conflict": len({declared_a, declared_b, len(old_items)} - {None}) > 1,
+        },
+        "status_policy": {
+            "retired": "不是题或无法修复；检索、组卷、判�

@@ -11,3 +11,8 @@ __pycache__/
 PROMPT*.md
 chain.sh
 .cf-token-workers
+*.bak
+*.db
+output/
+temp_report.txt
+tags.txt

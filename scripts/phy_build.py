@@ -51,7 +51,7 @@ def load(name):
 
 
 def dump(name, data):
-    with open(os.path.join(ROOT, "data", name), "w", encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "data", name), "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
@@ -69,6 +69,27 @@ def _drop(items, key, rx):
     for it in items:
         (old if rx.match(str(it.get(key, ""))) else keep).append(it)
     return keep, old
+
+
+def _hit(rx, key):
+    return lambda it: rx.match(str(it.get(key, ""))) is not None
+
+
+def _place(items, groups):
+    """原位替换：属于某组的旧记录全部删除，该组的新记录放在该组第一条旧记录的位置；
+    旧数组里没有这一组时，新记录追加到末尾。组外的记录原样保留、相对顺序不变。"""
+    out, emitted = [], set()
+    for it in items:
+        g = next((i for i, (pred, _new) in enumerate(groups) if pred(it)), None)
+        if g is None:
+            out.append(it)
+        elif g not in emitted:
+            out.extend(groups[g][1])
+            emitted.add(g)
+    for i, (_pred, new) in enumerate(groups):
+        if i not in emitted:
+            out.extend(new)
+    return out
 
 
 def build_junior(math_ids, id_of, order, name_of):
@@ -199,14 +220,26 @@ def main():
             print("错误：" + e, file=sys.stderr)
         return 1
 
-    out_topics = topics + (J["topics"] if do_j else tj) + (S_["topics"] if do_s else ts)
-    out_deps = deps + (J["deps"] if do_j else dj) + (S_["deps"] if do_s else ds)
-    out_qs = questions + (J["qs"] if do_j else qj) + (S_["qs"] if do_s else qsr)
-    standards["items"] = keep_items + (J["std_items"] if do_j else sj) + (S_["std_items"] if do_s else ss)
+    tg = ([(_hit(JR_TOPIC, "id"), J["topics"])] if do_j else []) + ([(_hit(SR_TOPIC, "id"), S_["topics"])] if do_s else [])
+    dg = ([(_hit(JR_TOPIC, "topicId"), J["deps"])] if do_j else []) + ([(_hit(SR_TOPIC, "topicId"), S_["deps"])] if do_s else [])
+    qg = ([(_hit(JR_TOPIC, "id"), J["qs"])] if do_j else []) + ([(_hit(SR_TOPIC, "id"), S_["qs"])] if do_s else [])
+    sg = ([(lambda it: str(it.get("id", "")).startswith("cps-2022:"), J["std_items"])] if do_j else []) + ([(lambda it: str(it.get("id", "")).startswith("cps-hs-2017:"), S_["std_items"])] if do_s else [])
+    out_topics = _place(topics_all, tg)
+    out_deps = _place(deps_all, dg)
+    out_qs = _place(qs_all, qg)
+    standards["items"] = _place(items, sg)
     if do_j:
         standards["physics"] = STD_SOURCE
     if do_s:
         standards["physics_senior"] = phy_hs_build.STD_SOURCE
+    if do_s:
+        # 高中物理题由 phy_build 整体重建，配图不能丢：先在内存里挂上登记的配图并全部检查，有问题则不写任何文件
+        import phy_hs_figures  # noqa: E402
+        fig_problems = phy_hs_figures.attach(out_qs)
+        if fig_problems:
+            for p in fig_problems:
+                print("错误：图示自检：" + p, file=sys.stderr)
+            return 1
     dump("topics.json", out_topics)
     dump("dependencies.json", out_deps)
     dump("questions.json", out_qs)

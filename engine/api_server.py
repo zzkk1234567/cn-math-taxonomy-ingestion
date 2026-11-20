@@ -99,13 +99,24 @@ AI_GUARDRAIL_CONTRACT = {
     ]
 }
 
-# 允许跨域
+# 规范收紧 CORS 跨域配置：收敛为明确的本地安全来源，规避通配符 * 与 credentials 混用的安全违规与凭据泄露风险
+ALLOWED_ORIGINS = [
+    "http://127.0.0.1:8088",
+    "http://localhost:8088",
+    "http://127.0.0.1:3000",
+    "http://localhost:3000",
+    "http://127.0.0.1:5173",
+    "http://localhost:5173",
+    "http://127.0.0.1:8080",
+    "http://localhost:8080",
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=ALLOWED_ORIGINS,
     allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization", "X-Requested-With", "Accept"],
 )
 
 # 全局引擎单例
@@ -1176,16 +1187,17 @@ async def tutor_websocket_endpoint(websocket: WebSocket):
 
 
 # 挂载静态文件目录，支持在浏览器直接访问
+# [安全加固 P1] 严禁将 DATA_DIR 根目录直接静态暴露，彻底杜绝 sessions.db、题库真值 (questions.json) 等敏感数据外泄
 FIGURES_DIR = os.path.join(DATA_DIR, "figures")
 os.makedirs(FIGURES_DIR, exist_ok=True)
 if os.path.exists(FIGURES_DIR):
     app.mount("/figures", StaticFiles(directory=FIGURES_DIR), name="figures")
+    # 仅将 /data/figures 精准映射至配图目录，向前兼容现有页面同时切断父级敏感文件访问路径
+    app.mount("/data/figures", StaticFiles(directory=FIGURES_DIR), name="data_figures")
 if os.path.exists(DIAGNOSE_DIR):
     app.mount("/diagnose", StaticFiles(directory=DIAGNOSE_DIR, html=True), name="diagnose")
 if os.path.exists(ASSETS_DIR):
     app.mount("/assets", StaticFiles(directory=ASSETS_DIR), name="assets")
-if os.path.exists(DATA_DIR):
-    app.mount("/data", StaticFiles(directory=DATA_DIR), name="data")
 if os.path.exists(os.path.join(ROOT, "output")):
     app.mount("/output", StaticFiles(directory=os.path.join(ROOT, "output")), name="output")
 

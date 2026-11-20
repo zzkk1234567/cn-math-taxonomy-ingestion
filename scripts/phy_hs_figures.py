@@ -180,15 +180,17 @@ def write_preview(items, path, byid):
     print("预览", path, "共", len(items), "题")
 
 
-def main():
+def attach(questions):
+    """把登记的配图写进 questions（原地修改）。先检查全部登记题，有问题就一道都不写。
+
+    返回问题列表（空 = 全部通过）。phy_build.py 在写数据文件之前调用它，保证重建高中物理题后配图不丢。
+    """
     items = catalog()
     seen = set()
     for qid, _, _ in items:
         if qid in seen:
-            raise SystemExit("重复登记：" + qid)
+            return ["重复登记：" + qid]
         seen.add(qid)
-    with open(QUESTIONS, encoding="utf-8") as f:
-        questions = json.load(f)
     byid = {q["id"]: q for q in questions if isinstance(q, dict) and "id" in q}
     problems = []
     for qid, svg, extra in items:
@@ -204,25 +206,33 @@ def main():
         if re.search(r"AI\s*初稿|免费", svg):
             problems.append(qid + " 图里有不允许的文案")
     if problems:
+        return problems
+    for qid, svg, _ in items:
+        byid[qid]["figure"] = svg
+    return []
+
+
+def main():
+    with open(QUESTIONS, encoding="utf-8") as f:
+        questions = json.load(f)
+    before = {q["id"]: q.get("figure") for q in questions if isinstance(q, dict) and "id" in q}
+    problems = attach(questions)
+    if problems:
         print("图示自检失败：")
         for p in problems:
             print("  " + p)
         return 1
     if len(sys.argv) >= 3 and sys.argv[1] == "--preview":
-        write_preview(items, sys.argv[2], byid)
+        byid = {q["id"]: q for q in questions if isinstance(q, dict) and "id" in q}
+        write_preview(catalog(), sys.argv[2], byid)
         return 0
-    added = 0
-    for qid, svg, _ in items:
-        q = byid[qid]
-        if q.get("figure") != svg:
-            q["figure"] = svg
-            added += 1
+    added = sum(1 for q in questions if isinstance(q, dict) and "id" in q
+                and q.get("figure") != before.get(q["id"]))
     with open(QUESTIONS, "w", encoding="utf-8") as f:
         json.dump(questions, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print("高中物理带图题：%d（本次新写入或更新 %d）" % (len(items), added))
+    print("高中物理带图题：%d（本次新写入或更新 %d）" % (len(catalog()), added))
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())
