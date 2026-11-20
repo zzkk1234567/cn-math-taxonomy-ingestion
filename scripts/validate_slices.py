@@ -341,4 +341,27 @@ def main(argv=None):
     if not os.path.exists(V3_PATH):
         print("[错误] 未找到 %s，请先运行 scripts/migrate_slices_v3.py" % V3_PATH)
         return 1
-  
+    r = validate_file(strict=args.strict)
+    s = r["stats"]
+    print("[校验引擎] %s" % r["engine"])
+    print("[结构] 错误 %d 条" % len(r["errors"]))
+    for e in r["errors"][:20]:
+        print("   - %s" % e)
+    for w in r["warnings"]:
+        print("[警告] %s" % w)
+    print("[状态] %s；活跃池 %d，干净 %d" % (s["by_status"], s["active"], s["clean_active"]))
+    if args.report:
+        j, m = write_report(s, r["errors"], r["warnings"], args.tag)
+        print("[报表] %s\n       %s" % (j, m))
+    if r["errors"]:
+        return 1
+    if r["strict_failures"]:
+        for f in r["strict_failures"]:
+            print("[GATE-13 未达标] %s" % f)
+        return 2
+    print("[通过]")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

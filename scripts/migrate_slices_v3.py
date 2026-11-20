@@ -45,6 +45,7 @@ ISSUE_LIST = [
     "lost_superscript_suspect",    # 疑似上标丢失（3.6×105、x2+…），数学内容可能错误
     "formula_lost_suspect",        # 疑似公式对象丢失（“（）÷（）”“反比例函数（x＜0）”“A（﹣4，）”）
     "ocr_garbage_suspect",         # 疑似 OCR 乱码
+    "ad_watermark",                # 夹带推广水印（“关注公众号…”“加微信…”），多出现在 docx 分页处，常伴随题干截断
     "needs_figure",                # 题干写“如图”但无任何配图
     "answer_equals_solution",      # answer 与 explanation 完全相同，没有简洁最终答案
     "options_unparsed",            # 题干含 A~D 选项但 options 未结构化
@@ -56,7 +57,7 @@ ISSUE_LIST = [
 BLOCKING_ISSUES = {
     "placeholder_answer", "heading_only", "template_stem",
     "lost_superscript_suspect", "formula_lost_suspect", "ocr_garbage_suspect",
-    "needs_figure",
+    "ad_watermark", "needs_figure",
 }
 GENERIC_HINT_MIN_SHARE = 5  # 同一套提示被 ≥5 条题目共用即视为通用模板
 
@@ -72,6 +73,8 @@ FORMULA_LOST = re.compile(
     r"|[A-Z]\s*（\s*[^，,（）]{0,6}[，,]\s*）"                            # A（﹣4，）
 )
 GARBAGE = re.compile(r"[\ufffd□]|\?\?|[\u0400-\u04ff]{2,}|(?:\b[lI1]\s){3,}")
+AD_WATERMARK = re.compile(r"加微信|微信[:：号]|zxcz\d+|QQ群|公众号|关注.{0,6}(获取|领取)|"
+                          r"截图扫码|www\.\w+\.(com|cn)")
 OPTIONS = re.compile(r"A[．.、]\s*.+B[．.、].+C[．.、].+D[．.、]", re.S)
 PUNCT = re.compile(r"[\s\u3000，。、；：？！“”‘’（）《》【】…—·,.;:?!\"'()\[\]{}<>_＿]+")
 LEADING_NO = re.compile(r"^\s*\d+\s*[．.、]")
@@ -226,6 +229,8 @@ def annotate_issues(items):
             issues.add("formula_lost_suspect")
         if GARBAGE.search(text):
             issues.add("ocr_garbage_suspect")
+        if AD_WATERMARK.search(text + (x["solution"] or "")):
+            issues.add("ad_watermark")
         if "如图" in (x["prompt"] or "") and not x["figures"] and "![" not in (x["prompt"] or ""):
             x["needs_figure"] = True
             issues.add("needs_figure")
@@ -364,4 +369,42 @@ def migrate(do_backup=False, dry_run=False):
             "count_conflict": len({declared_a, declared_b, len(old_items)} - {None}) > 1,
         },
         "status_policy": {
-            "retired": "不是题或无法修复；检索、组卷、判�
+            "retired": "不是题或无法修复；检索、组卷、判分一律排除",
+            "draft": "题干可用但答案/解析/配图不全；检索、组卷、判分一律排除",
+            "usable": "题干、答案、配图齐全且文本已清洗；可检索、可组卷，不可自动判分",
+            "verified": "answer_final 已经盲解或 SymPy 核验；gradable=true 时可自动判分",
+            "initial": "按 content_quality 推出初值（placeholder→draft，其余→usable），"
+                       "再按文件名顺序重放 data/slice_decisions/*.json 中的处置决策",
+        },
+        "decisions_applied": [{"file": rel, "count": n} for rel, n in applied],
+        "blocking_issues": sorted(BLOCKING_ISSUES),
+        "counts": build_counts(items),
+        "items": items,
+    }
+
+    c = doc["counts"]
+    print("[迁移] 源 v%s，%d 条，sha256=%s" % (version, len(items), src_sha[:16]))
+    if doc["source"]["count_conflict"]:
+        print("[提示] 旧库计数自相矛盾：total_sliced=%s，total_slices=%s，实际=%d；v3 以实际条数为准"
+              % (declared_a, declared_b, len(old_items)))
+    print("[状态] %s" % c["by_status"])
+    print("[问题] %s" % {k: v for k, v in c["by_issue"].items() if v})
+    if dry_run:
+        print("[dry-run] 未写入任何文件")
+        return doc
+    atomic_write_json(V3_PATH, doc)
+    print("[写入] %s" % V3_PATH)
+    return doc
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="切片题库 v2.x → v3 迁移（非破坏式）")
+    ap.add_argument("--backup", action="store_true", help="迁移前把原文件备份到 <根>/backups/slices/")
+    ap.add_argument("--dry-run", action="store_true", help="只打印统计，不写文件")
+    args = ap.parse_args(argv)
+    migrate(do_backup=args.backup, dry_run=args.dry_run)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

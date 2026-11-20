@@ -29,6 +29,7 @@
           "lost_superscript_suspect",
           "formula_lost_suspect",
           "ocr_garbage_suspect",
+          "ad_watermark",
           "needs_figure",
           "answer_equals_solution",
           "options_unparsed",
@@ -134,4 +135,23 @@
           "wp": {"type": "string"},
           "set_status": {"enum": ["retired", "draft", "usable", "verified"]},
           "reason": {"type": "string"},
-          "file": {"type": 
+          "file": {"type": "string"}
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"gradable": {"const": true}}},
+      "then": {"properties": {"answer_final": {"type": "string", "minLength": 1}}}
+    },
+    {
+      "if": {"properties": {"gradable": {"const": true}, "answer_type": {"const": "choice"}}},
+      "then": {"properties": {"options": {"type": "array", "minItems": 2}}}
+    },
+    {
+      "if": {"properties": {"status": {"const": "verified"}}},
+      "then": {"properties": {"verify": {"properties": {"method": {"enum": ["second_pass", "sympy", "manual"]}}}}}
+    }
+  ]
+}
