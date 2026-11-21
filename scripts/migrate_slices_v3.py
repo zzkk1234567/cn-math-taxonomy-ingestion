@@ -32,7 +32,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 LEGACY_PATH = os.path.join(DATA, "sliced_mother_questions.json")
 V3_PATH = os.path.join(DATA, "sliced_questions_v3.json")
+ALIAS_PATH = os.path.join(DATA, "slice_id_aliases.json")
 DECISIONS_DIR = os.path.join(DATA, "slice_decisions")
+PATCHES_DIR = os.path.join(DATA, "slice_patches")
+ADDITIONS_DIR = os.path.join(DATA, "slice_additions")
 WORKSPACE_ROOT = os.path.dirname(ROOT)  # 子模块上一级（根仓库 .gitignore 已排除 backups/）
 BACKUP_DIR = os.path.join(WORKSPACE_ROOT, "backups", "slices")
 SCHEMA_VERSION = "3.0.0"
@@ -46,6 +49,8 @@ ISSUE_LIST = [
     "formula_lost_suspect",        # 疑似公式对象丢失（“（）÷（）”“反比例函数（x＜0）”“A（﹣4，）”）
     "ocr_garbage_suspect",         # 疑似 OCR 乱码
     "ad_watermark",                # 夹带推广水印（“关注公众号…”“加微信…”），多出现在 docx 分页处，常伴随题干截断
+    "solution_in_prompt",          # 题干中混入解答（“解：…”“【答案】…”），学生作答时直接可见
+    "answer_in_blank_suspect",     # 解析版 docx 把填空答案写在空里（“为抛物线的  顶点 ，”），学生作答时直接可见
     "needs_figure",                # 题干写“如图”但无任何配图
     "answer_equals_solution",      # answer 与 explanation 完全相同，没有简洁最终答案
     "options_unparsed",            # 题干含 A~D 选项但 options 未结构化
@@ -57,7 +62,7 @@ ISSUE_LIST = [
 BLOCKING_ISSUES = {
     "placeholder_answer", "heading_only", "template_stem",
     "lost_superscript_suspect", "formula_lost_suspect", "ocr_garbage_suspect",
-    "ad_watermark", "needs_figure",
+    "ad_watermark", "solution_in_prompt", "answer_in_blank_suspect", "needs_figure",
 }
 GENERIC_HINT_MIN_SHARE = 5  # 同一套提示被 ≥5 条题目共用即视为通用模板
 
@@ -74,7 +79,11 @@ FORMULA_LOST = re.compile(
 )
 GARBAGE = re.compile(r"[\ufffd□]|\?\?|[\u0400-\u04ff]{2,}|(?:\b[lI1]\s){3,}")
 AD_WATERMARK = re.compile(r"加微信|微信[:：号]|zxcz\d+|QQ群|公众号|关注.{0,6}(获取|领取)|"
-                          r"截图扫码|www\.\w+\.(com|cn)")
+                          r"截图扫码|www\.\w+\.(com|cn)|微信\s*\d{5,}")
+SOLUTION_IN_PROMPT = re.compile(r"(?:^|\n|\s)(解[:：]|【详解】|【解析】|【解答】|【分析】|【答案】|"
+                                r"故选[:：]?\s*[A-D]|[（(]\d[）)]\s*(证明|解)[:：])")
+ANSWER_IN_BLANK = re.compile(r"[ \u3000\xa0]{1,3}[^\s\u3000\xa0，。；]{1,24}[ \u3000\xa0]{1,3}[．。，；)）]")
+INLINE_LATEX = re.compile(r"\$[^$]+\$")
 OPTIONS = re.compile(r"A[．.、]\s*.+B[．.、].+C[．.、].+D[．.、]", re.S)
 PUNCT = re.compile(r"[\s\u3000，。、；：？！“”‘’（）《》【】…—·,.;:?!\"'()\[\]{}<>_＿]+")
 LEADING_NO = re.compile(r"^\s*\d+\s*[．.、]")
@@ -206,36 +215,59 @@ def convert_item(it):
         "verify": {"method": None, "result": None, "at": None, "note": None},
         "legacy": legacy,
         "decisions": [],
+        "patches": [],
     }
 
 
-def annotate_issues(items):
+# 整题重渲染的补丁（题干与解答均由源文件重新生成）：只有这类补丁才能豁免“公式丢失/填空外露”的旧库痕迹判定。
+# 局部补丁（WP3-B 公式替换、WP3c 插图）只改动局部，判定仍以修改后的文本为准。
+RERENDER_PATCH_FILES = {"data/slice_patches/wp2_reextract_from_source.json",
+                        "data/slice_patches/wp3_rerender_usable.json"}
+
+
+def annotate_issues(items, old_items=None):
     """确定性规则打问题标记。只标记，不修改题面、答案与状态之外的任何内容。"""
     hint_share = Counter(json.dumps(x["hints"], ensure_ascii=False, sort_keys=True) for x in items)
     groups = Counter(x["dedup"]["stem_hash"] for x in items)
+    old_by_id = {o["id"]: o for o in (old_items or [])}
     for x in items:
         issues = set()
-        p = clean_text(x["prompt"])
-        text = (x["prompt"] or "") + (x["answer_raw"] or "")
-        if x["legacy"].get("content_quality") == "placeholder":
+        patched = {f for pt in x["patches"] for f in pt["fields"]}
+        # 整题由源文件保真渲染：WP2/WP3-A 的重渲染补丁，或 data/slice_additions 中的新题
+        rerendered = (any(pt["file"] in RERENDER_PATCH_FILES for pt in x["patches"])
+                      or bool((x.get("legacy") or {}).get("added_by")))
+        # 判定只看纯文字：配图与 $LaTeX$ 公式先剥离，避免把公式内的 x^{2} 等当作问题
+        p = INLINE_LATEX.sub(" ", clean_text(x["prompt"]))
+        # 解答被补丁替换后，检查新解答（而不是旧库 answer_raw）；否则检查 answer_raw
+        ans = x["answer_raw"] if "solution" not in patched else (x["solution"] or "")
+        text = INLINE_LATEX.sub(" ", (x["prompt"] or "") + (ans or ""))
+        if x["legacy"].get("content_quality") == "placeholder" and "solution" not in patched:
             issues.add("placeholder_answer")
         if HEADING.match(p) and len(p) < 40:
             issues.add("heading_only")
         if x["provenance"]["extractor"] == "geometry_template":
             issues.add("template_stem")
-        if LOST_SUP.search(text):
+        if LOST_SUP.search(INLINE_LATEX.sub(" ", text)):
             issues.add("lost_superscript_suspect")
-        if FORMULA_LOST.search(p):
+        if FORMULA_LOST.search(p) and not rerendered:
             issues.add("formula_lost_suspect")
         if GARBAGE.search(text):
             issues.add("ocr_garbage_suspect")
         if AD_WATERMARK.search(text + (x["solution"] or "")):
             issues.add("ad_watermark")
+        if SOLUTION_IN_PROMPT.search(clean_text(x["prompt"])):
+            issues.add("solution_in_prompt")
+        if not rerendered and ANSWER_IN_BLANK.search(clean_text(x["prompt"])):
+            issues.add("answer_in_blank_suspect")
         if "如图" in (x["prompt"] or "") and not x["figures"] and "![" not in (x["prompt"] or ""):
             x["needs_figure"] = True
             issues.add("needs_figure")
-        if (x["answer_raw"] and x["answer_raw"] == x["solution"]
-                and "placeholder_answer" not in issues):
+        else:
+            x["needs_figure"] = False
+        o = old_by_id.get(x["id"], {})
+        legacy_expl = o.get("explanation") if o else x["solution"]
+        if (x["answer_raw"] and x["answer_raw"] == legacy_expl
+                and "placeholder_answer" not in issues and not rerendered):
             issues.add("answer_equals_solution")
         if x["options"] is None and OPTIONS.search(p):
             issues.add("options_unparsed")
@@ -249,22 +281,119 @@ def annotate_issues(items):
                 and "一次函数" not in (x["provenance"]["topic_name"] or "")):
             issues.add("model_topic_mismatch_suspect")
         x["issues"] = [i for i in ISSUE_LIST if i in issues]
+        # 初始状态：仍是占位答案 → draft；其余 → usable（之后再重放处置决策）
+        x["status"] = "draft" if "placeholder_answer" in issues else "usable"
 
 
-def apply_decisions(items):
+PATCHABLE = {"prompt", "solution", "figures"}
+
+
+def apply_additions(items, exclude=(), upto=None):
+    """追加 data/slice_additions/*.json 中的新题（按文件名排序）。
+
+    新题已是 v3 结构；status / issues / dedup 由后续 annotate_issues、apply_decisions、refresh_dedup 统一计算。
+    安全约束：id 不得与旧库或其他新增文件冲突；legacy.added_by 必须等于所在文件；
+    每条绑定 requires_content_sha16（题干 + 解答），文件被手改即迁移失败。
+    """
+    if not os.path.isdir(ADDITIONS_DIR):
+        return []
+    seen = {x["id"] for x in items}
+    applied = []
+    for name in sorted(os.listdir(ADDITIONS_DIR)):
+        if not name.endswith(".json"):
+            continue
+        rel = "data/slice_additions/" + name
+        if rel in exclude or (upto and name >= upto):
+            continue
+        with open(os.path.join(ADDITIONS_DIR, name), encoding="utf-8") as f:
+            af = json.load(f)
+        n = 0
+        for it in af["items"]:
+            if it["id"] in seen:
+                raise SystemExit("[新增失败] %s：id %s 已存在" % (rel, it["id"]))
+            if (it.get("legacy") or {}).get("added_by") != rel:
+                raise SystemExit("[新增失败] %s：%s 的 legacy.added_by 与所在文件不符" % (rel, it["id"]))
+            sha = hashlib.sha256(((it.get("prompt") or "") + "\x00" + (it.get("solution") or ""))
+                                 .encode("utf-8")).hexdigest()[:16]
+            if sha != it["legacy"].get("requires_content_sha16"):
+                raise SystemExit("[新增失败] %s：%s 内容与生成时不一致（文件被手改？），请重新生成" % (rel, it["id"]))
+            x = json.loads(json.dumps(it, ensure_ascii=False))
+            x["issues"], x["decisions"], x["patches"] = [], [], []
+            x["dedup"] = {"stem_hash": stem_hash(x["prompt"]), "group_size": 1, "canonical_id": None}
+            items.append(x)
+            seen.add(x["id"])
+            n += 1
+        applied.append((rel, n))
+    return applied
+
+
+def apply_patches(items, old_items, exclude=()):
+    """重放 data/slice_patches/*.json（按文件名排序）的内容补丁。
+
+    安全约束：每条补丁绑定旧库 prompt 的 SHA-256 前 16 位；旧库内容变化 → 迁移失败。
+    补丁只能改 prompt / solution / figures；answer_raw 永远保留旧库原文以便追溯。
+    """
+    if not os.path.isdir(PATCHES_DIR):
+        return []
+    by_id = {x["id"]: x for x in items}
+    old_by_id = {o["id"]: o for o in old_items}
+    applied = []
+    for name in sorted(os.listdir(PATCHES_DIR)):
+        if not name.endswith(".json"):
+            continue
+        rel = "data/slice_patches/" + name
+        if rel in exclude:
+            continue
+        with open(os.path.join(PATCHES_DIR, name), encoding="utf-8") as f:
+            pf = json.load(f)
+        n = 0
+        for pt in pf["patches"]:
+            x = by_id.get(pt["id"])
+            if x is None:
+                raise SystemExit("[补丁失败] %s：条目 %s 不存在" % (rel, pt["id"]))
+            old_prompt = old_by_id[pt["id"]].get("prompt") or old_by_id[pt["id"]].get("content") or ""
+            want = pt.get("requires_legacy_prompt_sha16")
+            have = hashlib.sha256(old_prompt.encode("utf-8")).hexdigest()[:16]
+            if want != have:
+                raise SystemExit("[补丁失败] %s：%s 旧库题干已变化（%s ≠ %s），补丁前提失效，请重新生成"
+                                 % (rel, pt["id"], have, want))
+            before = pt.get("requires_prompt_sha16_before")
+            if before is not None:
+                cur = hashlib.sha256((x["prompt"] or "").encode("utf-8")).hexdigest()[:16]
+                if cur != before:
+                    raise SystemExit("[补丁失败] %s：%s 应用前题干已被更早的补丁改变（%s ≠ %s），请重新生成"
+                                     % (rel, pt["id"], cur, before))
+            bad = set(pt["set"]) - PATCHABLE
+            if bad:
+                raise SystemExit("[补丁失败] %s：%s 试图修改不允许的字段 %s" % (rel, pt["id"], sorted(bad)))
+            for k, v in pt["set"].items():
+                x[k] = list(v) if k == "figures" else v
+            x["dedup"]["stem_hash"] = stem_hash(x["prompt"])
+            x["patches"].append({"wp": pf["wp"], "fields": sorted(pt["set"]), "file": rel})
+            n += 1
+        applied.append((rel, n))
+    return applied
+
+
+def apply_decisions(items, old_items=None, exclude=()):
     """重放 data/slice_decisions/*.json（按文件名排序）。
 
-    安全约束：每条决策必须声明 requires_issue，且目标条目当前确实带有该问题标记；
+    安全约束：每条决策必须声明前提——requires_issue（目标条目当前确实带有该问题标记），
+    或 requires_legacy_prompt_sha16（旧库题干未变）；
     若旧库内容变化导致条件不再成立，迁移直接失败，而不是静默地把一道好题退役。
     """
+    ALIAS_TARGETS.clear()
     if not os.path.isdir(DECISIONS_DIR):
         return []
     by_id = {x["id"]: x for x in items}
+    old_by_id = {o["id"]: o for o in (old_items or [])}
     applied = []
     for name in sorted(os.listdir(DECISIONS_DIR)):
         if not name.endswith(".json"):
             continue
         rel = "data/slice_decisions/" + name
+        if rel in exclude:
+            continue
         with open(os.path.join(DECISIONS_DIR, name), encoding="utf-8") as f:
             dec = json.load(f)
         wp = dec["wp"]
@@ -274,17 +403,96 @@ def apply_decisions(items):
             if x is None:
                 raise SystemExit("[决策失败] %s：条目 %s 不存在" % (rel, d["id"]))
             need = d.get("requires_issue")
-            if not need:
-                raise SystemExit("[决策失败] %s：%s 未声明 requires_issue" % (rel, d["id"]))
-            if need not in x["issues"]:
+            need_sha = d.get("requires_legacy_prompt_sha16")
+            need_stem = d.get("requires_stem_hash")
+            if not need and not need_sha and not need_stem:
+                raise SystemExit("[决策失败] %s：%s 未声明任何前提（requires_issue / "
+                                 "requires_legacy_prompt_sha16 / requires_stem_hash）" % (rel, d["id"]))
+            if need_stem and x["dedup"]["stem_hash"] != need_stem:
+                raise SystemExit("[决策失败] %s：%s 的归一化题干已变化（%s ≠ %s），去重前提失效，请重新生成"
+                                 % (rel, d["id"], x["dedup"]["stem_hash"], need_stem))
+            cid = d.get("canonical_id")
+            if cid is not None:
+                c = by_id.get(cid)
+                if c is None or c is x or c["dedup"]["stem_hash"] != x["dedup"]["stem_hash"]:
+                    raise SystemExit("[决策失败] %s：%s 的主条目 %s 不存在或题干不同" % (rel, d["id"], cid))
+                if c["status"] == "retired":
+                    raise SystemExit("[决策失败] %s：%s 的主条目 %s 已退役" % (rel, d["id"], cid))
+                x["dedup"]["canonical_id"] = cid
+            if need and need not in x["issues"]:
                 raise SystemExit("[决策失败] %s：%s 已不再带有 %s 标记，决策前提失效，请复核"
                                  % (rel, d["id"], need))
+            if need_sha:
+                o = old_by_id.get(d["id"]) or {}
+                have = hashlib.sha256((o.get("prompt") or o.get("content") or "").encode("utf-8")).hexdigest()[:16]
+                if have != need_sha:
+                    raise SystemExit("[决策失败] %s：%s 旧库题干已变化（%s ≠ %s），决策前提失效，请复核"
+                                     % (rel, d["id"], have, need_sha))
             x["status"] = d["set_status"]
             x["decisions"].append({"wp": wp, "set_status": d["set_status"],
                                    "reason": d["reason"], "file": rel})
+            ev = d.get("evidence") or {}
+            tgt = cid or ev.get("merged_into") or ev.get("canonical")
+            ALIAS_TARGETS[d["id"]] = tgt if tgt != d["id"] else None
             n += 1
         applied.append((rel, n))
     return applied
+
+
+ALIAS_TARGETS = {}  # 本次重放中各条目最后一条决策给出的替代条目（去重主条目 / 合并目标 / 复制组主条目）
+
+
+def refresh_dedup(items):
+    """决策重放后，按“未退役条目”重新计算题干重复组：已去重的组不再标 duplicate_stem。"""
+    live = Counter(x["dedup"]["stem_hash"] for x in items if x["status"] != "retired")
+    for x in items:
+        if x["status"] == "retired":
+            continue
+        n = live[x["dedup"]["stem_hash"]]
+        x["dedup"]["group_size"] = n
+        iss = set(x["issues"])
+        if n > 1:
+            iss.add("duplicate_stem")
+        else:
+            iss.discard("duplicate_stem")
+        x["issues"] = [i for i in ISSUE_LIST if i in iss]
+
+
+def build_aliases(items):
+    """退役 id → 现存替代 id 的映射（链式解析到底）。没有替代的（标题、模板题、残片）target 为 null。"""
+    by_id = {x["id"]: x for x in items}
+    out = {}
+    for x in sorted((y for y in items if y["status"] == "retired"), key=lambda y: y["id"]):
+        last = x["decisions"][-1] if x["decisions"] else {}
+        t, seen = ALIAS_TARGETS.get(x["id"]), {x["id"]}
+        while t and t in by_id and by_id[t]["status"] == "retired" and t not in seen:
+            seen.add(t)
+            t = ALIAS_TARGETS.get(t)
+        if t and (t not in by_id or by_id[t]["status"] == "retired"):
+            t = None
+        out[x["id"]] = {"target": t, "target_status": by_id[t]["status"] if t else None,
+                        "reason": last.get("reason"), "wp": last.get("wp")}
+    return out
+
+
+def build_state(exclude=(), upto=None):
+    """在内存中重建 v3 条目（不写盘）。exclude 为要忽略的补丁/决策文件（data/... 相对路径），
+    供生成脚本取得“自己生效之前”的状态，保证重复运行结果一致。"""
+    with open(LEGACY_PATH, encoding="utf-8") as f:
+        old_items = json.load(f)["items"]
+    exclude = set(exclude)
+    if upto:
+        # 只保留文件名排在 upto 之前的补丁/决策（即上游工作包），供生成脚本取得“上游状态”
+        for d_, pre in ((PATCHES_DIR, "data/slice_patches/"), (DECISIONS_DIR, "data/slice_decisions/")):
+            if os.path.isdir(d_):
+                exclude |= {pre + n for n in os.listdir(d_) if n.endswith(".json") and n >= upto}
+    items = [convert_item(it) for it in old_items]
+    apply_additions(items, exclude, upto)
+    apply_patches(items, old_items, exclude)
+    annotate_issues(items, old_items)
+    apply_decisions(items, old_items, exclude)
+    refresh_dedup(items)
+    return items, old_items
 
 
 def build_counts(items):
@@ -343,10 +551,18 @@ def migrate(do_backup=False, dry_run=False):
         print("[备份] %s  sha256=%s" % (dst, src_sha))
 
     items = [convert_item(it) for it in old_items]
-    annotate_issues(items)
-    applied = apply_decisions(items)
+    added = apply_additions(items)
+    for rel, n in added:
+        print("[新增] %s：%d 条" % (rel, n))
+    patched = apply_patches(items, old_items)
+    for rel, n in patched:
+        print("[补丁] %s：%d 条" % (rel, n))
+    annotate_issues(items, old_items)
+    applied = apply_decisions(items, old_items)
     for rel, n in applied:
         print("[决策] %s：%d 条" % (rel, n))
+    refresh_dedup(items)
+    aliases = build_aliases(items)
 
     # 无损性自检：每条旧记录的每个键要么被吸收，要么在 legacy 中
     for it, x in zip(old_items, items):
@@ -376,6 +592,8 @@ def migrate(do_backup=False, dry_run=False):
             "initial": "按 content_quality 推出初值（placeholder→draft，其余→usable），"
                        "再按文件名顺序重放 data/slice_decisions/*.json 中的处置决策",
         },
+        "additions_applied": [{"file": rel, "count": n} for rel, n in added],
+        "patches_applied": [{"file": rel, "count": n} for rel, n in patched],
         "decisions_applied": [{"file": rel, "count": n} for rel, n in applied],
         "blocking_issues": sorted(BLOCKING_ISSUES),
         "counts": build_counts(items),
@@ -394,6 +612,17 @@ def migrate(do_backup=False, dry_run=False):
         return doc
     atomic_write_json(V3_PATH, doc)
     print("[写入] %s" % V3_PATH)
+    atomic_write_json(ALIAS_PATH, {
+        "description": "切片题库退役 id → 现存替代 id。下游（训练包、测试、FSRS 历史）遇到退役 id 时按 target 跳转；"
+                       "target 为 null 表示没有替代（标题、模板题、残片），应从引用中移除。由 migrate_slices_v3.py 生成，勿手改。",
+        "generated_by": "scripts/migrate_slices_v3.py",
+        "source_sha256": src_sha,
+        "count": len(aliases),
+        "with_target": sum(1 for v in aliases.values() if v["target"]),
+        "aliases": aliases,
+    })
+    print("[写入] %s（%d 条，其中有替代 %d 条）" % (ALIAS_PATH, len(aliases),
+                                            sum(1 for v in aliases.values() if v["target"])))
     return doc
 
 

@@ -46,6 +46,22 @@ def _load(path):
         return json.load(f)
 
 
+_VEC_CACHE = {}
+
+
+def _is_vector(path):
+    """WMF（含可放置头 D7CDC69A）或 EMF（偏移 40 处为 ' EMF'）。"""
+    if path not in _VEC_CACHE:
+        try:
+            with open(path, "rb") as f:
+                h = f.read(44)
+            _VEC_CACHE[path] = h[:4] == b"\xd7\xcd\xc6\x9a" or h[:2] in (b"\x01\x00", b"\x02\x00") and h[2:4] == b"\x09\x00" \
+                or (len(h) >= 44 and h[40:44] == b" EMF")
+        except OSError:
+            _VEC_CACHE[path] = False
+    return _VEC_CACHE[path]
+
+
 # ---- 结构校验 -------------------------------------------------------------
 def _schema_errors(items, schema):
     """优先用 jsonschema；环境未安装时退化为 required / enum / 类型的最小检查。"""
@@ -95,6 +111,7 @@ def _semantic_errors(doc, legacy_doc, legacy_sha):
     if dup_ids:
         errs.append("id 重复：%s" % dup_ids[:10])
     idset = set(ids)
+    by_id = {x["id"]: x for x in items}
 
     # counts 与实际一致
     c = doc.get("counts", {})
@@ -118,9 +135,17 @@ def _semantic_errors(doc, legacy_doc, legacy_sha):
         cid = x["dedup"].get("canonical_id")
         if cid is not None and (cid == qid or cid not in idset):
             errs.append("%s: dedup.canonical_id=%s 无效" % (qid, cid))
-        for f in x.get("figures", []) + x.get("solution_figures", []):
+        elif cid is not None and by_id[cid]["status"] == "retired":
+            errs.append("%s: 主条目 %s 已退役（别名链断裂）" % (qid, cid))
+        elif cid is not None and by_id[cid]["dedup"]["stem_hash"] != x["dedup"]["stem_hash"]:
+            errs.append("%s: 主条目 %s 题干哈希不同" % (qid, cid))
+        inline = re.findall(r"!\[[^\]]*\]\((figures/[^)]+)\)", (x.get("prompt") or "") + (x.get("solution") or ""))
+        for f in set(x.get("figures", []) + x.get("solution_figures", []) + inline):
             if not os.path.exists(os.path.join(DATA, f)):
                 errs.append("%s: 配图缺失 %s" % (qid, f))
+        for f in set(inline):
+            if _is_vector(os.path.join(DATA, f)):
+                errs.append("%s: %s 是 WMF/EMF 矢量文件（扩展名不符，浏览器无法显示）" % (qid, f))
         if x.get("needs_figure") != ("needs_figure" in iss):
             errs.append("%s: needs_figure 字段与 issues 标记不一致" % qid)
         decs = x.get("decisions") or []
@@ -130,19 +155,40 @@ def _semantic_errors(doc, legacy_doc, legacy_sha):
             errs.append("%s: status=%s 与最后一条决策 %s→%s 不一致"
                         % (qid, st, decs[-1]["file"], decs[-1]["set_status"]))
 
+    # 别名表：覆盖全部退役条目；有替代的必须指向未退役条目
+    alias_path = os.path.join(DATA, "slice_id_aliases.json")
+    if os.path.exists(alias_path):
+        al = _load(alias_path).get("aliases", {})
+        retired = {x["id"] for x in items if x["status"] == "retired"}
+        if set(al) != retired:
+            errs.append("别名表与退役条目不一致：缺 %d 条，多 %d 条" % (len(retired - set(al)), len(set(al) - retired)))
+        for k, v in al.items():
+            t = v.get("target")
+            if t is not None and (t not in by_id or by_id[t]["status"] == "retired"):
+                errs.append("别名 %s → %s 指向不存在或已退役的条目" % (k, t))
+    elif any(x["status"] == "retired" for x in items):
+        warns.append("未找到 data/slice_id_aliases.json，请运行 migrate_slices_v3.py")
+
     # 与旧库对账
     if legacy_doc is not None:
         old = legacy_doc.get("items", [])
-        if [o["id"] for o in old] != ids:
+        extra = items[len(old):]
+        bad_extra = [x["id"] for x in extra if not (x.get("legacy") or {}).get("added_by")]
+        if bad_extra:
+            errs.append("旧库之外的条目必须来自 data/slice_additions（legacy.added_by）：%s" % bad_extra[:5])
+        if [o["id"] for o in old] != ids[:len(old)]:
             old_ids = set(o["id"] for o in old)
             errs.append("与旧库 id 集合/顺序不一致：仅旧库 %d 条，仅 v3 %d 条"
-                        % (len(old_ids - idset), len(idset - old_ids)))
+                        % (len(old_ids - idset), len(idset - old_ids) - len(extra)))
         else:
             for o, x in zip(old, items):
-                if (o.get("prompt") or o.get("content") or "") != x["prompt"]:
+                patched = {f for p in x.get("patches", []) for f in p["fields"]}
+                if "prompt" not in patched and (o.get("prompt") or o.get("content") or "") != x["prompt"]:
                     errs.append("%s: prompt 与旧库不一致" % x["id"])
-                if o.get("answer") != x["answer_raw"] or o.get("explanation") != x["solution"]:
-                    errs.append("%s: 答案/解析原文与旧库不一致" % x["id"])
+                if o.get("answer") != x["answer_raw"]:
+                    errs.append("%s: answer_raw 与旧库不一致（补丁不得修改 answer_raw）" % x["id"])
+                if "solution" not in patched and o.get("explanation") != x["solution"]:
+                    errs.append("%s: 解析原文与旧库不一致" % x["id"])
         src_sha = doc.get("source", {}).get("sha256")
         if src_sha and legacy_sha and src_sha != legacy_sha:
             warns.append("v3 由旧库 sha=%s… 生成，旧库现为 %s…，已过期，请重跑 migrate_slices_v3.py"

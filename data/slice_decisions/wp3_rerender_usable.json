@@ -1,0 +1,1642 @@
+{
+ "wp": "WP3",
+ "title": "WP3-A：错切题族合并后的退役；旧库答案张冠李戴的降级",
+ "generated_by": "scripts/wp3_rerender_usable.py",
+ "summary": {
+  "missliced_merged_into_sub1": 96
+ },
+ "decisions": [
+  {
+   "id": "sliced_t01_ex8_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex8_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     72,
+     81
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "0e5f371ed3a55cb5"
+  },
+  {
+   "id": "sliced_t01_ex8_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex8_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     72,
+     81
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "2a8efcbfa8381321"
+  },
+  {
+   "id": "sliced_t01_ex13_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex13_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     113,
+     119
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "00f28aa783a3925f"
+  },
+  {
+   "id": "sliced_t01_ex13_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex13_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     113,
+     119
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "47ba087e28c81942"
+  },
+  {
+   "id": "sliced_t01_ex19_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex19_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     165,
+     174
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "2ecb0d4399d11b9a"
+  },
+  {
+   "id": "sliced_t01_ex19_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex19_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     165,
+     174
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "64d9ac197bc68635"
+  },
+  {
+   "id": "sliced_t01_ex26_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex26_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     252,
+     261
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "d2070f8ba932eab2"
+  },
+  {
+   "id": "sliced_t01_ex26_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex26_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     252,
+     261
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "e40f072473c46b04"
+  },
+  {
+   "id": "sliced_t02_m4_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t02_m4_sub1",
+    "source_file": "ZKSX202_专题02 函数图像的分析与判断-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     43,
+     61
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "56fc56b11d14c0f6"
+  },
+  {
+   "id": "sliced_t02_ex5_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t02_ex5_sub1",
+    "source_file": "ZKSX202_专题02 函数图像的分析与判断-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     61,
+     70
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "dd4014838f4a0580"
+  },
+  {
+   "id": "sliced_t02_ex6_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t02_ex6_sub1",
+    "source_file": "ZKSX202_专题02 函数图像的分析与判断-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     70,
+     84
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "74116d1ded21e23c"
+  },
+  {
+   "id": "sliced_t02_ex8_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t02_ex8_sub1",
+    "source_file": "ZKSX202_专题02 函数图像的分析与判断-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     113,
+     130
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "81416b73d23f0f2c"
+  },
+  {
+   "id": "sliced_t02_ex24_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t02_ex24_sub1",
+    "source_file": "ZKSX202_专题02 函数图像的分析与判断-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     339,
+     350
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "ad5b9e1dadb9608f"
+  },
+  {
+   "id": "sliced_t04_ex8_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex8_sub1",
+    "source_file": "ZKSX202_专题04 几何图形的折叠与动点问题-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     133,
+     164
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "27a396667d109165"
+  },
+  {
+   "id": "sliced_t04_ex8_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex8_sub1",
+    "source_file": "ZKSX202_专题04 几何图形的折叠与动点问题-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     133,
+     164
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "09cff545349258b4"
+  },
+  {
+   "id": "sliced_t04_ex19_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex19_sub1",
+    "source_file": "ZKSX202_专题04 几何图形的折叠与动点问题-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     317,
+     361
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "6c8e7d1030870471"
+  },
+  {
+   "id": "sliced_t04_ex20_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex20_sub1",
+    "source_file": "ZKSX202_专题04 几何图形的折叠与动点问题-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     361,
+     380
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "2fbba0167510457c"
+  },
+  {
+   "id": "sliced_t04_ex20_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex20_sub1",
+    "source_file": "ZKSX202_专题04 几何图形的折叠与动点问题-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     361,
+     380
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "e725a3be1c7b0183"
+  },
+  {
+   "id": "sliced_t04_ex21_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex21_sub1",
+    "source_file": "ZKSX202_专题04 几何图形的折叠与动点问题-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     380,
+     411
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "cee594aa31b58a7d"
+  },
+  {
+   "id": "sliced_t04_ex21_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex21_sub1",
+    "source_file": "ZKSX202_专题04 几何图形的折叠与动点问题-备战中考数学母题题源解密（全国通用）(解析版）.docx",
+    "paragraphs": [
+     380,
+     411
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "8f08e107796c9a25"
+  },
+  {
+   "id": "sliced_t06_m6_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_m6_sub1",
+    "source_file": "ZKSX202_专题06特殊四边形及圆的相关证明与计算-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     85,
+     145
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_legacy_prompt_sha16": "f2c39c58cfb3fa2d"
+  },
+  {
+   "id": "sliced_t06_m6_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_m6_sub1",
+    "source_file": "ZKSX202_专题06特殊四边形及圆的相关证明与计算-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     85,
+     145
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_legacy_prompt_sha16": "0b0bbb4e06e832be"
+  },
+  {
+   "id": "sliced_t10_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_m2_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     4,
+     50
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "751b8f43a7ee3852"
+  },
+  {
+   "id": "sliced_t10_m7_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_m7_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     75,
+     142
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "4d09630750af2ad0"
+  },
+  {
+   "id": "sliced_t10_m9_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_m9_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     145,
+     191
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "0822d10603ebde53"
+  },
+  {
+   "id": "sliced_t11_m10_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t11_m10_sub1",
+    "source_file": "ZKSX202_专题11二次函数压轴题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     195,
+     244
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "17f89f193bf00d13"
+  },
+  {
+   "id": "sliced_t11_m10_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t11_m10_sub1",
+    "source_file": "ZKSX202_专题11二次函数压轴题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     195,
+     244
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "e969a69bb74c8473"
+  },
+  {
+   "id": "sliced_t12_m6_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t12_m6_sub1",
+    "source_file": "ZKSX202_专题12整体思想应用-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     34,
+     62
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "d071d6e1dd9b0a0e"
+  },
+  {
+   "id": "sliced_t13_m4_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_m4_sub1",
+    "source_file": "ZKSX202_专题13 二次函数基本性质探究-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     26,
+     50
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "32d20385cb2aaca9"
+  },
+  {
+   "id": "sliced_t13_m4_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_m4_sub1",
+    "source_file": "ZKSX202_专题13 二次函数基本性质探究-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     26,
+     50
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "217f446110449736"
+  },
+  {
+   "id": "sliced_t13_ex13_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_ex13_sub1",
+    "source_file": "ZKSX202_专题13 二次函数基本性质探究-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     143,
+     174
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "e3746b22987d4d9e"
+  },
+  {
+   "id": "sliced_t16_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t16_m2_sub1",
+    "source_file": "ZKSX202_专题16 二次函数与最短路径问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     58
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "fc8aa38682ace2d7"
+  },
+  {
+   "id": "sliced_t16_m2_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t16_m2_sub1",
+    "source_file": "ZKSX202_专题16 二次函数与最短路径问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     58
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "ba7c170ffd26b91f"
+  },
+  {
+   "id": "sliced_t16_m4_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t16_m4_sub1",
+    "source_file": "ZKSX202_专题16 二次函数与最短路径问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     61,
+     96
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "3673e4ec5c73d89b"
+  },
+  {
+   "id": "sliced_t16_m4_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t16_m4_sub1",
+    "source_file": "ZKSX202_专题16 二次函数与最短路径问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     61,
+     96
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "b0d3554b5ccd0a97"
+  },
+  {
+   "id": "sliced_t19_m1_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t19_m1_sub1",
+    "source_file": "ZKSX202_专题19 对角互补模型-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     79
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "f9a88e8d928ee425"
+  },
+  {
+   "id": "sliced_t19_m1_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t19_m1_sub1",
+    "source_file": "ZKSX202_专题19 对角互补模型-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     79
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "9c65ffae876800f4"
+  },
+  {
+   "id": "sliced_t20_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_m2_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     76
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "31c73080e7f3bea7"
+  },
+  {
+   "id": "sliced_t20_m2_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_m2_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     76
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "1657d8c5131f5759"
+  },
+  {
+   "id": "sliced_t20_m4_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_m4_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     80,
+     115
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "f0d7337b78a9b234"
+  },
+  {
+   "id": "sliced_t21_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t21_m2_sub1",
+    "source_file": "ZKSX202_专题21 直角三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     63
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "1a48936d09a14df9"
+  },
+  {
+   "id": "sliced_t21_m2_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t21_m2_sub1",
+    "source_file": "ZKSX202_专题21 直角三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     63
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "584a449d08634e92"
+  },
+  {
+   "id": "sliced_t22_m1_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t22_m1_sub1",
+    "source_file": "ZKSX202_专题22 平行四边形的存在性问题-备战中考数学母题题源解密（解析版.docx",
+    "paragraphs": [
+     4,
+     67
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "17f89f193bf00d13"
+  },
+  {
+   "id": "sliced_t22_m1_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t22_m1_sub1",
+    "source_file": "ZKSX202_专题22 平行四边形的存在性问题-备战中考数学母题题源解密（解析版.docx",
+    "paragraphs": [
+     4,
+     67
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "e969a69bb74c8473"
+  },
+  {
+   "id": "sliced_t23_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t23_m2_sub1",
+    "source_file": "ZKSX202_专题23 特殊平行四边形的存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     51
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "411f7194bf1b7e58"
+  },
+  {
+   "id": "sliced_t23_m2_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t23_m2_sub1",
+    "source_file": "ZKSX202_专题23 特殊平行四边形的存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     51
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "746669e4a5f28593"
+  },
+  {
+   "id": "sliced_t23_m4_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t23_m4_sub1",
+    "source_file": "ZKSX202_专题23 特殊平行四边形的存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     54,
+     101
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "fcf994f9b99dd1a1"
+  },
+  {
+   "id": "sliced_t24_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t24_m2_sub1",
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     47
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "4c1448f5d358ba16"
+  },
+  {
+   "id": "sliced_t25_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t25_m2_sub1",
+    "source_file": "ZKSX202_专题25 函数与线段问题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     4,
+     53
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "cc6ab365b759a87c"
+  },
+  {
+   "id": "sliced_t25_m2_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t25_m2_sub1",
+    "source_file": "ZKSX202_专题25 函数与线段问题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     4,
+     53
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "5db4ffce4c5c80f6"
+  },
+  {
+   "id": "sliced_t25_m4_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t25_m4_sub1",
+    "source_file": "ZKSX202_专题25 函数与线段问题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     56,
+     96
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "c587a05f759e86fb"
+  },
+  {
+   "id": "sliced_t25_m4_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t25_m4_sub1",
+    "source_file": "ZKSX202_专题25 函数与线段问题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     56,
+     96
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "45a80503bbfeb3f2"
+  },
+  {
+   "id": "sliced_t28_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t28_m2_sub1",
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     47
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "8c3e524cdb3885cb"
+  },
+  {
+   "id": "sliced_t28_m2_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t28_m2_sub1",
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     47
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "5da8f433c0024b4e"
+  },
+  {
+   "id": "sliced_t29_m2_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t29_m2_sub1",
+    "source_file": "ZKSX202_专题29 半角模型-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     83
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_legacy_prompt_sha16": "ebb4c0e187df78c1"
+  },
+  {
+   "id": "sliced_t29_m2_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t29_m2_sub1",
+    "source_file": "ZKSX202_专题29 半角模型-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     4,
+     83
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_legacy_prompt_sha16": "11d750d9170cf3bd"
+  },
+  {
+   "id": "sliced_t01_m29_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_m29_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     304,
+     322
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "6c0dabfc7e985b3b"
+  },
+  {
+   "id": "sliced_t01_ex30_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex30_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     322,
+     331
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "dcd06ac32fdcbcde"
+  },
+  {
+   "id": "sliced_t01_ex31_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex31_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     331,
+     345
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "e9f47e5ec5713187"
+  },
+  {
+   "id": "sliced_t01_ex33_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex33_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     374,
+     391
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "52372b532b753807"
+  },
+  {
+   "id": "sliced_t01_ex49_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t01_ex49_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     600,
+     612
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "df0c4e884de9881c"
+  },
+  {
+   "id": "sliced_t04_ex81_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex81_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1034,
+     1065
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "27a396667d109165"
+  },
+  {
+   "id": "sliced_t04_ex81_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex81_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1034,
+     1065
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "5f3ea3cd5ebe5a9e"
+  },
+  {
+   "id": "sliced_t04_ex92_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex92_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1218,
+     1262
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "d71f4c25e2f29443"
+  },
+  {
+   "id": "sliced_t04_ex93_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex93_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1262,
+     1281
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "2fbba0167510457c"
+  },
+  {
+   "id": "sliced_t04_ex93_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex93_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1262,
+     1281
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "d987afe0060e87a9"
+  },
+  {
+   "id": "sliced_t04_ex94_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex94_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1281,
+     1312
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "cee594aa31b58a7d"
+  },
+  {
+   "id": "sliced_t04_ex94_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t04_ex94_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1281,
+     1312
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "46402ff8e5d31a48"
+  },
+  {
+   "id": "sliced_t06_m118_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_m118_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1594,
+     1654
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_legacy_prompt_sha16": "f6a0dd6219142691"
+  },
+  {
+   "id": "sliced_t06_m118_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_m118_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1594,
+     1654
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_legacy_prompt_sha16": "0b0bbb4e06e832be"
+  },
+  {
+   "id": "sliced_t10_m180_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_m180_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2874,
+     2920
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "5f7f1d0be37b8488"
+  },
+  {
+   "id": "sliced_t10_m185_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_m185_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2945,
+     3012
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "e7bd8d9d471f7302"
+  },
+  {
+   "id": "sliced_t10_m187_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_m187_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3015,
+     3061
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "8e80f45148d31933"
+  },
+  {
+   "id": "sliced_t12_m225_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t12_m225_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     4266,
+     4294
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "8f677b12305308c9"
+  },
+  {
+   "id": "sliced_t13_m242_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_m242_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     4436,
+     4460
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "c85b598ed9627fb3"
+  },
+  {
+   "id": "sliced_t13_m242_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_m242_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     4436,
+     4460
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_legacy_prompt_sha16": "91fb5f8daf7f6fe3"
+  },
+  {
+   "id": "sliced_t13_ex251_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_ex251_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     4553,
+     4584
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "275db9e501488a27"
+  },
+  {
+   "id": "sliced_t16_m276_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t16_m276_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5019,
+     5054
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "9534cea91a22a50b"
+  },
+  {
+   "id": "sliced_t16_m276_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t16_m276_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5019,
+     5054
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "762b5cdf925fe142"
+  },
+  {
+   "id": "sliced_t19_m294_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t19_m294_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5673,
+     5748
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "f9a88e8d928ee425"
+  },
+  {
+   "id": "sliced_t19_m294_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t19_m294_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5673,
+     5748
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "210c88fa5f956855"
+  },
+  {
+   "id": "sliced_t20_m300_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_m300_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5968,
+     6040
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "430f99e53ba4a64a"
+  },
+  {
+   "id": "sliced_t20_m300_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_m300_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5968,
+     6040
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "1955c230f61ac74b"
+  },
+  {
+   "id": "sliced_t20_m302_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_m302_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6044,
+     6079
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "977af30ce95a31bd"
+  },
+  {
+   "id": "sliced_t21_m311_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t21_m311_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6386,
+     6445
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "ee5b40c19586f7c8"
+  },
+  {
+   "id": "sliced_t21_m311_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t21_m311_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6386,
+     6445
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "429f467c53e96f96"
+  },
+  {
+   "id": "sliced_t23_m323_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t23_m323_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6861,
+     6908
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "28eb491cd0cf225b"
+  },
+  {
+   "id": "sliced_t23_m323_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t23_m323_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6861,
+     6908
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "5db3eceb437ca978"
+  },
+  {
+   "id": "sliced_t23_m325_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t23_m325_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6911,
+     6958
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "eba8571ec818ffa1"
+  },
+  {
+   "id": "sliced_t24_m331_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t24_m331_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7201,
+     7244
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_legacy_prompt_sha16": "e6e8dd6f9404a067"
+  },
+  {
+   "id": "sliced_t25_m343_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t25_m343_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7433,
+     7482
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "27f75f5aa0ab4dfa"
+  },
+  {
+   "id": "sliced_t25_m343_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t25_m343_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7433,
+     7482
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "901e2a27978e8783"
+  },
+  {
+   "id": "sliced_t25_m345_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t25_m345_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7485,
+     7525
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "a1944a165556084e"
+  },
+  {
+   "id": "sliced_t25_m345_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t25_m345_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7485,
+     7525
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_0_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_legacy_prompt_sha16": "35a5e45c27de464d"
+  },
+  {
+   "id": "sliced_t29_m371_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t29_m371_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8418,
+     8497
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_legacy_prompt_sha16": "ebb4c0e187df78c1"
+  },
+  {
+   "id": "sliced_t29_m371_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t29_m371_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8418,
+     8497
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_legacy_prompt_sha16": "a3889662223e61b0"
+  }
+ ]
+}

@@ -1,0 +1,7778 @@
+{
+ "wp": "WP3c",
+ "title": "补缺图：十年真题 PDF 题干区域裁图；母题小问继承兄弟主图",
+ "generated_by": "scripts/wp3c_missing_figures.py",
+ "sources": {
+  "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf": "0c049e5e3a7131ff454f8db4a0a1f1ef31f4440197399962708f544bdc77d8e2",
+  "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf": "154ef6673b5506315438eb82fcaa91dc45230631d5b8b9a05058804e6cab9698",
+  "2026十年中考三年模拟汇编—02实数运算（教师版合并）.pdf": "6f757353df89b0f92f1959b958b864629fdd2bfd19b1b16849070505a509d10e",
+  "2026十年中考三年模拟汇编—03化简求值（教师版合并）.pdf": "10db23bb4d6fdd6dd91e8fd36bc8593b10f79846292e930e83b1116d9f942fbb",
+  "2026十年中考三年模拟汇编—04方程不等式的解法（教师版合并）.pdf": "d02824359ebee32781d3daa55aab9bfe699da121d5395932b5f7cc8e57db9fbd",
+  "2026十年中考三年模拟汇编—05根的判别式（教师版合并）.pdf": "7ab3d8c8dcb995b9055bfb6082c5320cbaed32707ebb0bb7599b37cb830e623c",
+  "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf": "c43cffb15213604fd7fe2cbdd5f0882d62e73854102b91788348172cd8e3e5e8",
+  "2026十年中考三年模拟汇编—07应用题（教师版合并）.pdf": "152fcf3af24abaff95b6a97853bbd73a14b89d6ccbb36cf9f9c1a87fb003293d",
+  "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf": "abf35d85a51b8a4e4d9073b866003c3b24fed5b402cfabe8b99be6e35ca05a51",
+  "2026十年中考三年模拟汇编—09尺规作图（教师版合并）.pdf": "eb576008f2f0254aa8342592e62e85720a39d5d07d4670e21f1d2a79910a84d1",
+  "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf": "0e3981647a5277d55a53827ac4451b640fb28bd34f19211bb0ab95aa6ae59581",
+  "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf": "e473ced5bed48a607f188b4f12d22831d55b842d23a798e1c5cd0e6f0cbe6f9a",
+  "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf": "996a281b2741bd8ded0bc28df96d6683c3a3060f7a7baf70460829deb0f6a704",
+  "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf": "ce972d00f26aef7c930a6b0b8098fc98be3ca99a5b08303cbc1da778dc6a511a",
+  "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf": "b08ff377a79b2f7918b45ebaf31654824144a77e6e9af18c14889f38eeebc01f",
+  "2026十年中考三年模拟汇编—16代数综合（教师版合并）.pdf": "f5b8f1ed45586f201384f923ed635a503afae0f050304ef7d2a3b066eda63821",
+  "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf": "90e2375bbdbcddc2f892db84620dbc004f2ef61aa5e86eb20a34ceb5f47e849c",
+  "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf": "f4ed3f5c79808e810568981c5df0ce7f0392fdfdca56da15a278e69d61b07aa2"
+ },
+ "summary": {
+  "targets": 235,
+  "patched": 228,
+  "manual_review": 7,
+  "manual_by_reason": {
+   "no_sibling_figure": 4,
+   "no_source_figure": 3
+  },
+  "images": 141
+ },
+ "manual_review": [
+  {
+   "id": "sliced_t13_ex12_sub3",
+   "reason": "no_sibling_figure"
+  },
+  {
+   "id": "sliced_t14_m4_sub3",
+   "reason": "no_sibling_figure"
+  },
+  {
+   "id": "sliced_t17_m1_sub2",
+   "reason": "no_sibling_figure"
+  },
+  {
+   "id": "sliced_t17_m1_sub3",
+   "reason": "no_sibling_figure"
+  },
+  {
+   "id": "sliced_q27_step1_hand_in_hand_skeleton",
+   "reason": "no_source_figure",
+   "extractor": "targeted_step"
+  },
+  {
+   "id": "sliced_q27_step3_midpoint_rotation_doubled_median",
+   "reason": "no_source_figure",
+   "extractor": "targeted_step"
+  },
+  {
+   "id": "sliced_q27_step4_intercept_supplementary_he",
+   "reason": "no_source_figure",
+   "extractor": "targeted_step"
+  }
+ ],
+ "patches": [
+  {
+   "id": "sliced_t06_m2_sub2",
+   "requires_legacy_prompt_sha16": "8e95c388f9541e17",
+   "requires_prompt_sha16_before": "8e95c388f9541e17",
+   "set": {
+    "prompt": "（内江）如图，AB是⊙O的直径，C、D是⊙O上两点，且，过点D的直线DE⊥AC交AC的延长线于点E，交AB的延长线于点F，连结AD、OE交于点G．\n![题目配图](figures/zksx/06/rId7.png)\n\n【第(2)问变式探究】若，⊙O的半径为2，求阴影部分的面积；",
+    "figures": [
+     "figures/zksx/06/rId7.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/06/rId7.png",
+    "lead": true
+   }
+  },
+  {
+   "id": "sliced_t06_m2_sub3",
+   "requires_legacy_prompt_sha16": "59b576e6e32b0e5c",
+   "requires_prompt_sha16_before": "59b576e6e32b0e5c",
+   "set": {
+    "prompt": "（内江）如图，AB是⊙O的直径，C、D是⊙O上两点，且，过点D的直线DE⊥AC交AC的延长线于点E，交AB的延长线于点F，连结AD、OE交于点G．\n![题目配图](figures/zksx/06/rId7.png)\n\n【第(3)问综合拓展】连结BE，在（2）的条件下，求BE的长．",
+    "figures": [
+     "figures/zksx/06/rId7.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/06/rId7.png",
+    "lead": true
+   }
+  },
+  {
+   "id": "sliced_t07_m4_sub2",
+   "requires_legacy_prompt_sha16": "720df28b8147c25e",
+   "requires_prompt_sha16_before": "720df28b8147c25e",
+   "set": {
+    "prompt": "学校运动场的四角各有一盏探照灯，其中一盏探照灯B的位置如图所示，已知坡长AC＝12m，坡角α为30°，灯光受灯罩的影响，最远端的光线与地面的夹角β为27°，最近端的光线恰好与地面交于坡面的底端C处，且与地面的夹角为60°，A、B、C、D在同一平面上．（结果精确到0.1m．参考数据：sin27°≈0.45，cos27°≈0.89，tan27°≈0.51，1.73．）\n![题目配图](figures/zksx/07/rId22.png)\n\n【第(2)问变式探究】求CD的长度．",
+    "figures": [
+     "figures/zksx/07/rId22.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/07/rId22.png",
+    "lead": true
+   }
+  },
+  {
+   "id": "sliced_t08_m4_sub2",
+   "requires_legacy_prompt_sha16": "4f8f174676f2807b",
+   "requires_prompt_sha16_before": "4f8f174676f2807b",
+   "set": {
+    "prompt": "如图：在平面直角坐标系中，菱形ABCD的顶点D在y轴上，A，C两点的坐标分别为（2，0），（2，m），直线CD：y1＝ax+b与双曲线：y2交于C，P（﹣4，﹣1）两点．\n![题目配图](figures/zksx/08/rId18.png)\n\n【第(2)问变式探究】判断点B是否在双曲线上，并说明理由；",
+    "figures": [
+     "figures/zksx/08/rId18.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/08/rId18.png",
+    "lead": true
+   }
+  },
+  {
+   "id": "sliced_t10_ex10_sub2",
+   "requires_legacy_prompt_sha16": "5de68c1b7e414a3d",
+   "requires_prompt_sha16_before": "5de68c1b7e414a3d",
+   "set": {
+    "prompt": "1．（范县模拟）在△ABC中，CA＝CB，∠ACB＝α，D为△ABC内一点，将△CAD绕点C按逆时针方向旋转角α得到△CBE，点A，D的对应点分别为点B，E．\n![题目配图](figures/zksx/10/rId110.png)\n\n【第(2)问变式探究】如图2，若A，D，E三点在同一直线上，α＝60°，过点C作CF⊥AE于点F，然后探究线段CF，AE，BE之间的数量关系，并证明你的结论；",
+    "figures": [
+     "figures/zksx/10/rId110.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/10/rId110.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t18_ex8_sub1",
+   "requires_legacy_prompt_sha16": "b2dc42c6b7806a2a",
+   "requires_prompt_sha16_before": "530eae9e7ae288fc",
+   "set": {
+    "prompt": "4. （河南濮阳模拟）在△ABC中，CA＝CB，∠ACB＝α，D为△ABC内一点，将△CAD绕点C按逆时针方向旋转角α得到△CBE，点A，D的对应点分别为点B，E．\n![题目配图](figures/zksx/18/rId31.png)\n\n【第(1)问基础铺垫】如图1，若A，D，E三点在同一直线上，则∠CDE＝　　　　（用含α的代数式表示）；",
+    "figures": [
+     "figures/zksx/18/rId31.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/18/rId31.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t18_ex8_sub2",
+   "requires_legacy_prompt_sha16": "6c39dcab8733fee5",
+   "requires_prompt_sha16_before": "6c39dcab8733fee5",
+   "set": {
+    "prompt": "4. （河南濮阳模拟）在△ABC中，CA＝CB，∠ACB＝α，D为△ABC内一点，将△CAD绕点C按逆时针方向旋转角α得到△CBE，点A，D的对应点分别为点B，E．\n![题目配图](figures/zksx/18/rId31.png)\n\n【第(2)问变式探究】如图2，若A，D，E三点在同一直线上，α＝60°，过点C作CF⊥AE于点F，然后探究线段CF，AE，BE之间的数量关系，并证明你的结论；",
+    "figures": [
+     "figures/zksx/18/rId31.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/18/rId31.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t19_ex2_sub1",
+   "requires_legacy_prompt_sha16": "149971a18ad5f89c",
+   "requires_prompt_sha16_before": "3b9d8178b6d54fbc",
+   "set": {
+    "prompt": "1．（浙江稠州二模）特例感知\n![题目配图](figures/zksx/19/rId24.png)\n\n【第(1)问基础铺垫】如图1，已知在Rt△ABC中，∠BAC＝90°，AB＝AC，取BC边上中点D，连接AD，点E为AB边上一点，连接DE，作DF⊥DE交AC于点F，求证BE＝AF；\n探索发现",
+    "figures": [
+     "figures/zksx/19/rId24.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/19/rId24.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t19_ex2_sub2",
+   "requires_legacy_prompt_sha16": "67dbffa6ecc583a8",
+   "requires_prompt_sha16_before": "4f4baf05424f3f5d",
+   "set": {
+    "prompt": "1．（浙江稠州二模）特例感知\n![题目配图](figures/zksx/19/rId24.png)\n\n【第(2)问变式探究】如图2，已知在Rt△ABC中，∠BAC＝90°，AB＝AC＝3，取BC边上中点D，连接AD，点E为BA延长线上一点，AE＝1，连接DE，作DF⊥DE交AC延长线于点F，求AF的长；\n类比迁移",
+    "figures": [
+     "figures/zksx/19/rId24.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/19/rId24.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t19_ex5_sub2",
+   "requires_legacy_prompt_sha16": "7d328429a57e5a8a",
+   "requires_prompt_sha16_before": "91e16e3cc6c8fa11",
+   "set": {
+    "prompt": "4．（山东济宁三模）我们定义：有一组邻角相等的凸四边形叫做“等邻角四边形”\n![题目配图](figures/zksx/19/rId36.jpeg)\n\n【第(2)问变式探究】问题探究；\n如图1，在等邻角四边形ABCD中，∠DAB＝∠ABC，AD，BC的中垂线恰好交于AB边上一点P，连结AC，BD，试探究AC与BD的数量关系，并说明理由；",
+    "figures": [
+     "figures/zksx/19/rId36.jpeg"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/19/rId36.jpeg",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t26_m1_sub2",
+   "requires_legacy_prompt_sha16": "c09f34c6db03f744",
+   "requires_prompt_sha16_before": "c09f34c6db03f744",
+   "set": {
+    "prompt": "如图，已知：抛物线y＝x2+bx+c与直线l交于点A（﹣1，0），C（2，﹣3），与x轴另一交点为B．\n![题目配图](figures/zksx/26/rId8.png)\n\n【第(2)问变式探究】在抛物线上找一点P，使△ACP的内心在x轴上，求点P的坐标；",
+    "figures": [
+     "figures/zksx/26/rId8.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/26/rId8.png",
+    "lead": true
+   }
+  },
+  {
+   "id": "sliced_t27_m2_sub2",
+   "requires_legacy_prompt_sha16": "aed40214c3ee8a7c",
+   "requires_prompt_sha16_before": "aed40214c3ee8a7c",
+   "set": {
+    "prompt": "如图，直线l：y＝2x+1与抛物线C：y＝2x2+bx+c相交于点A（0，m），B（n，7）．\n![题目配图](figures/zksx/27/rId8.png)\n\n【第(2)问变式探究】将直线l向下移a（a＞0）个单位长度后，直线l与抛物线C仍有公共点，求a的取值范围．",
+    "figures": [
+     "figures/zksx/27/rId8.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/27/rId8.png",
+    "lead": true
+   }
+  },
+  {
+   "id": "sliced_t27_m2_sub3",
+   "requires_legacy_prompt_sha16": "5a5a1b31c9a6afdc",
+   "requires_prompt_sha16_before": "5a5a1b31c9a6afdc",
+   "set": {
+    "prompt": "如图，直线l：y＝2x+1与抛物线C：y＝2x2+bx+c相交于点A（0，m），B（n，7）．\n![题目配图](figures/zksx/27/rId8.png)\n\n【第(3)问综合拓展】Q是抛物线上的一个动点，是否存在以AQ为直径的圆与x轴相切于点P？若存在，请求出点P的坐标；若不存在，请说明理由．",
+    "figures": [
+     "figures/zksx/27/rId8.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/zksx/27/rId8.png",
+    "lead": true
+   }
+  },
+  {
+   "id": "sliced_t10_ex188_sub2",
+   "requires_legacy_prompt_sha16": "5de68c1b7e414a3d",
+   "requires_prompt_sha16_before": "5de68c1b7e414a3d",
+   "set": {
+    "prompt": "1．（范县模拟）在△ABC中，CA＝CB，∠ACB＝α，D为△ABC内一点，将△CAD绕点C按逆时针方向旋转角α得到△CBE，点A，D的对应点分别为点B，E．\n![题目配图](figures/mother_topics/rId1314.png)\n\n【第(2)问变式探究】如图2，若A，D，E三点在同一直线上，α＝60°，过点C作CF⊥AE于点F，然后探究线段CF，AE，BE之间的数量关系，并证明你的结论；",
+    "figures": [
+     "figures/mother_topics/rId1314.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/mother_topics/rId1314.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t18_ex290_sub1",
+   "requires_legacy_prompt_sha16": "403750100a713d57",
+   "requires_prompt_sha16_before": "530eae9e7ae288fc",
+   "set": {
+    "prompt": "4. （河南濮阳模拟）在△ABC中，CA＝CB，∠ACB＝α，D为△ABC内一点，将△CAD绕点C按逆时针方向旋转角α得到△CBE，点A，D的对应点分别为点B，E．\n![题目配图](figures/mother_topics/rId1930.png)\n\n【第(1)问基础铺垫】如图1，若A，D，E三点在同一直线上，则∠CDE＝　　　　（用含α的代数式表示）；",
+    "figures": [
+     "figures/mother_topics/rId1930.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/mother_topics/rId1930.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t18_ex290_sub2",
+   "requires_legacy_prompt_sha16": "6c39dcab8733fee5",
+   "requires_prompt_sha16_before": "6c39dcab8733fee5",
+   "set": {
+    "prompt": "4. （河南濮阳模拟）在△ABC中，CA＝CB，∠ACB＝α，D为△ABC内一点，将△CAD绕点C按逆时针方向旋转角α得到△CBE，点A，D的对应点分别为点B，E．\n![题目配图](figures/mother_topics/rId1930.png)\n\n【第(2)问变式探究】如图2，若A，D，E三点在同一直线上，α＝60°，过点C作CF⊥AE于点F，然后探究线段CF，AE，BE之间的数量关系，并证明你的结论；",
+    "figures": [
+     "figures/mother_topics/rId1930.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/mother_topics/rId1930.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t19_ex295_sub1",
+   "requires_legacy_prompt_sha16": "3b9d8178b6d54fbc",
+   "requires_prompt_sha16_before": "3b9d8178b6d54fbc",
+   "set": {
+    "prompt": "1．（浙江稠州二模）特例感知\n![题目配图](figures/mother_topics/rId1962.png)\n\n【第(1)问基础铺垫】如图1，已知在Rt△ABC中，∠BAC＝90°，AB＝AC，取BC边上中点D，连接AD，点E为AB边上一点，连接DE，作DF⊥DE交AC于点F，求证BE＝AF；\n探索发现",
+    "figures": [
+     "figures/mother_topics/rId1962.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/mother_topics/rId1962.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t19_ex295_sub2",
+   "requires_legacy_prompt_sha16": "4f4baf05424f3f5d",
+   "requires_prompt_sha16_before": "4f4baf05424f3f5d",
+   "set": {
+    "prompt": "1．（浙江稠州二模）特例感知\n![题目配图](figures/mother_topics/rId1962.png)\n\n【第(2)问变式探究】如图2，已知在Rt△ABC中，∠BAC＝90°，AB＝AC＝3，取BC边上中点D，连接AD，点E为BA延长线上一点，AE＝1，连接DE，作DF⊥DE交AC延长线于点F，求AF的长；\n类比迁移",
+    "figures": [
+     "figures/mother_topics/rId1962.png"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/mother_topics/rId1962.png",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_t19_ex298_sub2",
+   "requires_legacy_prompt_sha16": "91e16e3cc6c8fa11",
+   "requires_prompt_sha16_before": "91e16e3cc6c8fa11",
+   "set": {
+    "prompt": "4．（山东济宁三模）我们定义：有一组邻角相等的凸四边形叫做“等邻角四边形”\n![题目配图](figures/mother_topics/rId1855.jpeg)\n\n【第(2)问变式探究】问题探究；\n如图1，在等邻角四边形ABCD中，∠DAB＝∠ABC，AD，BC的中垂线恰好交于AB边上一点P，连结AC，BD，试探究AC与BD的数量关系，并说明理由；",
+    "figures": [
+     "figures/mother_topics/rId1855.jpeg"
+    ]
+   },
+   "evidence": {
+    "rule": "sibling_inherit",
+    "from": "figures/mother_topics/rId1855.jpeg",
+    "lead": false
+   }
+  },
+  {
+   "id": "sliced_10yr_p4_q10_single",
+   "requires_legacy_prompt_sha16": "f6320afc87844347",
+   "requires_prompt_sha16_before": "f6320afc87844347",
+   "set": {
+    "prompt": "10．（2025•北京）实数a，b 在数轴上的对应点的位置如图所示，下列结论中正确的是（\n）\n![真题配图](figures/10yr_exam/fig/01_p004_70_450.png)\nA．a＞﹣1\nB．a+b＝0\nC．a﹣b＞0\nD．|a|＞|b|",
+    "figures": [
+     "figures/10yr_exam/fig/01_p004_70_450.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      427.9,
+      498.1
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      70.3,
+      450.4,
+      241.9,
+      463.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p4_q11_single",
+   "requires_legacy_prompt_sha16": "9f6fff45a4e3e30c",
+   "requires_prompt_sha16_before": "9f6fff45a4e3e30c",
+   "set": {
+    "prompt": "11．（2024•北京）实数a，b 在数轴上的对应点的位置如图所示，下列结论中正确的是（\n）\n![真题配图](figures/10yr_exam/fig/01_p004_70_706.png)\nA．b＞﹣1\nB．|b|＞2\nC．a+b＞0\nD．ab＞0",
+    "figures": [
+     "figures/10yr_exam/fig/01_p004_70_706.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      685.3,
+      781.5
+     ],
+     [
+      5,
+      40.0,
+      76.9
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      70.3,
+      706.1,
+      291.8,
+      730.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p6_q14_single",
+   "requires_legacy_prompt_sha16": "3c954e884021dacb",
+   "requires_prompt_sha16_before": "3c954e884021dacb",
+   "set": {
+    "prompt": "14．（2020•北京）实数a 在数轴上的对应点的位置如图所示，若实数b 满足﹣a＜b＜a，则b 的值可以是\n（\n）\n![真题配图](figures/10yr_exam/fig/01_p006_70_145.png)\nA．2\nB．﹣1\nC．﹣2\nD．﹣3",
+    "figures": [
+     "figures/10yr_exam/fig/01_p006_70_145.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      6,
+      100.3,
+      201.7
+     ]
+    ],
+    "blocks": [
+     [
+      6,
+      70.3,
+      145.4,
+      336.6,
+      168.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p7_q17_single",
+   "requires_legacy_prompt_sha16": "375ce80748810ebe",
+   "requires_prompt_sha16_before": "375ce80748810ebe",
+   "set": {
+    "prompt": "17．（2016•北京）实数a，b 在数轴上的对应点的位置如图所示，则正确的结论是（\n）\n![真题配图](figures/10yr_exam/fig/01_p007_70_434.png)\nA．a＞﹣2\nB．a＜﹣3\nC．a＞﹣b\nD．a＜﹣b",
+    "figures": [
+     "figures/10yr_exam/fig/01_p007_70_434.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      7,
+      412.3,
+      490.3
+     ]
+    ],
+    "blocks": [
+     [
+      7,
+      70.3,
+      434.8,
+      256.3,
+      455.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p12_q31_single",
+   "requires_legacy_prompt_sha16": "c6ca4feb36069855",
+   "requires_prompt_sha16_before": "c6ca4feb36069855",
+   "set": {
+    "prompt": "31．（2020•北京）有一个装有水的容器，如图所示，容器内的水面高度是10cm，现向容器内注水，并同\n时开始计时，在注水过程中，水面高度以每秒0.2cm 的速度匀速增加，则容器注满水之前，容器内的水\n面高度与对应的注水时间满足的函数关系是（\n）\n![真题配图](figures/10yr_exam/fig/01_p013_70_72.png)\nA．正比例函数关系\nB．一次函数关系\nC．二次函数关系\nD．反比例函数关系",
+    "figures": [
+     "figures/10yr_exam/fig/01_p013_70_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      12,
+      700.9,
+      781.5
+     ],
+     [
+      13,
+      40.0,
+      232.9
+     ]
+    ],
+    "blocks": [
+     [
+      13,
+      70.3,
+      72.6,
+      152.9,
+      178.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p18_q4_single",
+   "requires_legacy_prompt_sha16": "1e317d92171a33ae",
+   "requires_prompt_sha16_before": "1e317d92171a33ae",
+   "set": {
+    "prompt": "4．（2017•北京）如图是某个几何体的展开图，该几何体是（\n）\n![真题配图](figures/10yr_exam/fig/01_p019_70_74.png)\nA．三棱柱\nB．圆锥\nC．四棱柱\nD．圆柱",
+    "figures": [
+     "figures/10yr_exam/fig/01_p019_70_74.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      18,
+      747.7,
+      781.5
+     ],
+     [
+      19,
+      40.0,
+      193.9
+     ]
+    ],
+    "blocks": [
+     [
+      19,
+      70.3,
+      74.5,
+      155.9,
+      160.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p21_q10_sub1",
+   "requires_legacy_prompt_sha16": "0a3d459097392860",
+   "requires_prompt_sha16_before": "0a3d459097392860",
+   "set": {
+    "prompt": "10．（2023•北京）如图，点A，B，C 在同一条直线上，点B 在点A，C 之间，点D，E 在直线AC 同侧，\nAB＜BC，∠A＝∠C＝90°，△EAB≌△BCD，连接DE．设AB＝a，BC＝b，DE＝c，给出下面三个结\n论：\n![真题配图](figures/10yr_exam/fig/01_p022_70_71.png)\n\n【第(1)问基础铺垫】a+b＜c；",
+    "figures": [
+     "figures/10yr_exam/fig/01_p022_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      591.7,
+      781.5
+     ],
+     [
+      22,
+      40.0,
+      178.3
+     ]
+    ],
+    "blocks": [
+     [
+      22,
+      70.3,
+      71.3,
+      175.2,
+      148.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p21_q10_sub3",
+   "requires_legacy_prompt_sha16": "ce1d42c1ffb26ab8",
+   "requires_prompt_sha16_before": "ce1d42c1ffb26ab8",
+   "set": {
+    "prompt": "10．（2023•北京）如图，点A，B，C 在同一条直线上，点B 在点A，C 之间，点D，E 在直线AC 同侧，\nAB＜BC，∠A＝∠C＝90°，△EAB≌△BCD，连接DE．设AB＝a，BC＝b，DE＝c，给出下面三个结\n论：\n![真题配图](figures/10yr_exam/fig/01_p022_70_71.png)\n\n【第(3)问综合拓展】2（a+b）＞c．\n上述结论中，所有正确结论的序号是（\n）\nA．①②\nB．①③\nC．②③\nD．①②③",
+    "figures": [
+     "figures/10yr_exam/fig/01_p022_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      591.7,
+      781.5
+     ],
+     [
+      22,
+      40.0,
+      178.3
+     ]
+    ],
+    "blocks": [
+     [
+      22,
+      70.3,
+      71.3,
+      175.2,
+      148.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q19_sub1",
+   "requires_legacy_prompt_sha16": "0c4ced54431ac8cc",
+   "requires_prompt_sha16_before": "0c4ced54431ac8cc",
+   "set": {
+    "prompt": "19．（2019•北京）已知锐角∠AOB，如图，\n![真题配图](figures/10yr_exam/fig/01_p027_70_71.png)\n\n【第(1)问基础铺垫】在射线OA 上取一点C，以点O 为圆心，OC 长为半径作��\n෢，交射线OB 于点D，连接CD；",
+    "figures": [
+     "figures/10yr_exam/fig/01_p027_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      649.8,
+      781.5
+     ],
+     [
+      27,
+      40.0,
+      264.1
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      70.3,
+      71.3,
+      224.2,
+      211.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q19_sub2",
+   "requires_legacy_prompt_sha16": "9907f21e7297f0bd",
+   "requires_prompt_sha16_before": "9907f21e7297f0bd",
+   "set": {
+    "prompt": "19．（2019•北京）已知锐角∠AOB，如图，\n![真题配图](figures/10yr_exam/fig/01_p027_70_71.png)\n\n【第(2)问变式探究】分别以点C，D 为圆心，CD 长为半径作弧，交��\n෢于点M，N；",
+    "figures": [
+     "figures/10yr_exam/fig/01_p027_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      649.8,
+      781.5
+     ],
+     [
+      27,
+      40.0,
+      264.1
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      70.3,
+      71.3,
+      224.2,
+      211.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q19_sub3",
+   "requires_legacy_prompt_sha16": "8281b2723b2e4744",
+   "requires_prompt_sha16_before": "8281b2723b2e4744",
+   "set": {
+    "prompt": "19．（2019•北京）已知锐角∠AOB，如图，\n![真题配图](figures/10yr_exam/fig/01_p027_70_71.png)\n\n【第(3)问综合拓展】连接OM，MN．\n根据以上作图过程及所作图形，下列结论中错误的是（\n）\nA．∠COM＝∠COD\nB．若OM＝MN．则∠AOB＝20°\nC．MN∥CD\nD．MN＝3CD",
+    "figures": [
+     "figures/10yr_exam/fig/01_p027_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      649.8,
+      781.5
+     ],
+     [
+      27,
+      40.0,
+      264.1
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      70.3,
+      71.3,
+      224.2,
+      211.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p35_q2_sub1",
+   "requires_legacy_prompt_sha16": "5b2b76f0e1204995",
+   "requires_prompt_sha16_before": "8e0f31dac896c1ca",
+   "set": {
+    "prompt": "2．（2016•北京）为了节约水资源，某市准备按照居民家庭年用水量实行阶梯水价．水价分档递增，计划\n使第一档、第二档和第三档的水价分别覆盖全市居民家庭的80%，15%和5%，为合理确定各档之间的\n界限，随机抽查了该市5 万户居民家庭上一年的年用水量（单位：m^{3}），绘制了统计图．如图所示，下\n面四个推断合理的是（\n）\n![真题配图](figures/10yr_exam/fig/01_p036_70_71.png)\n\n【第(1)问基础铺垫】年用水量不超过180m^{3} 的该市居民家庭按第一档水价交费；",
+    "figures": [
+     "figures/10yr_exam/fig/01_p036_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      521.5,
+      781.5
+     ],
+     [
+      36,
+      40.0,
+      271.9
+     ]
+    ],
+    "blocks": [
+     [
+      36,
+      70.3,
+      71.2,
+      298.3,
+      242.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p35_q2_sub2",
+   "requires_legacy_prompt_sha16": "d64d1348eb5c0f08",
+   "requires_prompt_sha16_before": "36cd33b474b7ab2c",
+   "set": {
+    "prompt": "2．（2016•北京）为了节约水资源，某市准备按照居民家庭年用水量实行阶梯水价．水价分档递增，计划\n使第一档、第二档和第三档的水价分别覆盖全市居民家庭的80%，15%和5%，为合理确定各档之间的\n界限，随机抽查了该市5 万户居民家庭上一年的年用水量（单位：m^{3}），绘制了统计图．如图所示，下\n面四个推断合理的是（\n）\n![真题配图](figures/10yr_exam/fig/01_p036_70_71.png)\n\n【第(2)问变式探究】年用水量超过240m^{3} 的该市居民家庭按第三档水价交费；",
+    "figures": [
+     "figures/10yr_exam/fig/01_p036_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      521.5,
+      781.5
+     ],
+     [
+      36,
+      40.0,
+      271.9
+     ]
+    ],
+    "blocks": [
+     [
+      36,
+      70.3,
+      71.2,
+      298.3,
+      242.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p35_q2_sub3",
+   "requires_legacy_prompt_sha16": "26c1f5dc021b522e",
+   "requires_prompt_sha16_before": "11b0ce7f574f5650",
+   "set": {
+    "prompt": "2．（2016•北京）为了节约水资源，某市准备按照居民家庭年用水量实行阶梯水价．水价分档递增，计划\n使第一档、第二档和第三档的水价分别覆盖全市居民家庭的80%，15%和5%，为合理确定各档之间的\n界限，随机抽查了该市5 万户居民家庭上一年的年用水量（单位：m^{3}），绘制了统计图．如图所示，下\n面四个推断合理的是（\n）\n![真题配图](figures/10yr_exam/fig/01_p036_70_71.png)\n\n【第(3)问综合拓展】该市居民家庭年用水量的中位数在150﹣180 之间；",
+    "figures": [
+     "figures/10yr_exam/fig/01_p036_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—01选择考点（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      521.5,
+      781.5
+     ],
+     [
+      36,
+      40.0,
+      271.9
+     ]
+    ],
+    "blocks": [
+     [
+      36,
+      70.3,
+      71.2,
+      298.3,
+      242.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p44_q10_single",
+   "requires_legacy_prompt_sha16": "f6320afc87844347",
+   "requires_prompt_sha16_before": "f6320afc87844347",
+   "set": {
+    "prompt": "10．（2025•北京）实数a，b 在数轴上的对应点的位置如图所示，下列结论中正确的是（\n）\n![真题配图](figures/10yr_exam/fig/02_p004_70_450.png)\nA．a＞﹣1\nB．a+b＝0\nC．a﹣b＞0\nD．|a|＞|b|",
+    "figures": [
+     "figures/10yr_exam/fig/02_p004_70_450.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      427.9,
+      498.1
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      70.3,
+      450.4,
+      241.9,
+      463.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p44_q11_single",
+   "requires_legacy_prompt_sha16": "9f6fff45a4e3e30c",
+   "requires_prompt_sha16_before": "9f6fff45a4e3e30c",
+   "set": {
+    "prompt": "11．（2024•北京）实数a，b 在数轴上的对应点的位置如图所示，下列结论中正确的是（\n）\n![真题配图](figures/10yr_exam/fig/02_p004_70_706.png)\nA．b＞﹣1\nB．|b|＞2\nC．a+b＞0\nD．ab＞0",
+    "figures": [
+     "figures/10yr_exam/fig/02_p004_70_706.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      685.3,
+      781.5
+     ],
+     [
+      5,
+      40.0,
+      76.9
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      70.3,
+      706.1,
+      291.8,
+      730.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p46_q14_single",
+   "requires_legacy_prompt_sha16": "3c954e884021dacb",
+   "requires_prompt_sha16_before": "3c954e884021dacb",
+   "set": {
+    "prompt": "14．（2020•北京）实数a 在数轴上的对应点的位置如图所示，若实数b 满足﹣a＜b＜a，则b 的值可以是\n（\n）\n![真题配图](figures/10yr_exam/fig/02_p006_70_145.png)\nA．2\nB．﹣1\nC．﹣2\nD．﹣3",
+    "figures": [
+     "figures/10yr_exam/fig/02_p006_70_145.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      6,
+      100.3,
+      201.7
+     ]
+    ],
+    "blocks": [
+     [
+      6,
+      70.3,
+      145.4,
+      336.6,
+      168.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p47_q17_single",
+   "requires_legacy_prompt_sha16": "375ce80748810ebe",
+   "requires_prompt_sha16_before": "375ce80748810ebe",
+   "set": {
+    "prompt": "17．（2016•北京）实数a，b 在数轴上的对应点的位置如图所示，则正确的结论是（\n）\n![真题配图](figures/10yr_exam/fig/02_p007_70_434.png)\nA．a＞﹣2\nB．a＜﹣3\nC．a＞﹣b\nD．a＜﹣b",
+    "figures": [
+     "figures/10yr_exam/fig/02_p007_70_434.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      7,
+      412.3,
+      490.3
+     ]
+    ],
+    "blocks": [
+     [
+      7,
+      70.3,
+      434.8,
+      256.3,
+      455.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p52_q31_single",
+   "requires_legacy_prompt_sha16": "c6ca4feb36069855",
+   "requires_prompt_sha16_before": "c6ca4feb36069855",
+   "set": {
+    "prompt": "31．（2020•北京）有一个装有水的容器，如图所示，容器内的水面高度是10cm，现向容器内注水，并同\n时开始计时，在注水过程中，水面高度以每秒0.2cm 的速度匀速增加，则容器注满水之前，容器内的水\n面高度与对应的注水时间满足的函数关系是（\n）\n![真题配图](figures/10yr_exam/fig/02_p013_70_72.png)\nA．正比例函数关系\nB．一次函数关系\nC．二次函数关系\nD．反比例函数关系",
+    "figures": [
+     "figures/10yr_exam/fig/02_p013_70_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      12,
+      700.9,
+      781.5
+     ],
+     [
+      13,
+      40.0,
+      232.9
+     ]
+    ],
+    "blocks": [
+     [
+      13,
+      70.3,
+      72.6,
+      152.9,
+      178.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p58_q4_single",
+   "requires_legacy_prompt_sha16": "1e317d92171a33ae",
+   "requires_prompt_sha16_before": "1e317d92171a33ae",
+   "set": {
+    "prompt": "4．（2017•北京）如图是某个几何体的展开图，该几何体是（\n）\n![真题配图](figures/10yr_exam/fig/02_p019_70_74.png)\nA．三棱柱\nB．圆锥\nC．四棱柱\nD．圆柱",
+    "figures": [
+     "figures/10yr_exam/fig/02_p019_70_74.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      18,
+      747.7,
+      781.5
+     ],
+     [
+      19,
+      40.0,
+      193.9
+     ]
+    ],
+    "blocks": [
+     [
+      19,
+      70.3,
+      74.5,
+      155.9,
+      160.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p61_q10_sub1",
+   "requires_legacy_prompt_sha16": "0a3d459097392860",
+   "requires_prompt_sha16_before": "0a3d459097392860",
+   "set": {
+    "prompt": "10．（2023•北京）如图，点A，B，C 在同一条直线上，点B 在点A，C 之间，点D，E 在直线AC 同侧，\nAB＜BC，∠A＝∠C＝90°，△EAB≌△BCD，连接DE．设AB＝a，BC＝b，DE＝c，给出下面三个结\n论：\n![真题配图](figures/10yr_exam/fig/02_p022_70_71.png)\n\n【第(1)问基础铺垫】a+b＜c；",
+    "figures": [
+     "figures/10yr_exam/fig/02_p022_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      591.7,
+      781.5
+     ],
+     [
+      22,
+      40.0,
+      178.3
+     ]
+    ],
+    "blocks": [
+     [
+      22,
+      70.3,
+      71.3,
+      175.2,
+      148.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p61_q10_sub3",
+   "requires_legacy_prompt_sha16": "ce1d42c1ffb26ab8",
+   "requires_prompt_sha16_before": "ce1d42c1ffb26ab8",
+   "set": {
+    "prompt": "10．（2023•北京）如图，点A，B，C 在同一条直线上，点B 在点A，C 之间，点D，E 在直线AC 同侧，\nAB＜BC，∠A＝∠C＝90°，△EAB≌△BCD，连接DE．设AB＝a，BC＝b，DE＝c，给出下面三个结\n论：\n![真题配图](figures/10yr_exam/fig/02_p022_70_71.png)\n\n【第(3)问综合拓展】2（a+b）＞c．\n上述结论中，所有正确结论的序号是（\n）\nA．①②\nB．①③\nC．②③\nD．①②③",
+    "figures": [
+     "figures/10yr_exam/fig/02_p022_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      591.7,
+      781.5
+     ],
+     [
+      22,
+      40.0,
+      178.3
+     ]
+    ],
+    "blocks": [
+     [
+      22,
+      70.3,
+      71.3,
+      175.2,
+      148.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q19_sub1",
+   "requires_legacy_prompt_sha16": "0c4ced54431ac8cc",
+   "requires_prompt_sha16_before": "0c4ced54431ac8cc",
+   "set": {
+    "prompt": "19．（2019•北京）已知锐角∠AOB，如图，\n![真题配图](figures/10yr_exam/fig/02_p027_70_71.png)\n\n【第(1)问基础铺垫】在射线OA 上取一点C，以点O 为圆心，OC 长为半径作��\n෢，交射线OB 于点D，连接CD；",
+    "figures": [
+     "figures/10yr_exam/fig/02_p027_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      649.8,
+      781.5
+     ],
+     [
+      27,
+      40.0,
+      264.1
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      70.3,
+      71.3,
+      224.2,
+      211.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q19_sub2",
+   "requires_legacy_prompt_sha16": "9907f21e7297f0bd",
+   "requires_prompt_sha16_before": "9907f21e7297f0bd",
+   "set": {
+    "prompt": "19．（2019•北京）已知锐角∠AOB，如图，\n![真题配图](figures/10yr_exam/fig/02_p027_70_71.png)\n\n【第(2)问变式探究】分别以点C，D 为圆心，CD 长为半径作弧，交��\n෢于点M，N；",
+    "figures": [
+     "figures/10yr_exam/fig/02_p027_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      649.8,
+      781.5
+     ],
+     [
+      27,
+      40.0,
+      264.1
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      70.3,
+      71.3,
+      224.2,
+      211.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q19_sub3",
+   "requires_legacy_prompt_sha16": "8281b2723b2e4744",
+   "requires_prompt_sha16_before": "8281b2723b2e4744",
+   "set": {
+    "prompt": "19．（2019•北京）已知锐角∠AOB，如图，\n![真题配图](figures/10yr_exam/fig/02_p027_70_71.png)\n\n【第(3)问综合拓展】连接OM，MN．\n根据以上作图过程及所作图形，下列结论中错误的是（\n）\nA．∠COM＝∠COD\nB．若OM＝MN．则∠AOB＝20°\nC．MN∥CD\nD．MN＝3CD",
+    "figures": [
+     "figures/10yr_exam/fig/02_p027_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      649.8,
+      781.5
+     ],
+     [
+      27,
+      40.0,
+      264.1
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      70.3,
+      71.3,
+      224.2,
+      211.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p75_q2_sub1",
+   "requires_legacy_prompt_sha16": "5b2b76f0e1204995",
+   "requires_prompt_sha16_before": "8e0f31dac896c1ca",
+   "set": {
+    "prompt": "2．（2016•北京）为了节约水资源，某市准备按照居民家庭年用水量实行阶梯水价．水价分档递增，计划\n使第一档、第二档和第三档的水价分别覆盖全市居民家庭的80%，15%和5%，为合理确定各档之间的\n界限，随机抽查了该市5 万户居民家庭上一年的年用水量（单位：m^{3}），绘制了统计图．如图所示，下\n面四个推断合理的是（\n）\n![真题配图](figures/10yr_exam/fig/02_p036_70_71.png)\n\n【第(1)问基础铺垫】年用水量不超过180m^{3} 的该市居民家庭按第一档水价交费；",
+    "figures": [
+     "figures/10yr_exam/fig/02_p036_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      521.5,
+      781.5
+     ],
+     [
+      36,
+      40.0,
+      271.9
+     ]
+    ],
+    "blocks": [
+     [
+      36,
+      70.3,
+      71.2,
+      298.3,
+      242.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p75_q2_sub2",
+   "requires_legacy_prompt_sha16": "d64d1348eb5c0f08",
+   "requires_prompt_sha16_before": "36cd33b474b7ab2c",
+   "set": {
+    "prompt": "2．（2016•北京）为了节约水资源，某市准备按照居民家庭年用水量实行阶梯水价．水价分档递增，计划\n使第一档、第二档和第三档的水价分别覆盖全市居民家庭的80%，15%和5%，为合理确定各档之间的\n界限，随机抽查了该市5 万户居民家庭上一年的年用水量（单位：m^{3}），绘制了统计图．如图所示，下\n面四个推断合理的是（\n）\n![真题配图](figures/10yr_exam/fig/02_p036_70_71.png)\n\n【第(2)问变式探究】年用水量超过240m^{3} 的该市居民家庭按第三档水价交费；",
+    "figures": [
+     "figures/10yr_exam/fig/02_p036_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      521.5,
+      781.5
+     ],
+     [
+      36,
+      40.0,
+      271.9
+     ]
+    ],
+    "blocks": [
+     [
+      36,
+      70.3,
+      71.2,
+      298.3,
+      242.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p75_q2_sub3",
+   "requires_legacy_prompt_sha16": "26c1f5dc021b522e",
+   "requires_prompt_sha16_before": "11b0ce7f574f5650",
+   "set": {
+    "prompt": "2．（2016•北京）为了节约水资源，某市准备按照居民家庭年用水量实行阶梯水价．水价分档递增，计划\n使第一档、第二档和第三档的水价分别覆盖全市居民家庭的80%，15%和5%，为合理确定各档之间的\n界限，随机抽查了该市5 万户居民家庭上一年的年用水量（单位：m^{3}），绘制了统计图．如图所示，下\n面四个推断合理的是（\n）\n![真题配图](figures/10yr_exam/fig/02_p036_70_71.png)\n\n【第(3)问综合拓展】该市居民家庭年用水量的中位数在150﹣180 之间；",
+    "figures": [
+     "figures/10yr_exam/fig/02_p036_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—02填空考点（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      521.5,
+      781.5
+     ],
+     [
+      36,
+      40.0,
+      271.9
+     ]
+    ],
+    "blocks": [
+     [
+      36,
+      70.3,
+      71.2,
+      298.3,
+      242.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p166_q8_sub1",
+   "requires_legacy_prompt_sha16": "3617b1f384e6936e",
+   "requires_prompt_sha16_before": "3617b1f384e6936e",
+   "set": {
+    "prompt": "8．（2022•门头沟区一模）如图，在平面直角坐标系xOy 中，点A（1，4），B（3，m）．\n![真题配图](figures/10yr_exam/fig/06_p008_103_97.png)\n\n【第(1)问基础铺垫】如果点A，B 均在反比例函数y1＝\n的图象上，求m 的值；",
+    "figures": [
+     "figures/10yr_exam/fig/06_p008_103_97.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      7,
+      647.4,
+      770.6
+     ],
+     [
+      8,
+      40.0,
+      288.6
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      103.7,
+      97.8,
+      293.5,
+      280.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p166_q8_sub2",
+   "requires_legacy_prompt_sha16": "8d3e6e549fc25638",
+   "requires_prompt_sha16_before": "8d3e6e549fc25638",
+   "set": {
+    "prompt": "8．（2022•门头沟区一模）如图，在平面直角坐标系xOy 中，点A（1，4），B（3，m）．\n![真题配图](figures/10yr_exam/fig/06_p008_103_97.png)\n\n【第(2)问变式探究】如果点A、B 均在一次函数y2＝ax+b 的图象上，\n①当m＝2 时，求该一次函数的表达式；\n②当x≥3 时，如果不等式mx﹣1＞ax+b 始终成立，结合函数图象，直接写出m 的取值\n范围．",
+    "figures": [
+     "figures/10yr_exam/fig/06_p008_103_97.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      7,
+      647.4,
+      770.6
+     ],
+     [
+      8,
+      40.0,
+      288.6
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      103.7,
+      97.8,
+      293.5,
+      280.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p173_q3_sub1",
+   "requires_legacy_prompt_sha16": "4ff07a12bb475491",
+   "requires_prompt_sha16_before": "4ff07a12bb475491",
+   "set": {
+    "prompt": "3．（2022•东城区二模）如图，在平面直角坐标系xOy 中，双曲线y＝\n（k≠0）经过点A\n（2，﹣1），直线l：y＝﹣2x+b 经过点B（2，﹣2）．\n![真题配图](figures/10yr_exam/fig/06_p015_103_120.png)\n\n【第(1)问基础铺垫】求k，b 的值；",
+    "figures": [
+     "figures/10yr_exam/fig/06_p015_103_120.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      14,
+      634.1,
+      770.6
+     ],
+     [
+      15,
+      40.0,
+      280.8
+     ]
+    ],
+    "blocks": [
+     [
+      15,
+      103.7,
+      120.6,
+      259.7,
+      272.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p173_q3_sub2",
+   "requires_legacy_prompt_sha16": "5520dca36f92433a",
+   "requires_prompt_sha16_before": "5520dca36f92433a",
+   "set": {
+    "prompt": "3．（2022•东城区二模）如图，在平面直角坐标系xOy 中，双曲线y＝\n（k≠0）经过点A\n（2，﹣1），直线l：y＝﹣2x+b 经过点B（2，﹣2）．\n![真题配图](figures/10yr_exam/fig/06_p015_103_120.png)\n\n【第(2)问变式探究】过点P（n，0）（n＞0）作垂直于x 轴的直线，与双曲线y＝\n（k≠0）交于点C，\n与直线l 交于点D．\n①当n＝2 时，判断CD 与CP 的数量关系；\n②当CD≤CP 时，结合图象，直接写出n 的取值范围．",
+    "figures": [
+     "figures/10yr_exam/fig/06_p015_103_120.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      14,
+      634.1,
+      770.6
+     ],
+     [
+      15,
+      40.0,
+      280.8
+     ]
+    ],
+    "blocks": [
+     [
+      15,
+      103.7,
+      120.6,
+      259.7,
+      272.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p182_q10_single",
+   "requires_legacy_prompt_sha16": "ab404ed7289a33f6",
+   "requires_prompt_sha16_before": "ab404ed7289a33f6",
+   "set": {
+    "prompt": "10．（2022•大兴区二模）如图，已知直线y＝kx+b 经过点（0，﹣3）和点M，求此直线与x\n轴的交点坐标．\n![真题配图](figures/10yr_exam/fig/06_p023_103_519.png)",
+    "figures": [
+     "figures/10yr_exam/fig/06_p023_103_519.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      23,
+      475.8,
+      647.4
+     ]
+    ],
+    "blocks": [
+     [
+      23,
+      103.7,
+      519.4,
+      203.4,
+      638.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p183_q11_sub1",
+   "requires_legacy_prompt_sha16": "c5a453862737edb8",
+   "requires_prompt_sha16_before": "c5a453862737edb8",
+   "set": {
+    "prompt": "11．（2022•门头沟区二模）如图，一次函数y1＝﹣x+2 的图象与反比例函数y2＝\n的图象相\n交于A、B 两点，点B 的坐标为（2n，﹣n）．\n![真题配图](figures/10yr_exam/fig/06_p024_103_316.png)\n\n【第(1)问基础铺垫】求n 的值，并确定反比例函数的表达式；",
+    "figures": [
+     "figures/10yr_exam/fig/06_p024_103_316.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      24,
+      212.9,
+      429.4
+     ]
+    ],
+    "blocks": [
+     [
+      24,
+      103.7,
+      316.0,
+      217.0,
+      421.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p183_q11_sub2",
+   "requires_legacy_prompt_sha16": "a7bd1fcfb9f388e7",
+   "requires_prompt_sha16_before": "a7bd1fcfb9f388e7",
+   "set": {
+    "prompt": "11．（2022•门头沟区二模）如图，一次函数y1＝﹣x+2 的图象与反比例函数y2＝\n的图象相\n交于A、B 两点，点B 的坐标为（2n，﹣n）．\n![真题配图](figures/10yr_exam/fig/06_p024_103_316.png)\n\n【第(2)问变式探究】结合函数图象，直接写出不等式\n＞﹣x+2 的解集．",
+    "figures": [
+     "figures/10yr_exam/fig/06_p024_103_316.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      24,
+      212.9,
+      429.4
+     ]
+    ],
+    "blocks": [
+     [
+      24,
+      103.7,
+      316.0,
+      217.0,
+      421.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p193_q9_sub1",
+   "requires_legacy_prompt_sha16": "8cfe33236d22aaed",
+   "requires_prompt_sha16_before": "8cfe33236d22aaed",
+   "set": {
+    "prompt": "9．（2023•门头沟区一模）如图，在平面直角坐标系xOy 中，一次函数y＝kx+b（k≠0）的\n图象经过点A（﹣1，0），且与函数y＝2x 的图象交于点B（1，m）．\n![真题配图](figures/10yr_exam/fig/06_p035_103_121.png)\n\n【第(1)问基础铺垫】求m 的值及一次函数y＝kx+b（k≠0）的表达式；",
+    "figures": [
+     "figures/10yr_exam/fig/06_p035_103_121.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      34,
+      702.0,
+      770.6
+     ],
+     [
+      35,
+      40.0,
+      390.0
+     ]
+    ],
+    "blocks": [
+     [
+      35,
+      103.7,
+      121.8,
+      362.6,
+      381.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p193_q9_sub2",
+   "requires_legacy_prompt_sha16": "6771c3c9181a55a7",
+   "requires_prompt_sha16_before": "6771c3c9181a55a7",
+   "set": {
+    "prompt": "9．（2023•门头沟区一模）如图，在平面直角坐标系xOy 中，一次函数y＝kx+b（k≠0）的\n图象经过点A（﹣1，0），且与函数y＝2x 的图象交于点B（1，m）．\n![真题配图](figures/10yr_exam/fig/06_p035_103_121.png)\n\n【第(2)问变式探究】当x＞1 时，对于x 的每一个值，函数y＝﹣x+n 的值小于一次函数y＝kx+b（k≠0）\n的值，直接写出n 的取值范围．",
+    "figures": [
+     "figures/10yr_exam/fig/06_p035_103_121.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—06小代综（教师版合并）.pdf",
+    "regions": [
+     [
+      34,
+      702.0,
+      770.6
+     ],
+     [
+      35,
+      40.0,
+      390.0
+     ]
+    ],
+    "blocks": [
+     [
+      35,
+      103.7,
+      121.8,
+      362.6,
+      381.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p202_q3_single",
+   "requires_legacy_prompt_sha16": "d78fec58c47309b1",
+   "requires_prompt_sha16_before": "d78fec58c47309b1",
+   "set": {
+    "prompt": "3．（2023•北京）对联是中华传统文化的瑰宝，对联装裱后，如图所示，上、下空白处分别称为天头和地\n头，左、右空白处统称为边．一般情况下，天头长与地头长的比是6：4，左、右边的宽相等，均为天\n头长与地头长的和的\n1\n![真题配图](figures/10yr_exam/fig/07_p002_70_430.png)",
+    "figures": [
+     "figures/10yr_exam/fig/07_p002_70_430.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—07应用题（教师版合并）.pdf",
+    "regions": [
+     [
+      2,
+      334.3,
+      700.9
+     ]
+    ],
+    "blocks": [
+     [
+      2,
+      70.3,
+      430.2,
+      262.6,
+      694.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p230_q5_sub3",
+   "requires_legacy_prompt_sha16": "7b02aa07fb16a7e6",
+   "requires_prompt_sha16_before": "7b02aa07fb16a7e6",
+   "set": {
+    "prompt": "5．（2022•丰台区一模）某公园在人工湖里安装一个喷泉，在湖心处竖直安装一根水管，在\n水管的顶端安一个喷水头，水柱从喷水头喷出到落于湖面的路径形状可以看作是抛物线\n的一部分．若记水柱上某一位置与水管的水平距离为d 米，与湖面的垂直高度为h 米．下\n面的表中记录了d 与h 的五组数据：\nd（米）\n0\n1\n2\n3\n4\nh（米）\n0.5\n1.25\n1.5\n1.25\n0.5\n根据上述信息，解决以下问题：\n![真题配图](figures/10yr_exam/fig/08_p008_102_376.png)\n![真题配图](figures/10yr_exam/fig/08_p009_103_72.png)\n\n【第(3)问综合拓展】现公园想通过喷泉设立新的游玩项目，准备通过只调节水管露出湖面的高度，使得\n游船能从水柱下方通过．如图2 所示，为避免游船被喷泉淋到，要求游船从水柱下方中\n间通过时，顶棚上任意一点到水柱的竖直距离均不小于0.5 米．已知游船顶棚宽度为3\n米，顶棚到湖面的高度为2 米，那么公园应将水管露出湖面的高度（喷水头忽略不计）\n至少调节到多少米才能符合要求？请通过计算说明理由（结果保留一位小数）．",
+    "figures": [
+     "figures/10yr_exam/fig/08_p008_102_376.png",
+     "figures/10yr_exam/fig/08_p009_103_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      288.6,
+      770.6
+     ],
+     [
+      9,
+      40.0,
+      218.4
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      102.4,
+      376.2,
+      502.5,
+      429.6
+     ],
+     [
+      9,
+      103.7,
+      72.0,
+      455.5,
+      212.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p234_q7_sub1",
+   "requires_legacy_prompt_sha16": "3efe439940b3f1b3",
+   "requires_prompt_sha16_before": "3efe439940b3f1b3",
+   "set": {
+    "prompt": "7．（2022•大兴区一模）某景观公园内人工湖里有一组喷泉，水柱从垂直于湖面的喷水枪喷\n出，水柱落于湖面的路径形状是一条曲线．现有一个垂直于湖面的喷水枪，在距喷水枪\n水平距离为x 米处，水柱距离湖面高度为y 米．经测量得到如下数据：\nx（米）\n0\n1\n2\n3\n4\n5\n6\n…\ny（米）\n2.50\n2.88\n3.00\n2.87\n2.50\n1.88\n1.01\n…\n请解决以下问题：\n![真题配图](figures/10yr_exam/fig/08_p012_102_329.png)\n![真题配图](figures/10yr_exam/fig/08_p013_103_78.png)\n\n【第(1)问基础铺垫】如图，在平面直角坐标系xOy 中，描出了上表中y 与x 各对对应值为坐标的点．\n请根据描出的点，画出这条曲线；",
+    "figures": [
+     "figures/10yr_exam/fig/08_p012_102_329.png",
+     "figures/10yr_exam/fig/08_p013_103_78.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      12,
+      265.2,
+      770.6
+     ],
+     [
+      13,
+      40.0,
+      280.8
+     ]
+    ],
+    "blocks": [
+     [
+      12,
+      102.4,
+      329.4,
+      506.9,
+      382.8
+     ],
+     [
+      13,
+      103.7,
+      78.8,
+      412.1,
+      268.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p236_q8_sub1",
+   "requires_legacy_prompt_sha16": "937691265398bb70",
+   "requires_prompt_sha16_before": "937691265398bb70",
+   "set": {
+    "prompt": "8．（2022•房山区一模）如图，一个单向隧道的断面，隧道顶是一条抛物线的一部分，经测\n量，隧道顶的跨度为4 米，最高处到地面的距离为4 米，两侧墙高均为3 米，距左侧墙\n壁1 米和3 米时，隧道高度均为3.75 米．设距左侧墙壁水平距离为x 米的地点，隧道高\n度为y 米．\n请解决以下问题：\n![真题配图](figures/10yr_exam/fig/08_p015_103_147.png)\n![真题配图](figures/10yr_exam/fig/08_p015_103_348.png)\n\n【第(1)问基础铺垫】）在下边网格中建立适当的平面直角坐标系，根据题中数据描点，并用平滑的曲线\n连接；",
+    "figures": [
+     "figures/10yr_exam/fig/08_p015_103_147.png",
+     "figures/10yr_exam/fig/08_p015_103_348.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      14,
+      577.2,
+      770.6
+     ],
+     [
+      15,
+      40.0,
+      460.2
+     ]
+    ],
+    "blocks": [
+     [
+      15,
+      103.7,
+      147.0,
+      317.3,
+      340.2
+     ],
+     [
+      15,
+      103.7,
+      348.1,
+      189.6,
+      451.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p236_q8_sub2",
+   "requires_legacy_prompt_sha16": "7bff61188fbc42ba",
+   "requires_prompt_sha16_before": "7bff61188fbc42ba",
+   "set": {
+    "prompt": "8．（2022•房山区一模）如图，一个单向隧道的断面，隧道顶是一条抛物线的一部分，经测\n量，隧道顶的跨度为4 米，最高处到地面的距离为4 米，两侧墙高均为3 米，距左侧墙\n壁1 米和3 米时，隧道高度均为3.75 米．设距左侧墙壁水平距离为x 米的地点，隧道高\n度为y 米．\n请解决以下问题：\n![真题配图](figures/10yr_exam/fig/08_p015_103_147.png)\n![真题配图](figures/10yr_exam/fig/08_p015_103_348.png)\n\n【第(2)问变式探究】请结合所画图象，写出抛物线的对称轴；",
+    "figures": [
+     "figures/10yr_exam/fig/08_p015_103_147.png",
+     "figures/10yr_exam/fig/08_p015_103_348.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      14,
+      577.2,
+      770.6
+     ],
+     [
+      15,
+      40.0,
+      460.2
+     ]
+    ],
+    "blocks": [
+     [
+      15,
+      103.7,
+      147.0,
+      317.3,
+      340.2
+     ],
+     [
+      15,
+      103.7,
+      348.1,
+      189.6,
+      451.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p236_q8_sub3",
+   "requires_legacy_prompt_sha16": "fe121e3bd0ac3660",
+   "requires_prompt_sha16_before": "fe121e3bd0ac3660",
+   "set": {
+    "prompt": "8．（2022•房山区一模）如图，一个单向隧道的断面，隧道顶是一条抛物线的一部分，经测\n量，隧道顶的跨度为4 米，最高处到地面的距离为4 米，两侧墙高均为3 米，距左侧墙\n壁1 米和3 米时，隧道高度均为3.75 米．设距左侧墙壁水平距离为x 米的地点，隧道高\n度为y 米．\n请解决以下问题：\n![真题配图](figures/10yr_exam/fig/08_p015_103_147.png)\n![真题配图](figures/10yr_exam/fig/08_p015_103_348.png)\n\n【第(3)问综合拓展】今有宽为2.4 米的卡车在隧道中间行驶，如果卡车载物后的高度为3.2 米，要求卡\n车从隧道中间通过时，为保证安全，要求卡车载物后最高点到隧道顶面对应的点的距离\n均不小于0.6 米，结合所画图象，试判断该卡车能否通过隧道．",
+    "figures": [
+     "figures/10yr_exam/fig/08_p015_103_147.png",
+     "figures/10yr_exam/fig/08_p015_103_348.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      14,
+      577.2,
+      770.6
+     ],
+     [
+      15,
+      40.0,
+      460.2
+     ]
+    ],
+    "blocks": [
+     [
+      15,
+      103.7,
+      147.0,
+      317.3,
+      340.2
+     ],
+     [
+      15,
+      103.7,
+      348.1,
+      189.6,
+      451.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p254_q7_sub1",
+   "requires_legacy_prompt_sha16": "39de6de7a022fd0d",
+   "requires_prompt_sha16_before": "39de6de7a022fd0d",
+   "set": {
+    "prompt": "7．（2022•昌平区二模）如图，在一次学校组织的社会实践活动中，小龙看到农田上安装了\n很多灌溉喷枪，喷枪喷出的水流轨迹是抛物线，他发现这种喷枪射程是可调节的，且喷\n射的水流越高射程越远，于是他从该农田的技术部门得到了这种喷枪的一个数据表，水\n流的最高点与喷枪的水平距离记为x，水流的最高点到地面的距离记为y．\ny 与x 的几组对应值如下表：\nx（单位：m）\n0\n1\n2\n3\n4\n…\ny（单位：m）\n1\n2\n…\n![真题配图](figures/10yr_exam/fig/08_p032_102_664.png)\n![真题配图](figures/10yr_exam/fig/08_p033_103_196.png)\n\n【第(1)问基础铺垫】该喷枪的出水口到地面的距离为\n1\nm；",
+    "figures": [
+     "figures/10yr_exam/fig/08_p032_102_664.png",
+     "figures/10yr_exam/fig/08_p033_103_196.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      32,
+      553.8,
+      770.6
+     ],
+     [
+      33,
+      40.0,
+      351.0
+     ]
+    ],
+    "blocks": [
+     [
+      32,
+      102.4,
+      664.8,
+      494.1,
+      733.8
+     ],
+     [
+      33,
+      103.7,
+      196.1,
+      529.0,
+      337.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p254_q7_sub2",
+   "requires_legacy_prompt_sha16": "f1909b4cc9e4c67a",
+   "requires_prompt_sha16_before": "f1909b4cc9e4c67a",
+   "set": {
+    "prompt": "7．（2022•昌平区二模）如图，在一次学校组织的社会实践活动中，小龙看到农田上安装了\n很多灌溉喷枪，喷枪喷出的水流轨迹是抛物线，他发现这种喷枪射程是可调节的，且喷\n射的水流越高射程越远，于是他从该农田的技术部门得到了这种喷枪的一个数据表，水\n流的最高点与喷枪的水平距离记为x，水流的最高点到地面的距离记为y．\ny 与x 的几组对应值如下表：\nx（单位：m）\n0\n1\n2\n3\n4\n…\ny（单位：m）\n1\n2\n…\n![真题配图](figures/10yr_exam/fig/08_p032_102_664.png)\n![真题配图](figures/10yr_exam/fig/08_p033_103_196.png)\n\n【第(2)问变式探究】如图2，在平面直角坐标系xOy 中，描出表中各组数值所对应的点，并画出y 与x\n的函数图象；",
+    "figures": [
+     "figures/10yr_exam/fig/08_p032_102_664.png",
+     "figures/10yr_exam/fig/08_p033_103_196.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      32,
+      553.8,
+      770.6
+     ],
+     [
+      33,
+      40.0,
+      351.0
+     ]
+    ],
+    "blocks": [
+     [
+      32,
+      102.4,
+      664.8,
+      494.1,
+      733.8
+     ],
+     [
+      33,
+      103.7,
+      196.1,
+      529.0,
+      337.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p254_q7_sub3",
+   "requires_legacy_prompt_sha16": "aaf1540ca3ada928",
+   "requires_prompt_sha16_before": "aaf1540ca3ada928",
+   "set": {
+    "prompt": "7．（2022•昌平区二模）如图，在一次学校组织的社会实践活动中，小龙看到农田上安装了\n很多灌溉喷枪，喷枪喷出的水流轨迹是抛物线，他发现这种喷枪射程是可调节的，且喷\n射的水流越高射程越远，于是他从该农田的技术部门得到了这种喷枪的一个数据表，水\n流的最高点与喷枪的水平距离记为x，水流的最高点到地面的距离记为y．\ny 与x 的几组对应值如下表：\nx（单位：m）\n0\n1\n2\n3\n4\n…\ny（单位：m）\n1\n2\n…\n![真题配图](figures/10yr_exam/fig/08_p032_102_664.png)\n![真题配图](figures/10yr_exam/fig/08_p033_103_196.png)\n\n【第(3)问综合拓展】结合（2）中的图象（图2），估算当水流的最高点与喷枪的水平距离为8m 时，水\n流的最高点到地面的距离为\n3\nm（精确到1m）．根据估算结果，计算此时水流的射程\n约为\n18\nm（精确到1m）．",
+    "figures": [
+     "figures/10yr_exam/fig/08_p032_102_664.png",
+     "figures/10yr_exam/fig/08_p033_103_196.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      32,
+      553.8,
+      770.6
+     ],
+     [
+      33,
+      40.0,
+      351.0
+     ]
+    ],
+    "blocks": [
+     [
+      32,
+      102.4,
+      664.8,
+      494.1,
+      733.8
+     ],
+     [
+      33,
+      103.7,
+      196.1,
+      529.0,
+      337.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p260_q11_sub1",
+   "requires_legacy_prompt_sha16": "9c0926b1b73f3e8c",
+   "requires_prompt_sha16_before": "9c0926b1b73f3e8c",
+   "set": {
+    "prompt": "11．（2022•门头沟区二模）如图，杂技团进行杂技表演，演员要从跷跷板右端A 处弹跳后\n恰好落在人梯的顶端B 处，其身体（看成一点）的路径是一条抛物线．现测量出如下的\n数据，设演员身体距起跳点A 水平距离为d 米时，距地面的高度为h 米．\nd（米）\n…\n1.00\n1.50\n2.00\n2.50\n3.00\n3.50\n…\nh（米）\n…\n3.40\n4.15\n4.60\n4.75\n4.60\n4.15\n…\n请你解决以下问题：\n![真题配图](figures/10yr_exam/fig/08_p038_102_664.png)\n![真题配图](figures/10yr_exam/fig/08_p039_103_73.png)\n![真题配图](figures/10yr_exam/fig/08_p039_103_337.png)\n\n【第(1)问基础铺垫】在下边网格中建立适当平面直角坐标系，根据已知数据描点，并用平滑曲线连接；",
+    "figures": [
+     "figures/10yr_exam/fig/08_p038_102_664.png",
+     "figures/10yr_exam/fig/08_p039_103_337.png",
+     "figures/10yr_exam/fig/08_p039_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      38,
+      600.6,
+      770.6
+     ],
+     [
+      39,
+      40.0,
+      444.6
+     ]
+    ],
+    "blocks": [
+     [
+      38,
+      102.4,
+      664.8,
+      502.2,
+      718.2
+     ],
+     [
+      39,
+      103.7,
+      73.7,
+      255.8,
+      210.7
+     ],
+     [
+      39,
+      103.7,
+      337.0,
+      364.6,
+      431.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p260_q11_sub2",
+   "requires_legacy_prompt_sha16": "cae282bc16885e67",
+   "requires_prompt_sha16_before": "cae282bc16885e67",
+   "set": {
+    "prompt": "11．（2022•门头沟区二模）如图，杂技团进行杂技表演，演员要从跷跷板右端A 处弹跳后\n恰好落在人梯的顶端B 处，其身体（看成一点）的路径是一条抛物线．现测量出如下的\n数据，设演员身体距起跳点A 水平距离为d 米时，距地面的高度为h 米．\nd（米）\n…\n1.00\n1.50\n2.00\n2.50\n3.00\n3.50\n…\nh（米）\n…\n3.40\n4.15\n4.60\n4.75\n4.60\n4.15\n…\n请你解决以下问题：\n![真题配图](figures/10yr_exam/fig/08_p038_102_664.png)\n![真题配图](figures/10yr_exam/fig/08_p039_103_73.png)\n![真题配图](figures/10yr_exam/fig/08_p039_103_337.png)\n\n【第(2)问变式探究】结合表中所给的数据或所画的图象，直接写出演员身体距离地面的最大高度；",
+    "figures": [
+     "figures/10yr_exam/fig/08_p038_102_664.png",
+     "figures/10yr_exam/fig/08_p039_103_337.png",
+     "figures/10yr_exam/fig/08_p039_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      38,
+      600.6,
+      770.6
+     ],
+     [
+      39,
+      40.0,
+      444.6
+     ]
+    ],
+    "blocks": [
+     [
+      38,
+      102.4,
+      664.8,
+      502.2,
+      718.2
+     ],
+     [
+      39,
+      103.7,
+      73.7,
+      255.8,
+      210.7
+     ],
+     [
+      39,
+      103.7,
+      337.0,
+      364.6,
+      431.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p260_q11_sub3",
+   "requires_legacy_prompt_sha16": "028b105f9af5c072",
+   "requires_prompt_sha16_before": "028b105f9af5c072",
+   "set": {
+    "prompt": "11．（2022•门头沟区二模）如图，杂技团进行杂技表演，演员要从跷跷板右端A 处弹跳后\n恰好落在人梯的顶端B 处，其身体（看成一点）的路径是一条抛物线．现测量出如下的\n数据，设演员身体距起跳点A 水平距离为d 米时，距地面的高度为h 米．\nd（米）\n…\n1.00\n1.50\n2.00\n2.50\n3.00\n3.50\n…\nh（米）\n…\n3.40\n4.15\n4.60\n4.75\n4.60\n4.15\n…\n请你解决以下问题：\n![真题配图](figures/10yr_exam/fig/08_p038_102_664.png)\n![真题配图](figures/10yr_exam/fig/08_p039_103_73.png)\n![真题配图](figures/10yr_exam/fig/08_p039_103_337.png)\n\n【第(3)问综合拓展】求起跳点A 距离地面的高度；",
+    "figures": [
+     "figures/10yr_exam/fig/08_p038_102_664.png",
+     "figures/10yr_exam/fig/08_p039_103_337.png",
+     "figures/10yr_exam/fig/08_p039_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—08函数实践与探究（教师版合并）.pdf",
+    "regions": [
+     [
+      38,
+      600.6,
+      770.6
+     ],
+     [
+      39,
+      40.0,
+      444.6
+     ]
+    ],
+    "blocks": [
+     [
+      38,
+      102.4,
+      664.8,
+      502.2,
+      718.2
+     ],
+     [
+      39,
+      103.7,
+      73.7,
+      255.8,
+      210.7
+     ],
+     [
+      39,
+      103.7,
+      337.0,
+      364.6,
+      431.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p270_q8_sub2",
+   "requires_legacy_prompt_sha16": "a1d15499adf454d4",
+   "requires_prompt_sha16_before": "a1d15499adf454d4",
+   "set": {
+    "prompt": "8．（2017•北京）下面是“作已知直角三角形的外接圆”的尺规作图过程\n已知：Rt△ABC，∠C＝90°，求作Rt△ABC 的外接圆．\n作法：如图2．\n![真题配图](figures/10yr_exam/fig/09_p008_70_566.png)\n\n【第(2)问变式探究】作直线PQ，交AB 于点O；",
+    "figures": [
+     "figures/10yr_exam/fig/09_p008_70_566.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—09尺规作图（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      373.3,
+      708.7
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      70.3,
+      566.5,
+      278.0,
+      698.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p270_q8_sub3",
+   "requires_legacy_prompt_sha16": "e714c0da6b7f8b59",
+   "requires_prompt_sha16_before": "e714c0da6b7f8b59",
+   "set": {
+    "prompt": "8．（2017•北京）下面是“作已知直角三角形的外接圆”的尺规作图过程\n已知：Rt△ABC，∠C＝90°，求作Rt△ABC 的外接圆．\n作法：如图2．\n![真题配图](figures/10yr_exam/fig/09_p008_70_566.png)\n\n【第(3)问综合拓展】以O 为圆心，OA 为半径作⊙O．⊙O 即为所求作的圆．\n请回答：该尺规作图的依据是\n到线段两端点的距离相等的点在这条线段的垂直平分线上；两点确定\n一条直线；90°的圆周角所对的弦是直径；圆的定义等．\n．",
+    "figures": [
+     "figures/10yr_exam/fig/09_p008_70_566.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—09尺规作图（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      373.3,
+      708.7
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      70.3,
+      566.5,
+      278.0,
+      698.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p271_q9_sub1",
+   "requires_legacy_prompt_sha16": "741c195b6f8e8469",
+   "requires_prompt_sha16_before": "741c195b6f8e8469",
+   "set": {
+    "prompt": "9．（2016•北京）下面是“经过已知直线外一点作这条直线的垂线”的尺规作图过程：\n已知：直线l 和l 外一点P．（如图1）\n求作：直线l 的垂线，使它经过点P．\n作法：如图2\n![真题配图](figures/10yr_exam/fig/09_p009_70_445.png)\n\n【第(1)问基础铺垫】在直线l 上任取两点A，B；",
+    "figures": [
+     "figures/10yr_exam/fig/09_p009_70_445.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—09尺规作图（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      217.3,
+      560.5
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      70.3,
+      445.9,
+      284.9,
+      553.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p271_q9_sub2",
+   "requires_legacy_prompt_sha16": "c916ffde72db5108",
+   "requires_prompt_sha16_before": "c916ffde72db5108",
+   "set": {
+    "prompt": "9．（2016•北京）下面是“经过已知直线外一点作这条直线的垂线”的尺规作图过程：\n已知：直线l 和l 外一点P．（如图1）\n求作：直线l 的垂线，使它经过点P．\n作法：如图2\n![真题配图](figures/10yr_exam/fig/09_p009_70_445.png)\n\n【第(2)问变式探究】分别以点A，B 为圆心，AP，BP 长为半径作弧，两弧相交于点Q；",
+    "figures": [
+     "figures/10yr_exam/fig/09_p009_70_445.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—09尺规作图（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      217.3,
+      560.5
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      70.3,
+      445.9,
+      284.9,
+      553.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p271_q9_sub3",
+   "requires_legacy_prompt_sha16": "6df89bd443e30d78",
+   "requires_prompt_sha16_before": "6df89bd443e30d78",
+   "set": {
+    "prompt": "9．（2016•北京）下面是“经过已知直线外一点作这条直线的垂线”的尺规作图过程：\n已知：直线l 和l 外一点P．（如图1）\n求作：直线l 的垂线，使它经过点P．\n作法：如图2\n![真题配图](figures/10yr_exam/fig/09_p009_70_445.png)\n\n【第(3)问综合拓展】作直线PQ．\n所以直线PQ 就是所求的垂线．\n请回答：该作图的依据是\n到线段两个端点的距离相等的点在线段的垂直平分线上（A、B 都在线段\nPQ 的垂直平分线上）\n．",
+    "figures": [
+     "figures/10yr_exam/fig/09_p009_70_445.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—09尺规作图（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      217.3,
+      560.5
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      70.3,
+      445.9,
+      284.9,
+      553.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p273_q1_sub1",
+   "requires_legacy_prompt_sha16": "2d01e46dc73bd7a3",
+   "requires_prompt_sha16_before": "2d01e46dc73bd7a3",
+   "set": {
+    "prompt": "1．（2022•海淀区一模）如图，在△ABC 中，AB＝AC，D 是BC 的中点，点E，F 在射线AD\n上，且DE＝DF．\n![真题配图](figures/10yr_exam/fig/11_p001_103_223.png)\n\n【第(1)问基础铺垫】求证：四边形BECF 是菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p001_103_223.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      1,
+      132.6,
+      397.8
+     ]
+    ],
+    "blocks": [
+     [
+      1,
+      103.7,
+      223.9,
+      195.1,
+      388.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p273_q1_sub2",
+   "requires_legacy_prompt_sha16": "8be8948d3532c2c7",
+   "requires_prompt_sha16_before": "8be8948d3532c2c7",
+   "set": {
+    "prompt": "1．（2022•海淀区一模）如图，在△ABC 中，AB＝AC，D 是BC 的中点，点E，F 在射线AD\n上，且DE＝DF．\n![真题配图](figures/10yr_exam/fig/11_p001_103_223.png)\n\n【第(2)问变式探究】若AD＝BC＝6，AE＝BE，求菱形BECF 的面积．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p001_103_223.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      1,
+      132.6,
+      397.8
+     ]
+    ],
+    "blocks": [
+     [
+      1,
+      103.7,
+      223.9,
+      195.1,
+      388.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p274_q2_sub1",
+   "requires_legacy_prompt_sha16": "ab611996f8e6312b",
+   "requires_prompt_sha16_before": "ab611996f8e6312b",
+   "set": {
+    "prompt": "2．（2022•西城区一模）如图，在△ABC 中，BA＝BC，BD 平分∠ABC 交AC 于点D，点E\n在线段BD 上，点F 在BD 的延长线上，且DE＝DF，连接AE，CE，AF，CF．\n![真题配图](figures/10yr_exam/fig/11_p002_103_307.png)\n\n【第(1)问基础铺垫】求证：四边形AECF 是菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p002_103_307.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      2,
+      218.4,
+      421.2
+     ]
+    ],
+    "blocks": [
+     [
+      2,
+      103.7,
+      307.8,
+      235.2,
+      413.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p274_q2_sub2",
+   "requires_legacy_prompt_sha16": "352ef3137450d2e4",
+   "requires_prompt_sha16_before": "352ef3137450d2e4",
+   "set": {
+    "prompt": "2．（2022•西城区一模）如图，在△ABC 中，BA＝BC，BD 平分∠ABC 交AC 于点D，点E\n在线段BD 上，点F 在BD 的延长线上，且DE＝DF，连接AE，CE，AF，CF．\n![真题配图](figures/10yr_exam/fig/11_p002_103_307.png)\n\n【第(2)问变式探究】若BA⊥AF，AD＝4，BC＝4\n，求BD 和AE 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p002_103_307.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      2,
+      218.4,
+      421.2
+     ]
+    ],
+    "blocks": [
+     [
+      2,
+      103.7,
+      307.8,
+      235.2,
+      413.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p276_q4_sub1",
+   "requires_legacy_prompt_sha16": "89a0773787274682",
+   "requires_prompt_sha16_before": "89a0773787274682",
+   "set": {
+    "prompt": "4．（2022•朝阳区一模）如图，在矩形ABCD 中，AC，BD 相交于点O，AE∥BD，BE∥AC．\n![真题配图](figures/10yr_exam/fig/11_p004_103_381.png)\n\n【第(1)问基础铺垫】求证：四边形AEBO 是菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p004_103_381.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      312.0,
+      475.8
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      103.7,
+      381.6,
+      280.1,
+      464.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p276_q4_sub2",
+   "requires_legacy_prompt_sha16": "fd029f601f47889b",
+   "requires_prompt_sha16_before": "fd029f601f47889b",
+   "set": {
+    "prompt": "4．（2022•朝阳区一模）如图，在矩形ABCD 中，AC，BD 相交于点O，AE∥BD，BE∥AC．\n![真题配图](figures/10yr_exam/fig/11_p004_103_381.png)\n\n【第(2)问变式探究】若AB＝OB＝2，求四边形AEBO 的面积．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p004_103_381.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      312.0,
+      475.8
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      103.7,
+      381.6,
+      280.1,
+      464.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p277_q5_sub1",
+   "requires_legacy_prompt_sha16": "1df69ba310005dc4",
+   "requires_prompt_sha16_before": "1df69ba310005dc4",
+   "set": {
+    "prompt": "5．（2022•丰台区一模）如图，在四边形ABCD 中，∠DCB＝90°，AD∥BC，点E 在BC\n上，AB∥DE，AE 平分∠BAD．\n![真题配图](figures/10yr_exam/fig/11_p005_103_517.png)\n\n【第(1)问基础铺垫】求证：四边形ABED 为菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p005_103_517.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      5,
+      421.2,
+      616.2
+     ]
+    ],
+    "blocks": [
+     [
+      5,
+      103.7,
+      517.3,
+      226.3,
+      609.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p277_q5_sub2",
+   "requires_legacy_prompt_sha16": "b98156e8bd76f39d",
+   "requires_prompt_sha16_before": "b98156e8bd76f39d",
+   "set": {
+    "prompt": "5．（2022•丰台区一模）如图，在四边形ABCD 中，∠DCB＝90°，AD∥BC，点E 在BC\n上，AB∥DE，AE 平分∠BAD．\n![真题配图](figures/10yr_exam/fig/11_p005_103_517.png)\n\n【第(2)问变式探究】连接BD，交AE 于点O，若AE＝6，sin∠DBE＝\n，求CD 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p005_103_517.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      5,
+      421.2,
+      616.2
+     ]
+    ],
+    "blocks": [
+     [
+      5,
+      103.7,
+      517.3,
+      226.3,
+      609.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p278_q6_sub1",
+   "requires_legacy_prompt_sha16": "f2637f1658cda778",
+   "requires_prompt_sha16_before": "f2637f1658cda778",
+   "set": {
+    "prompt": "6．（2022•石景山区一模）如图所示，△ABC 中，∠ACB＝90°，D，E 分别为AB，BC 的\n中点，连接DE 并延长到点F，使得EF＝DE，连接CD，CF，BF．\n![真题配图](figures/10yr_exam/fig/11_p006_153_573.png)\n![真题配图](figures/10yr_exam/fig/11_p006_103_607.png)\n\n【第(1)问基础铺垫】求证：四边形BFCD 是菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p006_103_607.png",
+     "figures/10yr_exam/fig/11_p006_153_573.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      6,
+      507.0,
+      702.0
+     ]
+    ],
+    "blocks": [
+     [
+      6,
+      153.0,
+      573.6,
+      207.7,
+      599.9
+     ],
+     [
+      6,
+      103.7,
+      607.9,
+      230.4,
+      690.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p278_q6_sub2",
+   "requires_legacy_prompt_sha16": "df1678999786b984",
+   "requires_prompt_sha16_before": "df1678999786b984",
+   "set": {
+    "prompt": "6．（2022•石景山区一模）如图所示，△ABC 中，∠ACB＝90°，D，E 分别为AB，BC 的\n中点，连接DE 并延长到点F，使得EF＝DE，连接CD，CF，BF．\n![真题配图](figures/10yr_exam/fig/11_p006_153_573.png)\n![真题配图](figures/10yr_exam/fig/11_p006_103_607.png)\n\n【第(2)问变式探究】若cosA＝\n，DE＝5，求菱形BFCD 的面积．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p006_103_607.png",
+     "figures/10yr_exam/fig/11_p006_153_573.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      6,
+      507.0,
+      702.0
+     ]
+    ],
+    "blocks": [
+     [
+      6,
+      153.0,
+      573.6,
+      207.7,
+      599.9
+     ],
+     [
+      6,
+      103.7,
+      607.9,
+      230.4,
+      690.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p279_q7_sub1",
+   "requires_legacy_prompt_sha16": "c881989c7c9a1b0e",
+   "requires_prompt_sha16_before": "c881989c7c9a1b0e",
+   "set": {
+    "prompt": "7．（2022•通州区一模）如图，在△ABC 中，AB＝BC，BD 平分∠ABC 交AC 于点D，点E\n为AB 的中点，连接DE，过点E 作EF∥BD 交CB 的延长线于点F．\n![真题配图](figures/10yr_exam/fig/11_p007_103_670.png)\n\n【第(1)问基础铺垫】求证：四边形DEFB 是平行四边形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p007_103_670.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      7,
+      577.2,
+      770.6
+     ],
+     [
+      8,
+      40.0,
+      78.0
+     ]
+    ],
+    "blocks": [
+     [
+      7,
+      103.7,
+      670.4,
+      217.0,
+      752.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p279_q7_sub2",
+   "requires_legacy_prompt_sha16": "a855cc9003a1efef",
+   "requires_prompt_sha16_before": "a855cc9003a1efef",
+   "set": {
+    "prompt": "7．（2022•通州区一模）如图，在△ABC 中，AB＝BC，BD 平分∠ABC 交AC 于点D，点E\n为AB 的中点，连接DE，过点E 作EF∥BD 交CB 的延长线于点F．\n![真题配图](figures/10yr_exam/fig/11_p007_103_670.png)\n\n【第(2)问变式探究】当AD＝4，BD＝3 时，求CF 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p007_103_670.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      7,
+      577.2,
+      770.6
+     ],
+     [
+      8,
+      40.0,
+      78.0
+     ]
+    ],
+    "blocks": [
+     [
+      7,
+      103.7,
+      670.4,
+      217.0,
+      752.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p280_q8_sub1",
+   "requires_legacy_prompt_sha16": "2852541143e09ed4",
+   "requires_prompt_sha16_before": "2852541143e09ed4",
+   "set": {
+    "prompt": "8．（2022•大兴区一模）如图，在平行四边形ABCD 中，点E，F 分别是AB，CD 上的点，\nCF＝BE．\n![真题配图](figures/10yr_exam/fig/11_p009_103_73.png)\n\n【第(1)问基础铺垫】求证：四边形AEFD 是平行四边形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p009_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      678.6,
+      770.6
+     ],
+     [
+      9,
+      40.0,
+      140.4
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      103.7,
+      73.2,
+      236.2,
+      133.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p280_q8_sub2",
+   "requires_legacy_prompt_sha16": "b727b7cb5922d523",
+   "requires_prompt_sha16_before": "b727b7cb5922d523",
+   "set": {
+    "prompt": "8．（2022•大兴区一模）如图，在平行四边形ABCD 中，点E，F 分别是AB，CD 上的点，\nCF＝BE．\n![真题配图](figures/10yr_exam/fig/11_p009_103_73.png)\n\n【第(2)问变式探究】若∠A＝60°，AD＝2，AB＝4，求BD 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p009_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      678.6,
+      770.6
+     ],
+     [
+      9,
+      40.0,
+      140.4
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      103.7,
+      73.2,
+      236.2,
+      133.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p281_q9_sub1",
+   "requires_legacy_prompt_sha16": "cb79c0b217aa2ddf",
+   "requires_prompt_sha16_before": "cb79c0b217aa2ddf",
+   "set": {
+    "prompt": "9．（2022•房山区一模）如图，在▱ABCD 中，过点B 作BE⊥CD 交CD 的延长线于点E，\n过点C 作CF∥EB 交AB 的延长线于点F．\n![真题配图](figures/10yr_exam/fig/11_p010_103_133.png)\n\n【第(1)问基础铺垫】求证：四边形BFCE 是矩形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p010_103_133.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      733.2,
+      770.6
+     ],
+     [
+      10,
+      40.0,
+      226.2
+     ]
+    ],
+    "blocks": [
+     [
+      10,
+      103.7,
+      133.4,
+      289.4,
+      213.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p281_q9_sub2",
+   "requires_legacy_prompt_sha16": "0cb098434bb85263",
+   "requires_prompt_sha16_before": "0cb098434bb85263",
+   "set": {
+    "prompt": "9．（2022•房山区一模）如图，在▱ABCD 中，过点B 作BE⊥CD 交CD 的延长线于点E，\n过点C 作CF∥EB 交AB 的延长线于点F．\n![真题配图](figures/10yr_exam/fig/11_p010_103_133.png)\n\n【第(2)问变式探究】连接AC，若AB＝BE＝2，tan∠FBC＝\n，求AC 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p010_103_133.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      733.2,
+      770.6
+     ],
+     [
+      10,
+      40.0,
+      226.2
+     ]
+    ],
+    "blocks": [
+     [
+      10,
+      103.7,
+      133.4,
+      289.4,
+      213.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p282_q10_sub1",
+   "requires_legacy_prompt_sha16": "935e8ddf8efdedc7",
+   "requires_prompt_sha16_before": "935e8ddf8efdedc7",
+   "set": {
+    "prompt": "10．（2022•门头沟区一模）如图，在平行四边形ABCD 中，BC＝BD，BE 平分∠CBD 交CD\n于O，交AD 延长线于E，连接CE．\n![真题配图](figures/10yr_exam/fig/11_p011_103_109.png)\n\n【第(1)问基础铺垫】求证：四边形BCED 是菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p011_103_109.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      10,
+      686.4,
+      770.6
+     ],
+     [
+      11,
+      40.0,
+      202.8
+     ]
+    ],
+    "blocks": [
+     [
+      11,
+      103.7,
+      109.8,
+      264.2,
+      190.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p282_q10_sub2",
+   "requires_legacy_prompt_sha16": "642e2fcbdbb423ca",
+   "requires_prompt_sha16_before": "642e2fcbdbb423ca",
+   "set": {
+    "prompt": "10．（2022•门头沟区一模）如图，在平行四边形ABCD 中，BC＝BD，BE 平分∠CBD 交CD\n于O，交AD 延长线于E，连接CE．\n![真题配图](figures/10yr_exam/fig/11_p011_103_109.png)\n\n【第(2)问变式探究】若OD＝2，tan∠AEB＝\n，求△ABE 的面积．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p011_103_109.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      10,
+      686.4,
+      770.6
+     ],
+     [
+      11,
+      40.0,
+      202.8
+     ]
+    ],
+    "blocks": [
+     [
+      11,
+      103.7,
+      109.8,
+      264.2,
+      190.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p284_q11_sub1",
+   "requires_legacy_prompt_sha16": "761df398eba686a7",
+   "requires_prompt_sha16_before": "761df398eba686a7",
+   "set": {
+    "prompt": "11．（2022•平谷区一模）如图，△ABC 中，∠ACB＝90°，点D 为AB 边中点，过D 点作\nAB 的垂线交BC 于点E，在直线DE 上截取DF，使DF＝ED，连接AE、AF、BF．\n![真题配图](figures/10yr_exam/fig/11_p012_103_278.png)\n\n【第(1)问基础铺垫】求证：四边形AEBF 是菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p012_103_278.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      12,
+      179.4,
+      374.4
+     ]
+    ],
+    "blocks": [
+     [
+      12,
+      103.7,
+      278.6,
+      270.7,
+      364.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p284_q11_sub2",
+   "requires_legacy_prompt_sha16": "c6b5e385dbc7ba9a",
+   "requires_prompt_sha16_before": "c6b5e385dbc7ba9a",
+   "set": {
+    "prompt": "11．（2022•平谷区一模）如图，△ABC 中，∠ACB＝90°，点D 为AB 边中点，过D 点作\nAB 的垂线交BC 于点E，在直线DE 上截取DF，使DF＝ED，连接AE、AF、BF．\n![真题配图](figures/10yr_exam/fig/11_p012_103_278.png)\n\n【第(2)问变式探究】若cos∠EBF＝\n，BF＝5，连接CD，求CD 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p012_103_278.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      12,
+      179.4,
+      374.4
+     ]
+    ],
+    "blocks": [
+     [
+      12,
+      103.7,
+      278.6,
+      270.7,
+      364.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p285_q12_sub1",
+   "requires_legacy_prompt_sha16": "0dbd03f5b3726401",
+   "requires_prompt_sha16_before": "0dbd03f5b3726401",
+   "set": {
+    "prompt": "12．（2022•顺义区一模）如图，在四边形ABCD 中，AD∥BC，AC⊥BD，垂足为O，过点\nD 作BD 的垂线交BC 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/11_p013_103_417.png)\n\n【第(1)问基础铺垫】求证：四边形ACED 是平行四边形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p013_103_417.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      13,
+      351.0,
+      546.0
+     ]
+    ],
+    "blocks": [
+     [
+      13,
+      103.7,
+      417.6,
+      298.0,
+      537.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p285_q12_sub2",
+   "requires_legacy_prompt_sha16": "079815fe694bedc3",
+   "requires_prompt_sha16_before": "079815fe694bedc3",
+   "set": {
+    "prompt": "12．（2022•顺义区一模）如图，在四边形ABCD 中，AD∥BC，AC⊥BD，垂足为O，过点\nD 作BD 的垂线交BC 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/11_p013_103_417.png)\n\n【第(2)问变式探究】若AC＝4，AD＝2，cos∠ACB＝\n，求BC 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p013_103_417.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      13,
+      351.0,
+      546.0
+     ]
+    ],
+    "blocks": [
+     [
+      13,
+      103.7,
+      417.6,
+      298.0,
+      537.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p287_q1_sub1",
+   "requires_legacy_prompt_sha16": "48214ac2b43c9942",
+   "requires_prompt_sha16_before": "48214ac2b43c9942",
+   "set": {
+    "prompt": "1．（2022•海淀区二模）如图，在Rt△ABC 中，∠A＝90°，点D，E、F 分别为AB，AC，\nBC 的中点，连接DF，EF．\n![真题配图](figures/10yr_exam/fig/11_p015_103_262.png)\n\n【第(1)问基础铺垫】求证：四边形AEFD 是矩形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p015_103_262.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      163.8,
+      358.8
+     ]
+    ],
+    "blocks": [
+     [
+      15,
+      103.7,
+      262.7,
+      241.0,
+      349.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p287_q1_sub2",
+   "requires_legacy_prompt_sha16": "a7c740ed6995b91a",
+   "requires_prompt_sha16_before": "a7c740ed6995b91a",
+   "set": {
+    "prompt": "1．（2022•海淀区二模）如图，在Rt△ABC 中，∠A＝90°，点D，E、F 分别为AB，AC，\nBC 的中点，连接DF，EF．\n![真题配图](figures/10yr_exam/fig/11_p015_103_262.png)\n\n【第(2)问变式探究】连接BE，若AB＝2，tanC＝\n，求BE 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p015_103_262.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      163.8,
+      358.8
+     ]
+    ],
+    "blocks": [
+     [
+      15,
+      103.7,
+      262.7,
+      241.0,
+      349.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p288_q2_sub1",
+   "requires_legacy_prompt_sha16": "bf1c7c3658795c77",
+   "requires_prompt_sha16_before": "bf1c7c3658795c77",
+   "set": {
+    "prompt": "2．（2022•西城区二模）如图，菱形ABCD 的对角线AC，BD 交于点O，点E，F 分别在DA，\nBC 的延长线上，且BE⊥ED，CF＝AE．\n![真题配图](figures/10yr_exam/fig/11_p016_103_224.png)\n\n【第(1)问基础铺垫】求证：四边形EBFD 是矩形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p016_103_224.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      16,
+      124.8,
+      319.8
+     ]
+    ],
+    "blocks": [
+     [
+      16,
+      103.7,
+      224.4,
+      209.3,
+      309.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p288_q2_sub2",
+   "requires_legacy_prompt_sha16": "b23ee5c566d501db",
+   "requires_prompt_sha16_before": "b23ee5c566d501db",
+   "set": {
+    "prompt": "2．（2022•西城区二模）如图，菱形ABCD 的对角线AC，BD 交于点O，点E，F 分别在DA，\nBC 的延长线上，且BE⊥ED，CF＝AE．\n![真题配图](figures/10yr_exam/fig/11_p016_103_224.png)\n\n【第(2)问变式探究】若AB＝5，cos∠OBC＝\n，求BF 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p016_103_224.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      16,
+      124.8,
+      319.8
+     ]
+    ],
+    "blocks": [
+     [
+      16,
+      103.7,
+      224.4,
+      209.3,
+      309.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p290_q4_sub1",
+   "requires_legacy_prompt_sha16": "05bfac24f9bca218",
+   "requires_prompt_sha16_before": "05bfac24f9bca218",
+   "set": {
+    "prompt": "4．（2022•朝阳区二模）如图，在菱形ABCD 中，O 为AC，BD 的交点，P，M，N 分别为\nCD，OD，OC 的中点．\n![真题配图](figures/10yr_exam/fig/11_p018_103_587.png)\n\n【第(1)问基础铺垫】求证：四边形OMPN 是矩形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p018_103_587.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      18,
+      499.2,
+      717.6
+     ]
+    ],
+    "blocks": [
+     [
+      18,
+      103.7,
+      587.4,
+      300.2,
+      711.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p290_q4_sub2",
+   "requires_legacy_prompt_sha16": "7c79bafe06767db3",
+   "requires_prompt_sha16_before": "7c79bafe06767db3",
+   "set": {
+    "prompt": "4．（2022•朝阳区二模）如图，在菱形ABCD 中，O 为AC，BD 的交点，P，M，N 分别为\nCD，OD，OC 的中点．\n![真题配图](figures/10yr_exam/fig/11_p018_103_587.png)\n\n【第(2)问变式探究】连接AP，若AB＝4，∠BAD＝60°，求AP 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p018_103_587.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      18,
+      499.2,
+      717.6
+     ]
+    ],
+    "blocks": [
+     [
+      18,
+      103.7,
+      587.4,
+      300.2,
+      711.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p292_q5_sub1",
+   "requires_legacy_prompt_sha16": "ed3cb822468e7509",
+   "requires_prompt_sha16_before": "ed3cb822468e7509",
+   "set": {
+    "prompt": "5．（2022•丰台区二模）如图，在△ABC 中，∠BAC＝90°，AD⊥BC，垂足为D，AE∥BC，\nCE∥DA．\n![真题配图](figures/10yr_exam/fig/11_p020_103_331.png)\n\n【第(1)问基础铺垫】求证：四边形AECD 是矩形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p020_103_331.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      20,
+      265.2,
+      507.0
+     ]
+    ],
+    "blocks": [
+     [
+      20,
+      103.7,
+      331.8,
+      233.2,
+      497.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p292_q5_sub2",
+   "requires_legacy_prompt_sha16": "f67700a8e469b0d9",
+   "requires_prompt_sha16_before": "f67700a8e469b0d9",
+   "set": {
+    "prompt": "5．（2022•丰台区二模）如图，在△ABC 中，∠BAC＝90°，AD⊥BC，垂足为D，AE∥BC，\nCE∥DA．\n![真题配图](figures/10yr_exam/fig/11_p020_103_331.png)\n\n【第(2)问变式探究】若AB＝5，cosB＝\n，求AE 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p020_103_331.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      20,
+      265.2,
+      507.0
+     ]
+    ],
+    "blocks": [
+     [
+      20,
+      103.7,
+      331.8,
+      233.2,
+      497.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p293_q6_sub1",
+   "requires_legacy_prompt_sha16": "5cab2ac3470c362e",
+   "requires_prompt_sha16_before": "5cab2ac3470c362e",
+   "set": {
+    "prompt": "6．（2022•石景山区二模）如图，在等边△ABC 中，D 是BC 的中点，过点A 作AE∥BC，\n且AE＝DC，连接CE．\n![真题配图](figures/10yr_exam/fig/11_p021_103_468.png)\n\n【第(1)问基础铺垫】求证：四边形ADCE 是矩形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p021_103_468.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      374.4,
+      577.2
+     ]
+    ],
+    "blocks": [
+     [
+      21,
+      103.7,
+      468.4,
+      212.2,
+      564.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p293_q6_sub2",
+   "requires_legacy_prompt_sha16": "6ae9ea018cbcbd9d",
+   "requires_prompt_sha16_before": "6ae9ea018cbcbd9d",
+   "set": {
+    "prompt": "6．（2022•石景山区二模）如图，在等边△ABC 中，D 是BC 的中点，过点A 作AE∥BC，\n且AE＝DC，连接CE．\n![真题配图](figures/10yr_exam/fig/11_p021_103_468.png)\n\n【第(2)问变式探究】连接BE 交AD 于点F，连接CF．若AB＝4，求CF 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p021_103_468.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      374.4,
+      577.2
+     ]
+    ],
+    "blocks": [
+     [
+      21,
+      103.7,
+      468.4,
+      212.2,
+      564.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p294_q7_sub1",
+   "requires_legacy_prompt_sha16": "31929b95ed0d87de",
+   "requires_prompt_sha16_before": "31929b95ed0d87de",
+   "set": {
+    "prompt": "7．（2022•房山区二模）已知：如图，在四边形ABCD 中，AB∥DC，AC⊥BD，垂足为M，\n过点A 作AE⊥AC，交CD 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/11_p023_103_109.png)\n\n【第(1)问基础铺垫】求证：四边形ABDE 是平行四边形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p023_103_109.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      22,
+      678.6,
+      770.6
+     ],
+     [
+      23,
+      40.0,
+      202.8
+     ]
+    ],
+    "blocks": [
+     [
+      23,
+      103.7,
+      109.6,
+      242.4,
+      190.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p294_q7_sub2",
+   "requires_legacy_prompt_sha16": "551b717bc6dc2951",
+   "requires_prompt_sha16_before": "551b717bc6dc2951",
+   "set": {
+    "prompt": "7．（2022•房山区二模）已知：如图，在四边形ABCD 中，AB∥DC，AC⊥BD，垂足为M，\n过点A 作AE⊥AC，交CD 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/11_p023_103_109.png)\n\n【第(2)问变式探究】若AC＝8，sin∠ABD＝\n，求BD 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p023_103_109.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      22,
+      678.6,
+      770.6
+     ],
+     [
+      23,
+      40.0,
+      202.8
+     ]
+    ],
+    "blocks": [
+     [
+      23,
+      103.7,
+      109.6,
+      242.4,
+      190.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p295_q8_sub1",
+   "requires_legacy_prompt_sha16": "46dcb1a100837ece",
+   "requires_prompt_sha16_before": "46dcb1a100837ece",
+   "set": {
+    "prompt": "8．（2022•平谷区二模）如图，▱ABCD 中，连接AC，点E 是AB 中点，点F 是AC 的中点，\n连接EF，过E 作EG∥AF 交DA 的延长线于点G．\n![真题配图](figures/10yr_exam/fig/11_p024_103_73.png)\n\n【第(1)问基础铺垫】求证：四边形AGEF 是平行四边形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p024_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      23,
+      639.6,
+      770.6
+     ],
+     [
+      24,
+      40.0,
+      171.6
+     ]
+    ],
+    "blocks": [
+     [
+      24,
+      103.7,
+      73.8,
+      291.8,
+      163.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p295_q8_sub2",
+   "requires_legacy_prompt_sha16": "dd11c463629f9ab7",
+   "requires_prompt_sha16_before": "dd11c463629f9ab7",
+   "set": {
+    "prompt": "8．（2022•平谷区二模）如图，▱ABCD 中，连接AC，点E 是AB 中点，点F 是AC 的中点，\n连接EF，过E 作EG∥AF 交DA 的延长线于点G．\n![真题配图](figures/10yr_exam/fig/11_p024_103_73.png)\n\n【第(2)问变式探究】若sin∠G＝\n，AC＝10，BC＝12，连接GF，求GF 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p024_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      23,
+      639.6,
+      770.6
+     ],
+     [
+      24,
+      40.0,
+      171.6
+     ]
+    ],
+    "blocks": [
+     [
+      24,
+      103.7,
+      73.8,
+      291.8,
+      163.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p298_q10_sub1",
+   "requires_legacy_prompt_sha16": "a744b400fd78e614",
+   "requires_prompt_sha16_before": "a744b400fd78e614",
+   "set": {
+    "prompt": "10．（2022•密云区二模）如图，在平行四边形ABCD 中，AC 平分∠BAD，点E 为AD 边中\n点，过点E 作AC 的垂线交AB 于点M，交CB 延长线于点F．\n![真题配图](figures/10yr_exam/fig/11_p026_103_357.png)\n\n【第(1)问基础铺垫】求证：平行四边形ABCD 是菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p026_103_357.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      257.4,
+      452.4
+     ]
+    ],
+    "blocks": [
+     [
+      26,
+      103.7,
+      357.8,
+      238.1,
+      441.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p298_q10_sub2",
+   "requires_legacy_prompt_sha16": "824a1bbb3e2fbe0e",
+   "requires_prompt_sha16_before": "824a1bbb3e2fbe0e",
+   "set": {
+    "prompt": "10．（2022•密云区二模）如图，在平行四边形ABCD 中，AC 平分∠BAD，点E 为AD 边中\n点，过点E 作AC 的垂线交AB 于点M，交CB 延长线于点F．\n![真题配图](figures/10yr_exam/fig/11_p026_103_357.png)\n\n【第(2)问变式探究】若FB＝2，sinF＝\n，求AC 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p026_103_357.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      257.4,
+      452.4
+     ]
+    ],
+    "blocks": [
+     [
+      26,
+      103.7,
+      357.8,
+      238.1,
+      441.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p299_q11_sub1",
+   "requires_legacy_prompt_sha16": "be40ee96ba2203ec",
+   "requires_prompt_sha16_before": "be40ee96ba2203ec",
+   "set": {
+    "prompt": "11．（2022•顺义区二模）如图，在△ABC 中，AB＝AC，AD 为BC 边上的中线，点E 为AD\n的中点，过点A 作AF∥BC，交BE 的延长线于点F，连接CF．\n![真题配图](figures/10yr_exam/fig/11_p028_103_79.png)\n\n【第(1)问基础铺垫】求证：四边形ADCF 为矩形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p028_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      27,
+      592.8,
+      770.6
+     ],
+     [
+      28,
+      40.0,
+      187.2
+     ]
+    ],
+    "blocks": [
+     [
+      28,
+      103.7,
+      79.6,
+      235.0,
+      173.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p299_q11_sub2",
+   "requires_legacy_prompt_sha16": "415e64d335c04572",
+   "requires_prompt_sha16_before": "415e64d335c04572",
+   "set": {
+    "prompt": "11．（2022•顺义区二模）如图，在△ABC 中，AB＝AC，AD 为BC 边上的中线，点E 为AD\n的中点，过点A 作AF∥BC，交BE 的延长线于点F，连接CF．\n![真题配图](figures/10yr_exam/fig/11_p028_103_79.png)\n\n【第(2)问变式探究】若BC＝12，sin∠ACB＝\n，求EF 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p028_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      27,
+      592.8,
+      770.6
+     ],
+     [
+      28,
+      40.0,
+      187.2
+     ]
+    ],
+    "blocks": [
+     [
+      28,
+      103.7,
+      79.6,
+      235.0,
+      173.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p301_q12_sub1",
+   "requires_legacy_prompt_sha16": "00339b87f6774da2",
+   "requires_prompt_sha16_before": "00339b87f6774da2",
+   "set": {
+    "prompt": "12．（2022•大兴区二模）如图，P 是正方形ABCD 对角线AC 上一点，点E 在BC 上，且PE\n＝PB．\n![真题配图](figures/10yr_exam/fig/11_p029_103_385.png)\n\n【第(1)问基础铺垫】求证：PE＝PD；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p029_103_385.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      29,
+      296.4,
+      499.2
+     ]
+    ],
+    "blocks": [
+     [
+      29,
+      103.7,
+      385.0,
+      214.0,
+      492.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p301_q12_sub2",
+   "requires_legacy_prompt_sha16": "e7fb1252bab2acc0",
+   "requires_prompt_sha16_before": "e7fb1252bab2acc0",
+   "set": {
+    "prompt": "12．（2022•大兴区二模）如图，P 是正方形ABCD 对角线AC 上一点，点E 在BC 上，且PE\n＝PB．\n![真题配图](figures/10yr_exam/fig/11_p029_103_385.png)\n\n【第(2)问变式探究】连接DE，求∠PED 的度数．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p029_103_385.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      29,
+      296.4,
+      499.2
+     ]
+    ],
+    "blocks": [
+     [
+      29,
+      103.7,
+      385.0,
+      214.0,
+      492.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p302_q13_sub1",
+   "requires_legacy_prompt_sha16": "14b26bf5afd73061",
+   "requires_prompt_sha16_before": "14b26bf5afd73061",
+   "set": {
+    "prompt": "13．（2022•门头沟区二模）如图，矩形ABCD 的对角线AC，BD 交于点O，延长CD 到点E，\n使DE＝CD，连接AE．\n![真题配图](figures/10yr_exam/fig/11_p031_103_121.png)\n\n【第(1)问基础铺垫】求证：四边形ABDE 是平行四边形；",
+    "figures": [
+     "figures/10yr_exam/fig/11_p031_103_121.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      30,
+      725.4,
+      770.6
+     ],
+     [
+      31,
+      40.0,
+      234.0
+     ]
+    ],
+    "blocks": [
+     [
+      31,
+      103.7,
+      121.7,
+      187.7,
+      225.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p302_q13_sub2",
+   "requires_legacy_prompt_sha16": "7ae243570dc8d579",
+   "requires_prompt_sha16_before": "7ae243570dc8d579",
+   "set": {
+    "prompt": "13．（2022•门头沟区二模）如图，矩形ABCD 的对角线AC，BD 交于点O，延长CD 到点E，\n使DE＝CD，连接AE．\n![真题配图](figures/10yr_exam/fig/11_p031_103_121.png)\n\n【第(2)问变式探究】连接OE，若AD＝4，AB＝2，求OE 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/11_p031_103_121.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—11四边形（教师版合并）.pdf",
+    "regions": [
+     [
+      30,
+      725.4,
+      770.6
+     ],
+     [
+      31,
+      40.0,
+      234.0
+     ]
+    ],
+    "blocks": [
+     [
+      31,
+      103.7,
+      121.7,
+      187.7,
+      225.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p306_q2_sub1",
+   "requires_legacy_prompt_sha16": "ebe7add09aaf21f3",
+   "requires_prompt_sha16_before": "ebe7add09aaf21f3",
+   "set": {
+    "prompt": "2．（2023•西城区一模）如图，AB 是⊙O 的直径，C 是⊙O 上一点，∠ACB 的平分线交⊙O\n于点D，过点D 作⊙O 的切线交CB 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/12_p003_103_79.png)\n\n【第(1)问基础铺垫】求证：DE∥AB；",
+    "figures": [
+     "figures/10yr_exam/fig/12_p003_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      2,
+      624.0,
+      770.6
+     ],
+     [
+      3,
+      40.0,
+      187.2
+     ]
+    ],
+    "blocks": [
+     [
+      3,
+      103.7,
+      79.3,
+      227.8,
+      173.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p306_q2_sub2",
+   "requires_legacy_prompt_sha16": "fa4e108abcb6101d",
+   "requires_prompt_sha16_before": "fa4e108abcb6101d",
+   "set": {
+    "prompt": "2．（2023•西城区一模）如图，AB 是⊙O 的直径，C 是⊙O 上一点，∠ACB 的平分线交⊙O\n于点D，过点D 作⊙O 的切线交CB 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/12_p003_103_79.png)\n\n【第(2)问变式探究】若OA＝5，sin∠BAC＝\n，求线段DE 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/12_p003_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      2,
+      624.0,
+      770.6
+     ],
+     [
+      3,
+      40.0,
+      187.2
+     ]
+    ],
+    "blocks": [
+     [
+      3,
+      103.7,
+      79.3,
+      227.8,
+      173.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p308_q3_sub1",
+   "requires_legacy_prompt_sha16": "ea69e09ddb8c4573",
+   "requires_prompt_sha16_before": "ea69e09ddb8c4573",
+   "set": {
+    "prompt": "3．（2023•东城区一模）如图，AB 是⊙O 的直径，点C，D 在⊙O 上，点D 为\n的中点，\n⊙O 的切线DE 交BA 的延长线于点E，连接AC，BC，CD．\n![真题配图](figures/10yr_exam/fig/12_p005_103_76.png)\n\n【第(1)问基础铺垫】求证：∠E＝∠BAC；",
+    "figures": [
+     "figures/10yr_exam/fig/12_p005_103_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      543.4,
+      770.6
+     ],
+     [
+      5,
+      40.0,
+      218.4
+     ]
+    ],
+    "blocks": [
+     [
+      5,
+      103.7,
+      76.1,
+      213.4,
+      208.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p308_q3_sub2",
+   "requires_legacy_prompt_sha16": "06071de6a4e6f1d7",
+   "requires_prompt_sha16_before": "06071de6a4e6f1d7",
+   "set": {
+    "prompt": "3．（2023•东城区一模）如图，AB 是⊙O 的直径，点C，D 在⊙O 上，点D 为\n的中点，\n⊙O 的切线DE 交BA 的延长线于点E，连接AC，BC，CD．\n![真题配图](figures/10yr_exam/fig/12_p005_103_76.png)\n\n【第(2)问变式探究】若⊙O 的半径长为5，cosE＝\n，求CD 和DE 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/12_p005_103_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      543.4,
+      770.6
+     ],
+     [
+      5,
+      40.0,
+      218.4
+     ]
+    ],
+    "blocks": [
+     [
+      5,
+      103.7,
+      76.1,
+      213.4,
+      208.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p312_q5_sub1",
+   "requires_legacy_prompt_sha16": "21f1e8f00e251047",
+   "requires_prompt_sha16_before": "21f1e8f00e251047",
+   "set": {
+    "prompt": "5．（2023•丰台区一模）如图，AB 是⊙O 的直径，AD，BC 是⊙O 的两条弦，∠ABC＝2∠A，\n过点D 作⊙O 的切线交CB 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/12_p008_103_191.png)\n\n【第(1)问基础铺垫】求证：CE⊥DE；",
+    "figures": [
+     "figures/10yr_exam/fig/12_p008_103_191.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      124.8,
+      351.0
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      103.7,
+      191.4,
+      232.0,
+      341.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p312_q5_sub2",
+   "requires_legacy_prompt_sha16": "cdb565c7ac70e37a",
+   "requires_prompt_sha16_before": "cdb565c7ac70e37a",
+   "set": {
+    "prompt": "5．（2023•丰台区一模）如图，AB 是⊙O 的直径，AD，BC 是⊙O 的两条弦，∠ABC＝2∠A，\n过点D 作⊙O 的切线交CB 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/12_p008_103_191.png)\n\n【第(2)问变式探究】若tanA＝\n，BE＝1，求CB 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/12_p008_103_191.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      124.8,
+      351.0
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      103.7,
+      191.4,
+      232.0,
+      341.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p314_q6_sub1",
+   "requires_legacy_prompt_sha16": "5baf3d4e08e7f1f7",
+   "requires_prompt_sha16_before": "5baf3d4e08e7f1f7",
+   "set": {
+    "prompt": "6．（2023•石景山区一模）如图，AB 是⊙O 的直径，点D 是弦AC 延长线上一点，过点D\n作DE⊥AB 于点E，过点C 作⊙O 的切线，交DE 于点F．\n![真题配图](figures/10yr_exam/fig/12_p010_103_144.png)\n\n【第(1)问基础铺垫】求证：FC＝FD；",
+    "figures": [
+     "figures/10yr_exam/fig/12_p010_103_144.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      10,
+      78.0,
+      304.2
+     ]
+    ],
+    "blocks": [
+     [
+      10,
+      103.7,
+      144.6,
+      281.9,
+      295.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p314_q6_sub2",
+   "requires_legacy_prompt_sha16": "6eb12d03774ef84d",
+   "requires_prompt_sha16_before": "6eb12d03774ef84d",
+   "set": {
+    "prompt": "6．（2023•石景山区一模）如图，AB 是⊙O 的直径，点D 是弦AC 延长线上一点，过点D\n作DE⊥AB 于点E，过点C 作⊙O 的切线，交DE 于点F．\n![真题配图](figures/10yr_exam/fig/12_p010_103_144.png)\n\n【第(2)问变式探究】若E 是OB 的中点，sinD＝\n，OA＝2，求FD 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/12_p010_103_144.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      10,
+      78.0,
+      304.2
+     ]
+    ],
+    "blocks": [
+     [
+      10,
+      103.7,
+      144.6,
+      281.9,
+      295.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p319_q9_sub1",
+   "requires_legacy_prompt_sha16": "a6a3d323091a1681",
+   "requires_prompt_sha16_before": "a6a3d323091a1681",
+   "set": {
+    "prompt": "9．（2023•门头沟区一模）如图，AB 是⊙O 的直径，点D 在⊙O 上，连接AD 并延长到C，\n使AC＝AB，连接BC 交⊙O 于E，过点B 作⊙O 的切线交OE 的延长线于点F．\n![真题配图](figures/10yr_exam/fig/12_p016_103_74.png)\n\n【第(1)问基础铺垫】求证：OE∥AC；",
+    "figures": [
+     "figures/10yr_exam/fig/12_p016_103_74.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      592.8,
+      770.6
+     ],
+     [
+      16,
+      40.0,
+      202.8
+     ]
+    ],
+    "blocks": [
+     [
+      16,
+      103.7,
+      74.0,
+      245.3,
+      194.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p319_q9_sub2",
+   "requires_legacy_prompt_sha16": "4cafe8255df8a395",
+   "requires_prompt_sha16_before": "4cafe8255df8a395",
+   "set": {
+    "prompt": "9．（2023•门头沟区一模）如图，AB 是⊙O 的直径，点D 在⊙O 上，连接AD 并延长到C，\n使AC＝AB，连接BC 交⊙O 于E，过点B 作⊙O 的切线交OE 的延长线于点F．\n![真题配图](figures/10yr_exam/fig/12_p016_103_74.png)\n\n【第(2)问变式探究】如果AB＝10，AD＝6，求EF 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/12_p016_103_74.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      592.8,
+      770.6
+     ],
+     [
+      16,
+      40.0,
+      202.8
+     ]
+    ],
+    "blocks": [
+     [
+      16,
+      103.7,
+      74.0,
+      245.3,
+      194.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p321_q10_sub1",
+   "requires_legacy_prompt_sha16": "68d0b118c30c0dc9",
+   "requires_prompt_sha16_before": "68d0b118c30c0dc9",
+   "set": {
+    "prompt": "10．（2023•房山区一模）如图，△ABC 中，AB＝AC，以BC 为直径作⊙O，与边AC 交于点\nD，过点D 的⊙O 的切线交BC 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/12_p017_103_511.png)\n\n【第(1)问基础铺垫】求证：∠BAC＝2∠DBC；",
+    "figures": [
+     "figures/10yr_exam/fig/12_p017_103_511.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      17,
+      444.6,
+      702.0
+     ]
+    ],
+    "blocks": [
+     [
+      17,
+      103.7,
+      511.2,
+      259.4,
+      694.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p321_q10_sub2",
+   "requires_legacy_prompt_sha16": "0ada8877ff247a91",
+   "requires_prompt_sha16_before": "0ada8877ff247a91",
+   "set": {
+    "prompt": "10．（2023•房山区一模）如图，△ABC 中，AB＝AC，以BC 为直径作⊙O，与边AC 交于点\nD，过点D 的⊙O 的切线交BC 的延长线于点E．\n![真题配图](figures/10yr_exam/fig/12_p017_103_511.png)\n\n【第(2)问变式探究】若cos∠BAC＝\n，DE＝4，求BE 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/12_p017_103_511.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      17,
+      444.6,
+      702.0
+     ]
+    ],
+    "blocks": [
+     [
+      17,
+      103.7,
+      511.2,
+      259.4,
+      694.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p325_q12_sub1",
+   "requires_legacy_prompt_sha16": "f5374a808db16db6",
+   "requires_prompt_sha16_before": "f5374a808db16db6",
+   "set": {
+    "prompt": "12．（2023•大兴区一模）如图，AB 是⊙O 的直径，C 为圆上一点，连接AC，BC，过点O\n作OD⊥AC 于点D．过点A 作⊙O 的切线交OD 的延长线于点P，连接CP．\n![真题配图](figures/10yr_exam/fig/12_p021_103_196.png)\n\n【第(1)问基础铺垫】求证：CP 是⊙O 的切线；",
+    "figures": [
+     "figures/10yr_exam/fig/12_p021_103_196.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      101.4,
+      296.4
+     ]
+    ],
+    "blocks": [
+     [
+      21,
+      103.7,
+      196.8,
+      194.2,
+      290.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p325_q12_sub2",
+   "requires_legacy_prompt_sha16": "77108ee2fb3d6178",
+   "requires_prompt_sha16_before": "77108ee2fb3d6178",
+   "set": {
+    "prompt": "12．（2023•大兴区一模）如图，AB 是⊙O 的直径，C 为圆上一点，连接AC，BC，过点O\n作OD⊥AC 于点D．过点A 作⊙O 的切线交OD 的延长线于点P，连接CP．\n![真题配图](figures/10yr_exam/fig/12_p021_103_196.png)\n\n【第(2)问变式探究】过点B 作BE⊥PC 于点E，若CE＝4，cos∠CAB＝\n，求OD 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/12_p021_103_196.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      101.4,
+      296.4
+     ]
+    ],
+    "blocks": [
+     [
+      21,
+      103.7,
+      196.8,
+      194.2,
+      290.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p326_q13_sub1",
+   "requires_legacy_prompt_sha16": "5ae9ca941713945c",
+   "requires_prompt_sha16_before": "5ae9ca941713945c",
+   "set": {
+    "prompt": "13．（2023•顺义区一模）如图，在⊙O 中，AB 是直径，AD 是弦，点C 在⊙O 上，CE⊥AB\n于点E，CF⊥AD，交AD 的延长线于点F，且CE＝CF．\n![真题配图](figures/10yr_exam/fig/12_p023_103_75.png)\n\n【第(1)问基础铺垫】求证：CF 是⊙O 的切线：",
+    "figures": [
+     "figures/10yr_exam/fig/12_p023_103_75.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      22,
+      647.4,
+      770.6
+     ],
+     [
+      23,
+      40.0,
+      202.8
+     ]
+    ],
+    "blocks": [
+     [
+      23,
+      103.7,
+      75.0,
+      203.8,
+      193.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p326_q13_sub2",
+   "requires_legacy_prompt_sha16": "e5884e63ef7e1954",
+   "requires_prompt_sha16_before": "e5884e63ef7e1954",
+   "set": {
+    "prompt": "13．（2023•顺义区一模）如图，在⊙O 中，AB 是直径，AD 是弦，点C 在⊙O 上，CE⊥AB\n于点E，CF⊥AD，交AD 的延长线于点F，且CE＝CF．\n![真题配图](figures/10yr_exam/fig/12_p023_103_75.png)\n\n【第(2)问变式探究】若CF＝1，∠BAF＝60°，求BE 的长．",
+    "figures": [
+     "figures/10yr_exam/fig/12_p023_103_75.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—12圆综合（教师版合并）.pdf",
+    "regions": [
+     [
+      22,
+      647.4,
+      770.6
+     ],
+     [
+      23,
+      40.0,
+      202.8
+     ]
+    ],
+    "blocks": [
+     [
+      23,
+      103.7,
+      75.0,
+      203.8,
+      193.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p333_q3_sub1",
+   "requires_legacy_prompt_sha16": "a7cebdab46464c89",
+   "requires_prompt_sha16_before": "a7cebdab46464c89",
+   "set": {
+    "prompt": "3．（2022•东城区一模）2022 年是中国共产主义青年团建团100 周年．某校举办了一次关于\n共青团知识的竞赛，七、八年级各有300 名学生参加了本次活动，为了解两个年级的答\n题情况，从两个年级各随机抽取了20 名学生的成绩进行调查分析．下面给出了部分信息：\na．七年级学生的成绩整理如下（单位：分）：\n57\n67\n69\n75\n75\n75\n77\n77\n78\n78\n80\n80\n80\n80\n86\n86\n88\n88\n89\n96\nb．八年级学生成绩的频数分布直方图如图（数据分成四组：60≤x＜70，70≤x＜80，80\n≤x＜90，90≤x≤100）：\n其中成绩在80≤x＜90 的数据如下（单位：分）：\n80\n80\n81\n82\n83\n84\n85\n86\n87\n89\nc．两组样本数据的平均数、中位数、众数如下表所示：\n年级\n平均数\n中位数\n众数\n七年级\n79.05\n79\nm\n八年级\n79.2\nn\n74\n根据所给信息，解答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p004_102_493.png)\n![真题配图](figures/10yr_exam/fig/13_p005_103_79.png)\n\n【第(1)问基础铺垫】m＝\n80\n，n＝\n80\n；",
+    "figures": [
+     "figures/10yr_exam/fig/13_p004_102_493.png",
+     "figures/10yr_exam/fig/13_p005_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      218.4,
+      770.6
+     ],
+     [
+      5,
+      40.0,
+      249.6
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      102.4,
+      493.2,
+      351.6,
+      573.3
+     ],
+     [
+      5,
+      103.7,
+      79.2,
+      345.6,
+      236.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p333_q3_sub2",
+   "requires_legacy_prompt_sha16": "da253d5bd39e3bdf",
+   "requires_prompt_sha16_before": "da253d5bd39e3bdf",
+   "set": {
+    "prompt": "3．（2022•东城区一模）2022 年是中国共产主义青年团建团100 周年．某校举办了一次关于\n共青团知识的竞赛，七、八年级各有300 名学生参加了本次活动，为了解两个年级的答\n题情况，从两个年级各随机抽取了20 名学生的成绩进行调查分析．下面给出了部分信息：\na．七年级学生的成绩整理如下（单位：分）：\n57\n67\n69\n75\n75\n75\n77\n77\n78\n78\n80\n80\n80\n80\n86\n86\n88\n88\n89\n96\nb．八年级学生成绩的频数分布直方图如图（数据分成四组：60≤x＜70，70≤x＜80，80\n≤x＜90，90≤x≤100）：\n其中成绩在80≤x＜90 的数据如下（单位：分）：\n80\n80\n81\n82\n83\n84\n85\n86\n87\n89\nc．两组样本数据的平均数、中位数、众数如下表所示：\n年级\n平均数\n中位数\n众数\n七年级\n79.05\n79\nm\n八年级\n79.2\nn\n74\n根据所给信息，解答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p004_102_493.png)\n![真题配图](figures/10yr_exam/fig/13_p005_103_79.png)\n\n【第(2)问变式探究】估计\n八\n年级学生的成绩高于平均分的人数更多；",
+    "figures": [
+     "figures/10yr_exam/fig/13_p004_102_493.png",
+     "figures/10yr_exam/fig/13_p005_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      218.4,
+      770.6
+     ],
+     [
+      5,
+      40.0,
+      249.6
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      102.4,
+      493.2,
+      351.6,
+      573.3
+     ],
+     [
+      5,
+      103.7,
+      79.2,
+      345.6,
+      236.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p333_q3_sub3",
+   "requires_legacy_prompt_sha16": "6a6c7677e5e513ce",
+   "requires_prompt_sha16_before": "6a6c7677e5e513ce",
+   "set": {
+    "prompt": "3．（2022•东城区一模）2022 年是中国共产主义青年团建团100 周年．某校举办了一次关于\n共青团知识的竞赛，七、八年级各有300 名学生参加了本次活动，为了解两个年级的答\n题情况，从两个年级各随机抽取了20 名学生的成绩进行调查分析．下面给出了部分信息：\na．七年级学生的成绩整理如下（单位：分）：\n57\n67\n69\n75\n75\n75\n77\n77\n78\n78\n80\n80\n80\n80\n86\n86\n88\n88\n89\n96\nb．八年级学生成绩的频数分布直方图如图（数据分成四组：60≤x＜70，70≤x＜80，80\n≤x＜90，90≤x≤100）：\n其中成绩在80≤x＜90 的数据如下（单位：分）：\n80\n80\n81\n82\n83\n84\n85\n86\n87\n89\nc．两组样本数据的平均数、中位数、众数如下表所示：\n年级\n平均数\n中位数\n众数\n七年级\n79.05\n79\nm\n八年级\n79.2\nn\n74\n根据所给信息，解答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p004_102_493.png)\n![真题配图](figures/10yr_exam/fig/13_p005_103_79.png)\n\n【第(3)问综合拓展】若成绩达到80 分及以上为优秀，估计七年级和八年级此次测试成绩优秀的总人数．",
+    "figures": [
+     "figures/10yr_exam/fig/13_p004_102_493.png",
+     "figures/10yr_exam/fig/13_p005_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      218.4,
+      770.6
+     ],
+     [
+      5,
+      40.0,
+      249.6
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      102.4,
+      493.2,
+      351.6,
+      573.3
+     ],
+     [
+      5,
+      103.7,
+      79.2,
+      345.6,
+      236.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p349_q13_sub1",
+   "requires_legacy_prompt_sha16": "9070f7c6f075e568",
+   "requires_prompt_sha16_before": "9070f7c6f075e568",
+   "set": {
+    "prompt": "13．（2022•顺义区一模）为了进一步加强中小学国防教育，教育部研究制定了《国防教育进\n中小学课程教材指南》．某中学开展了形式多样的国防教育培训活动．为了解培训效果，\n该校组织七、八年级全体学生参加了国防知识竞赛（百分制），并规定90 分及以上为优\n秀，80～89 分为良好，60～79 分为及格．59 分及以下为不及格．学校随机抽取了七、八\n年级各20 名学生的成绩进行了整理与分析，下面给出了部分信息．\na．抽取七年级20 名学生的成绩如下：\n65\n87\n57\n96\n79\n67\n89\n97\n77\n100\n83\n69\n89\n94\n58\n97\n69\n78\n81\n88\nb．抽取七年级20 名学生成绩的频数分布直方图如图（数据分成5 组：50≤x＜60，60≤\nx＜70，70≤x＜80，80≤x＜90，90≤x≤100）；\nc．抽取八年级20 名学生成绩的扇形统计图如图：\nd．七年级、八年级各抽取的20 名学生成绩的平均数、中位数、方差如表：\n年级\n平均数\n中位数\n方差\n七年级\n81\nm\n167.9\n八年级\n82\n81\n108.3\n请根据以上信息，回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p020_102_571.png)\n![真题配图](figures/10yr_exam/fig/13_p021_103_76.png)\n![真题配图](figures/10yr_exam/fig/13_p021_103_182.png)\n\n【第(1)问基础铺垫】补全七年级20 名学生成绩的频数分布直方图，写出表中m 的值；",
+    "figures": [
+     "figures/10yr_exam/fig/13_p020_102_571.png",
+     "figures/10yr_exam/fig/13_p021_103_182.png",
+     "figures/10yr_exam/fig/13_p021_103_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      20,
+      249.6,
+      770.6
+     ],
+     [
+      21,
+      40.0,
+      312.0
+     ]
+    ],
+    "blocks": [
+     [
+      20,
+      102.4,
+      571.2,
+      315.6,
+      651.3
+     ],
+     [
+      21,
+      103.7,
+      76.9,
+      233.5,
+      176.3
+     ],
+     [
+      21,
+      103.7,
+      182.6,
+      266.9,
+      304.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p349_q13_sub2",
+   "requires_legacy_prompt_sha16": "5bef8151b4f1b271",
+   "requires_prompt_sha16_before": "5bef8151b4f1b271",
+   "set": {
+    "prompt": "13．（2022•顺义区一模）为了进一步加强中小学国防教育，教育部研究制定了《国防教育进\n中小学课程教材指南》．某中学开展了形式多样的国防教育培训活动．为了解培训效果，\n该校组织七、八年级全体学生参加了国防知识竞赛（百分制），并规定90 分及以上为优\n秀，80～89 分为良好，60～79 分为及格．59 分及以下为不及格．学校随机抽取了七、八\n年级各20 名学生的成绩进行了整理与分析，下面给出了部分信息．\na．抽取七年级20 名学生的成绩如下：\n65\n87\n57\n96\n79\n67\n89\n97\n77\n100\n83\n69\n89\n94\n58\n97\n69\n78\n81\n88\nb．抽取七年级20 名学生成绩的频数分布直方图如图（数据分成5 组：50≤x＜60，60≤\nx＜70，70≤x＜80，80≤x＜90，90≤x≤100）；\nc．抽取八年级20 名学生成绩的扇形统计图如图：\nd．七年级、八年级各抽取的20 名学生成绩的平均数、中位数、方差如表：\n年级\n平均数\n中位数\n方差\n七年级\n81\nm\n167.9\n八年级\n82\n81\n108.3\n请根据以上信息，回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p020_102_571.png)\n![真题配图](figures/10yr_exam/fig/13_p021_103_76.png)\n![真题配图](figures/10yr_exam/fig/13_p021_103_182.png)\n\n【第(2)问变式探究】该校目前七年级有学生300 人，八年级有学生200 人，估计两个年级此次测试成绩\n达到优秀的学生各有多少人？",
+    "figures": [
+     "figures/10yr_exam/fig/13_p020_102_571.png",
+     "figures/10yr_exam/fig/13_p021_103_182.png",
+     "figures/10yr_exam/fig/13_p021_103_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      20,
+      249.6,
+      770.6
+     ],
+     [
+      21,
+      40.0,
+      312.0
+     ]
+    ],
+    "blocks": [
+     [
+      20,
+      102.4,
+      571.2,
+      315.6,
+      651.3
+     ],
+     [
+      21,
+      103.7,
+      76.9,
+      233.5,
+      176.3
+     ],
+     [
+      21,
+      103.7,
+      182.6,
+      266.9,
+      304.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p349_q13_sub3",
+   "requires_legacy_prompt_sha16": "f51115ac46ffc22a",
+   "requires_prompt_sha16_before": "f51115ac46ffc22a",
+   "set": {
+    "prompt": "13．（2022•顺义区一模）为了进一步加强中小学国防教育，教育部研究制定了《国防教育进\n中小学课程教材指南》．某中学开展了形式多样的国防教育培训活动．为了解培训效果，\n该校组织七、八年级全体学生参加了国防知识竞赛（百分制），并规定90 分及以上为优\n秀，80～89 分为良好，60～79 分为及格．59 分及以下为不及格．学校随机抽取了七、八\n年级各20 名学生的成绩进行了整理与分析，下面给出了部分信息．\na．抽取七年级20 名学生的成绩如下：\n65\n87\n57\n96\n79\n67\n89\n97\n77\n100\n83\n69\n89\n94\n58\n97\n69\n78\n81\n88\nb．抽取七年级20 名学生成绩的频数分布直方图如图（数据分成5 组：50≤x＜60，60≤\nx＜70，70≤x＜80，80≤x＜90，90≤x≤100）；\nc．抽取八年级20 名学生成绩的扇形统计图如图：\nd．七年级、八年级各抽取的20 名学生成绩的平均数、中位数、方差如表：\n年级\n平均数\n中位数\n方差\n七年级\n81\nm\n167.9\n八年级\n82\n81\n108.3\n请根据以上信息，回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p020_102_571.png)\n![真题配图](figures/10yr_exam/fig/13_p021_103_76.png)\n![真题配图](figures/10yr_exam/fig/13_p021_103_182.png)\n\n【第(3)问综合拓展】你认为哪个年级的学生成绩较好，并说明理由．",
+    "figures": [
+     "figures/10yr_exam/fig/13_p020_102_571.png",
+     "figures/10yr_exam/fig/13_p021_103_182.png",
+     "figures/10yr_exam/fig/13_p021_103_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      20,
+      249.6,
+      770.6
+     ],
+     [
+      21,
+      40.0,
+      312.0
+     ]
+    ],
+    "blocks": [
+     [
+      20,
+      102.4,
+      571.2,
+      315.6,
+      651.3
+     ],
+     [
+      21,
+      103.7,
+      76.9,
+      233.5,
+      176.3
+     ],
+     [
+      21,
+      103.7,
+      182.6,
+      266.9,
+      304.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p352_q1_sub1",
+   "requires_legacy_prompt_sha16": "128442ba316cb9b9",
+   "requires_prompt_sha16_before": "128442ba316cb9b9",
+   "set": {
+    "prompt": "1．（2022•海淀区二模）某校计划更换校服款式，为调研学生对A，B 两款校服的满意度，\n随机抽取了20 名同学试穿两款校服，对舒适性、性价比和时尚性进行评分（满分均为20\n分），并按照1：1：1 的比计算综合评分．将数据（评分）进行整理、描述和分析．下面\n给出了部分信息．\na．A，B 两款校服各项评分的平均数（精确到0.1）如下：\n款式\n舒适性评分平均数性价比评分平均数时尚性评分平均数\n综合评分平均数\nA\n19.5\n19.6\n10.2\nB\n19.2\n18.5\n10.4\n16.0\nb．不同评分对应的满意度如下表：\n评分\n0≤x＜5\n5≤x＜10\n10≤x＜15\n15≤x≤20\n满意度\n不满意\n基本满意\n满意\n非常满意\nc．A，B 两款校服时尚性满意度人数分布统计图如图：\nd．B 校服时尚性评分在10≤x＜15 这一组的是：10 11 12 12 14\n根据以上信息，回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p023_102_243.png)\n![真题配图](figures/10yr_exam/fig/13_p023_102_347.png)\n![真题配图](figures/10yr_exam/fig/13_p024_103_72.png)\n\n【第(1)问基础铺垫】在此次调研中，\n①A 校服综合评分平均数是否达到“非常满意”：\n是\n（填“是”或“否”）；",
+    "figures": [
+     "figures/10yr_exam/fig/13_p023_102_243.png",
+     "figures/10yr_exam/fig/13_p023_102_347.png",
+     "figures/10yr_exam/fig/13_p024_103_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      23,
+      132.6,
+      770.6
+     ],
+     [
+      24,
+      40.0,
+      218.4
+     ]
+    ],
+    "blocks": [
+     [
+      23,
+      102.4,
+      243.6,
+      506.9,
+      323.7
+     ],
+     [
+      23,
+      102.4,
+      347.2,
+      506.9,
+      400.6
+     ],
+     [
+      24,
+      103.7,
+      72.0,
+      422.6,
+      212.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p352_q1_sub2",
+   "requires_legacy_prompt_sha16": "5ec62b019885deaf",
+   "requires_prompt_sha16_before": "5ec62b019885deaf",
+   "set": {
+    "prompt": "1．（2022•海淀区二模）某校计划更换校服款式，为调研学生对A，B 两款校服的满意度，\n随机抽取了20 名同学试穿两款校服，对舒适性、性价比和时尚性进行评分（满分均为20\n分），并按照1：1：1 的比计算综合评分．将数据（评分）进行整理、描述和分析．下面\n给出了部分信息．\na．A，B 两款校服各项评分的平均数（精确到0.1）如下：\n款式\n舒适性评分平均数性价比评分平均数时尚性评分平均数\n综合评分平均数\nA\n19.5\n19.6\n10.2\nB\n19.2\n18.5\n10.4\n16.0\nb．不同评分对应的满意度如下表：\n评分\n0≤x＜5\n5≤x＜10\n10≤x＜15\n15≤x≤20\n满意度\n不满意\n基本满意\n满意\n非常满意\nc．A，B 两款校服时尚性满意度人数分布统计图如图：\nd．B 校服时尚性评分在10≤x＜15 这一组的是：10 11 12 12 14\n根据以上信息，回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p023_102_243.png)\n![真题配图](figures/10yr_exam/fig/13_p023_102_347.png)\n![真题配图](figures/10yr_exam/fig/13_p024_103_72.png)\n\n【第(2)问变式探究】A 校服时尚性满意度达到“非常满意”的人数为\n3 人\n；\n（2）在此次调研中，B 校服时尚性评分的中位数为\n10.5\n；",
+    "figures": [
+     "figures/10yr_exam/fig/13_p023_102_243.png",
+     "figures/10yr_exam/fig/13_p023_102_347.png",
+     "figures/10yr_exam/fig/13_p024_103_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      23,
+      132.6,
+      770.6
+     ],
+     [
+      24,
+      40.0,
+      218.4
+     ]
+    ],
+    "blocks": [
+     [
+      23,
+      102.4,
+      243.6,
+      506.9,
+      323.7
+     ],
+     [
+      23,
+      102.4,
+      347.2,
+      506.9,
+      400.6
+     ],
+     [
+      24,
+      103.7,
+      72.0,
+      422.6,
+      212.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p352_q1_sub3",
+   "requires_legacy_prompt_sha16": "66690f767dc75aa1",
+   "requires_prompt_sha16_before": "66690f767dc75aa1",
+   "set": {
+    "prompt": "1．（2022•海淀区二模）某校计划更换校服款式，为调研学生对A，B 两款校服的满意度，\n随机抽取了20 名同学试穿两款校服，对舒适性、性价比和时尚性进行评分（满分均为20\n分），并按照1：1：1 的比计算综合评分．将数据（评分）进行整理、描述和分析．下面\n给出了部分信息．\na．A，B 两款校服各项评分的平均数（精确到0.1）如下：\n款式\n舒适性评分平均数性价比评分平均数时尚性评分平均数\n综合评分平均数\nA\n19.5\n19.6\n10.2\nB\n19.2\n18.5\n10.4\n16.0\nb．不同评分对应的满意度如下表：\n评分\n0≤x＜5\n5≤x＜10\n10≤x＜15\n15≤x≤20\n满意度\n不满意\n基本满意\n满意\n非常满意\nc．A，B 两款校服时尚性满意度人数分布统计图如图：\nd．B 校服时尚性评分在10≤x＜15 这一组的是：10 11 12 12 14\n根据以上信息，回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p023_102_243.png)\n![真题配图](figures/10yr_exam/fig/13_p023_102_347.png)\n![真题配图](figures/10yr_exam/fig/13_p024_103_72.png)\n\n【第(3)问综合拓展】在此次调研中，记A 校服时尚性评分高于其平均数的人数为m，B 校服时尚性评分\n高于其平均数的人数为n．比较m，n 的大小，并说明理由．",
+    "figures": [
+     "figures/10yr_exam/fig/13_p023_102_243.png",
+     "figures/10yr_exam/fig/13_p023_102_347.png",
+     "figures/10yr_exam/fig/13_p024_103_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      23,
+      132.6,
+      770.6
+     ],
+     [
+      24,
+      40.0,
+      218.4
+     ]
+    ],
+    "blocks": [
+     [
+      23,
+      102.4,
+      243.6,
+      506.9,
+      323.7
+     ],
+     [
+      23,
+      102.4,
+      347.2,
+      506.9,
+      400.6
+     ],
+     [
+      24,
+      103.7,
+      72.0,
+      422.6,
+      212.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p364_q8_sub1",
+   "requires_legacy_prompt_sha16": "7d27b7a0ab1f7bf9",
+   "requires_prompt_sha16_before": "7d27b7a0ab1f7bf9",
+   "set": {
+    "prompt": "8．（2022•密云区二模）共享单车近日成为市民新宠，越来越多的居民选择共享单车作为出\n行的交通工具．为了解甲、乙两个社区居民每周使用共享单车的时间情况，从这两个社\n区选择共享单车出行的居民中各随机抽取了35 人进行调研，获得了他们每周使用共享单\n车时间（单位：小时）的数据并对数据进行整理、描述和分析．下面给出了部分信息．\na．乙社区35 位居民每周使用共享单车的时间数据的频数分布直方图如图．\nb．乙社区35 位居民每周使用共享单车的时间数据在9≤x＜11 这一组的是：9.0，9.1，\n9.5，10.2，10.5，10.5，10.6，10.8，10.8，10.9\nc．甲、乙两社区抽调居民每周使用共享单车的时间数据的平均数和中位数如下：\n平均数\n中位数\n甲社区\n10.8\n11.0\n乙社区\n10.5\nm\n根据以上信息回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p035_102_329.png)\n![真题配图](figures/10yr_exam/fig/13_p035_103_574.png)\n\n【第(1)问基础铺垫】写出表中m 的值；",
+    "figures": [
+     "figures/10yr_exam/fig/13_p035_102_329.png",
+     "figures/10yr_exam/fig/13_p035_103_574.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      148.2,
+      719.9
+     ]
+    ],
+    "blocks": [
+     [
+      35,
+      102.4,
+      329.4,
+      293.1,
+      409.5
+     ],
+     [
+      35,
+      103.7,
+      574.6,
+      277.9,
+      712.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p364_q8_sub2",
+   "requires_legacy_prompt_sha16": "cb4cdc5b83a821dc",
+   "requires_prompt_sha16_before": "cb4cdc5b83a821dc",
+   "set": {
+    "prompt": "8．（2022•密云区二模）共享单车近日成为市民新宠，越来越多的居民选择共享单车作为出\n行的交通工具．为了解甲、乙两个社区居民每周使用共享单车的时间情况，从这两个社\n区选择共享单车出行的居民中各随机抽取了35 人进行调研，获得了他们每周使用共享单\n车时间（单位：小时）的数据并对数据进行整理、描述和分析．下面给出了部分信息．\na．乙社区35 位居民每周使用共享单车的时间数据的频数分布直方图如图．\nb．乙社区35 位居民每周使用共享单车的时间数据在9≤x＜11 这一组的是：9.0，9.1，\n9.5，10.2，10.5，10.5，10.6，10.8，10.8，10.9\nc．甲、乙两社区抽调居民每周使用共享单车的时间数据的平均数和中位数如下：\n平均数\n中位数\n甲社区\n10.8\n11.0\n乙社区\n10.5\nm\n根据以上信息回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p035_102_329.png)\n![真题配图](figures/10yr_exam/fig/13_p035_103_574.png)\n\n【第(2)问变式探究】在甲社区抽取的居民中，记每周使用共享单车的时间高于他们的平均时间的居民人\n数为P1．在乙社区抽取的居民中，记每周使用共享单车的时间高于他们的平均时间的居\n民人数为P2．比较P1 和P2 的大小并说明理由；",
+    "figures": [
+     "figures/10yr_exam/fig/13_p035_102_329.png",
+     "figures/10yr_exam/fig/13_p035_103_574.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      148.2,
+      719.9
+     ]
+    ],
+    "blocks": [
+     [
+      35,
+      102.4,
+      329.4,
+      293.1,
+      409.5
+     ],
+     [
+      35,
+      103.7,
+      574.6,
+      277.9,
+      712.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p364_q8_sub3",
+   "requires_legacy_prompt_sha16": "2bc5989f04d7843e",
+   "requires_prompt_sha16_before": "2bc5989f04d7843e",
+   "set": {
+    "prompt": "8．（2022•密云区二模）共享单车近日成为市民新宠，越来越多的居民选择共享单车作为出\n行的交通工具．为了解甲、乙两个社区居民每周使用共享单车的时间情况，从这两个社\n区选择共享单车出行的居民中各随机抽取了35 人进行调研，获得了他们每周使用共享单\n车时间（单位：小时）的数据并对数据进行整理、描述和分析．下面给出了部分信息．\na．乙社区35 位居民每周使用共享单车的时间数据的频数分布直方图如图．\nb．乙社区35 位居民每周使用共享单车的时间数据在9≤x＜11 这一组的是：9.0，9.1，\n9.5，10.2，10.5，10.5，10.6，10.8，10.8，10.9\nc．甲、乙两社区抽调居民每周使用共享单车的时间数据的平均数和中位数如下：\n平均数\n中位数\n甲社区\n10.8\n11.0\n乙社区\n10.5\nm\n根据以上信息回答下列问题：\n![真题配图](figures/10yr_exam/fig/13_p035_102_329.png)\n![真题配图](figures/10yr_exam/fig/13_p035_103_574.png)\n\n【第(3)问综合拓展】若甲社区共有300 位居民选择使用共享单车出行，估计甲社区居民每周使用共享单\n车的总时长（直接写出结果）．",
+    "figures": [
+     "figures/10yr_exam/fig/13_p035_102_329.png",
+     "figures/10yr_exam/fig/13_p035_103_574.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      148.2,
+      719.9
+     ]
+    ],
+    "blocks": [
+     [
+      35,
+      102.4,
+      329.4,
+      293.1,
+      409.5
+     ],
+     [
+      35,
+      103.7,
+      574.6,
+      277.9,
+      712.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p395_q11_single",
+   "requires_legacy_prompt_sha16": "756e26d3164a0ae5",
+   "requires_prompt_sha16_before": "756e26d3164a0ae5",
+   "set": {
+    "prompt": "11．（2025•海淀区二模）不透明袋子中有1 个黑球，2 个红球，3 个白球和4 个黄球，这些球除颜色外无\n其他差别．从中随机摸出一个球，放回并摇匀后重复操作，某一颜色的球出现的频率如图所示，则此球\n的颜色最有可能是\n红\n．\n![真题配图](figures/10yr_exam/fig/13_p067_70_100.png)",
+    "figures": [
+     "figures/10yr_exam/fig/13_p067_70_100.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—13统计（教师版合并）.pdf",
+    "regions": [
+     [
+      66,
+      732.1,
+      781.5
+     ],
+     [
+      67,
+      40.0,
+      240.7
+     ]
+    ],
+    "blocks": [
+     [
+      67,
+      70.3,
+      100.9,
+      268.3,
+      228.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p412_q3_sub1",
+   "requires_legacy_prompt_sha16": "56d7fc076ab8d2f2",
+   "requires_prompt_sha16_before": "56d7fc076ab8d2f2",
+   "set": {
+    "prompt": "3．（2023•北京）如图，点A，B，C 在同一条直线上，点B 在点A，C 之间，点D，E 在直线AC 同侧，\nAB＜BC，∠A＝∠C＝90°，△EAB≌△BCD，连接DE．设AB＝a，BC＝b，DE＝c，给出下面三个结\n论：\n![真题配图](figures/10yr_exam/fig/14_p005_70_71.png)\n\n【第(1)问基础铺垫】a+b＜c；",
+    "figures": [
+     "figures/10yr_exam/fig/14_p005_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      607.3,
+      781.5
+     ],
+     [
+      5,
+      40.0,
+      178.3
+     ]
+    ],
+    "blocks": [
+     [
+      5,
+      70.3,
+      71.3,
+      175.2,
+      148.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p412_q3_sub3",
+   "requires_legacy_prompt_sha16": "1fb30f2408e59614",
+   "requires_prompt_sha16_before": "1fb30f2408e59614",
+   "set": {
+    "prompt": "3．（2023•北京）如图，点A，B，C 在同一条直线上，点B 在点A，C 之间，点D，E 在直线AC 同侧，\nAB＜BC，∠A＝∠C＝90°，△EAB≌△BCD，连接DE．设AB＝a，BC＝b，DE＝c，给出下面三个结\n论：\n![真题配图](figures/10yr_exam/fig/14_p005_70_71.png)\n\n【第(3)问综合拓展】2（a+b）＞c．\n上述结论中，所有正确结论的序号是（\n）\nA．①②\nB．①③\nC．②③\nD．①②③",
+    "figures": [
+     "figures/10yr_exam/fig/14_p005_70_71.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      607.3,
+      781.5
+     ],
+     [
+      5,
+      40.0,
+      178.3
+     ]
+    ],
+    "blocks": [
+     [
+      5,
+      70.3,
+      71.3,
+      175.2,
+      148.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p423_q2_sub1",
+   "requires_legacy_prompt_sha16": "a4f20ce365481ae0",
+   "requires_prompt_sha16_before": "a4f20ce365481ae0",
+   "set": {
+    "prompt": "2．（2022•西城区一模）如图，在平面直角坐标系xOy 中，点A 的坐标是（5，0），点B 是\n函数y＝\n（x＞0）图象上的一个动点，过点B 作BC⊥y 轴交函数y＝﹣\n（x＜0）的图\n象于点C，点D 在x 轴上（D 在A 的左侧），且AD＝BC，连接AB，CD．有如下四个结\n论：\n![真题配图](figures/10yr_exam/fig/14_p016_103_77.png)\n\n【第(1)问基础铺垫】四边形ABCD 可能是菱形；",
+    "figures": [
+     "figures/10yr_exam/fig/14_p016_103_77.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      507.0,
+      770.6
+     ],
+     [
+      16,
+      40.0,
+      226.2
+     ]
+    ],
+    "blocks": [
+     [
+      16,
+      103.7,
+      77.8,
+      316.7,
+      191.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p423_q2_sub2",
+   "requires_legacy_prompt_sha16": "c5ee0b90638ae9e1",
+   "requires_prompt_sha16_before": "c5ee0b90638ae9e1",
+   "set": {
+    "prompt": "2．（2022•西城区一模）如图，在平面直角坐标系xOy 中，点A 的坐标是（5，0），点B 是\n函数y＝\n（x＞0）图象上的一个动点，过点B 作BC⊥y 轴交函数y＝﹣\n（x＜0）的图\n象于点C，点D 在x 轴上（D 在A 的左侧），且AD＝BC，连接AB，CD．有如下四个结\n论：\n![真题配图](figures/10yr_exam/fig/14_p016_103_77.png)\n\n【第(2)问变式探究】四边形ABCD 可能是正方形；",
+    "figures": [
+     "figures/10yr_exam/fig/14_p016_103_77.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      507.0,
+      770.6
+     ],
+     [
+      16,
+      40.0,
+      226.2
+     ]
+    ],
+    "blocks": [
+     [
+      16,
+      103.7,
+      77.8,
+      316.7,
+      191.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p423_q2_sub3",
+   "requires_legacy_prompt_sha16": "a82f08147e4a02ab",
+   "requires_prompt_sha16_before": "a82f08147e4a02ab",
+   "set": {
+    "prompt": "2．（2022•西城区一模）如图，在平面直角坐标系xOy 中，点A 的坐标是（5，0），点B 是\n函数y＝\n（x＞0）图象上的一个动点，过点B 作BC⊥y 轴交函数y＝﹣\n（x＜0）的图\n象于点C，点D 在x 轴上（D 在A 的左侧），且AD＝BC，连接AB，CD．有如下四个结\n论：\n![真题配图](figures/10yr_exam/fig/14_p016_103_77.png)\n\n【第(3)问综合拓展】四边形ABCD 的周长是定值；",
+    "figures": [
+     "figures/10yr_exam/fig/14_p016_103_77.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      507.0,
+      770.6
+     ],
+     [
+      16,
+      40.0,
+      226.2
+     ]
+    ],
+    "blocks": [
+     [
+      16,
+      103.7,
+      77.8,
+      316.7,
+      191.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p431_q12_single",
+   "requires_legacy_prompt_sha16": "c50fbcfdf18802e6",
+   "requires_prompt_sha16_before": "c50fbcfdf18802e6",
+   "set": {
+    "prompt": "12．（2022•顺义区一模）如图1，点P 从△ABC 的顶点B 出发，沿B→C→A 匀速运动到点\nA，图2 是点P 运动时，线段BP 的长度随时间x 变化的关系图象，其中M 是曲线部分的\n最低点，则△ABC 的面积是（\n）\n![真题配图](figures/10yr_exam/fig/14_p024_103_79.png)\nA．30\nB．60\nC．78\nD．156",
+    "figures": [
+     "figures/10yr_exam/fig/14_p024_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      23,
+      585.0,
+      770.6
+     ],
+     [
+      24,
+      40.0,
+      241.8
+     ]
+    ],
+    "blocks": [
+     [
+      24,
+      103.7,
+      79.0,
+      414.2,
+      205.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p440_q11_single",
+   "requires_legacy_prompt_sha16": "170dde872c7974db",
+   "requires_prompt_sha16_before": "170dde872c7974db",
+   "set": {
+    "prompt": "11．（2022•顺义区二模）某超市的某种蔬菜一周内每天的进价与售价信息和实际每天的销售\n量情况如图表所示，则下列推断不合理的是（\n）\n该种蔬菜一周内实际销售量表（单位：斤）\n日期\n周一\n周二\n周三\n周四\n周五\n周六\n周日\n销售量\n30\n40\n35\n30\n50\n60\n50\n![真题配图](figures/10yr_exam/fig/14_p033_103_74.png)\n![真题配图](figures/10yr_exam/fig/14_p033_102_267.png)\nA．销售该种蔬菜周一的利润最小\nB．销售该种蔬菜周日的利润最大\nC．该种蔬菜一周中每天的售价组成的这组数据的众数是4\nD．该种蔬菜一周中每天进价组成的这组数据的中位数是3",
+    "figures": [
+     "figures/10yr_exam/fig/14_p033_102_267.png",
+     "figures/10yr_exam/fig/14_p033_103_74.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      32,
+      560.6,
+      770.6
+     ],
+     [
+      33,
+      40.0,
+      420.2
+     ]
+    ],
+    "blocks": [
+     [
+      33,
+      103.7,
+      74.5,
+      407.5,
+      241.1
+     ],
+     [
+      33,
+      102.4,
+      267.0,
+      506.9,
+      320.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p446_q7_single",
+   "requires_legacy_prompt_sha16": "163e278aac87fe54",
+   "requires_prompt_sha16_before": "163e278aac87fe54",
+   "set": {
+    "prompt": "7．（2023•通州区一模）如图，在平面直角坐标系xOy 中，四边形OCDE 是一个矩形，小球\nP 从点A（2，6）出发沿直线向点B 运动，到达点B 时被第一次反弹，每当小球P 沿直\n线运动碰到矩形的边时反弹，反弹时反射角等于入射角，当小球P 第100 次碰到矩形的\n边时，小球P 所在位置的坐标为（\n）\n![真题配图](figures/10yr_exam/fig/14_p039_103_72.png)\nA．（4，0）\nB．（8，6）\nC．（5，12）\nD．（12，4）",
+    "figures": [
+     "figures/10yr_exam/fig/14_p039_103_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      38,
+      631.8,
+      770.6
+     ],
+     [
+      39,
+      40.0,
+      226.2
+     ]
+    ],
+    "blocks": [
+     [
+      39,
+      103.7,
+      72.6,
+      317.8,
+      196.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p463_q6_sub1",
+   "requires_legacy_prompt_sha16": "54213261c49b35ef",
+   "requires_prompt_sha16_before": "54213261c49b35ef",
+   "set": {
+    "prompt": "6．（2025•昌平区二模）连接正五边形ABCDE 的对角线，形成如图的图形，中心为点O．BD 与CE 交于\n点F，连接OA 与BE 交于点G，连接OB，OC，OD，OE．\n观察后得出如下结论：\n![真题配图](figures/10yr_exam/fig/14_p055_70_640.png)\n\n【第(1)问基础铺垫】∠CAD＝30°；",
+    "figures": [
+     "figures/10yr_exam/fig/14_p055_70_640.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      55,
+      451.3,
+      781.5
+     ],
+     [
+      56,
+      40.0,
+      100.3
+     ]
+    ],
+    "blocks": [
+     [
+      55,
+      70.3,
+      640.0,
+      194.2,
+      765.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p463_q6_sub2",
+   "requires_legacy_prompt_sha16": "7dd1709a4f825b5e",
+   "requires_prompt_sha16_before": "7dd1709a4f825b5e",
+   "set": {
+    "prompt": "6．（2025•昌平区二模）连接正五边形ABCDE 的对角线，形成如图的图形，中心为点O．BD 与CE 交于\n点F，连接OA 与BE 交于点G，连接OB，OC，OD，OE．\n观察后得出如下结论：\n![真题配图](figures/10yr_exam/fig/14_p055_70_640.png)\n\n【第(2)问变式探究】连接OF，则有OG+OF＝AG；",
+    "figures": [
+     "figures/10yr_exam/fig/14_p055_70_640.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      55,
+      451.3,
+      781.5
+     ],
+     [
+      56,
+      40.0,
+      100.3
+     ]
+    ],
+    "blocks": [
+     [
+      55,
+      70.3,
+      640.0,
+      194.2,
+      765.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p463_q6_sub3",
+   "requires_legacy_prompt_sha16": "c1b5037fc5d8c4b1",
+   "requires_prompt_sha16_before": "c1b5037fc5d8c4b1",
+   "set": {
+    "prompt": "6．（2025•昌平区二模）连接正五边形ABCDE 的对角线，形成如图的图形，中心为点O．BD 与CE 交于\n点F，连接OA 与BE 交于点G，连接OB，OC，OD，OE．\n观察后得出如下结论：\n![真题配图](figures/10yr_exam/fig/14_p055_70_640.png)\n\n【第(3)问综合拓展】∠CFD＝2∠COD；",
+    "figures": [
+     "figures/10yr_exam/fig/14_p055_70_640.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—14选择压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      55,
+      451.3,
+      781.5
+     ],
+     [
+      56,
+      40.0,
+      100.3
+     ]
+    ],
+    "blocks": [
+     [
+      55,
+      70.3,
+      640.0,
+      194.2,
+      765.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p479_q8_single",
+   "requires_legacy_prompt_sha16": "46f3e0d8635de0c6",
+   "requires_prompt_sha16_before": "46f3e0d8635de0c6",
+   "set": {
+    "prompt": "8．（2018•北京）2017 年，部分国家及经济体在全球的创新综合排名、创新产出排名和创新效率排名情况\n如图所示，中国创新综合排名全球第22，创新效率排名全球第\n3\n．\n![真题配图](figures/10yr_exam/fig/15_p007_70_306.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p007_70_306.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      7,
+      264.1,
+      513.7
+     ]
+    ],
+    "blocks": [
+     [
+      7,
+      70.3,
+      306.6,
+      471.6,
+      506.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p480_q9_sub2",
+   "requires_legacy_prompt_sha16": "83ce016c014557c5",
+   "requires_prompt_sha16_before": "83ce016c014557c5",
+   "set": {
+    "prompt": "9．（2017•北京）下面是“作已知直角三角形的外接圆”的尺规作图过程\n已知：Rt△ABC，∠C＝90°，求作Rt△ABC 的外接圆．\n作法：如图2．\n![真题配图](figures/10yr_exam/fig/15_p008_70_519.png)\n\n【第(2)问变式探究】作直线PQ，交AB 于点O；",
+    "figures": [
+     "figures/10yr_exam/fig/15_p008_70_519.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      326.5,
+      661.9
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      70.3,
+      519.7,
+      278.0,
+      651.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p480_q9_sub3",
+   "requires_legacy_prompt_sha16": "1a2c61dfd761fadd",
+   "requires_prompt_sha16_before": "1a2c61dfd761fadd",
+   "set": {
+    "prompt": "9．（2017•北京）下面是“作已知直角三角形的外接圆”的尺规作图过程\n已知：Rt△ABC，∠C＝90°，求作Rt△ABC 的外接圆．\n作法：如图2．\n![真题配图](figures/10yr_exam/fig/15_p008_70_519.png)\n\n【第(3)问综合拓展】以O 为圆心，OA 为半径作⊙O．⊙O 即为所求作的圆．\n请回答：该尺规作图的依据是\n到线段两端点的距离相等的点在这条线段的垂直平分线上；两点确定\n一条直线；90°的圆周角所对的弦是直径；圆的定义等．\n．",
+    "figures": [
+     "figures/10yr_exam/fig/15_p008_70_519.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      8,
+      326.5,
+      661.9
+     ]
+    ],
+    "blocks": [
+     [
+      8,
+      70.3,
+      519.7,
+      278.0,
+      651.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p481_q10_sub1",
+   "requires_legacy_prompt_sha16": "d5b578da2ad7f1d2",
+   "requires_prompt_sha16_before": "d5b578da2ad7f1d2",
+   "set": {
+    "prompt": "10．（2016•北京）下面是“经过已知直线外一点作这条直线的垂线”的尺规作图过程：\n已知：直线l 和l 外一点P．（如图1）\n求作：直线l 的垂线，使它经过点P．\n作法：如图2\n![真题配图](figures/10yr_exam/fig/15_p009_70_399.png)\n\n【第(1)问基础铺垫】在直线l 上任取两点A，B；",
+    "figures": [
+     "figures/10yr_exam/fig/15_p009_70_399.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      170.5,
+      513.7
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      70.3,
+      399.1,
+      284.9,
+      507.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p481_q10_sub2",
+   "requires_legacy_prompt_sha16": "6be3e4829a2a660e",
+   "requires_prompt_sha16_before": "6be3e4829a2a660e",
+   "set": {
+    "prompt": "10．（2016•北京）下面是“经过已知直线外一点作这条直线的垂线”的尺规作图过程：\n已知：直线l 和l 外一点P．（如图1）\n求作：直线l 的垂线，使它经过点P．\n作法：如图2\n![真题配图](figures/10yr_exam/fig/15_p009_70_399.png)\n\n【第(2)问变式探究】分别以点A，B 为圆心，AP，BP 长为半径作弧，两弧相交于点Q；",
+    "figures": [
+     "figures/10yr_exam/fig/15_p009_70_399.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      170.5,
+      513.7
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      70.3,
+      399.1,
+      284.9,
+      507.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p481_q10_sub3",
+   "requires_legacy_prompt_sha16": "625c92e15fde7a49",
+   "requires_prompt_sha16_before": "625c92e15fde7a49",
+   "set": {
+    "prompt": "10．（2016•北京）下面是“经过已知直线外一点作这条直线的垂线”的尺规作图过程：\n已知：直线l 和l 外一点P．（如图1）\n求作：直线l 的垂线，使它经过点P．\n作法：如图2\n![真题配图](figures/10yr_exam/fig/15_p009_70_399.png)\n\n【第(3)问综合拓展】作直线PQ．\n所以直线PQ 就是所求的垂线．\n请回答：该作图的依据是\n到线段两个端点的距离相等的点在线段的垂直平分线上（A、B 都在线段\nPQ 的垂直平分线上）\n．",
+    "figures": [
+     "figures/10yr_exam/fig/15_p009_70_399.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      170.5,
+      513.7
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      70.3,
+      399.1,
+      284.9,
+      507.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p483_q2_single",
+   "requires_legacy_prompt_sha16": "0fea6a607df9b04e",
+   "requires_prompt_sha16_before": "0fea6a607df9b04e",
+   "set": {
+    "prompt": "2．（2022•西城区一模）叶子是植物进行光合作用的重要部分，研究植物的生长情况会关注\n叶面的面积．在研究水稻等农作物的生长时，经常用一个简洁的经验公式S＝\n来估算\n叶面的面积，其中a，b 分别是稻叶的长和宽（如图1），k 是常数，则由图1 可知k\n＞\n1（填“＞”“＝”或“＜”）．试验小组采集了某个品种的稻叶的一些样本，发现绝大部\n分稻叶的形状比较狭长（如图2），大致都在稻叶的\n处“收尖”．根据图2 进行估算，对\n于此品种的稻叶，经验公式中k 的值约为\n1.27\n（结果保留小数点后两位）．\n![真题配图](figures/10yr_exam/fig/15_p011_442_624.png)\n![真题配图](figures/10yr_exam/fig/15_p012_103_76.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p011_442_624.png",
+     "figures/10yr_exam/fig/15_p012_103_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      11,
+      604.1,
+      770.6
+     ],
+     [
+      12,
+      40.0,
+      156.0
+     ]
+    ],
+    "blocks": [
+     [
+      11,
+      442.2,
+      624.0,
+      473.8,
+      650.3
+     ],
+     [
+      12,
+      103.7,
+      76.1,
+      521.5,
+      145.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p484_q3_single",
+   "requires_legacy_prompt_sha16": "a019a23a9937a49d",
+   "requires_prompt_sha16_before": "a019a23a9937a49d",
+   "set": {
+    "prompt": "3．（2022•东城区一模）我国古代天文学和数学著作《周髀算经》中提到：一年有二十四个\n节气，每个节气的晷（guǐ）长损益相同（晷是按照日影测定时刻的仪器，晷长即为所测\n量影子的长度），二十四节气如图所示．从冬至到夏至晷长逐渐变小，从夏至到冬至晷长\n逐渐变大，相邻两个节气晷长减少或增加的量均相同，周而复始．若冬至的晷长为13.5\n尺，夏至的晷长为1.5 尺，则相邻两个节气晷长减少或增加的量为\n1\n尺，立夏的晷长\n为\n4.5\n尺．\n![真题配图](figures/10yr_exam/fig/15_p013_103_79.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p013_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      12,
+      468.0,
+      770.6
+     ],
+     [
+      13,
+      40.0,
+      390.0
+     ]
+    ],
+    "blocks": [
+     [
+      13,
+      103.7,
+      79.4,
+      529.0,
+      376.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p487_q6_single",
+   "requires_legacy_prompt_sha16": "31ca6eaedcb0f2b4",
+   "requires_prompt_sha16_before": "31ca6eaedcb0f2b4",
+   "set": {
+    "prompt": "6．（2022•石景山区一模）如图，某建筑公司有A（1，3），B（3，3），C（5，3）三个建筑\n工地，三个工地的水泥日用量分别为a 吨，b 吨，c 吨．有M（1，5），N（3，1）两个原\n料库供应水泥．使用一辆载重量大于（a+b+c）吨的运输车可沿图中虚线所示的道路运送\n水泥．为节约运输成本，公司要进行运输路线规划，使总的“吨千米数”（吨数×运输路\n程千米数）最小．若公司安排一辆装有（a+c）吨的运输车向A 和C 工地运送当日所需\n的水泥，且a＞c，为使总的“吨千米数”最小，则应从\nM\n原料库（填“M”或“N”）\n装运；若公司计划从N 原料库安排一辆装有（a+b+c）吨的运输车向A，B，C 三个工地\n运送当日所需的水泥，且a：b：c＝3：2：1，为使总的“吨千米数”最小，写出向三个\n工地运送水泥的顺序\nN﹣B﹣A﹣C\n（按运送的先后顺序依次排列即可）．\n![真题配图](figures/10yr_exam/fig/15_p016_103_97.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p016_103_97.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      585.0,
+      770.6
+     ],
+     [
+      16,
+      40.0,
+      226.2
+     ]
+    ],
+    "blocks": [
+     [
+      16,
+      103.7,
+      97.4,
+      235.9,
+      218.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p491_q9_single",
+   "requires_legacy_prompt_sha16": "899588f64b96dd7c",
+   "requires_prompt_sha16_before": "899588f64b96dd7c",
+   "set": {
+    "prompt": "9．（2022•门头沟区一模）京西某游乐园的摩天轮采用了国内首创的横梁结构，是市民周末\n休闲的好去处．如图，如果该摩天轮主视图的直径为88 米，最高点A 距地面100 米，匀\n速运行一圈所需的时间是18 分钟．但受周边建筑物影响，如果乘客与地面距离不低于34\n米时为最佳观景期，那么在摩天轮运行的一圈中最佳观景的时长为\n12\n分钟．\n![真题配图](figures/10yr_exam/fig/15_p019_103_212.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p019_103_212.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      19,
+      124.8,
+      421.2
+     ]
+    ],
+    "blocks": [
+     [
+      19,
+      103.7,
+      212.9,
+      374.5,
+      414.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p493_q12_single",
+   "requires_legacy_prompt_sha16": "291e0aea2197b972",
+   "requires_prompt_sha16_before": "291e0aea2197b972",
+   "set": {
+    "prompt": "12．（2022•顺义区一模）如图，矩形ABCD 中，AB＝2，BC＝1，将矩形ABCD 绕顶点C 顺\n时针旋转90°，得到矩形EFCG，连接AE，取AE 的中点H，连接DH，则DH＝\n．\n![真题配图](figures/10yr_exam/fig/15_p021_470_688.png)\n![真题配图](figures/10yr_exam/fig/15_p022_103_75.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p021_470_688.png",
+     "figures/10yr_exam/fig/15_p022_103_75.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      21,
+      669.8,
+      770.6
+     ],
+     [
+      22,
+      40.0,
+      187.2
+     ]
+    ],
+    "blocks": [
+     [
+      21,
+      470.8,
+      688.8,
+      489.5,
+      716.5
+     ],
+     [
+      22,
+      103.7,
+      75.4,
+      246.2,
+      177.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p498_q3_single",
+   "requires_legacy_prompt_sha16": "6bfaa6df4c0a289c",
+   "requires_prompt_sha16_before": "6bfaa6df4c0a289c",
+   "set": {
+    "prompt": "3．（2022•东城区二模）如图，在边长为1 的正方形网格中，点A，B，D 在格点上，以AB\n为直径的圆过C，D 两点，则sin∠BCD 的值为\n．\n![真题配图](figures/10yr_exam/fig/15_p026_103_221.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p026_103_221.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      26,
+      171.6,
+      366.6
+     ]
+    ],
+    "blocks": [
+     [
+      26,
+      103.7,
+      221.9,
+      223.7,
+      358.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p499_q4_single",
+   "requires_legacy_prompt_sha16": "3d471e41e901155f",
+   "requires_prompt_sha16_before": "3d471e41e901155f",
+   "set": {
+    "prompt": "4．（2022•朝阳区二模）围棋是一种起源于中国的棋类游戏，在春秋战国时期即有记载，围\n棋棋盘由横纵各19 条等距线段构成，围棋的棋子分黑白两色，下在横纵线段的交叉点\n上．若一个白子周围所有相邻（有线段连接）的位置都有黑子，白子就被黑子围住了．如\n图1，围住1 个白子需要4 个黑子，围住2 个白子需要6 个黑子，如图2，围住3 个白子\n需要8 个或7 个黑子．像这样，不借助棋盘边界，只用15 个黑子最多可以围住\n21\n个\n白子．\n![真题配图](figures/10yr_exam/fig/15_p027_103_418.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p027_103_418.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      27,
+      280.8,
+      546.0
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      103.7,
+      418.0,
+      514.7,
+      537.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p503_q8_sub1",
+   "requires_legacy_prompt_sha16": "8570e4c79b193a73",
+   "requires_prompt_sha16_before": "8570e4c79b193a73",
+   "set": {
+    "prompt": "8．（2022•密云区二模）某街道居委会需印制主题为“做文明有礼北京人垃圾分类从我做起”\n的宣传单，其附近两家图文社印制此种宣传单的收费标准如图所示：\n![真题配图](figures/10yr_exam/fig/15_p031_103_350.png)\n\n【第(1)问基础铺垫】为达到及时宣传的目的，街道居委会同时在A、B 两家图文社共印制了1500 张宣传\n单，印制费用共计179 元，则街道居委会在A 图文社印制了\n800\n张宣传单；",
+    "figures": [
+     "figures/10yr_exam/fig/15_p031_103_350.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      31,
+      210.6,
+      538.2
+     ]
+    ],
+    "blocks": [
+     [
+      31,
+      103.7,
+      350.4,
+      342.2,
+      526.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p503_q8_sub2",
+   "requires_legacy_prompt_sha16": "0ae0a4abd25a9050",
+   "requires_prompt_sha16_before": "0ae0a4abd25a9050",
+   "set": {
+    "prompt": "8．（2022•密云区二模）某街道居委会需印制主题为“做文明有礼北京人垃圾分类从我做起”\n的宣传单，其附近两家图文社印制此种宣传单的收费标准如图所示：\n![真题配图](figures/10yr_exam/fig/15_p031_103_350.png)\n\n【第(2)问变式探究】为扩大宣传力度街道，居委会还需要再加印5000 张宣传单，在A、B 两家图文社中\n选择图文社更省钱\nB\n（填A 或B）．",
+    "figures": [
+     "figures/10yr_exam/fig/15_p031_103_350.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      31,
+      210.6,
+      538.2
+     ]
+    ],
+    "blocks": [
+     [
+      31,
+      103.7,
+      350.4,
+      342.2,
+      526.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p505_q11_single",
+   "requires_legacy_prompt_sha16": "30af4ee1f8293fea",
+   "requires_prompt_sha16_before": "30af4ee1f8293fea",
+   "set": {
+    "prompt": "11．（2022•门头沟区二模）电脑系统中有个“扫雷”游戏，游戏规定：一个方块里最多有一\n个地雷，方块上面如果标有数字，则是表示此数字周围的方块中地雷的个数．如图1 中\n的“3”就是表示它周围的八个方块中有且只有3 个有地雷．如图2，这是小明玩游戏的\n局部，图中有4 个方块已确定是地雷（标旗子处），其它区域表示还未掀开，问在标有“A”～\n“G”的七个方块中，能确定一定是地雷的有\nB、D、F、G\n（填方块上的字母）．\n![真题配图](figures/10yr_exam/fig/15_p033_103_283.png)",
+    "figures": [
+     "figures/10yr_exam/fig/15_p033_103_283.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      33,
+      171.6,
+      366.6
+     ]
+    ],
+    "blocks": [
+     [
+      33,
+      103.7,
+      283.0,
+      334.7,
+      360.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p511_q3_sub1",
+   "requires_legacy_prompt_sha16": "470c5762e2bc27e2",
+   "requires_prompt_sha16_before": "470c5762e2bc27e2",
+   "set": {
+    "prompt": "3．（2023•东城区一模）一枚质地均匀的骰子放在棋盘上，骰子的六个面上分别刻有1 到6\n的点数，相对两个面上的点数之和为7．骰子摆放的初始位置如图所示．骰子由初始位置\n翻滚一次，点数为1 的面落在1 号格内；再从1 号格翻滚一次，点数为5 的面落在2 号\n格内；继续这样翻滚……\n![真题配图](figures/10yr_exam/fig/15_p039_103_219.png)\n\n【第(1)问基础铺垫】当骰子翻滚到2 号格时，朝上一面的点数为\n2\n；",
+    "figures": [
+     "figures/10yr_exam/fig/15_p039_103_219.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      39,
+      78.0,
+      374.4
+     ]
+    ],
+    "blocks": [
+     [
+      39,
+      103.7,
+      219.4,
+      301.4,
+      361.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p511_q3_sub2",
+   "requires_legacy_prompt_sha16": "2d1750838a5c049a",
+   "requires_prompt_sha16_before": "2d1750838a5c049a",
+   "set": {
+    "prompt": "3．（2023•东城区一模）一枚质地均匀的骰子放在棋盘上，骰子的六个面上分别刻有1 到6\n的点数，相对两个面上的点数之和为7．骰子摆放的初始位置如图所示．骰子由初始位置\n翻滚一次，点数为1 的面落在1 号格内；再从1 号格翻滚一次，点数为5 的面落在2 号\n格内；继续这样翻滚……\n![真题配图](figures/10yr_exam/fig/15_p039_103_219.png)\n\n【第(2)问变式探究】依次翻滚6 次到6 号格，每次翻滚后骰子朝上一面的点数之和为\n21\n．",
+    "figures": [
+     "figures/10yr_exam/fig/15_p039_103_219.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—15填空压轴题（教师版合并）.pdf",
+    "regions": [
+     [
+      39,
+      78.0,
+      374.4
+     ]
+    ],
+    "blocks": [
+     [
+      39,
+      103.7,
+      219.4,
+      301.4,
+      361.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p616_q1_sub1",
+   "requires_legacy_prompt_sha16": "54bd02982c6ac22c",
+   "requires_prompt_sha16_before": "54bd02982c6ac22c",
+   "set": {
+    "prompt": "1．（2023•海淀区一模）如图，正方形ABCD 中，点E，F 分别在BC，CD 上，BE＝CF，\nAE，BF 交于点G．\n![真题配图](figures/10yr_exam/fig/17_p001_103_272.png)\n\n【第(1)问基础铺垫】求∠AGF 的度数；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p001_103_272.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      1,
+      132.6,
+      397.8
+     ]
+    ],
+    "blocks": [
+     [
+      1,
+      103.7,
+      272.8,
+      309.8,
+      386.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p616_q1_sub2",
+   "requires_legacy_prompt_sha16": "43ef1319fa7a938d",
+   "requires_prompt_sha16_before": "43ef1319fa7a938d",
+   "set": {
+    "prompt": "1．（2023•海淀区一模）如图，正方形ABCD 中，点E，F 分别在BC，CD 上，BE＝CF，\nAE，BF 交于点G．\n![真题配图](figures/10yr_exam/fig/17_p001_103_272.png)\n\n【第(2)问变式探究】在线段AG 上截取MG＝BG，连接DM，∠AGF 的角平分线交DM 于点N．\n①依题意补全图形；\n②用等式表示线段MN 与ND 的数量关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p001_103_272.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      1,
+      132.6,
+      397.8
+     ]
+    ],
+    "blocks": [
+     [
+      1,
+      103.7,
+      272.8,
+      309.8,
+      386.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p618_q2_sub1",
+   "requires_legacy_prompt_sha16": "428a584f73c8177b",
+   "requires_prompt_sha16_before": "428a584f73c8177b",
+   "set": {
+    "prompt": "2．（2023•西城区一模）如图，直线AB，CD 交于点O，点E 是∠BOC 平分线的一点，点M，\nN 分别是射线OA，OC 上的点，且ME＝NE．\n![真题配图](figures/10yr_exam/fig/17_p003_103_194.png)\n\n【第(1)问基础铺垫】求证：∠MEN＝∠AOC；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p003_103_194.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      3,
+      78.0,
+      304.2
+     ]
+    ],
+    "blocks": [
+     [
+      3,
+      103.7,
+      194.0,
+      300.2,
+      293.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p618_q2_sub2",
+   "requires_legacy_prompt_sha16": "b8ac98cdc6230038",
+   "requires_prompt_sha16_before": "b8ac98cdc6230038",
+   "set": {
+    "prompt": "2．（2023•西城区一模）如图，直线AB，CD 交于点O，点E 是∠BOC 平分线的一点，点M，\nN 分别是射线OA，OC 上的点，且ME＝NE．\n![真题配图](figures/10yr_exam/fig/17_p003_103_194.png)\n\n【第(2)问变式探究】点F 在线段NO 上，点G 在线段NO 延长线上，连接EF，EG，若EF＝EG，依题\n意补全图形，用等式表示线段NF，OG，OM 之间的数量关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p003_103_194.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      3,
+      78.0,
+      304.2
+     ]
+    ],
+    "blocks": [
+     [
+      3,
+      103.7,
+      194.0,
+      300.2,
+      293.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p619_q3_sub1",
+   "requires_legacy_prompt_sha16": "6175ef8fce80e2e2",
+   "requires_prompt_sha16_before": "6175ef8fce80e2e2",
+   "set": {
+    "prompt": "3．（2023•东城区一模）如图，在△ABC 中，AB＝AC，∠BAC＝α，点D 在BC 边上，以点\nA 为中心，将线段AD 顺时针旋转α得到线段AE，连接BE．\n![真题配图](figures/10yr_exam/fig/17_p004_103_653.png)\n\n【第(1)问基础铺垫】求证：BA 平分∠EBC；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p004_103_653.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      538.2,
+      748.8
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      103.7,
+      653.2,
+      328.3,
+      738.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p619_q3_sub2",
+   "requires_legacy_prompt_sha16": "adfcc4ac2eeb60a7",
+   "requires_prompt_sha16_before": "adfcc4ac2eeb60a7",
+   "set": {
+    "prompt": "3．（2023•东城区一模）如图，在△ABC 中，AB＝AC，∠BAC＝α，点D 在BC 边上，以点\nA 为中心，将线段AD 顺时针旋转α得到线段AE，连接BE．\n![真题配图](figures/10yr_exam/fig/17_p004_103_653.png)\n\n【第(2)问变式探究】连接DE 交AB 于点F，过点C 作CG∥AB，交ED 的延长线于点G．补全图形，用\n等式表示线段EF 与DG 之间的数量关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p004_103_653.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      4,
+      538.2,
+      748.8
+     ]
+    ],
+    "blocks": [
+     [
+      4,
+      103.7,
+      653.2,
+      328.3,
+      738.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p621_q4_sub1",
+   "requires_legacy_prompt_sha16": "b4829bb4b11a0720",
+   "requires_prompt_sha16_before": "b4829bb4b11a0720",
+   "set": {
+    "prompt": "4．（2023•朝阳区一模）如图，∠MON＝α，点A 在ON 上，过点A 作OM 的平行线，与∠\nMON 的平分线交于点B，点C 在线段OB 上（不与点O，B 重合），连接AC，将线段AC\n绕点A 顺时针旋转180°﹣α，得到线段AD，连接BD．\n![真题配图](figures/10yr_exam/fig/17_p007_103_77.png)\n\n【第(1)问基础铺垫】直接写出线段AO 与AB 之间的数量关系，并证明∠MOB＝∠DBA；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p007_103_77.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      6,
+      592.8,
+      770.6
+     ],
+     [
+      7,
+      40.0,
+      218.4
+     ]
+    ],
+    "blocks": [
+     [
+      7,
+      103.7,
+      77.6,
+      289.2,
+      206.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p621_q4_sub2",
+   "requires_legacy_prompt_sha16": "be089de81958f9eb",
+   "requires_prompt_sha16_before": "be089de81958f9eb",
+   "set": {
+    "prompt": "4．（2023•朝阳区一模）如图，∠MON＝α，点A 在ON 上，过点A 作OM 的平行线，与∠\nMON 的平分线交于点B，点C 在线段OB 上（不与点O，B 重合），连接AC，将线段AC\n绕点A 顺时针旋转180°﹣α，得到线段AD，连接BD．\n![真题配图](figures/10yr_exam/fig/17_p007_103_77.png)\n\n【第(2)问变式探究】连接DC 并延长，分别交AB，OM 于点E，F．若α＝60°，用等式表示线段EF 与\nAC 之间的数量关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p007_103_77.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      6,
+      592.8,
+      770.6
+     ],
+     [
+      7,
+      40.0,
+      218.4
+     ]
+    ],
+    "blocks": [
+     [
+      7,
+      103.7,
+      77.6,
+      289.2,
+      206.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p624_q5_sub1",
+   "requires_legacy_prompt_sha16": "e27f1d252e499934",
+   "requires_prompt_sha16_before": "e27f1d252e499934",
+   "set": {
+    "prompt": "5．（2023•丰台区一模）在正方形ABCD 中，点O 为对角线AC 的中点，点E 在对角线AC\n上，连接EB，点F 在直线AD 上（点F 与点D 不重合），且EF＝EB．\n![真题配图](figures/10yr_exam/fig/17_p009_103_236.png)\n\n【第(1)问基础铺垫】如图1，当点E 在线段AO 上（不与端点重合）时，\n①求证：∠AFE＝∠ABE；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p009_103_236.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      78.0,
+      382.2
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      103.7,
+      236.3,
+      451.7,
+      375.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p624_q5_sub2",
+   "requires_legacy_prompt_sha16": "5742644eae9066b7",
+   "requires_prompt_sha16_before": "5742644eae9066b7",
+   "set": {
+    "prompt": "5．（2023•丰台区一模）在正方形ABCD 中，点O 为对角线AC 的中点，点E 在对角线AC\n上，连接EB，点F 在直线AD 上（点F 与点D 不重合），且EF＝EB．\n![真题配图](figures/10yr_exam/fig/17_p009_103_236.png)\n\n【第(2)问变式探究】用等式表示线段AB，AE，AF 的数量关系并证明；\n（2）如图2，当点E 在线段OC 上（不与端点重合）时，补全图形，并直接写出线段AB，\nAE，AF 的数量关系．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p009_103_236.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      9,
+      78.0,
+      382.2
+     ]
+    ],
+    "blocks": [
+     [
+      9,
+      103.7,
+      236.3,
+      451.7,
+      375.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p626_q6_sub1",
+   "requires_legacy_prompt_sha16": "0a74618663ebeeef",
+   "requires_prompt_sha16_before": "0a74618663ebeeef",
+   "set": {
+    "prompt": "6．（2023•石景山区一模）在△ABC 中，∠ACB＝90°，CA＝CB，点D 为射线CA 上一点，\n过点D 作DE∥CB 且DE＝CB（点E 在点D 的右侧），射线ED 交射线BA 于点F，点H\n是AF 的中点，连接HC，HE．\n![真题配图](figures/10yr_exam/fig/17_p011_103_287.png)\n\n【第(1)问基础铺垫】如图1，当点D 在线段CA 上时，判断线段HE 与HC 的数量关系及位置关系；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p011_103_287.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      11,
+      148.2,
+      491.4
+     ]
+    ],
+    "blocks": [
+     [
+      11,
+      103.7,
+      287.9,
+      386.6,
+      480.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p629_q7_sub1",
+   "requires_legacy_prompt_sha16": "861806c76dcb9ac3",
+   "requires_prompt_sha16_before": "861806c76dcb9ac3",
+   "set": {
+    "prompt": "7．（2023•通州区一模）直线MO 是线段AB 的垂直平分线，垂足为点O，点C 是直线OM\n上一点，连接AC．以AC 为斜边作等腰直角△ACD，连接OD．\n![真题配图](figures/10yr_exam/fig/17_p014_103_192.png)\n\n【第(1)问基础铺垫】如图1，若CO＝AB，求∠AOD 的度数；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p014_103_192.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      14,
+      78.0,
+      429.0
+     ]
+    ],
+    "blocks": [
+     [
+      14,
+      103.7,
+      192.6,
+      450.7,
+      419.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p629_q7_sub2",
+   "requires_legacy_prompt_sha16": "adaf6e83bb524497",
+   "requires_prompt_sha16_before": "adaf6e83bb524497",
+   "set": {
+    "prompt": "7．（2023•通州区一模）直线MO 是线段AB 的垂直平分线，垂足为点O，点C 是直线OM\n上一点，连接AC．以AC 为斜边作等腰直角△ACD，连接OD．\n![真题配图](figures/10yr_exam/fig/17_p014_103_192.png)\n\n【第(2)问变式探究】如图2 所示，点E 是射线MO 上一点，且CE＝AB，连接DE，延长DO 至点F，\n使得OF＝OD，连接AF，根据题意补全图2，写出线段DE，AF 之间的关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p014_103_192.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      14,
+      78.0,
+      429.0
+     ]
+    ],
+    "blocks": [
+     [
+      14,
+      103.7,
+      192.6,
+      450.7,
+      419.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p632_q9_sub1",
+   "requires_legacy_prompt_sha16": "62b51b092c5fbb2b",
+   "requires_prompt_sha16_before": "62b51b092c5fbb2b",
+   "set": {
+    "prompt": "9．（2023•门头沟区一模）已知正方形ABCD 和一动点E，连接CE，将线段CE 绕点C 顺时\n针旋转90°得到线段CF，连接BE，DF．\n![真题配图](figures/10yr_exam/fig/17_p018_103_76.png)\n\n【第(1)问基础铺垫】如图1，当点E 在正方形ABCD 内部时：\n①依题意补全图1；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p018_103_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      17,
+      530.4,
+      770.6
+     ],
+     [
+      18,
+      40.0,
+      187.2
+     ]
+    ],
+    "blocks": [
+     [
+      18,
+      103.7,
+      76.2,
+      328.1,
+      177.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p632_q9_sub2",
+   "requires_legacy_prompt_sha16": "5f7d8dc1350e91ca",
+   "requires_prompt_sha16_before": "5f7d8dc1350e91ca",
+   "set": {
+    "prompt": "9．（2023•门头沟区一模）已知正方形ABCD 和一动点E，连接CE，将线段CE 绕点C 顺时\n针旋转90°得到线段CF，连接BE，DF．\n![真题配图](figures/10yr_exam/fig/17_p018_103_76.png)\n\n【第(2)问变式探究】求证：BE＝DF；\n（2）如图2，当点E 在正方形ABCD 外部时，连接AF，取AF 中点M，连接AE，DM，\n用等式表示线段AE 与DM 的数量关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p018_103_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      17,
+      530.4,
+      770.6
+     ],
+     [
+      18,
+      40.0,
+      187.2
+     ]
+    ],
+    "blocks": [
+     [
+      18,
+      103.7,
+      76.2,
+      328.1,
+      177.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p635_q10_sub1",
+   "requires_legacy_prompt_sha16": "e26517c1af93b264",
+   "requires_prompt_sha16_before": "e26517c1af93b264",
+   "set": {
+    "prompt": "10．（2023•房山区一模）如图，正方形ABCD 中，点E 是边BC 上的一点，连接AE，将射\n线AE 绕点A 逆时针旋转90°交CD 的延长线于点F，连接EF，取EF 中点G，连接DG．\n![真题配图](figures/10yr_exam/fig/17_p020_103_504.png)\n\n【第(1)问基础铺垫】依题意补全图形；用等式表示∠ADG 与∠CDG 的数量关系，并证明；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p020_103_504.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      20,
+      413.4,
+      647.4
+     ]
+    ],
+    "blocks": [
+     [
+      20,
+      103.7,
+      504.7,
+      232.3,
+      637.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p635_q10_sub2",
+   "requires_legacy_prompt_sha16": "f000cdfcf57101b1",
+   "requires_prompt_sha16_before": "f000cdfcf57101b1",
+   "set": {
+    "prompt": "10．（2023•房山区一模）如图，正方形ABCD 中，点E 是边BC 上的一点，连接AE，将射\n线AE 绕点A 逆时针旋转90°交CD 的延长线于点F，连接EF，取EF 中点G，连接DG．\n![真题配图](figures/10yr_exam/fig/17_p020_103_504.png)\n\n【第(2)问变式探究】若DG＝\nDF，用等式表示线段BC 与BE 的数量关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p020_103_504.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      20,
+      413.4,
+      647.4
+     ]
+    ],
+    "blocks": [
+     [
+      20,
+      103.7,
+      504.7,
+      232.3,
+      637.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p637_q11_sub1",
+   "requires_legacy_prompt_sha16": "817d631362559915",
+   "requires_prompt_sha16_before": "817d631362559915",
+   "set": {
+    "prompt": "11．（2023•延庆区一模）如图，在△ABC 中，∠BAC＝90°，AB＝AC，AD 是BC 边上的高，\n点E 是边AB 上的一动点（不与点A，B 重合），连接CE 交AD 于点F．将线段CF 绕点\nC 顺时针旋转90°得到线段CG，连接AG．\n![真题配图](figures/10yr_exam/fig/17_p022_103_424.png)\n\n【第(1)问基础铺垫】如图1，当CE 是∠ACB 的角平分线时，\n①求证：AE＝AF；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p022_103_424.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      22,
+      265.2,
+      553.8
+     ]
+    ],
+    "blocks": [
+     [
+      22,
+      103.7,
+      424.9,
+      411.1,
+      545.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p637_q11_sub2",
+   "requires_legacy_prompt_sha16": "64832143732a56d5",
+   "requires_prompt_sha16_before": "64832143732a56d5",
+   "set": {
+    "prompt": "11．（2023•延庆区一模）如图，在△ABC 中，∠BAC＝90°，AB＝AC，AD 是BC 边上的高，\n点E 是边AB 上的一动点（不与点A，B 重合），连接CE 交AD 于点F．将线段CF 绕点\nC 顺时针旋转90°得到线段CG，连接AG．\n![真题配图](figures/10yr_exam/fig/17_p022_103_424.png)\n\n【第(2)问变式探究】直接写出∠CAG＝\n45\n°．\n（2）依题意补全图2，用等式表示线段AF，AC，AG 之间的数量关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p022_103_424.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      22,
+      265.2,
+      553.8
+     ]
+    ],
+    "blocks": [
+     [
+      22,
+      103.7,
+      424.9,
+      411.1,
+      545.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p639_q12_sub1",
+   "requires_legacy_prompt_sha16": "390b4f4b450cf94f",
+   "requires_prompt_sha16_before": "390b4f4b450cf94f",
+   "set": {
+    "prompt": "12．（2023•大兴区一模）在△ABC 中，AC＝BC，∠C＝90°，点D 为射线CB 上一动点（不\n与B，C 重合），连接AD，点E 为AB 延长线上一点，且DE＝AD，作点E 关于射线CB\n的对称点F，连接BF，DF．\n![真题配图](figures/10yr_exam/fig/17_p025_103_145.png)\n\n【第(1)问基础铺垫】如图1，当点D 在线段CB 上时，\n①依题意补全图形，求证：∠DAB＝∠DFB；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p025_103_145.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      24,
+      655.2,
+      770.6
+     ],
+     [
+      25,
+      40.0,
+      304.2
+     ]
+    ],
+    "blocks": [
+     [
+      25,
+      103.7,
+      145.1,
+      454.8,
+      295.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p639_q12_sub2",
+   "requires_legacy_prompt_sha16": "1aa46adc83e5439f",
+   "requires_prompt_sha16_before": "1aa46adc83e5439f",
+   "set": {
+    "prompt": "12．（2023•大兴区一模）在△ABC 中，AC＝BC，∠C＝90°，点D 为射线CB 上一动点（不\n与B，C 重合），连接AD，点E 为AB 延长线上一点，且DE＝AD，作点E 关于射线CB\n的对称点F，连接BF，DF．\n![真题配图](figures/10yr_exam/fig/17_p025_103_145.png)\n\n【第(2)问变式探究】用等式表示线段BD，BF，BC 之间的数量关系，并证明；\n（2）如图2，当点D 在线段CB 的延长线上时，请直接用等式表示线段BD，BF，BC 之\n间的数量关系．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p025_103_145.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      24,
+      655.2,
+      770.6
+     ],
+     [
+      25,
+      40.0,
+      304.2
+     ]
+    ],
+    "blocks": [
+     [
+      25,
+      103.7,
+      145.1,
+      454.8,
+      295.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p642_q13_sub1",
+   "requires_legacy_prompt_sha16": "504122823be4adc9",
+   "requires_prompt_sha16_before": "504122823be4adc9",
+   "set": {
+    "prompt": "13．（2023•顺义区一模）已知：如图，△ABC 中，AC＝BC，∠ACB＝90°，点D 在AB 边\n上，点A 关于直线CD 的对称点为E，射线BE 交直线CD 于点F，连接AF．\n![真题配图](figures/10yr_exam/fig/17_p027_103_639.png)\n\n【第(1)问基础铺垫】设∠ACD＝α，用含α的代数式表示∠CBF 的大小，并求∠CFB 的度数；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p027_103_639.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      27,
+      546.0,
+      770.6
+     ],
+     [
+      28,
+      40.0,
+      78.0
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      103.7,
+      639.6,
+      240.7,
+      768.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p642_q13_sub2",
+   "requires_legacy_prompt_sha16": "6ba2b3439f99a837",
+   "requires_prompt_sha16_before": "6ba2b3439f99a837",
+   "set": {
+    "prompt": "13．（2023•顺义区一模）已知：如图，△ABC 中，AC＝BC，∠ACB＝90°，点D 在AB 边\n上，点A 关于直线CD 的对称点为E，射线BE 交直线CD 于点F，连接AF．\n![真题配图](figures/10yr_exam/fig/17_p027_103_639.png)\n\n【第(2)问变式探究】用等式表示线段AF，CF，BF 之间的数量关系，并证明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p027_103_639.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      27,
+      546.0,
+      770.6
+     ],
+     [
+      28,
+      40.0,
+      78.0
+     ]
+    ],
+    "blocks": [
+     [
+      27,
+      103.7,
+      639.6,
+      240.7,
+      768.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p644_q14_sub1",
+   "requires_legacy_prompt_sha16": "15f1cd61a1fa492d",
+   "requires_prompt_sha16_before": "15f1cd61a1fa492d",
+   "set": {
+    "prompt": "14．（2023•燕山一模）如图，△ABC 中，∠ACB＝90°，AC＝BC，D 为边BC 上一点（不\n与点B，C 重合），连接AD，过点C 作CE⊥AD 于点E，过点B 作BF⊥CE，交直线CE\n于点F．\n![真题配图](figures/10yr_exam/fig/17_p029_103_521.png)\n\n【第(1)问基础铺垫】依题意补全图形；用等式表示线段CE 与BF 的数量关系，并证明；",
+    "figures": [
+     "figures/10yr_exam/fig/17_p029_103_521.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      29,
+      382.2,
+      616.2
+     ]
+    ],
+    "blocks": [
+     [
+      29,
+      103.7,
+      521.6,
+      242.9,
+      605.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p644_q14_sub2",
+   "requires_legacy_prompt_sha16": "d3cb29e624402830",
+   "requires_prompt_sha16_before": "d3cb29e624402830",
+   "set": {
+    "prompt": "14．（2023•燕山一模）如图，△ABC 中，∠ACB＝90°，AC＝BC，D 为边BC 上一点（不\n与点B，C 重合），连接AD，过点C 作CE⊥AD 于点E，过点B 作BF⊥CE，交直线CE\n于点F．\n![真题配图](figures/10yr_exam/fig/17_p029_103_521.png)\n\n【第(2)问变式探究】点G 为AB 中点，连接FG，用等式表示线段AE，BF，FG 之间的数量关系，并证\n明．",
+    "figures": [
+     "figures/10yr_exam/fig/17_p029_103_521.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—17几何综合（教师版合并）.pdf",
+    "regions": [
+     [
+      29,
+      382.2,
+      616.2
+     ]
+    ],
+    "blocks": [
+     [
+      29,
+      103.7,
+      521.6,
+      242.9,
+      605.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p661_q4_sub1",
+   "requires_legacy_prompt_sha16": "d5ba48d21bdcbbdc",
+   "requires_prompt_sha16_before": "d5ba48d21bdcbbdc",
+   "set": {
+    "prompt": "4．（2022•北京）在平面直角坐标系xOy 中，已知点M（a，b），N．\n对于点P 给出如下定义：将点P 向右（a≥0）或向左（a＜0）平移|a|个单位长度，再向上（b≥0）或\n向下（b＜0）平移|b|个单位长度，得到点P′，点P′关于点N 的对称点为Q，称点Q 为点P 的“对应\n点”．\n![真题配图](figures/10yr_exam/fig/18_p015_70_503.png)\n\n【第(1)问基础铺垫】如图，点M（1，1），点N 在线段OM 的延长线上．若点P（﹣2，0），点Q 为点P 的“对应点”．\n①在图中画出点Q；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p015_70_503.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      15,
+      256.3,
+      661.9
+     ]
+    ],
+    "blocks": [
+     [
+      15,
+      70.3,
+      503.3,
+      315.6,
+      652.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p663_q5_sub1",
+   "requires_legacy_prompt_sha16": "0d2e71884670e159",
+   "requires_prompt_sha16_before": "0d2e71884670e159",
+   "set": {
+    "prompt": "5．（2021•北京）在平面直角坐标系xOy 中，⊙O 的半径为1．对于点A 和线段BC，给出如下定义：若将\n线段BC 绕点A 旋转可以得到⊙O 的弦B′C′（B′，C′分别是B，C 的对应点），则称线段BC 是\n⊙O 的以点A 为中心的“关联线段”．\n![真题配图](figures/10yr_exam/fig/18_p018_70_76.png)\n\n【第(1)问基础铺垫】如图，点A，B1，C1，B2，C2，B3，C3 的横、纵坐标都是整数．在线段B1C1，B2C2，B3C3 中，\n⊙O 的以点A 为中心的“关联线段”是B2C2 ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p018_70_76.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      17,
+      560.5,
+      781.5
+     ],
+     [
+      18,
+      40.0,
+      279.7
+     ]
+    ],
+    "blocks": [
+     [
+      18,
+      70.3,
+      76.7,
+      254.0,
+      268.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p666_q6_sub1",
+   "requires_legacy_prompt_sha16": "7f286e723b755eca",
+   "requires_prompt_sha16_before": "7f286e723b755eca",
+   "set": {
+    "prompt": "6．（2020•北京）在平面直角坐标系xOy 中，⊙O 的半径为1，A，B 为⊙O 外两点，AB＝1．\n给出如下定义：平移线段AB，得到⊙O 的弦A'B'（A'，B′分别为点A，B 的对应点），线段AA'长度的\n最小值称为线段AB 到⊙O 的“平移距离”．\n![真题配图](figures/10yr_exam/fig/18_p021_70_73.png)\n\n【第(1)问基础铺垫】如图，平移线段AB 得到⊙O 的长度为1 的弦P1P2 和P3P4，则这两条弦的位置关系是P1P2∥P3P4 ；\n在点P1，P2，P3，P4 中，连接点A 与点P3 的线段的长度等于线段AB 到⊙O 的“平移距离”；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p021_70_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      20,
+      576.1,
+      781.5
+     ],
+     [
+      21,
+      40.0,
+      201.7
+     ]
+    ],
+    "blocks": [
+     [
+      21,
+      70.3,
+      73.3,
+      193.3,
+      193.3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p676_q10_sub1",
+   "requires_legacy_prompt_sha16": "4e81671b60c1b006",
+   "requires_prompt_sha16_before": "4e81671b60c1b006",
+   "set": {
+    "prompt": "10．（2016•北京）在平面直角坐标系xOy 中，点P 的坐标为（x1，y1），点Q 的坐标为（x2，y2），且x1≠\nx2，y1≠y2，若P，Q 为某个矩形的两个顶点，且该矩形的边均与某条坐标轴垂直，则称该矩形为点P，\nQ 的“相关矩形”，如图为点P，Q 的“相关矩形”示意图．\n![真题配图](figures/10yr_exam/fig/18_p030_70_604.png)\n\n【第(1)问基础铺垫】已知点A 的坐标为（1，0），\n①若点B 的坐标为（3，1），求点A，B 的“相关矩形”的面积；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p030_70_604.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      30,
+      420.5,
+      732.1
+     ]
+    ],
+    "blocks": [
+     [
+      30,
+      70.3,
+      604.1,
+      200.0,
+      723.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p676_q10_sub2",
+   "requires_legacy_prompt_sha16": "af45e4ff60dcad54",
+   "requires_prompt_sha16_before": "af45e4ff60dcad54",
+   "set": {
+    "prompt": "10．（2016•北京）在平面直角坐标系xOy 中，点P 的坐标为（x1，y1），点Q 的坐标为（x2，y2），且x1≠\nx2，y1≠y2，若P，Q 为某个矩形的两个顶点，且该矩形的边均与某条坐标轴垂直，则称该矩形为点P，\nQ 的“相关矩形”，如图为点P，Q 的“相关矩形”示意图．\n![真题配图](figures/10yr_exam/fig/18_p030_70_604.png)\n\n【第(2)问变式探究】点C 在直线x＝3 上，若点A，C 的“相关矩形”为正方形，求直线AC 的表达式；\n（2）⊙O 的半径为2，点M 的坐标为（m，3），若在⊙O 上存在一点N，使得点M，N 的“相关矩形”\n为正方形，求m 的取值范围．",
+    "figures": [
+     "figures/10yr_exam/fig/18_p030_70_604.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      30,
+      420.5,
+      732.1
+     ]
+    ],
+    "blocks": [
+     [
+      30,
+      70.3,
+      604.1,
+      200.0,
+      723.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p681_q2_sub1",
+   "requires_legacy_prompt_sha16": "ffa556e3eb478c1b",
+   "requires_prompt_sha16_before": "ffa556e3eb478c1b",
+   "set": {
+    "prompt": "2．（2022•西城区一模）在平面直角坐标系xOy 中，对于△ABC 与⊙O，给出如下定义：若\n△ABC 与⊙O 有且只有两个公共点，其中一个公共点为点A，另一个公共点在边BC 上（不\n与点B，C 重合），则称△ABC 为⊙O 的“点A 关联三角形”．\n![真题配图](figures/10yr_exam/fig/18_p035_195_167.png)\n![真题配图](figures/10yr_exam/fig/18_p035_235_167.png)\n![真题配图](figures/10yr_exam/fig/18_p035_103_369.png)\n\n【第(1)问基础铺垫】如图，⊙O 的半径为1，点C（0，2）．△AOC 为⊙O 的“点A 关联三角形”\n①在P1（﹣1，0），P2（\n，\n）这两个点中，点A 可以与点 P2 重合；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p035_103_369.png",
+     "figures/10yr_exam/fig/18_p035_195_167.png",
+     "figures/10yr_exam/fig/18_p035_235_167.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      35,
+      78.0,
+      499.2
+     ]
+    ],
+    "blocks": [
+     [
+      35,
+      195.5,
+      167.4,
+      245.7,
+      195.1
+     ],
+     [
+      35,
+      235.1,
+      167.4,
+      275.8,
+      226.3
+     ],
+     [
+      35,
+      103.7,
+      369.1,
+      211.4,
+      492.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p693_q5_sub1",
+   "requires_legacy_prompt_sha16": "c71ede137eff0696",
+   "requires_prompt_sha16_before": "c71ede137eff0696",
+   "set": {
+    "prompt": "5．（2022•丰台区一模）在平面直角坐标系xOy 中，⊙O 的半径为1，T（0，t）为y 轴上一\n点，P 为平面上一点．给出如下定义：若在⊙O 上存在一点Q，使得△TQP 是等腰直角\n三角形，且∠TQP＝90°，则称点P 为⊙O 的“等直点”，△TQP 为⊙O 的“等直三角形”．\n![真题配图](figures/10yr_exam/fig/18_p047_455_191.png)\n![真题配图](figures/10yr_exam/fig/18_p047_103_270.png)\n\n【第(1)问基础铺垫】如图，点A，B，C，D 的横、纵坐标都是整数．\n①当t＝2 时，在点A，B，C，D 中，⊙O 的“等直点”是 A，B，D ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p047_103_270.png",
+     "figures/10yr_exam/fig/18_p047_455_191.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      47,
+      78.0,
+      538.2
+     ]
+    ],
+    "blocks": [
+     [
+      47,
+      455.1,
+      191.5,
+      470.8,
+      217.8
+     ],
+     [
+      47,
+      103.7,
+      270.7,
+      362.4,
+      528.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p697_q6_sub2",
+   "requires_legacy_prompt_sha16": "ad3fe34c979206b3",
+   "requires_prompt_sha16_before": "ad3fe34c979206b3",
+   "set": {
+    "prompt": "6．（2022•石景山区一模）在平面直角坐标系xOy 中，点P 不在坐标轴上，点P 关于x 轴的\n对称点为P1，点P 关于y 轴的对称点为P2，称△P1PP2 为点P 的“关联三角形”．\n![真题配图](figures/10yr_exam/fig/18_p052_103_78.png)\n\n【第(2)问变式探究】如图，已知点B（m，m），⊙T 的圆心为T（2，2），半径为2．若点B 的“关联三\n角形”与⊙T 有公共点，直接写出m 的取值范围；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p052_103_78.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      51,
+      397.8,
+      770.7
+     ],
+     [
+      52,
+      40.0,
+      312.0
+     ]
+    ],
+    "blocks": [
+     [
+      52,
+      103.7,
+      78.9,
+      325.7,
+      299.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p700_q7_sub1",
+   "requires_legacy_prompt_sha16": "574c405bbbcd8fe4",
+   "requires_prompt_sha16_before": "574c405bbbcd8fe4",
+   "set": {
+    "prompt": "7．（2022•海淀区校级一模）在平面直角坐标系xOy 中，对于两个点P，Q 和图形W，如果\n在图形W 上存在点M，N（M，N 可以重合）使得PM＝QN，那么称点P 与点Q 是图形\nW 的一对平衡点．\n![真题配图](figures/10yr_exam/fig/18_p055_103_78.png)\n\n【第(1)问基础铺垫】如图1，已知点A（0，3），B（2，3）；\n①设点O 与线段AB 上一点的距离为d，则d 的最小值是 3 ，最大值是 \n ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p055_103_78.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      54,
+      124.8,
+      770.7
+     ],
+     [
+      55,
+      40.0,
+      452.4
+     ]
+    ],
+    "blocks": [
+     [
+      55,
+      103.7,
+      78.8,
+      529.0,
+      439.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p700_q7_sub2",
+   "requires_legacy_prompt_sha16": "babf0dabb7490a7d",
+   "requires_prompt_sha16_before": "babf0dabb7490a7d",
+   "set": {
+    "prompt": "7．（2022•海淀区校级一模）在平面直角坐标系xOy 中，对于两个点P，Q 和图形W，如果\n在图形W 上存在点M，N（M，N 可以重合）使得PM＝QN，那么称点P 与点Q 是图形\nW 的一对平衡点．\n![真题配图](figures/10yr_exam/fig/18_p055_103_78.png)\n\n【第(2)问变式探究】在P（\n，0），P2（1，4），P3（﹣3，0）这三个点中，与点O 是线段AB 的一对平衡\n点的是 P1 ；\n（2）如图2，已知⊙O 的半径为1，点D 的坐标为（5，0）．若点E（x，2）在第一象限，\n且点D 与点E 是⊙O 的一对平衡点，求x 的取值范围；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p055_103_78.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      54,
+      124.8,
+      770.7
+     ],
+     [
+      55,
+      40.0,
+      452.4
+     ]
+    ],
+    "blocks": [
+     [
+      55,
+      103.7,
+      78.8,
+      529.0,
+      439.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p700_q7_sub3",
+   "requires_legacy_prompt_sha16": "78d8c8c65665ecd0",
+   "requires_prompt_sha16_before": "78d8c8c65665ecd0",
+   "set": {
+    "prompt": "7．（2022•海淀区校级一模）在平面直角坐标系xOy 中，对于两个点P，Q 和图形W，如果\n在图形W 上存在点M，N（M，N 可以重合）使得PM＝QN，那么称点P 与点Q 是图形\nW 的一对平衡点．\n![真题配图](figures/10yr_exam/fig/18_p055_103_78.png)\n\n【第(3)问综合拓展】如图3，已知点H（﹣3，0），以点O 为圆心，OH 长为半径画弧交x 的正半轴于点\nK．点C（a，b）（其中b≥0）是坐标平面内一个动点，且OC＝5，⊙C 是以点C 为圆心，\n半径为2 的圆，若\n上的任意两个点都是⊙C 的一对平衡点，直接写出b 的取值范围．",
+    "figures": [
+     "figures/10yr_exam/fig/18_p055_103_78.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      54,
+      124.8,
+      770.7
+     ],
+     [
+      55,
+      40.0,
+      452.4
+     ]
+    ],
+    "blocks": [
+     [
+      55,
+      103.7,
+      78.8,
+      529.0,
+      439.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p703_q8_sub1",
+   "requires_legacy_prompt_sha16": "3924394e277f962f",
+   "requires_prompt_sha16_before": "3924394e277f962f",
+   "set": {
+    "prompt": "8．（2022•大兴区一模）在平面直角坐标系xOy 中，⊙O 的半径为1，已知点A，过点A 作\n直线MN．对于点A 和直线MN，给出如下定义：若将直线MN 绕点A 顺时针旋转，直线\nMN 与⊙O 有两个交点时，则称MN 是⊙O 的“双关联直线”，与⊙O 有一个交点P 时，\n则称MN 是⊙O 的“单关联直线”，AP 是⊙O 的“单关联线段”．\n![真题配图](figures/10yr_exam/fig/18_p057_318_511.png)\n![真题配图](figures/10yr_exam/fig/18_p058_103_73.png)\n\n【第(1)问基础铺垫】如图1，A（0，4），当MN 与y 轴重合时，设MN 与⊙O 交于C，D 两点．则MN\n是⊙O 的“ 双 关联直线”（填“双”或“单”）；\n的值为 \n或\n ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p057_318_511.png",
+     "figures/10yr_exam/fig/18_p058_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      57,
+      397.8,
+      770.7
+     ],
+     [
+      58,
+      40.0,
+      312.0
+     ]
+    ],
+    "blocks": [
+     [
+      57,
+      318.8,
+      511.3,
+      355.3,
+      537.6
+     ],
+     [
+      58,
+      103.7,
+      73.5,
+      529.0,
+      304.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p703_q8_sub2",
+   "requires_legacy_prompt_sha16": "06ff6269c93d22f4",
+   "requires_prompt_sha16_before": "06ff6269c93d22f4",
+   "set": {
+    "prompt": "8．（2022•大兴区一模）在平面直角坐标系xOy 中，⊙O 的半径为1，已知点A，过点A 作\n直线MN．对于点A 和直线MN，给出如下定义：若将直线MN 绕点A 顺时针旋转，直线\nMN 与⊙O 有两个交点时，则称MN 是⊙O 的“双关联直线”，与⊙O 有一个交点P 时，\n则称MN 是⊙O 的“单关联直线”，AP 是⊙O 的“单关联线段”．\n![真题配图](figures/10yr_exam/fig/18_p057_318_511.png)\n![真题配图](figures/10yr_exam/fig/18_p058_103_73.png)\n\n【第(2)问变式探究】如图2，点A 为直线y＝﹣3x+4 上一动点，AP 是⊙O 的“单关联线段”．\n①求OA 的最小值；\n②直接写出△APO 面积的最小值．",
+    "figures": [
+     "figures/10yr_exam/fig/18_p057_318_511.png",
+     "figures/10yr_exam/fig/18_p058_103_73.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      57,
+      397.8,
+      770.7
+     ],
+     [
+      58,
+      40.0,
+      312.0
+     ]
+    ],
+    "blocks": [
+     [
+      57,
+      318.8,
+      511.3,
+      355.3,
+      537.6
+     ],
+     [
+      58,
+      103.7,
+      73.5,
+      529.0,
+      304.4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p706_q9_sub1",
+   "requires_legacy_prompt_sha16": "4cab4b02df943d33",
+   "requires_prompt_sha16_before": "4cab4b02df943d33",
+   "set": {
+    "prompt": "9．（2022•通州区一模）在平面直角坐标系xOy 中，给出如下定义：点P 为图形G 上任意一\n点，将点P 到原点O 的最大距离与最小距离之差定义为图形G 的“全距”，特别地，点\nP 到原点O 的最大距离与最小距离相等时，规定图形G 的“全距”为0．\n![真题配图](figures/10yr_exam/fig/18_p061_103_72.png)\n\n【第(1)问基础铺垫】如图，点A（﹣\n，1），B（\n，1）．\n①原点O 到线段AB 上一点的最大距离为 2 ，最小距离为 1 ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p061_103_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      60,
+      421.2,
+      770.7
+     ],
+     [
+      61,
+      40.0,
+      265.2
+     ]
+    ],
+    "blocks": [
+     [
+      61,
+      103.7,
+      72.6,
+      439.4,
+      258.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p709_q10_sub1",
+   "requires_legacy_prompt_sha16": "64991c2dff8e3ef1",
+   "requires_prompt_sha16_before": "64991c2dff8e3ef1",
+   "set": {
+    "prompt": "10．（2022•房山区一模）如图1，⊙I 与直线a 相离，过圆心I 作直线a 的垂线，垂足为H，\n且交⊙I 于P，Q 两点（Q 在P，H 之间）我们把点P 称为⊙I 关于直线a 的“远点”，把\nPQ•PH 的值称为⊙I 关于直线a 的“特征数”．\n![真题配图](figures/10yr_exam/fig/18_p064_103_192.png)\n\n【第(1)问基础铺垫】如图2，在平面直角坐标系xOy 中，点E 的坐标为（0，4），半径为1 的⊙O 与两\n坐标轴交于点A，B，C，D．\n①过点E 作垂直于y 轴的直线m，则⊙O 关于直线m 的“远点”是点 D （填“A”，\n“B”，“C”或“D”），⊙O 关于直线m 的“特征数”为 10 ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p064_103_192.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      63,
+      608.5,
+      770.7
+     ],
+     [
+      64,
+      40.0,
+      366.6
+     ]
+    ],
+    "blocks": [
+     [
+      64,
+      103.7,
+      192.0,
+      392.1,
+      357.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p709_q10_sub2",
+   "requires_legacy_prompt_sha16": "18011b21a8fbcab9",
+   "requires_prompt_sha16_before": "18011b21a8fbcab9",
+   "set": {
+    "prompt": "10．（2022•房山区一模）如图1，⊙I 与直线a 相离，过圆心I 作直线a 的垂线，垂足为H，\n且交⊙I 于P，Q 两点（Q 在P，H 之间）我们把点P 称为⊙I 关于直线a 的“远点”，把\nPQ•PH 的值称为⊙I 关于直线a 的“特征数”．\n![真题配图](figures/10yr_exam/fig/18_p064_103_192.png)\n\n【第(2)问变式探究】若直线n 的函数表达式为y＝\nx+4，求⊙O 关于直线n 的“特征数”；\n（2）在平面直角坐标系xOy 中，直线l 经过点M（1，4），点F 是坐标平面内一点，以\nF 为圆心，\n为半径作⊙F．若⊙F 与直线l 相离，点N（﹣1，0）是⊙F 关于直线l 的\n“远点”，且⊙F 关于直线l 的“特征数”是6\n，直接写出直线l 的函数解析式．",
+    "figures": [
+     "figures/10yr_exam/fig/18_p064_103_192.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      63,
+      608.5,
+      770.7
+     ],
+     [
+      64,
+      40.0,
+      366.6
+     ]
+    ],
+    "blocks": [
+     [
+      64,
+      103.7,
+      192.0,
+      392.1,
+      357.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p714_q12_sub1",
+   "requires_legacy_prompt_sha16": "c0e1da1fdaf4c178",
+   "requires_prompt_sha16_before": "c0e1da1fdaf4c178",
+   "set": {
+    "prompt": "12．（2022•平谷区一模）在平面直角坐标系xOy 中，⊙O 的半径为r，对于平面上任一点P，\n我们定义：若在⊙O 上存在一点A，使得点P 关于点A 的对称点点B 在⊙O 内，我们就\n称点P 为⊙O 的友好点．\n![真题配图](figures/10yr_exam/fig/18_p068_103_433.png)\n\n【第(1)问基础铺垫】如图1，若r 为1．\n①已知点P1（0，0），P2（﹣1，1），P3（2，0）中，是⊙O 的友好点的是 P2，P3 ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p068_103_433.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      68,
+      226.2,
+      670.9
+     ]
+    ],
+    "blocks": [
+     [
+      68,
+      103.7,
+      433.9,
+      529.0,
+      661.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p715_q13_sub1",
+   "requires_legacy_prompt_sha16": "5c92d442da5a1cd9",
+   "requires_prompt_sha16_before": "5c92d442da5a1cd9",
+   "set": {
+    "prompt": "13．（2022•顺义区一模）在平面直角坐标系xOy 中，⊙O 的半径为2．对于直线l：y＝x+1\n和线段BC，给出如下定义：若将线段BC 沿直线l 翻折可以得到⊙O 的弦B'C'（B′，C'\n分别是B，C 的对应点），则称线段BC 是以直线l 为轴的⊙O 的“关联线段”．例如：在\n图1 中，线段BC 是以直线l 为轴的⊙O 的“关联线段”．\n![真题配图](figures/10yr_exam/fig/18_p070_103_195.png)\n\n【第(1)问基础铺垫】如图2，点B1，C1，B2，C2，B3，C3 的横、纵坐标都是整数．在线段B1C1，B2C2，\nB3C3 中，以直线l 为轴的⊙O 的“关联线段”是 B1C1，B2C2 ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p070_103_195.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      69,
+      639.7,
+      770.7
+     ],
+     [
+      70,
+      40.0,
+      413.8
+     ]
+    ],
+    "blocks": [
+     [
+      70,
+      103.7,
+      195.2,
+      460.1,
+      401.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p722_q1_sub1",
+   "requires_legacy_prompt_sha16": "8d54f2abd4ed4028",
+   "requires_prompt_sha16_before": "8d54f2abd4ed4028",
+   "set": {
+    "prompt": "1．（2022•海淀区二模）在平面直角坐标系xOy 中，对于线段MN，直线l 和图形W 给出如\n下定义：线段MN 关于直线l 的对称线段为M'N'（M'，N'分别是M，N 的对应点）．若\nMN 与M'N'“均在图形W 内部（包括边界），则称图形W 为线段MN 关于直线l 的“对\n称封闭图形”．\n![真题配图](figures/10yr_exam/fig/18_p076_103_410.png)\n\n【第(1)问基础铺垫】如图，点P（﹣1，0）．\n①已知图形W1：半径为1 的⊙O，W2：以线段PO 为边的等边三角形，W3：以O 为中心\n且边长为2 的正方形，在W1，W2，W3 中，线段PO 关于y 轴的“对称封闭图形”是 W1、\nW3 ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p076_103_410.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      76,
+      109.2,
+      631.9
+     ]
+    ],
+    "blocks": [
+     [
+      76,
+      103.7,
+      410.3,
+      316.8,
+      622.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p727_q3_sub1",
+   "requires_legacy_prompt_sha16": "bafc2b8bf6061cf9",
+   "requires_prompt_sha16_before": "bafc2b8bf6061cf9",
+   "set": {
+    "prompt": "3．（2022•东城区二模）在平面直角坐标系xOy 中，对于图形G 及过定点P（3，0）的直线\nl，有如下定义：过图形G 上任意一点Q 作QH⊥l 于点H，若QH+PH 有最大值，那么\n称这个最大值为图形G 关于直线l 的最佳射影距离，记作d（G，l），此时点Q 称为图形\nG 关于直线l 的最佳射影点．\n![真题配图](figures/10yr_exam/fig/18_p082_103_78.png)\n\n【第(1)问基础铺垫】如图1，已知A（2，2），B（3，3），写出线段AB 关于x 轴的最佳射影距离d（AB，\nx 轴）＝ 3 ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p082_103_78.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      81,
+      382.2,
+      770.7
+     ],
+     [
+      82,
+      40.0,
+      296.4
+     ]
+    ],
+    "blocks": [
+     [
+      82,
+      103.7,
+      78.8,
+      499.1,
+      283.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p730_q4_sub1",
+   "requires_legacy_prompt_sha16": "461155acefa462ad",
+   "requires_prompt_sha16_before": "461155acefa462ad",
+   "set": {
+    "prompt": "4．（2022•朝阳区二模）在平面直角坐标系xOy 中，⊙O 的半径为1，AB＝1，且A，B 两点\n中至少有一点在⊙O 外．给出如下定义：平移线段AB，得到线段A′B′（A′，B′分\n别为点A，B 的对应点），若线段A′B′上所有的点都在⊙O 的内部或⊙O 上，则线段\nAA′长度的最小值称为线段AB 到⊙O 的“平移距离”．\n![真题配图](figures/10yr_exam/fig/18_p084_203_627.png)\n![真题配图](figures/10yr_exam/fig/18_p085_103_75.png)\n\n【第(1)问基础铺垫】如图1，点A1，B1 的坐标分别为（﹣3，0），（﹣2，0），线段A1B1 到⊙O 的“平移\n距离”为 2 ，点A2，B2 的坐标分别为（﹣\n，\n），（\n，\n），线段A2B2 到⊙O\n的“平移距离”为 \n ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p084_203_627.png",
+     "figures/10yr_exam/fig/18_p085_103_75.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      84,
+      483.6,
+      770.7
+     ],
+     [
+      85,
+      40.0,
+      265.2
+     ]
+    ],
+    "blocks": [
+     [
+      84,
+      203.4,
+      627.6,
+      222.1,
+      655.3
+     ],
+     [
+      85,
+      103.7,
+      75.9,
+      450.0,
+      255.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p730_q4_sub3",
+   "requires_legacy_prompt_sha16": "58c3911ea911ee8c",
+   "requires_prompt_sha16_before": "58c3911ea911ee8c",
+   "set": {
+    "prompt": "4．（2022•朝阳区二模）在平面直角坐标系xOy 中，⊙O 的半径为1，AB＝1，且A，B 两点\n中至少有一点在⊙O 外．给出如下定义：平移线段AB，得到线段A′B′（A′，B′分\n别为点A，B 的对应点），若线段A′B′上所有的点都在⊙O 的内部或⊙O 上，则线段\nAA′长度的最小值称为线段AB 到⊙O 的“平移距离”．\n![真题配图](figures/10yr_exam/fig/18_p084_203_627.png)\n![真题配图](figures/10yr_exam/fig/18_p085_103_75.png)\n\n【第(3)问综合拓展】如图2，若点A 坐标为（1，\n），线段AB 到⊙O 的“平移距离”为1，画图并说\n明所有满足条件的点B 形成的图形（不需证明）．",
+    "figures": [
+     "figures/10yr_exam/fig/18_p084_203_627.png",
+     "figures/10yr_exam/fig/18_p085_103_75.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      84,
+      483.6,
+      770.7
+     ],
+     [
+      85,
+      40.0,
+      265.2
+     ]
+    ],
+    "blocks": [
+     [
+      84,
+      203.4,
+      627.6,
+      222.1,
+      655.3
+     ],
+     [
+      85,
+      103.7,
+      75.9,
+      450.0,
+      255.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p733_q5_sub1",
+   "requires_legacy_prompt_sha16": "5d8a147d03485dfd",
+   "requires_prompt_sha16_before": "5d8a147d03485dfd",
+   "set": {
+    "prompt": "5．（2022•丰台区二模）在平面直角坐标系xOy 中，⊙O 的半径为1，A 为任意一点，B 为⊙O\n上任意一点．给出如下定义：记A，B 两点间的距离的最小值为p（规定：点A 在⊙O 上\n时，p＝0），最大值为q，那么把\n的值称为点A 与⊙O 的“关联距离”，记作d（A，\n⊙O）．\n![真题配图](figures/10yr_exam/fig/18_p087_253_565.png)\n![真题配图](figures/10yr_exam/fig/18_p088_103_79.png)\n\n【第(1)问基础铺垫】如图，点D，E，F 的横、纵坐标都是整数．\n①d（D，⊙O）＝ 2 ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p087_253_565.png",
+     "figures/10yr_exam/fig/18_p088_103_79.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      87,
+      522.6,
+      770.7
+     ],
+     [
+      88,
+      40.0,
+      296.4
+     ]
+    ],
+    "blocks": [
+     [
+      87,
+      253.3,
+      565.5,
+      275.1,
+      592.5
+     ],
+     [
+      88,
+      103.7,
+      79.8,
+      303.4,
+      282.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p736_q6_sub1",
+   "requires_legacy_prompt_sha16": "d1152e90f29adc53",
+   "requires_prompt_sha16_before": "d1152e90f29adc53",
+   "set": {
+    "prompt": "6．（2022•石景山区二模）在平面直角坐标系xOy 中，⊙O 的半径为1．对于线段PQ 给出\n如下定义：若线段PQ 与⊙O 有两个交点M，N，且PM＝MN＝NQ，则称线段PQ 是⊙O\n的“倍弦线”．\n![真题配图](figures/10yr_exam/fig/18_p090_103_503.png)\n\n【第(1)问基础铺垫】如图，点A，B，C，D 的横、纵坐标都是整数．在线段AB，AD，CB，CD 中，⊙O\n的“倍弦线”是 AB、CD ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p090_103_503.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      90,
+      296.4,
+      725.5
+     ]
+    ],
+    "blocks": [
+     [
+      90,
+      103.7,
+      503.9,
+      510.0,
+      716.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p741_q8_sub1",
+   "requires_legacy_prompt_sha16": "1eec08602e92fc86",
+   "requires_prompt_sha16_before": "1eec08602e92fc86",
+   "set": {
+    "prompt": "8．（2022•密云区二模）对于平面直角坐标系xOy 中的点P（2，3）与图形T 给出如下定义：\n在点P 与图形T 上各点连接的所有线段中，线段长度的最大值与最小值的差，称为图形\nT 关于点P 的“宽距”．\n![真题配图](figures/10yr_exam/fig/18_p095_103_424.png)\n\n【第(1)问基础铺垫】如图，⊙O 的半径为2 且与x 轴分别交于A，B 两点．\n①线段AB 关于点P 的“宽距”为 2 ，⊙O 关于点P 的“宽距”为 4 ．",
+    "figures": [
+     "figures/10yr_exam/fig/18_p095_103_424.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      95,
+      171.6,
+      616.3
+     ]
+    ],
+    "blocks": [
+     [
+      95,
+      103.7,
+      424.7,
+      467.5,
+      608.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p752_q12_sub1",
+   "requires_legacy_prompt_sha16": "978f5906664c1ccf",
+   "requires_prompt_sha16_before": "978f5906664c1ccf",
+   "set": {
+    "prompt": "12．（2022•门头沟区二模）我们规定：如图，点H 在直线MN 上，点P 和点P'均在直线MN\n的上方，如果HP＝HP'，∠PHM＝∠P'HN，点P'就是点P 关于直线MN 的“反射点”，\n其中点H 为“V 点”，射线HP 与射线HP'组成的图形为“V 形”．\n在平面直角坐标系xOy 中，\n![真题配图](figures/10yr_exam/fig/18_p106_103_494.png)\n\n【第(1)问基础铺垫】如果点P（0，3），H（1.5，0），那么点P 关于x 轴的反射点P'的坐标为 （3，3） ；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p106_103_494.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      106,
+      241.8,
+      702.1
+     ]
+    ],
+    "blocks": [
+     [
+      106,
+      103.7,
+      494.4,
+      529.0,
+      695.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p752_q12_sub2",
+   "requires_legacy_prompt_sha16": "8ce741141ccd6148",
+   "requires_prompt_sha16_before": "8ce741141ccd6148",
+   "set": {
+    "prompt": "12．（2022•门头沟区二模）我们规定：如图，点H 在直线MN 上，点P 和点P'均在直线MN\n的上方，如果HP＝HP'，∠PHM＝∠P'HN，点P'就是点P 关于直线MN 的“反射点”，\n其中点H 为“V 点”，射线HP 与射线HP'组成的图形为“V 形”．\n在平面直角坐标系xOy 中，\n![真题配图](figures/10yr_exam/fig/18_p106_103_494.png)\n\n【第(2)问变式探究】已知点A（0，a），过点A 作平行于x 轴的直线l．\n①如果点B（5，3）关于直线l 的反射点B'和“V 点”都在直线y＝﹣x+4 上，求点B'的\n坐标和a 的值；\n②⊙W 是以（3，2）为圆心，1 为半径的圆，如果某点关于直线l 的反射点和“V 点”都\n在直线y＝﹣x+4 上，且形成的“V 形”恰好与⊙W 有且只有两个交点，求a 的取值范围．",
+    "figures": [
+     "figures/10yr_exam/fig/18_p106_103_494.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      106,
+      241.8,
+      702.1
+     ]
+    ],
+    "blocks": [
+     [
+      106,
+      103.7,
+      494.4,
+      529.0,
+      695.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p755_q13_sub1",
+   "requires_legacy_prompt_sha16": "5116793d71c3afd9",
+   "requires_prompt_sha16_before": "5116793d71c3afd9",
+   "set": {
+    "prompt": "13．（2022•昌平区二模）在平面直角坐标系xOy 中，⊙O 的半径为1，对于△ABC 和直线l\n给出如下定义：\n若△ABC 的一条边关于直线l 的对称线段PQ 是⊙O 的弦，则称△ABC 是⊙O 的关于直\n线l 的“关联三角形”，直线l 是“关联轴”．\n![真题配图](figures/10yr_exam/fig/18_p110_103_72.png)\n\n【第(1)问基础铺垫】如图1，若△ABC 是⊙O 的关于直线l 的“关联三角形”，请画出△ABC 与⊙O 的“关\n联轴l”（至少画两条）；",
+    "figures": [
+     "figures/10yr_exam/fig/18_p110_103_72.png"
+    ]
+   },
+   "evidence": {
+    "rule": "pdf_region_crop",
+    "source_pdf": "2026十年中考三年模拟汇编—18新定义（教师版合并）.pdf",
+    "regions": [
+     [
+      109,
+      327.6,
+      770.7
+     ],
+     [
+      110,
+      40.0,
+      281.2
+     ]
+    ],
+    "blocks": [
+     [
+      110,
+      103.7,
+      72.5,
+      477.8,
+      274.3
+     ]
+    ]
+   }
+  }
+ ]
+}

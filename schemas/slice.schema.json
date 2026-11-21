@@ -11,7 +11,7 @@
     "figures", "solution_figures", "needs_figure",
     "difficulty", "variation_type", "hints",
     "labels", "provenance", "dedup", "verify", "legacy"
-  , "decisions"],
+  , "decisions", "patches"],
   "properties": {
     "id": {"type": "string", "pattern": "^[A-Za-z0-9_]+$"},
     "status": {
@@ -30,6 +30,8 @@
           "formula_lost_suspect",
           "ocr_garbage_suspect",
           "ad_watermark",
+          "solution_in_prompt",
+          "answer_in_blank_suspect",
           "needs_figure",
           "answer_equals_solution",
           "options_unparsed",
@@ -135,6 +137,20 @@
           "wp": {"type": "string"},
           "set_status": {"enum": ["retired", "draft", "usable", "verified"]},
           "reason": {"type": "string"},
+          "file": {"type": "string"}
+        }
+      }
+    },
+    "patches": {
+      "type": "array",
+      "description": "由 data/slice_patches/*.json 施加的内容补丁记录；answer_raw 永不被补丁修改",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["wp", "fields", "file"],
+        "properties": {
+          "wp": {"type": "string"},
+          "fields": {"type": "array", "items": {"enum": ["prompt", "solution", "figures"]}},
           "file": {"type": "string"}
         }
       }

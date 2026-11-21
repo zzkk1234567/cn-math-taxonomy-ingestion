@@ -1,0 +1,2189 @@
+{
+ "wp": "WP2",
+ "title": "错切题族合并（原题完整合并回 sub1 后其余小问退役）；方法总结误切为题的条目退役",
+ "generated_by": "scripts/wp2_reextract_from_source.py",
+ "summary": {
+  "missliced_merged_into_sub1": 96,
+  "not_question_note_or_fragment": 39
+ },
+ "decisions": [
+  {
+   "id": "sliced_t06_ex10_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_ex10_sub1",
+    "source_file": "ZKSX202_专题06特殊四边形及圆的相关证明与计算-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     226,
+     245
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t06_ex11_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_ex11_sub1",
+    "source_file": "ZKSX202_专题06特殊四边形及圆的相关证明与计算-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     245,
+     283
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t06_ex11_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_ex11_sub1",
+    "source_file": "ZKSX202_专题06特殊四边形及圆的相关证明与计算-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     245,
+     283
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t07_ex16_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t07_ex16_sub1",
+    "source_file": "ZKSX202_专题07 锐角三角函数的实际应用-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     201,
+     214
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t07_ex18_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t07_ex18_sub1",
+    "source_file": "ZKSX202_专题07 锐角三角函数的实际应用-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     233,
+     267
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex7_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex7_sub1",
+    "source_file": "ZKSX202_专题08反比例函数综合题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     92,
+     118
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex10_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex10_sub1",
+    "source_file": "ZKSX202_专题08反比例函数综合题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     175,
+     196
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex11_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex11_sub1",
+    "source_file": "ZKSX202_专题08反比例函数综合题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     196,
+     216
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex11_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex11_sub1",
+    "source_file": "ZKSX202_专题08反比例函数综合题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     196,
+     216
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex16_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex16_sub1",
+    "source_file": "ZKSX202_专题08反比例函数综合题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     305,
+     350
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex16_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex16_sub1",
+    "source_file": "ZKSX202_专题08反比例函数综合题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     305,
+     350
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t09_ex7_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t09_ex7_sub1",
+    "source_file": "ZKSX202_专题09一次函数的实际应用-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     86,
+     100
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t09_ex7_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t09_ex7_sub1",
+    "source_file": "ZKSX202_专题09一次函数的实际应用-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     86,
+     100
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t09_ex8_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t09_ex8_sub1",
+    "source_file": "ZKSX202_专题09一次函数的实际应用-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     100,
+     126
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t09_ex8_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t09_ex8_sub1",
+    "source_file": "ZKSX202_专题09一次函数的实际应用-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     100,
+     126
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex3_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     50,
+     55
+    ],
+    "stem_head": "1.类比、拓展探究题一般会有三问,每一问都是对前一问的升华和知识迁移应用,解题的一般思路:\n(1)第一问通过操作发现,找"
+   }
+  },
+  {
+   "id": "sliced_t10_ex3_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     50,
+     55
+    ],
+    "stem_head": "1.类比、拓展探究题一般会有三问,每一问都是对前一问的升华和知识迁移应用,解题的一般思路:\n(1)第一问通过操作发现,找"
+   }
+  },
+  {
+   "id": "sliced_t10_ex3_sub3",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     50,
+     55
+    ],
+    "stem_head": "1.类比、拓展探究题一般会有三问,每一问都是对前一问的升华和知识迁移应用,解题的一般思路:\n(1)第一问通过操作发现,找"
+   }
+  },
+  {
+   "id": "sliced_t10_ex11_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex11_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     220,
+     279
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex11_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex11_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     220,
+     279
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex13_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex13_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     318,
+     349
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex13_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex13_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     318,
+     349
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex14_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex14_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     349,
+     402
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex15_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex15_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     402,
+     460
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex15_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex15_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     402,
+     460
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex19_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex19_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     573,
+     618
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex19_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex19_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     573,
+     618
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex20_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex20_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     618,
+     653
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex21_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex21_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     653,
+     711
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex21_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex21_sub1",
+    "source_file": "ZKSX202_专题10类比、拓展探究题-备战中考数学母题题源解密（全国通用）（解析版）.docx",
+    "paragraphs": [
+     653,
+     711
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t13_ex15_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_ex15_sub1",
+    "source_file": "ZKSX202_专题13 二次函数基本性质探究-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     208,
+     244
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_1_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t13_ex15_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_ex15_sub1",
+    "source_file": "ZKSX202_专题13 二次函数基本性质探究-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     208,
+     244
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_1_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex5_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex5_sub1",
+    "source_file": "ZKSX202_专题18 共顶点模型的破解问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     96,
+     121
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex6_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex6_sub1",
+    "source_file": "ZKSX202_专题18 共顶点模型的破解问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     121,
+     198
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex6_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex6_sub1",
+    "source_file": "ZKSX202_专题18 共顶点模型的破解问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     121,
+     198
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex7_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex7_sub1",
+    "source_file": "ZKSX202_专题18 共顶点模型的破解问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     198,
+     240
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex7_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex7_sub1",
+    "source_file": "ZKSX202_专题18 共顶点模型的破解问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     198,
+     240
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex10_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex10_sub1",
+    "source_file": "ZKSX202_专题18 共顶点模型的破解问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     331,
+     387
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t19_ex3_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t19_ex3_sub1",
+    "source_file": "ZKSX202_专题19 对角互补模型-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     135,
+     179
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex5_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex5_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     115,
+     142
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex5_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex5_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     115,
+     142
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex6_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex6_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     142,
+     197
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex6_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex6_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     142,
+     197
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex9_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex9_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     260,
+     280
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex9_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex9_sub1",
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     260,
+     280
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex10_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题20 等腰三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     280,
+     308
+    ],
+    "stem_head": "$=\\frac{1}{2}AO⋅OC+\\frac{1}{2}(OC+DH)⋅OH+\\frac{1}{2}HB⋅HD=\\f"
+   }
+  },
+  {
+   "id": "sliced_t24_ex3_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     47,
+     50
+    ],
+    "stem_head": "1．“A”字形\n已知：在△ABC中．点D在AB上，点E在AC上．DE∥BC．结论：△ABC∽△ADE．\n"
+   }
+  },
+  {
+   "id": "sliced_t24_ex4_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     50,
+     56
+    ],
+    "stem_head": "2．反“A”字形\n（1）已知：在△ABC中，点D在AB上，点E在AC上，∠AED＝∠ABC．结论：△ABC∽△AED．\n"
+   }
+  },
+  {
+   "id": "sliced_t24_ex4_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     50,
+     56
+    ],
+    "stem_head": "2．反“A”字形\n（1）已知：在△ABC中，点D在AB上，点E在AC上，∠AED＝∠ABC．结论：△ABC∽△AED．\n"
+   }
+  },
+  {
+   "id": "sliced_t24_ex5_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     56,
+     60
+    ],
+    "stem_head": "3．“8”字形\n已知：在△ABC中，点D在CA的延长线上，点E在BA的延长线上，DE∥BC．\n结论：△ABC∽△AED．"
+   }
+  },
+  {
+   "id": "sliced_t24_ex6_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     60,
+     64
+    ],
+    "stem_head": "4．反“8”字形\n已知：在△ABC中，点D在CA的延长线上，点E在BA的延长线上，∠ADE＝∠ABC．\n结论：△ABC∽"
+   }
+  },
+  {
+   "id": "sliced_t24_ex7_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     64,
+     68
+    ],
+    "stem_head": "5．双垂直\n已知：△ABC中，∠BAC＝，AD为斜边BC上的高．\n结论：△ABC∽△DBA，△ABC∽△DAC，△ABD"
+   }
+  },
+  {
+   "id": "sliced_t24_ex8_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     68,
+     79
+    ],
+    "stem_head": "6．一线三等角\n（1）已知Rt△ABC和Rt△CED，B，C，E三点共线，．\n结论：△ABC∽△CED．\n\n（2）已知△"
+   }
+  },
+  {
+   "id": "sliced_t24_ex8_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     68,
+     79
+    ],
+    "stem_head": "6．一线三等角\n（1）已知Rt△ABC和Rt△CED，B，C，E三点共线，．\n结论：△ABC∽△CED．\n\n（2）已知△"
+   }
+  },
+  {
+   "id": "sliced_t24_ex8_sub3",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题24 相似三角形存在性问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     68,
+     79
+    ],
+    "stem_head": "6．一线三等角\n（1）已知Rt△ABC和Rt△CED，B，C，E三点共线，．\n结论：△ABC∽△CED．\n\n（2）已知△"
+   }
+  },
+  {
+   "id": "sliced_t27_ex3_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t27_ex3_sub1",
+    "source_file": "ZKSX202_专题27 函数与圆问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     44,
+     81
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t27_ex3_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t27_ex3_sub1",
+    "source_file": "ZKSX202_专题27 函数与圆问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     44,
+     81
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t28_ex4_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     56,
+     63
+    ],
+    "stem_head": "2．等积变换法\n利用平行线间的距离处处相等，根据同底等高，将所求图形的面积转移到另一个图形中，如图所示：\n\n直线m∥直线"
+   }
+  },
+  {
+   "id": "sliced_t28_ex5_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     63,
+     68
+    ],
+    "stem_head": "3、铅锤法：三角形的铅垂高指无论三角形怎么放，上方顶点到下方顶点的纵向距离（不是两点之间的距离，而是指两点之间上下距离，"
+   }
+  },
+  {
+   "id": "sliced_t28_ex5_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     63,
+     68
+    ],
+    "stem_head": "3、铅锤法：三角形的铅垂高指无论三角形怎么放，上方顶点到下方顶点的纵向距离（不是两点之间的距离，而是指两点之间上下距离，"
+   }
+  },
+  {
+   "id": "sliced_t28_ex5_sub3",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     63,
+     68
+    ],
+    "stem_head": "3、铅锤法：三角形的铅垂高指无论三角形怎么放，上方顶点到下方顶点的纵向距离（不是两点之间的距离，而是指两点之间上下距离，"
+   }
+  },
+  {
+   "id": "sliced_t28_ex6_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     68,
+     71
+    ],
+    "stem_head": "4．等比转换法：若已知条件中的图形是相似的，可以将面积比转化为图形的线段比；若已知条件中的图形是同底或等底 的，可以将面"
+   }
+  },
+  {
+   "id": "sliced_t28_ex6_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     68,
+     71
+    ],
+    "stem_head": "4．等比转换法：若已知条件中的图形是相似的，可以将面积比转化为图形的线段比；若已知条件中的图形是同底或等底 的，可以将面"
+   }
+  },
+  {
+   "id": "sliced_t28_ex6_sub3",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     68,
+     71
+    ],
+    "stem_head": "4．等比转换法：若已知条件中的图形是相似的，可以将面积比转化为图形的线段比；若已知条件中的图形是同底或等底 的，可以将面"
+   }
+  },
+  {
+   "id": "sliced_t28_ex7_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t28_ex7_sub1",
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     71,
+     117
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t28_ex7_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t28_ex7_sub1",
+    "source_file": "ZKSX202_专题28 函数与面积问题-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     71,
+     117
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t29_ex5_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t29_ex5_sub1",
+    "source_file": "ZKSX202_专题29 半角模型-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     201,
+     254
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t29_ex5_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t29_ex5_sub1",
+    "source_file": "ZKSX202_专题29 半角模型-备战中考数学母题题源解密（解析版）.docx",
+    "paragraphs": [
+     201,
+     254
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t06_ex122_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_ex122_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1735,
+     1754
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t06_ex123_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_ex123_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1754,
+     1792
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t06_ex123_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t06_ex123_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     1754,
+     1792
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t07_ex142_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t07_ex142_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2109,
+     2122
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t07_ex144_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t07_ex144_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2141,
+     2176
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex151_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex151_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2268,
+     2294
+    ],
+    "sliced_as": 2,
+    "why": "solution_marks_0_vs_2",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex154_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex154_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2351,
+     2372
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex155_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex155_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2372,
+     2392
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex155_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex155_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2372,
+     2392
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex160_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex160_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2481,
+     2527
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t08_ex160_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t08_ex160_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2481,
+     2527
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t09_ex167_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t09_ex167_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2613,
+     2627
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t09_ex167_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t09_ex167_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2613,
+     2627
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t09_ex168_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t09_ex168_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2627,
+     2653
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t09_ex168_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t09_ex168_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2627,
+     2653
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex181_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2920,
+     2925
+    ],
+    "stem_head": "1.类比、拓展探究题一般会有三问,每一问都是对前一问的升华和知识迁移应用,解题的一般思路:\n(1)第一问通过操作发现,找"
+   }
+  },
+  {
+   "id": "sliced_t10_ex181_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2920,
+     2925
+    ],
+    "stem_head": "1.类比、拓展探究题一般会有三问,每一问都是对前一问的升华和知识迁移应用,解题的一般思路:\n(1)第一问通过操作发现,找"
+   }
+  },
+  {
+   "id": "sliced_t10_ex181_sub3",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     2920,
+     2925
+    ],
+    "stem_head": "1.类比、拓展探究题一般会有三问,每一问都是对前一问的升华和知识迁移应用,解题的一般思路:\n(1)第一问通过操作发现,找"
+   }
+  },
+  {
+   "id": "sliced_t10_ex189_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex189_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3090,
+     3149
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex189_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex189_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3090,
+     3149
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex191_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex191_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3188,
+     3219
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex191_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex191_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3188,
+     3219
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex192_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex192_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3219,
+     3272
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex193_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex193_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3272,
+     3330
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex193_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex193_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3272,
+     3330
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex197_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex197_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3443,
+     3488
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex197_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex197_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3443,
+     3488
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex198_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex198_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3488,
+     3523
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex199_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex199_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3523,
+     3582
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t10_ex199_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t10_ex199_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     3523,
+     3582
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t13_ex253_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_ex253_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     4618,
+     4655
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_1_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t13_ex253_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t13_ex253_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     4618,
+     4655
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_1_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex287_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex287_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5311,
+     5336
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex288_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex288_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5336,
+     5413
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex288_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex288_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5336,
+     5413
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex289_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex289_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5413,
+     5455
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex289_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex289_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5413,
+     5455
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t18_ex292_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t18_ex292_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5546,
+     5602
+    ],
+    "sliced_as": 2,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t19_ex296_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t19_ex296_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     5804,
+     5848
+    ],
+    "sliced_as": 2,
+    "why": "stem_marks_0_vs_2",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex303_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex303_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6079,
+     6106
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex303_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex303_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6079,
+     6106
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_2_vs_3",
+    "source_sub_marks": 2
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex304_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex304_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6106,
+     6161
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex304_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex304_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6106,
+     6161
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex307_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex307_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6224,
+     6244
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t20_ex307_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t20_ex307_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     6224,
+     6244
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_4_vs_3",
+    "source_sub_marks": 4
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t24_ex332_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7244,
+     7247
+    ],
+    "stem_head": "1．“A”字形\n已知：在△ABC中．点D在AB上，点E在AC上．DE∥BC．结论：△ABC∽△ADE．\n"
+   }
+  },
+  {
+   "id": "sliced_t24_ex333_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7247,
+     7253
+    ],
+    "stem_head": "2．反“A”字形\n（1）已知：在△ABC中，点D在AB上，点E在AC上，∠AED＝∠ABC．结论：△ABC∽△AED．\n"
+   }
+  },
+  {
+   "id": "sliced_t24_ex333_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7247,
+     7253
+    ],
+    "stem_head": "2．反“A”字形\n（1）已知：在△ABC中，点D在AB上，点E在AC上，∠AED＝∠ABC．结论：△ABC∽△AED．\n"
+   }
+  },
+  {
+   "id": "sliced_t24_ex334_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7253,
+     7257
+    ],
+    "stem_head": "3．“8”字形\n已知：在△ABC中，点D在CA的延长线上，点E在BA的延长线上，DE∥BC．\n结论：△ABC∽△AED．"
+   }
+  },
+  {
+   "id": "sliced_t24_ex335_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7257,
+     7261
+    ],
+    "stem_head": "4．反“8”字形\n已知：在△ABC中，点D在CA的延长线上，点E在BA的延长线上，∠ADE＝∠ABC．\n结论：△ABC∽"
+   }
+  },
+  {
+   "id": "sliced_t24_ex336_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7261,
+     7265
+    ],
+    "stem_head": "5．双垂直\n已知：△ABC中，∠BAC＝，AD为斜边BC上的高．\n结论：△ABC∽△DBA，△ABC∽△DAC，△ABD"
+   }
+  },
+  {
+   "id": "sliced_t24_ex337_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7265,
+     7276
+    ],
+    "stem_head": "6．一线三等角\n（1）已知Rt△ABC和Rt△CED，B，C，E三点共线，．\n结论：△ABC∽△CED．\n\n（2）已知△"
+   }
+  },
+  {
+   "id": "sliced_t24_ex337_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7265,
+     7276
+    ],
+    "stem_head": "6．一线三等角\n（1）已知Rt△ABC和Rt△CED，B，C，E三点共线，．\n结论：△ABC∽△CED．\n\n（2）已知△"
+   }
+  },
+  {
+   "id": "sliced_t24_ex337_sub3",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     7265,
+     7276
+    ],
+    "stem_head": "6．一线三等角\n（1）已知Rt△ABC和Rt△CED，B，C，E三点共线，．\n结论：△ABC∽△CED．\n\n（2）已知△"
+   }
+  },
+  {
+   "id": "sliced_t27_ex357_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t27_ex357_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8053,
+     8090
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t27_ex357_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t27_ex357_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8053,
+     8090
+    ],
+    "sliced_as": 3,
+    "why": "sub_text_mismatch",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t28_ex363_single",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8241,
+     8248
+    ],
+    "stem_head": "2．等积变换法\n利用平行线间的距离处处相等，根据同底等高，将所求图形的面积转移到另一个图形中，如图所示：\n\n直线m∥直线"
+   }
+  },
+  {
+   "id": "sliced_t28_ex364_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8248,
+     8253
+    ],
+    "stem_head": "3、铅锤法：三角形的铅垂高指无论三角形怎么放，上方顶点到下方顶点的纵向距离（不是两点之间的距离，而是指两点之间上下距离，"
+   }
+  },
+  {
+   "id": "sliced_t28_ex364_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8248,
+     8253
+    ],
+    "stem_head": "3、铅锤法：三角形的铅垂高指无论三角形怎么放，上方顶点到下方顶点的纵向距离（不是两点之间的距离，而是指两点之间上下距离，"
+   }
+  },
+  {
+   "id": "sliced_t28_ex364_sub3",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8248,
+     8253
+    ],
+    "stem_head": "3、铅锤法：三角形的铅垂高指无论三角形怎么放，上方顶点到下方顶点的纵向距离（不是两点之间的距离，而是指两点之间上下距离，"
+   }
+  },
+  {
+   "id": "sliced_t28_ex365_sub1",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8253,
+     8256
+    ],
+    "stem_head": "4．等比转换法：若已知条件中的图形是相似的，可以将面积比转化为图形的线段比；若已知条件中的图形是同底或等底 的，可以将面"
+   }
+  },
+  {
+   "id": "sliced_t28_ex365_sub2",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8253,
+     8256
+    ],
+    "stem_head": "4．等比转换法：若已知条件中的图形是相似的，可以将面积比转化为图形的线段比；若已知条件中的图形是同底或等底 的，可以将面"
+   }
+  },
+  {
+   "id": "sliced_t28_ex365_sub3",
+   "set_status": "retired",
+   "reason": "not_question_note_or_fragment",
+   "requires_issue": "placeholder_answer",
+   "evidence": {
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8253,
+     8256
+    ],
+    "stem_head": "4．等比转换法：若已知条件中的图形是相似的，可以将面积比转化为图形的线段比；若已知条件中的图形是同底或等底 的，可以将面"
+   }
+  },
+  {
+   "id": "sliced_t28_ex366_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t28_ex366_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8256,
+     8302
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t28_ex366_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t28_ex366_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8256,
+     8302
+    ],
+    "sliced_as": 3,
+    "why": "solution_marks_2_vs_3",
+    "source_sub_marks": 3
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t29_ex374_sub2",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t29_ex374_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8615,
+     8668
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  },
+  {
+   "id": "sliced_t29_ex374_sub3",
+   "set_status": "retired",
+   "reason": "missliced_merged_into_sub1",
+   "evidence": {
+    "merged_into": "sliced_t29_ex374_sub1",
+    "source_file": "初中数学母题（通用版）解析版合并（专题01-29）.docx",
+    "paragraphs": [
+     8615,
+     8668
+    ],
+    "sliced_as": 3,
+    "why": "stem_marks_0_vs_3",
+    "source_sub_marks": 0
+   },
+   "requires_issue": "placeholder_answer"
+  }
+ ]
+}

@@ -1,0 +1,5434 @@
+{
+ "wp": "WP3c",
+ "title": "来源不实的“真题典例”复制品：每组保留一条降为 draft，其余退役",
+ "generated_by": "scripts/wp3c_missing_figures.py",
+ "summary": {
+  "fabricated_provenance": 11,
+  "fabricated_duplicate": 176
+ },
+ "decisions": [
+  {
+   "id": "sliced_bjzk_2008_q26_sub1",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "8d83a4aae1516e14",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "1ee4cc420a9075dd",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "12f31fed6429a10c",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "2ce4331d251468ff",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "c481cb2115fefad6",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "7f2cdb8f639df903",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "2f31a5b1643de142",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "8e2019a294cf44d6",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e18cd7633aa822bc",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "c1baaf406eb7624b",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "587b8ce3a455ed6a",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "26b146f0b9ca8fd0",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "f353e97b899dfe76",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "79f4fc7b5a3be6d7",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "87ba8c2db0df9aaf",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "f6c58c20330f79fb",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q26_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "62c2d6304d08be0e",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q26_sub2",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "d59a0faa3811eadf",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "9e3a814acafcc047",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "c988053b0d3f1e84",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "2d24007a7c75cf0e",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "9fc2c38e1de0685c",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "66487365ea995b5f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d70fed68daf2d28b",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "c87d4ebdc9329752",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "5ce9508e24804ff5",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "66e6513a66a3f9f3",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "06a4a86b7ac8a426",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "403875f6badf90b4",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "f713155b0e58ddec",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "66dd2171638f293b",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "c9ed2e1515b89a0f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "38c7f06254373335",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q26_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "cd0abe376c0145c1",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q26_sub3",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "07a35d88e0e70acb",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "785aa6b5c438ed30",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "41ca632c67d43559",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "ea73ec7a8468cae2",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "07a2cd4f99fe1993",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d013aec029edf52a",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "64b7e8ae8b84f6b6",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "fea1be06498082e2",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "39dc14a495432b4d",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "c73582da1cc33e92",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "f5fa72756562d5c1",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "aa8cf13a209e8f64",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "5c12cfaf671ba2b3",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "ff6cb2af1d0d9a00",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "eb037ca8383709dc",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e3bd89938bc07bac",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q26_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "887851b3bab163da",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q26_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q27_sub1",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "0da5541b8ca23c26",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "4574b52d7ff1e0a8",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "4cffcdd4e365bb93",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "2198bcfd2e0493ca",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "ae6a30e1810577ef",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "3aabf6cd2a61a4b8",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "472a4db2b303b117",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "9293c5d9297249b5",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "a65f2d68d8d78763",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "aba3618dd12069f4",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "714570fd5e2b2b39",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "2b4a41a60e5fed37",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "dca4238041f81381",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "761ecbb964f95d8f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "57baa6149b3a7e23",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "ddd086d918d81edb",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q27_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "75e2021444536fc5",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q27_sub2",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "05563734e85fb1e6",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "40ebbf6044378b1a",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "45ab0bf661d5e4fb",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "90e1e41d50485205",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "461e4e1f63d20e74",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "f193abdafe52c95a",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "4824bdf94ab71d7b",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "efb4597dd838ad0e",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "66e48c172913d8d3",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "eab5af8c527a0b0a",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "a2d33b35bcd7771b",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "85111e77c87aac39",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "3f44c3a80745b857",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "6000596d2fe0d770",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "0d72cf4a2a1de090",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "af629499cd504b1a",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q27_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "a149c8c400b85c10",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q27_sub3",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "ee37d285f1aeeade",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "7ef99feb45765f54",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e44f909b7846d105",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "6c6d154a6b35e1f0",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "035f06cbb5884e7a",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "bd4cd9dc89f12fb5",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "b715e71b98145080",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "45199e1c3d0698f1",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "1a02f814011ca5ef",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "9ebb487d027322d4",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "85d4364a5ff9fe45",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "6b0ad8263d5d4f9d",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "eb6fe1e85ee397d1",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "1772bffeb275bc4f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "05a04c9e1ad164bc",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "9b62b3f8c7a617ec",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q27_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "9eee4ecb276272a0",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q27_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q28_sub1",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "8b81d5287f2063ef",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "83fd169711ccbefc",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "06bec2160646f590",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "ccd4b815b7c13142",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e5ca250995d670f2",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "f2ab5eeab4083932",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "25cf90c0ad2754ef",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "ba2305ca218e0abd",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "a3717685cfe39e98",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "b444bb17965bc172",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d86bfdf908854d34",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d47b475f6e364a02",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "558481baafbcdf77",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "b13135fcbde3ac1e",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e22bd02c2ef2306d",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "f2ae10ccf857d12d",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q28_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "79b54bed43011ad3",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q28_sub2",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "9664f16730b47a36",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "816ed1d7803a069f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e108d4b82c4b7948",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e268b5288974f2c9",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "afd4595bf626089c",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "3589a9595837502a",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "7c4fc4232f7edfc4",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "940e3d8ee9d2d326",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d5286779c3f9bde8",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "8b5e9d5847a94ed7",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "312c463cc48deede",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "69f960d488113cd8",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "957c1f2240468df6",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "216cd71cc8d2632b",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "5511b56ae30e4a28",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "fe8f6b16a18f34cb",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q28_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "bf53b19abbf8cef8",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q28_sub3",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "793aaae768c13a39",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "fa129224d0bdf87f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "6c07755e5676dc49",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "3d43167502e89924",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "8012e8a897b3f4b8",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "4e1fa83740f9f12c",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "4d291da6b06863fc",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "7876031c5ff91643",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "a948537d4fde8c7f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d5ed57eee7cc1c5f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "971dbb07fed6cfc0",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "41d73e019d9f13e5",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "0379ce5b8a697202",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "ab74dc8da2f0c9a7",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "70cf764ac2e5466e",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d30813d4a4aa5cf1",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q28_sub3",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "b43ac08bfaab35d5",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q28_sub3"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q25_sub1",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "534b529319c9cf37",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "44b88c3a7ba21622",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "6081b1f77f3eb1e7",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "865b8a475a2e3e85",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "a787554e5b6c130c",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "1e0a3a0904da9e03",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "896f12dc52242e25",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "87923755139a8775",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "8f08cc555bfb23d4",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d9cb2905e731fc44",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d97b57ae06daeff3",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "2be5f8eb731c0ffa",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "b60b45331f94d810",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "a56fd3078d9e0cbc",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "98ab1f4e43478134",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "b02330316ee2960b",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q25_sub1",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d7e34ee322a46ca7",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub1"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2008_q25_sub2",
+   "set_status": "draft",
+   "reason": "fabricated_provenance",
+   "requires_legacy_prompt_sha16": "cd953cbf107712b3",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2009_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "c4452f01538ae88f",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2010_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "8ef4082dec12ce21",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2011_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "65d0114bc505b6f9",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2012_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "59c9eb63d2a291d3",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2013_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "db475a82b6103c88",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2014_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "80db5cd9d5440004",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2015_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "63cdc1ad8b168532",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2016_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "b72e902937f10668",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "eab60f26c0e78361",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e9e35362e9959df7",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "e3ba8ff1ffaaef70",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2020_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "6500037f6265e7bf",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2021_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "d8a81fa26f8b63a8",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2022_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "5e2764bb276e51d8",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "04a7820ecfa33037",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q25_sub2",
+   "set_status": "retired",
+   "reason": "fabricated_duplicate",
+   "requires_legacy_prompt_sha16": "9bd0bca48ada43e2",
+   "evidence": {
+    "group_size": 17,
+    "claimed_years": [
+     "2008",
+     "2009",
+     "2010",
+     "2011",
+     "2012",
+     "2013",
+     "2014",
+     "2015",
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "canonical": "sliced_bjzk_2008_q25_sub2"
+   }
+  }
+ ]
+}

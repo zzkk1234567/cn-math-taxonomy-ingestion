@@ -1,0 +1,201 @@
+{
+ "generated_at": "2026-11-20T16:51:00",
+ "source_sha256": "058b5bbf7710a74a3e5479d9f2b1cc4abb0436d77e6272d74232fb9d752b068c",
+ "schema_version": "3.0.0",
+ "total": 3696,
+ "by_status": {
+  "retired": 1049,
+  "usable": 2603,
+  "draft": 44
+ },
+ "retired_by_reason": {
+  "heading_only": 106,
+  "missliced_merged_into_sub1": 94,
+  "not_question_note_or_fragment": 39,
+  "template_stem": 810
+ },
+ "active": 2603,
+ "clean_active": 1737,
+ "by_issue_all": {
+  "placeholder_answer": 1093,
+  "heading_only": 106,
+  "template_stem": 810,
+  "lost_superscript_suspect": 328,
+  "formula_lost_suspect": 42,
+  "ocr_garbage_suspect": 116,
+  "ad_watermark": 64,
+  "solution_in_prompt": 63,
+  "answer_in_blank_suspect": 55,
+  "needs_figure": 695,
+  "answer_equals_solution": 1399,
+  "options_unparsed": 376,
+  "duplicate_stem": 1476,
+  "generic_hints": 1829,
+  "model_topic_mismatch_suspect": 1081
+ },
+ "by_issue_active": {
+  "placeholder_answer": 0,
+  "heading_only": 0,
+  "template_stem": 0,
+  "lost_superscript_suspect": 315,
+  "formula_lost_suspect": 34,
+  "ocr_garbage_suspect": 116,
+  "ad_watermark": 52,
+  "solution_in_prompt": 2,
+  "answer_in_blank_suspect": 47,
+  "needs_figure": 484,
+  "answer_equals_solution": 1399,
+  "options_unparsed": 374,
+  "duplicate_stem": 1136,
+  "generic_hints": 744,
+  "model_topic_mismatch_suspect": 952
+ },
+ "by_extractor": {
+  "ten_year_pdf": {
+   "usable": 1231,
+   "clean_active": 701
+  },
+  "mother_topic_exercise": {
+   "usable": 797,
+   "clean_active": 681,
+   "draft": 38,
+   "retired": 133
+  },
+  "geometry_template": {
+   "retired": 810
+  },
+  "mother_topic_example": {
+   "retired": 106,
+   "usable": 243,
+   "clean_active": 120,
+   "draft": 6
+  },
+  "beijing_zhongkao": {
+   "usable": 187,
+   "clean_active": 102
+  },
+  "mother_handbook_ocr": {
+   "usable": 123,
+   "clean_active": 114
+  },
+  "targeted_step": {
+   "usable": 12,
+   "clean_active": 9
+  },
+  "micro_algebra": {
+   "usable": 10,
+   "clean_active": 10
+  }
+ },
+ "answer_type": {
+  "unknown": 3610,
+  "choice": 86
+ },
+ "answer_final_filled": 0,
+ "gradable": 0,
+ "verified": 0,
+ "label_source": {
+  "topic_lookup": 3674,
+  "curated": 22
+ },
+ "model_id_null": 0,
+ "model_id_top": [
+  [
+   "model_linear_function_extremum",
+   1164
+  ],
+  [
+   "model_hand_in_hand",
+   652
+  ],
+  [
+   "model_quadratic_geometric_synthesis",
+   631
+  ],
+  [
+   "model_hidden_apollonius_circle",
+   322
+  ],
+  [
+   "model_inverse_variation_area",
+   255
+  ],
+  [
+   "model_three_equal_angles",
+   194
+  ],
+  [
+   "model_midpoint_rotation",
+   154
+  ],
+  [
+   "model_junior_standard_archetype",
+   106
+  ],
+  [
+   "model_half_angle",
+   101
+  ],
+  [
+   "model_opposite_supplementary",
+   100
+  ]
+ ],
+ "dup_groups": 723,
+ "dup_items": 1476,
+ "active_redundant_dups": 583,
+ "opportunity": {
+  "options_unparsed": 376,
+  "guxuan_letter_extractable": 419,
+  "answer_tag_letter": 140
+ },
+ "kpi": {
+  "未处置的占位题（非 retired）": [
+   44,
+   "0",
+   "0"
+  ],
+  "结构校验错误": [
+   0,
+   "0",
+   "0"
+  ],
+  "有 answer_final 的题": [
+   0,
+   "≥1500",
+   "≥2500"
+  ],
+  "可自动判分（gradable）": [
+   0,
+   "≥500",
+   "≥900"
+  ],
+  "活跃池上标/乱码嫌疑": [
+   407,
+   "0",
+   "0"
+  ],
+  "活跃池“如图”缺图": [
+   484,
+   "0（排除出练习池）",
+   "补图 ≥50%"
+  ],
+  "活跃池冗余重复题": [
+   583,
+   "0",
+   "0"
+  ],
+  "verified 条目": [
+   0,
+   "可判分题的 ≥30%",
+   "可判分题的 ≥80%"
+  ],
+  "model_id 抽检准确率（100 条）": [
+   "未抽检",
+   "≥85%",
+   "≥90%"
+  ]
+ },
+ "schema_errors": 0,
+ "warnings": []
+}

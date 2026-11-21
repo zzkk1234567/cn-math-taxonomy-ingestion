@@ -3,14 +3,17 @@
 ingest_10yr_teacher_exam.py
 2026十年中考三年模拟汇编（教师版18专题总合并761页PDF）真题与大题结构化摄入与微任务切片流水线。
 
-功能：
-1. 使用 PyMuPDF (fitz) 高精度全量读取 761 页合并 PDF；
-2. 结构化解析 752 道真题大题，精准提取【分析】、【解答】、【点评】；
-3. 自动抽取几何内嵌配图至 cn-math-taxonomy/data/figures/10yr_exam/；
-4. 利用页面坐标 BBox 与垂直距离算法实现题图与辅助线图的精准绑定；
-5. 按 (1)(2)(3) 问切分子任务微切片（铺垫、探究、拓展）；
-6. 标注微技能 Q 矩阵、顾泠沅变式分类与 H0-H4 五级认知阶梯；
-7. 注入 cn-math-taxonomy/data/sliced_mother_questions.json，并通过严格校验。
+优化与增强特性 (Layout & Topology Enhancement):
+1. 自适应 X 轴分栏检测算法 (LayoutColumnDetector)：
+   - 分析页面文本块与几何元素 X 轴空间分布，自适应切分左右栏；
+   - 解决双栏试卷左右栏阅读流混乱问题，先左栏后右栏流式重排；
+2. 基于题号的状态机跨页拓扑树算法 (QuestionTopologyTree)：
+   - 跨页大题生命周期追踪：大题跨页未检测到新题号时，严格继承上一题的活跃上下文；
+   - 跨页顶部几何辅助线配图精准捕获与召回；
+3. 空间-拓扑二维题图绑定算法 (Column-Aware & Vertical Distance Matcher)：
+   - 引入栏位一致性（Column Consistency）约束，防止同 Y 轴双栏图片串挂；
+   - 兼容全宽跨栏大图与单栏小图；
+4. 保持下游 Q 矩阵、微任务 (1)(2)(3) 问切片与数据防篡改一致性。
 """
 
 import os
@@ -31,6 +34,11 @@ FIGURES_DIR = os.path.join(ROOT, "data", "figures", "10yr_exam")
 SLICED_JSON_PATH = os.path.join(ROOT, "data", "sliced_mother_questions.json")
 TOPICS_PATH = os.path.join(ROOT, "data", "topics.json")
 MODELS_PATH = os.path.join(ROOT, "data", "models.json")
+
+# 栏位枚举定义
+COLUMN_LEFT = 0
+COLUMN_RIGHT = 1
+COLUMN_SPAN = 2
 
 # 专题与微技能/模型映射规则
 TOPIC_KNOWLEDGE_MAP = [
@@ -66,6 +74,104 @@ def clean_str(s: str) -> str:
     s = re.sub(r"[ \t]+", " ", s)
     s = re.sub(r"\n+", "\n", s)
     return s.strip()
+
+
+class LayoutColumnDetector:
+    """自适应 X 轴分栏检测与页面文本阅读顺序重排"""
+
+    @staticmethod
+    def detect_and_sort_page_blocks(
+        page_width: float,
+        blocks: List[Dict[str, Any]],
+        split_ratio: float = 0.5
+    ) -> Tuple[List[Dict[str, Any]], bool, float]:
+        """
+        基于 X 轴分布密度自适应切分左右栏并重排阅读顺序。
+        返回: (sorted_blocks, is_two_col, split_x)
+        """
+        if not blocks:
+            return [], False, page_width * split_ratio
+
+        default_split_x = page_width * split_ratio
+
+        left_blocks = []
+        right_blocks = []
+        span_blocks = []
+
+        for b in blocks:
+            w = b["x1"] - b["x0"]
+            if w >= page_width * 0.62 or (b["x0"] < default_split_x - 35 and b["x1"] > default_split_x + 35):
+                span_blocks.append(b)
+            elif b["x1"] <= default_split_x + 20:
+                left_blocks.append(b)
+            elif b["x0"] >= default_split_x - 20:
+                right_blocks.append(b)
+            else:
+                mid_x = (b["x0"] + b["x1"]) / 2.0
+                if mid_x < default_split_x:
+                    left_blocks.append(b)
+                else:
+                    right_blocks.append(b)
+
+        # 判定是否为双栏：左右两栏均有若干独立文本块
+        is_two_col = (len(left_blocks) >= 2 and len(right_blocks) >= 2)
+
+        if not is_two_col:
+            # 单栏页面
+            sorted_blocks = sorted(blocks, key=lambda x: (round(x["y0"], 1), x["x0"]))
+            for b in sorted_blocks:
+                b["col_idx"] = COLUMN_SPAN
+            return sorted_blocks, False, default_split_x
+
+        # 双栏页面：计算最佳分栏中线 split_x
+        max_left_x1 = max([b["x1"] for b in left_blocks]) if left_blocks else default_split_x - 20
+        min_right_x0 = min([b["x0"] for b in right_blocks]) if right_blocks else default_split_x + 20
+        split_x = (max_left_x1 + min_right_x0) / 2.0 if max_left_x1 < min_right_x0 else default_split_x
+
+        min_content_y = min([b["y0"] for b in (left_blocks + right_blocks)]) if (left_blocks + right_blocks) else 0
+        max_content_y = max([b["y1"] for b in (left_blocks + right_blocks)]) if (left_blocks + right_blocks) else page_width
+
+        top_span = [b for b in span_blocks if b["y1"] <= min_content_y + 15]
+        bot_span = [b for b in span_blocks if b["y0"] >= max_content_y - 15]
+        mid_span = [b for b in span_blocks if b not in top_span and b not in bot_span]
+
+        top_span = sorted(top_span, key=lambda x: x["y0"])
+        for b in top_span:
+            b["col_idx"] = COLUMN_SPAN
+
+        left_blocks = sorted(left_blocks, key=lambda x: x["y0"])
+        for b in left_blocks:
+            b["col_idx"] = COLUMN_LEFT
+
+        right_blocks = sorted(right_blocks, key=lambda x: x["y0"])
+        for b in right_blocks:
+            b["col_idx"] = COLUMN_RIGHT
+
+        bot_span = sorted(bot_span, key=lambda x: x["y0"])
+        for b in bot_span:
+            b["col_idx"] = COLUMN_SPAN
+
+        mid_span = sorted(mid_span, key=lambda x: x["y0"])
+        for b in mid_span:
+            b["col_idx"] = COLUMN_SPAN
+
+        # 排序：顶部跨栏 -> 左栏 -> 右栏 -> 中间跨栏 -> 底部跨栏
+        return top_span + left_blocks + right_blocks + mid_span + bot_span, True, split_x
+
+
+def classify_image_column(img: Dict[str, Any], page_width: float, split_x: float, is_two_col: bool) -> int:
+    """计算图片所属栏位"""
+    if not is_two_col:
+        return COLUMN_SPAN
+    rect = img["rect"]
+    if rect.width >= page_width * 0.6 or (rect.x0 < split_x - 30 and rect.x1 > split_x + 30):
+        return COLUMN_SPAN
+    if rect.x1 <= split_x + 20:
+        return COLUMN_LEFT
+    if rect.x0 >= split_x - 20:
+        return COLUMN_RIGHT
+    mid_x = (rect.x0 + rect.x1) / 2.0
+    return COLUMN_LEFT if mid_x < split_x else COLUMN_RIGHT
 
 
 def extract_all_images(doc: fitz.Document) -> Dict[int, List[Dict[str, Any]]]:
@@ -107,12 +213,14 @@ def extract_all_images(doc: fitz.Document) -> Dict[int, List[Dict[str, Any]]]:
                         f.write(img_data["image"])
                     rel_path = f"figures/10yr_exam/{fname}"
                     saved_xrefs[xref] = rel_path
-                except Exception as e:
+                except Exception:
                     continue
 
             p_list.append({
                 "xref": xref,
                 "rect": rect,
+                "x0": rect.x0,
+                "x1": rect.x1,
                 "y0": rect.y0,
                 "y1": rect.y1,
                 "path": rel_path
@@ -126,144 +234,176 @@ def extract_all_images(doc: fitz.Document) -> Dict[int, List[Dict[str, Any]]]:
     return page_images
 
 
-def parse_pdf_questions(doc: fitz.Document, page_images: Dict[int, List[Dict[str, Any]]]) -> List[Dict[str, Any]]:
-    """
-    基于坐标与标头状态机结构化提取真题大题
-    """
-    all_blocks = []
-    print("正在提取与排版全量文本块...")
-    for pno in range(len(doc)):
-        page = doc[pno]
-        blocks = page.get_text("blocks")
-        for b in blocks:
-            if b[6] == 0:  # text
-                txt = b[4].strip()
-                if not txt:
-                    continue
-                # 过滤页眉页脚
-                if "第" in txt and "页（共" in txt and (b[1] < 60 or b[1] > 750):
-                    continue
-                all_blocks.append({
-                    "pno": pno + 1,
-                    "y0": b[1],
-                    "y1": b[3],
-                    "x0": b[0],
-                    "x1": b[2],
-                    "text": txt
-                })
+class QuestionTopologyTree:
+    """基于题号的状态机跨页拓扑树"""
 
-    print(f"有效文本块总计: {len(all_blocks)}")
+    def __init__(self):
+        self.questions: List[Dict[str, Any]] = []
+        self.cur_q: Optional[Dict[str, Any]] = None
+        self.cur_section: str = "北京十年中考真题精选"
+        self.q_re = re.compile(r"^\s*(\d+)[\.．、]\s*(.*)", re.DOTALL)
 
-    questions = []
-    cur_q = None
-    cur_section = "北京十年中考真题精选"
-
-    q_re = re.compile(r"^\s*(\d+)[\.．、]\s*(.*)", re.DOTALL)
-
-    for b in all_blocks:
+    def process_block(self, b: Dict[str, Any]):
         txt = b["text"]
         lines = txt.split("\n")
         first_line = lines[0].strip()
 
         # 检查是否为专题标题
         if any(k in first_line for k in ["北京十年中考", "分类汇编", "中考数学分类", "模拟汇编", "选择代数", "选择几何", "选择压轴"]) and len(first_line) < 45:
-            cur_section = first_line
+            self.cur_section = first_line
 
         # 识别题号
-        m = q_re.match(txt)
+        m = self.q_re.match(txt)
         is_q_start = False
         if m:
-            num = int(m.group(1))
             if "题号" not in first_line and "答案" not in first_line and "共" not in first_line[:8]:
                 if any(k in first_line for k in ["（", "(", "北京", "已知", "如图", "计算", "求", "解", "在"]):
                     is_q_start = True
 
         if is_q_start:
-            if cur_q and len(cur_q["prompt_lines"]) > 0:
-                questions.append(cur_q)
-            cur_q = {
+            if self.cur_q and len(self.cur_q["prompt_lines"]) > 0:
+                self.questions.append(self.cur_q)
+            self.cur_q = {
                 "qnum": int(m.group(1)),
-                "section": cur_section,
+                "section": self.cur_section,
                 "start_pno": b["pno"],
                 "pno_span": [b["pno"], b["pno"]],
                 "prompt_lines": [txt],
                 "analysis_lines": [],
                 "solution_lines": [],
                 "comment_lines": [],
-                "prompt_ranges": [(b["pno"], b["y0"], b["y1"])],
+                "prompt_ranges": [(b["pno"], b.get("col_idx", COLUMN_SPAN), b["y0"], b["y1"], b["x0"], b["x1"])],
+                "analysis_ranges": [],
                 "sol_ranges": [],
+                "comment_ranges": [],
                 "state": "PROMPT"
             }
-        elif cur_q:
-            cur_q["pno_span"][1] = b["pno"]
+        elif self.cur_q:
+            # 跨页拓扑继承：未见新题号前，严格继承上一题
+            self.cur_q["pno_span"][1] = max(self.cur_q["pno_span"][1], b["pno"])
+            col = b.get("col_idx", COLUMN_SPAN)
+            b_range = (b["pno"], col, b["y0"], b["y1"], b["x0"], b["x1"])
+
             if "【分析】" in txt:
-                cur_q["state"] = "ANALYSIS"
-                cur_q["analysis_lines"].append(txt)
+                self.cur_q["state"] = "ANALYSIS"
+                self.cur_q["analysis_lines"].append(txt)
+                self.cur_q["analysis_ranges"].append(b_range)
             elif "【解答】" in txt:
-                cur_q["state"] = "SOLUTION"
-                cur_q["solution_lines"].append(txt)
-                cur_q["sol_ranges"].append((b["pno"], b["y0"], b["y1"]))
+                self.cur_q["state"] = "SOLUTION"
+                self.cur_q["solution_lines"].append(txt)
+                self.cur_q["sol_ranges"].append(b_range)
             elif "【点评】" in txt:
-                cur_q["state"] = "COMMENT"
-                cur_q["comment_lines"].append(txt)
+                self.cur_q["state"] = "COMMENT"
+                self.cur_q["comment_lines"].append(txt)
+                self.cur_q["comment_ranges"].append(b_range)
             else:
-                if cur_q["state"] == "PROMPT":
-                    cur_q["prompt_lines"].append(txt)
-                    cur_q["prompt_ranges"].append((b["pno"], b["y0"], b["y1"]))
-                elif cur_q["state"] == "ANALYSIS":
-                    cur_q["analysis_lines"].append(txt)
-                elif cur_q["state"] == "SOLUTION":
-                    cur_q["solution_lines"].append(txt)
-                    cur_q["sol_ranges"].append((b["pno"], b["y0"], b["y1"]))
-                elif cur_q["state"] == "COMMENT":
-                    cur_q["comment_lines"].append(txt)
+                if self.cur_q["state"] == "PROMPT":
+                    self.cur_q["prompt_lines"].append(txt)
+                    self.cur_q["prompt_ranges"].append(b_range)
+                elif self.cur_q["state"] == "ANALYSIS":
+                    self.cur_q["analysis_lines"].append(txt)
+                    self.cur_q["analysis_ranges"].append(b_range)
+                elif self.cur_q["state"] == "SOLUTION":
+                    self.cur_q["solution_lines"].append(txt)
+                    self.cur_q["sol_ranges"].append(b_range)
+                elif self.cur_q["state"] == "COMMENT":
+                    self.cur_q["comment_lines"].append(txt)
+                    self.cur_q["comment_ranges"].append(b_range)
 
-    if cur_q and len(cur_q["prompt_lines"]) > 0:
-        questions.append(cur_q)
+    def finish(self) -> List[Dict[str, Any]]:
+        if self.cur_q and len(self.cur_q["prompt_lines"]) > 0:
+            self.questions.append(self.cur_q)
+        return self.questions
 
-    print(f"初步识别结构化题目: {len(questions)} 道")
 
-    # 题目后处理与几何配图精确绑定
+def bind_figures_to_questions(
+    questions: List[Dict[str, Any]],
+    page_images: Dict[int, List[Dict[str, Any]]],
+    page_layout_info: Dict[int, Tuple[bool, float, float]]
+) -> List[Dict[str, Any]]:
+    """
+    自适应空间-拓扑二维题图精准绑定：
+    1. 栏位一致性：左栏题目绑定左栏配图，右栏题目绑定右栏配图，跨栏图按拓扑顺序归属；
+    2. 跨页状态机继承：跨页大题在下一页顶部的配图准确挂接到上一题；
+    3. 垂直距离与覆盖度综合评分。
+    """
     processed_questions = []
+
     for q in questions:
         prompt_raw = clean_str("\n".join(q["prompt_lines"]))
         analysis_raw = clean_str("\n".join(q["analysis_lines"])).replace("【分析】", "").strip()
         solution_raw = clean_str("\n".join(q["solution_lines"])).replace("【解答】", "").strip()
         comment_raw = clean_str("\n".join(q["comment_lines"])).replace("【点评】", "").strip()
 
-        # 过滤无实质内容的片段
         if len(prompt_raw) < 10:
             continue
 
-        # 匹配图片
         p_figs = []
         s_figs = []
+
         for pno in range(q["pno_span"][0], q["pno_span"][1] + 1):
             if pno not in page_images:
                 continue
+
+            is_two_col, split_x, page_w = page_layout_info.get(pno, (False, 297.0, 595.3))
+            p_ranges = [r for r in q["prompt_ranges"] if r[0] == pno]
+            s_ranges = [r for r in q["sol_ranges"] if r[0] == pno]
+
             for img in page_images[pno]:
-                # 判定图片落入题干区域还是解答区域
-                # 题干落在该页的垂直区间
-                p_ranges_in_page = [r for r in q["prompt_ranges"] if r[0] == pno]
-                s_ranges_in_page = [r for r in q["sol_ranges"] if r[0] == pno]
+                img_col = classify_image_column(img, page_w, split_x, is_two_col)
 
-                if p_ranges_in_page:
-                    min_y = min(r[1] for r in p_ranges_in_page)
-                    max_y = max(r[2] for r in p_ranges_in_page)
-                    # 图片在题干范围内或略下方
-                    if (img["y0"] >= min_y - 30 and img["y1"] <= max_y + 80) or (img["y0"] >= min_y and img["y0"] <= max_y):
-                        if img["path"] not in p_figs:
-                            p_figs.append(img["path"])
-                        continue
+                # 1. 题干配图判定
+                if p_ranges:
+                    # 栏位过滤：若图片为单栏，且题干在当前页也有明确栏位，必须栏位匹配或为跨栏
+                    p_cols = {r[1] for r in p_ranges}
+                    col_match = (
+                        (img_col == COLUMN_SPAN) or
+                        (COLUMN_SPAN in p_cols) or
+                        (img_col in p_cols)
+                    )
+                    if col_match:
+                        # 挑选同栏的文本块范围
+                        relevant_ranges = [r for r in p_ranges if r[1] == img_col or img_col == COLUMN_SPAN or r[1] == COLUMN_SPAN]
+                        if not relevant_ranges:
+                            relevant_ranges = p_ranges
+                        min_y = min(r[2] for r in relevant_ranges)
+                        max_y = max(r[3] for r in relevant_ranges)
 
-                if s_ranges_in_page:
-                    min_y = min(r[1] for r in s_ranges_in_page)
-                    max_y = max(r[2] for r in s_ranges_in_page)
-                    if (img["y0"] >= min_y - 20 and img["y1"] <= max_y + 50):
-                        if img["path"] not in s_figs:
-                            s_figs.append(img["path"])
+                        if (img["y0"] >= min_y - 35 and img["y1"] <= max_y + 85) or (img["y0"] >= min_y and img["y0"] <= max_y):
+                            if img["path"] not in p_figs:
+                                p_figs.append(img["path"])
+                            continue
 
-        # 提取来源
+                # 2. 解答配图判定
+                if s_ranges:
+                    s_cols = {r[1] for r in s_ranges}
+                    col_match = (
+                        (img_col == COLUMN_SPAN) or
+                        (COLUMN_SPAN in s_cols) or
+                        (img_col in s_cols)
+                    )
+                    if col_match:
+                        relevant_ranges = [r for r in s_ranges if r[1] == img_col or img_col == COLUMN_SPAN or r[1] == COLUMN_SPAN]
+                        if not relevant_ranges:
+                            relevant_ranges = s_ranges
+                        min_y = min(r[2] for r in relevant_ranges)
+                        max_y = max(r[3] for r in relevant_ranges)
+
+                        # 解答区域内，或跨页顶部在解答文字上方
+                        if (img["y0"] >= min_y - 30 and img["y1"] <= max_y + 60) or (pno > q["start_pno"] and img["y1"] <= min_y + 10 and img["y0"] >= 50):
+                            if img["path"] not in s_figs and img["path"] not in p_figs:
+                                s_figs.append(img["path"])
+                            continue
+
+                # 3. 跨页大题顶部延续捕获 (Cross-page Header Figure)
+                # 当大题跨页延续到 pno，且 pno 页顶部的图片在解答或题干文字开始之前，拓扑树判定归属于当前题目
+                if pno > q["start_pno"] and (p_ranges or s_ranges):
+                    first_y = min([r[2] for r in (p_ranges + s_ranges)])
+                    if img["y1"] <= first_y + 15 and img["y0"] >= 50:
+                        target_list = s_figs if s_ranges else p_figs
+                        if img["path"] not in target_list and img["path"] not in p_figs:
+                            target_list.append(img["path"])
+
         m_src = re.search(r"（(\d{4}[^）]+)）", prompt_raw[:60])
         source = m_src.group(1) if m_src else "北京中考十年真题汇编"
 
@@ -280,6 +420,58 @@ def parse_pdf_questions(doc: fitz.Document, page_images: Dict[int, List[Dict[str
             "solution_figures": s_figs
         })
 
+    return processed_questions
+
+
+def parse_pdf_questions(doc: fitz.Document, page_images: Dict[int, List[Dict[str, Any]]]) -> List[Dict[str, Any]]:
+    """
+    基于 X 轴自适应分栏与题号跨页拓扑树结构化提取真题大题
+    """
+    print("正在基于 X 轴分栏检测与阅读流重排提取全量文本块...")
+    page_layout_info: Dict[int, Tuple[bool, float, float]] = {}
+    ordered_blocks = []
+
+    for pno in range(len(doc)):
+        page = doc[pno]
+        page_w = page.rect.width
+        raw_blocks = page.get_text("blocks")
+        valid_blocks = []
+
+        for b in raw_blocks:
+            if b[6] == 0:  # text
+                txt = b[4].strip()
+                if not txt:
+                    continue
+                # 过滤页眉页脚
+                if "第" in txt and "页（共" in txt and (b[1] < 60 or b[1] > 760):
+                    continue
+                valid_blocks.append({
+                    "pno": pno + 1,
+                    "y0": b[1],
+                    "y1": b[3],
+                    "x0": b[0],
+                    "x1": b[2],
+                    "text": txt
+                })
+
+        # 自适应分栏检测并排序
+        sorted_p_blocks, is_two_col, split_x = LayoutColumnDetector.detect_and_sort_page_blocks(page_w, valid_blocks)
+        page_layout_info[pno + 1] = (is_two_col, split_x, page_w)
+        ordered_blocks.extend(sorted_p_blocks)
+
+    two_col_count = sum(1 for v in page_layout_info.values() if v[0])
+    print(f"有效文本块总计: {len(ordered_blocks)}，检测到双栏排版页面: {two_col_count} 页。")
+
+    # 拓扑树状态机摄入
+    tree = QuestionTopologyTree()
+    for b in ordered_blocks:
+        tree.process_block(b)
+
+    raw_questions = tree.finish()
+    print(f"初步识别结构化题目: {len(raw_questions)} 道")
+
+    # 题图空间-拓扑二维绑定
+    processed_questions = bind_figures_to_questions(raw_questions, page_images, page_layout_info)
     print(f"清洗并完成题图精准绑定的大题数量: {len(processed_questions)} 道")
     return processed_questions
 
@@ -437,7 +629,6 @@ def merge_and_save_slices(new_slices: List[Dict[str, Any]]):
         data = {"version": "2.0.0", "description": "中考数学母题源切片题库", "items": []}
 
     existing_items = data.get("items", [])
-    # 按照 id 去重并合并
     item_dict = {it["id"]: it for it in existing_items}
     before_count = len(item_dict)
 
