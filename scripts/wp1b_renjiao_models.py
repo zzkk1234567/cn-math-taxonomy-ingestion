@@ -61,9 +61,38 @@ MAPPING = {
     (r"3.八年级上册\第一套\13.6 轴对称图形中的最值问题十大考点（人教版）（教师版）.docx", 10): ("model_fermat_point", "费马点"),
 }
 
+# 第二批（2026-11-21）：题型与模型并非一一对应，逐题要求【分析】/【详解】中出现模型特征（全部正则须命中）
+_ARROW = [r"圆", r"共线|最大值|最小值|最值"]
+_MELON = [r"(在|沿)[^，。；]{0,14}(射线|直线|圆|线段)[^，。；]{0,8}上(运动|移动)|轨迹|随[^，。；]{0,8}(运动|移动)"]
+_MID4 = [r"中线|中位线|三线合一|中点"]
+_BIS = [r"平分", r"⊥|垂|∥|平行|截取|≌|全等"]
+MAPPING2 = {
+    (r"5.九年级上册\第一套\24.1 圆的基本认识【九大题型】（人教版）（教师版）.docx", 9): ("model_arrow_heart", "圆上点的距离的最值", _ARROW),
+    (r"5.九年级上册\第一套\24.14 圆章末十大题型总结（拔尖篇）（人教版）（教师版）.docx", 4): ("model_arrow_heart", "点与圆的位置关系", _ARROW),
+    (r"5.九年级上册\第一套\23.1 图形的旋转【十大题型】（人教版）（教师版）.docx", 10): ("model_melon_bean", "旋转中的最值", _MELON),
+    (r"5.九年级上册\第二套\23.1 旋转【十大题型】（人教版）（教师版）.docx", 9): ("model_melon_bean", "旋转中的最值", _MELON),
+    (r"3.八年级上册\第一套\13.10 轴对称章末十大题型总结（拔尖篇）（人教版）（教师版）.docx", 10): ("model_midpoint_four", "斜边中线", _MID4),
+    (r"4.八年级下册\18.4 矩形的性质与判定【九大题型】（人教版）（教师版）.docx", 9): ("model_midpoint_four", "斜边的中线", _MID4),
+    (r"4.八年级下册\18.6 三角形的中位线【九大题型】（人教版）（教师版）.docx", 5): ("model_midpoint_four", "中位线求最值", _MID4),
+    (r"4.八年级下册\18.6 三角形的中位线【九大题型】（人教版）（教师版）.docx", 9): ("model_midpoint_four", "中位线有关的证明", _MID4),
+    (r"4.八年级下册\21.3 期中期末专项复习之平行四边形二十二大必考点（人教版）（教师版）.docx", 18): ("model_midpoint_four", "中点四边形", _MID4),
+    (r"3.八年级上册\第一套\13.2 等腰三角形的性质与判定【十大题型】（人教版）（教师版）.docx", 4): ("model_midpoint_four", "三线合一证明", _MID4),
+    (r"3.八年级上册\第二套\16.3 期中期末专项复习之轴对称十六大必考点（人教版）（教师版）.docx", 8): ("model_midpoint_four", "三线合一证明", _MID4),
+    (r"3.八年级上册\第一套\13.5 角平分线的判定与性质【八大题型】（人教版）（教师版）.docx", 3): ("model_angle_bisector", "角平分线的性质证明", _BIS),
+    (r"3.八年级上册\第一套\13.5 角平分线的判定与性质【八大题型】（人教版）（教师版）.docx", 6): ("model_angle_bisector", "性质与判定综合", _BIS),
+    (r"3.八年级上册\第一套\13.10 轴对称章末十大题型总结（拔尖篇）（人教版）（教师版）.docx", 8): ("model_angle_bisector", "角平分线的综合应用", _BIS),
+    (r"3.八年级上册\第二套\12.3 角的平分线的性质【七大题型】（人教版）（教师版）.docx", 4): ("model_angle_bisector", "角平分线的性质与全等", _BIS),
+    (r"3.八年级上册\第二套\16.2 期中期末专项复习之全等三角形十六大必考点（人教版）（教师版）.docx", 14): ("model_angle_bisector", "综合求值", _BIS),
+    (r"3.八年级上册\第二套\16.2 期中期末专项复习之全等三角形十六大必考点（人教版）（教师版）.docx", 15): ("model_angle_bisector", "综合证明", _BIS),
+    (r"5.九年级上册\第一套\24.11 圆的常用辅助线及作法四大题型（人教版）（教师版）.docx", 3): ("model_opposite_supplementary", "对角互补", [r"对角互补|共圆"]),
+}
+MAPPING = {k: (v[0], v[1], None) for k, v in MAPPING.items()}
+MAPPING.update(MAPPING2)
+
 TX = re.compile(r"^【(?:题型|考点)\s*(\d+)\s*(.*?)】\s*$")
 STOP = re.compile(r"^【(题型|考点|知识点)\s*\d+")
 QSTART = re.compile(r"^【(例|变式)\s*(\d+)(?:-(\d+))?】\s*")
+NUMSTART = re.compile(r"^\s*(\d{1,2})\s*[．.、](?!\d)\s*")
 MARK = re.compile(r"^\s*【(答案|分析|详解|解答|解析)】")
 ANS_LINE = re.compile(r"^\s*【答案】\s*(.*)$")
 OPT_LINE = re.compile(r"^\s*A\s*[．.、]")
@@ -140,6 +169,14 @@ def sections(lines):
 
 def questions(lines, s, e):
     starts = [k for k in range(s + 1, e) if QSTART.match(lines[k][1])]
+    if not starts:
+        # “四大题型”类文件不用【例】，而是 1．2．3． 顺序编号；只接受严格递增的编号，避免把解答中的编号当成题
+        want = 1
+        for k in range(s + 1, e):
+            m = NUMSTART.match(lines[k][1])
+            if m and int(m.group(1)) == want:
+                starts.append(k)
+                want += 1
     for i, k in enumerate(starts):
         end = starts[i + 1] if i + 1 < len(starts) else e
         for t in range(k + 1, end):
@@ -151,7 +188,11 @@ def questions(lines, s, e):
 
 def build_item(rel, code, sec_n, sec_name, model, lines, k, end):
     m = QSTART.match(lines[k][1])
-    kind, a, b = m.group(1), m.group(2), m.group(3)
+    if m:
+        kind, a, b, head = m.group(1), m.group(2), m.group(3), QSTART
+    else:
+        m = NUMSTART.match(lines[k][1])
+        kind, a, b, head = "题", m.group(1), None, NUMSTART
     body = []
     for t in range(k, end):
         r, p = lines[t]
@@ -159,7 +200,7 @@ def build_item(rel, code, sec_n, sec_name, model, lines, k, end):
         if wp2.AD_LINE.search(p2):
             continue
         if t == k:
-            r2, p2 = QSTART.sub("", r2), QSTART.sub("", p2)
+            r2, p2 = head.sub("", r2, count=1), head.sub("", p2, count=1)
         if r2 or p2:
             body.append((r2, p2))
     sol_i = next((i for i, (_, p) in enumerate(body) if MARK.match(p)), None)
@@ -198,9 +239,9 @@ def build_item(rel, code, sec_n, sec_name, model, lines, k, end):
         cand = cand or (gx[-1] if gx else None)
         if cand in {o["key"] for o in options}:
             answer_final = cand
-    region = REGION.match(lines[k][1][len(m.group(0)):] if False else QSTART.sub("", lines[k][1]))
-    sub_title = "%s%s%s" % (kind, a, ("-" + b) if b else "")
-    qid = "sliced_rj_%s_t%d_%s%s%s" % (code, sec_n, "e" if kind == "例" else "v", a, ("_" + b) if b else "")
+    region = REGION.match(head.sub("", lines[k][1], count=1))
+    sub_title = ("第%s题" % a) if kind == "题" else "%s%s%s" % (kind, a, ("-" + b) if b else "")
+    qid = "sliced_rj_%s_t%d_%s%s%s" % (code, sec_n, {"例": "e", "变式": "v", "题": "q"}[kind], a, ("_" + b) if b else "")
     item = {
         "id": qid, "status": "usable", "issues": [], "title": "%s · %s" % (sec_name, sub_title),
         "prompt": stem, "options": options, "answer_type": answer_type, "answer_final": answer_final,
@@ -244,7 +285,7 @@ def main(argv=None):
         with open(path, "rb") as fh:
             src_sha[os.path.basename(rel)] = hashlib.sha256(fh.read()).hexdigest()
         secs = {n: (name, s, e) for n, name, s, e in sections(lines)}
-        for n, (model, kw) in sorted(by_file[rel].items()):
+        for n, (model, kw, require) in sorted(by_file[rel].items()):
             if n not in secs:
                 raise SystemExit("[映射失败] %s 中找不到题型 %d" % (rel, n))
             name, s, e = secs[n]
@@ -252,6 +293,10 @@ def main(argv=None):
                 raise SystemExit("[映射失败] %s 题型 %d 名为“%s”，不含预期关键词“%s”" % (rel, n, name, kw))
             for k, end in questions(lines, s, e):
                 it, why = build_item(rel, code, n, name, model, lines, k, end)
+                if it is not None and require:
+                    miss = [rx for rx in require if not re.search(rx, mig.clean_text(it["solution"]))]
+                    if miss:
+                        it, why = None, "model_evidence_missing"
                 if it is None:
                     manual.append({"source_file": os.path.basename(rel), "tixing": n, "paragraph": k,
                                    "head": lines[k][1][:40], "reason": why})
@@ -261,10 +306,27 @@ def main(argv=None):
         used.update(rd.used_images)
 
     nd = near_duplicates(items)
+    kept = []
+    for it in items:
+        if it["id"] in nd:
+            continue
+        ka = cjk_key(it["prompt"])
+        hit = None
+        if len(ka) >= 12:
+            for kb, kid in kept:
+                sm = difflib.SequenceMatcher(None, ka, kb, autojunk=False)
+                if sm.quick_ratio() >= NEAR_DUP and sm.ratio() >= NEAR_DUP:
+                    hit = (kid, round(sm.ratio(), 3))
+                    break
+        if hit:
+            nd[it["id"]] = hit
+        else:
+            kept.append((ka, it["id"]))
     for x in [y for y in items if y["id"] in nd]:
         manual.append({"source_file": x["provenance"]["source_file"], "tixing": x["provenance"]["mother_index"],
                        "paragraph": x["legacy"]["source_paragraphs"][0], "head": x["prompt"][:40],
-                       "reason": "near_duplicate_existing", "existing_id": nd[x["id"]][0], "similarity": nd[x["id"]][1]})
+                       "reason": "near_duplicate_in_batch" if nd[x["id"]][0].startswith("sliced_rj_") else "near_duplicate_existing",
+                       "existing_id": nd[x["id"]][0], "similarity": nd[x["id"]][1]})
         per_model[x["labels"]["model_id"]] -= 1
     items = [y for y in items if y["id"] not in nd]
     ids = Counter(x["id"] for x in items)
@@ -286,8 +348,8 @@ def main(argv=None):
     with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
         json.dump({"wp": "WP1b", "title": "人教版教师版【题型】→ 解题模型：补充最缺题模型的新题",
                    "generated_by": "scripts/wp1b_renjiao_models.py",
-                   "mapping": [{"file": os.path.basename(r), "tixing": n, "model_id": v[0], "keyword": v[1]}
-                               for (r, n), v in sorted(MAPPING.items())],
+                   "mapping": [{"file": os.path.basename(r), "tixing": n, "model_id": v[0], "keyword": v[1],
+                                "require": v[2]} for (r, n), v in sorted(MAPPING.items())],
                    "sources": src_sha,
                    "summary": {"items": len(items), "by_model": dict(per_model), "manual_review": len(manual)},
                    "manual_review": manual, "items": items}, fh, ensure_ascii=False, indent=1)
