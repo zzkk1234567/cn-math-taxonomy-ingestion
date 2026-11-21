@@ -46,6 +46,14 @@ def test_diagnose_adaptive_html_accessible(client):
     assert 'onclick="toggleHint(\'H0\')"' in text
     assert 'onclick="toggleHint(\'H4\')"' in text
     assert "按需解锁 · 未点击防剧透" in text
+    # 验证双通道笔迹擦除交互面板与视图切换按钮
+    assert "ink-tools-panel" in text
+    assert "switchInkView('original')" in text
+    assert "switchInkView('clean_red')" in text
+    assert "switchInkView('clean_black')" in text
+    assert "switchInkView('blank')" in text
+    assert "downloadCurrentInkView()" in text
+    assert "ink-drop-zone" in text
 
 
 def test_figures_static_mount(client):
@@ -85,4 +93,112 @@ def test_sensitive_data_not_exposed_statically(client):
     for path in sensitive_paths:
         res = client.get(path)
         assert res.status_code == 404, f"安全漏洞：底层敏感文件 {path} 可被静态匿名下载！"
+
+
+def test_ink_status_endpoint(client):
+    """测试 /api/ink/status 端点返回就绪状态与支持模式"""
+    res = client.get("/api/ink/status")
+    assert res.status_code == 200
+    data = res.json()
+    assert data["ready"] is True
+    assert "supported_modes" in data
+    assert set(["red", "black", "dual"]).issubset(set(data["supported_modes"]))
+
+
+def test_ink_separate_api_modes(client):
+    """测试 /api/ink/separate 针对红笔、黑笔手写及双通道模式分离"""
+    import io
+    import base64
+    import numpy as np
+    from PIL import Image
+
+    # 构造合成测试图像: 白底 (255, 255, 255)，50x50
+    # 包含:
+    # 1. 印刷黑线: y=25, x=5..45, 灰度 (20, 20, 20)
+    # 2. 红色批改: y=10..15, x=10..15, 纯红 (230, 20, 20)
+    # 3. 黑笔手写: y=35..40, x=30..35, 深灰 (70, 70, 70)
+    arr = np.full((50, 50, 3), 255, dtype=np.uint8)
+    arr[25, 5:45] = [20, 20, 20]     # 印刷横线
+    arr[10:16, 10:16] = [230, 20, 20] # 红色勾叉
+    arr[35:41, 30:36] = [70, 70, 70]  # 学生手写作答
+
+    buf = io.BytesIO()
+    Image.fromarray(arr).save(buf, format="PNG")
+    b64_str = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("utf-8")
+
+    # 1. 测试 red 模式
+    r_red = client.post("/api/ink/separate", json={"image_base64": b64_str, "mode": "red"})
+    assert r_red.status_code == 200
+    d_red = r_red.json()
+    assert d_red["success"] is True
+    assert d_red["mode"] == "red"
+    assert d_red["clean_image"].startswith("data:image/png;base64,")
+    assert d_red["red_image"].startswith("data:image/png;base64,")
+    assert d_red["stats"]["red_pixels"] > 0
+
+    # 2. 测试 black 模式
+    r_black = client.post("/api/ink/separate", json={"image_base64": b64_str, "mode": "black"})
+    assert r_black.status_code == 200
+    d_black = r_black.json()
+    assert d_black["success"] is True
+    assert d_black["mode"] == "black"
+    assert d_black["clean_image"].startswith("data:image/png;base64,")
+    assert d_black["black_image"].startswith("data:image/png;base64,")
+    assert d_black["stats"]["handwriting_pixels"] > 0
+
+    # 3. 测试 dual 双通道纯净空白重练模式
+    r_dual = client.post("/api/ink/separate", json={"image_base64": b64_str, "mode": "dual"})
+    assert r_dual.status_code == 200
+    d_dual = r_dual.json()
+    assert d_dual["success"] is True
+    assert d_dual["mode"] == "dual"
+    assert d_dual["clean_image"].startswith("data:image/png;base64,")
+    assert d_dual["red_image"].startswith("data:image/png;base64,")
+    assert d_dual["black_image"].startswith("data:image/png;base64,")
+    assert d_dual["stats"]["red_pixels"] > 0
+    assert d_dual["stats"]["handwriting_pixels"] > 0
+    assert "processing_time_ms" in d_dual
+
+
+def test_ink_separate_api_validation(client):
+    """测试 /api/ink/separate 异常输入参数校验与拦截"""
+    # 1. 既无 image_base64 也无 image_path
+    res1 = client.post("/api/ink/separate", json={"mode": "dual"})
+    assert res1.status_code == 400
+
+    # 2. 不支持的分离模式
+    res2 = client.post("/api/ink/separate", json={"image_base64": "invalid_base64", "mode": "magic"})
+    assert res2.status_code == 400
+    assert "不支持的分离模式" in res2.json()["detail"]
+
+    # 3. 损坏的 base64 字符串
+    res3 = client.post("/api/ink/separate", json={"image_base64": "not_an_image", "mode": "red"})
+    assert res3.status_code == 400
+
+    # 4. 不存在的图片路径
+    res4 = client.post("/api/ink/separate", json={"image_path": "/figures/non_existent_img.png", "mode": "dual"})
+    assert res4.status_code == 404
+
+
+def test_ink_separate_api_real_figure_path(client):
+    """测试 /api/ink/separate 支持使用服务器本地 /figures/ 相对路径直接执行分离"""
+    figures_dir = os.path.join(ROOT, "data", "figures")
+    sample_rel = None
+    for root, dirs, files in os.walk(figures_dir):
+        for f in files:
+            if f.endswith((".png", ".jpg")):
+                sample_rel = os.path.relpath(os.path.join(root, f), figures_dir).replace("\\", "/")
+                break
+        if sample_rel:
+            break
+
+    if sample_rel:
+        res = client.post("/api/ink/separate", json={"image_path": f"/figures/{sample_rel}", "mode": "dual"})
+        assert res.status_code == 200
+        data = res.json()
+        assert data["success"] is True
+        assert data["clean_image"].startswith("data:image/png;base64,")
+        assert "image_size" in data["stats"]
+
+
 

@@ -467,6 +467,106 @@ body {
   margin-top: 6px;
   font-weight: 500;
 }
+/* 双通道笔迹擦除与空白重练面板样式 */
+.ink-tools-panel {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+.ink-tools-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ink-view-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.ink-tab-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+}
+.ink-tab-btn:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+}
+.ink-tab-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #1d4ed8;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(37,99,235,0.25);
+}
+.ink-action-btns {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.ink-btn-sm {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+}
+.ink-btn-sm:hover {
+  background: #f1f5f9;
+  color: #1e293b;
+  border-color: #94a3b8;
+}
+.ink-drop-zone {
+  border: 1.5px dashed #94a3b8;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 5px 10px;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.ink-drop-zone:hover, .ink-drop-zone.dragover {
+  border-color: #2563eb;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+.ink-status-badge {
+  font-size: 0.76rem;
+  color: #475569;
+  background: #e2e8f0;
+  padding: 3px 10px;
+  border-radius: 4px;
+  display: inline-block;
+}
 .solution-figure-box {
   background: #eff6ff;
   border: 1px dashed #3b82f6;
@@ -948,7 +1048,31 @@ body {
       <div id="q-figure-container" class="q-figure-container" style="display:none;">
         <div id="q-figure-main" class="q-figure-wrap" style="display:none;">
           <img id="q-main-img" class="q-figure-img" src="" alt="题干配图" onclick="window.open(this.src, '_blank')">
-          <div class="q-figure-caption">📐 题干配图（点击可查看原图大图）</div>
+          <div class="q-figure-caption" id="q-figure-caption">📐 题干配图（点击可查看原图大图）</div>
+
+          <!-- 双通道笔迹擦除与空白重练交互面板 -->
+          <div id="ink-tools-panel" class="ink-tools-panel">
+            <div class="ink-tools-header">
+              <div class="ink-view-tabs" id="ink-view-tabs">
+                <button type="button" class="ink-tab-btn active" data-mode="original" onclick="switchInkView('original')">📄 原题原卷</button>
+                <button type="button" class="ink-tab-btn" data-mode="clean_red" onclick="switchInkView('clean_red')">🧹 擦除红笔批阅</button>
+                <button type="button" class="ink-tab-btn" data-mode="clean_black" onclick="switchInkView('clean_black')">✏️ 擦除黑笔作答</button>
+                <button type="button" class="ink-tab-btn" data-mode="blank" onclick="switchInkView('blank')">✨ 纯净空白重练</button>
+              </div>
+              <div class="ink-action-btns">
+                <button type="button" class="ink-btn-sm" id="btn-download-clean" onclick="downloadCurrentInkView()" title="保存并下载当前视图图片">⬇️ 下载空白题图</button>
+                <button type="button" class="ink-btn-sm" id="btn-reset-ink" onclick="resetToOriginalFigure()" title="还原为系统预置题图">🔄 还原原卷</button>
+              </div>
+            </div>
+            
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+              <div id="ink-stats-info" class="ink-status-badge">💡 模式说明：支持无损擦除红笔/中性笔，生成纯净空白重练题</div>
+              <label class="ink-drop-zone" id="ink-drop-zone" title="点击或拖拽本地试卷图片即时分离">
+                <span>📁 拖拽/点击上传试卷切片即时擦除</span>
+                <input type="file" id="ink-file-input" accept="image/*" style="display:none;" onchange="handleInkFileUpload(event)">
+              </label>
+            </div>
+          </div>
         </div>
         <div id="q-figure-solution" class="solution-figure-box" style="display:none;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
@@ -1554,9 +1678,12 @@ function renderQuestionFigures(q) {
 
   let hasAnyFig = false;
   if (mainUrl) {
-    mainImg.src = normalizeFigureUrl(mainUrl);
+    const fullMainUrl = normalizeFigureUrl(mainUrl);
+    mainImg.src = fullMainUrl;
     figMain.style.display = 'block';
     hasAnyFig = true;
+    window.CURRENT_QUESTION_DATA = q;
+    initInkControlsForFigure(fullMainUrl);
   } else {
     figMain.style.display = 'none';
   }
@@ -1586,6 +1713,224 @@ function toggleSolutionFigure() {
     solContent.style.display = 'none';
     if (toggleBtn) toggleBtn.textContent = '展开辅助线图';
   }
+}
+
+// ------------------ 双通道笔迹擦除与空白重练交互控制 ------------------
+let currentInkState = {
+  originalSrc: '',
+  cachedResults: {}, // mode -> base64
+  currentMode: 'original',
+  stats: null,
+  isCustomUpload: false
+};
+
+function initInkControlsForFigure(figUrl) {
+  currentInkState.originalSrc = figUrl;
+  currentInkState.cachedResults = { original: figUrl };
+  currentInkState.currentMode = 'original';
+  currentInkState.stats = null;
+  currentInkState.isCustomUpload = false;
+
+  const tabs = document.querySelectorAll('#ink-view-tabs .ink-tab-btn');
+  tabs.forEach(btn => {
+    if (btn.dataset.mode === 'original') btn.classList.add('active');
+    else btn.classList.remove('active');
+  });
+  const caption = document.getElementById('q-figure-caption');
+  if (caption) caption.textContent = '📐 题干配图（原卷，点击可查看原图大图）';
+  const statsBadge = document.getElementById('ink-stats-info');
+  if (statsBadge) statsBadge.textContent = '💡 模式说明：支持无损擦除红笔/中性笔，生成纯净空白重练题';
+}
+
+async function switchInkView(targetMode) {
+  const mainImg = document.getElementById('q-main-img');
+  const tabs = document.querySelectorAll('#ink-view-tabs .ink-tab-btn');
+  const caption = document.getElementById('q-figure-caption');
+  const statsBadge = document.getElementById('ink-stats-info');
+
+  tabs.forEach(btn => {
+    if (btn.dataset.mode === targetMode) btn.classList.add('active');
+    else btn.classList.remove('active');
+  });
+
+  currentInkState.currentMode = targetMode;
+
+  if (targetMode === 'original') {
+    if (mainImg) mainImg.src = currentInkState.originalSrc;
+    if (caption) caption.textContent = currentInkState.isCustomUpload ? '📄 用户上传试卷原图' : '📐 题干配图（原卷）';
+    if (statsBadge) statsBadge.textContent = '📄 当前视图：原题原卷原貌';
+    return;
+  }
+
+  if (currentInkState.cachedResults[targetMode]) {
+    if (mainImg) mainImg.src = currentInkState.cachedResults[targetMode];
+    updateInkCaptionAndStats(targetMode);
+    return;
+  }
+
+  let apiMode = 'dual';
+  if (targetMode === 'clean_red') apiMode = 'red';
+  else if (targetMode === 'clean_black') apiMode = 'black';
+  else if (targetMode === 'blank') apiMode = 'dual';
+
+  await requestInkSeparation(apiMode, currentInkState.originalSrc, targetMode);
+}
+
+async function requestInkSeparation(apiMode, imageSource, targetViewAfter) {
+  const statsBadge = document.getElementById('ink-stats-info');
+  const mainImg = document.getElementById('q-main-img');
+  if (statsBadge) statsBadge.innerHTML = '⏳ 正在分离笔迹与生成重练底图……';
+
+  try {
+    const payload = { mode: apiMode };
+    if (imageSource.startsWith('data:image/')) {
+      payload.image_base64 = imageSource;
+    } else {
+      payload.image_path = imageSource;
+    }
+
+    const resp = await fetch('/api/ink/separate', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+
+    if (!resp.ok) {
+      const err = await resp.json().catch(() => ({}));
+      throw new Error(err.detail || '分离服务请求失败');
+    }
+
+    const data = await resp.json();
+    currentInkState.stats = data.stats;
+
+    if (apiMode === 'red') {
+      currentInkState.cachedResults['clean_red'] = data.clean_image;
+    } else if (apiMode === 'black') {
+      currentInkState.cachedResults['clean_black'] = data.clean_image;
+    } else if (apiMode === 'dual') {
+      currentInkState.cachedResults['blank'] = data.clean_image;
+      if (data.clean_image) currentInkState.cachedResults['clean_black'] = data.clean_image;
+    }
+
+    const viewToShow = targetViewAfter || (apiMode === 'dual' ? 'blank' : (apiMode === 'red' ? 'clean_red' : 'clean_black'));
+    if (mainImg && currentInkState.cachedResults[viewToShow]) {
+      mainImg.src = currentInkState.cachedResults[viewToShow];
+    }
+
+    const tabs = document.querySelectorAll('#ink-view-tabs .ink-tab-btn');
+    tabs.forEach(btn => {
+      if (btn.dataset.mode === viewToShow) btn.classList.add('active');
+      else btn.classList.remove('active');
+    });
+    currentInkState.currentMode = viewToShow;
+    updateInkCaptionAndStats(viewToShow, data.processing_time_ms);
+
+  } catch (err) {
+    console.error('笔迹擦除失败:', err);
+    if (statsBadge) statsBadge.innerHTML = `⚠️ 笔迹擦除提示: ${err.message}`;
+  }
+}
+
+function updateInkCaptionAndStats(mode, timeMs) {
+  const caption = document.getElementById('q-figure-caption');
+  const statsBadge = document.getElementById('ink-stats-info');
+  const st = currentInkState.stats || {};
+
+  let modeText = '';
+  if (mode === 'clean_red') {
+    modeText = '🧹 已擦除红笔批阅（保留学生作答与原题）';
+    if (caption) caption.textContent = '🧹 题干配图（红笔批阅已擦除）';
+  } else if (mode === 'clean_black') {
+    modeText = '✏️ 已擦除黑笔手写（保留印刷题干与几何线条）';
+    if (caption) caption.textContent = '✏️ 题干配图（黑笔手写已擦除）';
+  } else if (mode === 'blank') {
+    modeText = '✨ 纯净空白题（双通道擦除，可供二次独立重练）';
+    if (caption) caption.textContent = '✨ 纯净空白题面（无手写痕迹）';
+  }
+
+  const redPct = st.red_ratio ? (st.red_ratio * 100).toFixed(2) + '%' : '0%';
+  const hwPct = st.handwriting_ratio ? (st.handwriting_ratio * 100).toFixed(2) + '%' : '0%';
+  const tStr = timeMs ? ` · 耗时 ${timeMs}ms` : '';
+  if (statsBadge) {
+    statsBadge.textContent = `${modeText} (红笔: ${redPct}, 黑笔: ${hwPct}${tStr})`;
+  }
+}
+
+function downloadCurrentInkView() {
+  const mainImg = document.getElementById('q-main-img');
+  if (!mainImg || !mainImg.src) return;
+  const a = document.createElement('a');
+  a.href = mainImg.src;
+  const mode = currentInkState.currentMode || 'clean';
+  a.download = `math_practice_${mode}_${Date.now()}.png`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+}
+
+function resetToOriginalFigure() {
+  currentInkState.isCustomUpload = false;
+  if (window.CURRENT_QUESTION_DATA) {
+    renderQuestionFigures(window.CURRENT_QUESTION_DATA);
+  } else {
+    switchInkView('original');
+  }
+}
+
+function handleInkFileUpload(e) {
+  if (e.target && e.target.files && e.target.files.length > 0) {
+    processLocalInkFile(e.target.files[0]);
+  }
+}
+
+function processLocalInkFile(file) {
+  if (!file.type.startsWith('image/')) {
+    alert('请上传有效的试卷图片文件！');
+    return;
+  }
+  const reader = new FileReader();
+  reader.onload = function(evt) {
+    const b64 = evt.target.result;
+    currentInkState.originalSrc = b64;
+    currentInkState.cachedResults = { original: b64 };
+    currentInkState.isCustomUpload = true;
+
+    const figContainer = document.getElementById('q-figure-container');
+    const figMain = document.getElementById('q-figure-main');
+    const mainImg = document.getElementById('q-main-img');
+    if (figContainer) figContainer.style.display = 'flex';
+    if (figMain) figMain.style.display = 'block';
+    if (mainImg) mainImg.src = b64;
+
+    switchInkView('original');
+    requestInkSeparation('dual', b64, 'blank');
+  };
+  reader.readAsDataURL(file);
+}
+
+function initInkDragAndDrop() {
+  const dropZone = document.getElementById('ink-drop-zone');
+  if (!dropZone) return;
+  ['dragenter', 'dragover'].forEach(name => {
+    dropZone.addEventListener(name, (e) => {
+      e.preventDefault();
+      dropZone.classList.add('dragover');
+    });
+  });
+  ['dragleave', 'drop'].forEach(name => {
+    dropZone.addEventListener(name, (e) => {
+      e.preventDefault();
+      dropZone.classList.remove('dragover');
+    });
+  });
+  dropZone.addEventListener('drop', (e) => {
+    e.preventDefault();
+    dropZone.classList.remove('dragover');
+    const dt = e.dataTransfer;
+    if (dt && dt.files && dt.files.length > 0) {
+      processLocalInkFile(dt.files[0]);
+    }
+  });
 }
 
 // 提示区域当前激活等级与防剧透状态
@@ -2304,9 +2649,10 @@ async function confirmEraseSession() {
   }
 }
 
-// 页面加载入口：优先进行监护人隐私授权核验，并初始化考点拖拽卡片
+// 页面加载入口：优先进行监护人隐私授权核验，并初始化考点拖拽卡片与笔迹擦除拖拽区
 function checkAndInitApp() {
   initExamDropZone();
+  initInkDragAndDrop();
   const hasConsented = localStorage.getItem('cn_math_guardian_consent') === 'true';
   if (!hasConsented) {
     openPrivacyModal(true);

@@ -22,12 +22,16 @@ if hasattr(sys.stdout, "reconfigure"):
 import uuid
 import json
 import datetime
+import base64
+import io
+import time
 from typing import Dict, List, Optional, Any, Union
 from fastapi import FastAPI, HTTPException, Query, Body, WebSocket, WebSocketDisconnect, UploadFile, File, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import HTMLResponse, RedirectResponse, JSONResponse, StreamingResponse, FileResponse
 from pydantic import BaseModel, Field
+from PIL import Image
 
 # ------------------ 健壮的路径探测与模块加载机制 ------------------
 # 无论执行入口在工作区根目录、项目目录(cn-math-taxonomy)、engine目录或任意工作目录，
@@ -68,6 +72,19 @@ except ImportError:
     from step_first_error_detector import StepFirstErrorDetector
     from g6_guardrail import G6GuardrailFilter, G6_SYSTEM_PROMPT, mock_llm_stream_generator
     from exam_profile import ExamProfileConfig
+
+# 动态引入双通道 HSV 红笔与局部自适应黑笔笔迹分离引擎
+try:
+    import ink_separator
+    from ink_separator import InkSeparator
+except ImportError:
+    try:
+        if WORKSPACE_ROOT not in sys.path:
+            sys.path.insert(0, WORKSPACE_ROOT)
+        import ink_separator
+        from ink_separator import InkSeparator
+    except Exception:
+        InkSeparator = None
 
 # 数据文件与产物导出目录绝对路径（基于 PROJECT_ROOT）
 DATA_DIR = os.path.join(ROOT, "data")
@@ -1137,6 +1154,164 @@ async def tutor_stream_endpoint(req: TutorStreamRequest = Body(...)):
             yield f"data: {json.dumps(event, ensure_ascii=False)}\n\n"
 
     return StreamingResponse(sse_event_stream(), media_type="text/event-stream")
+
+
+# ------------------ 双通道笔迹擦除与空白重练 API ------------------
+
+class InkSeparateRequest(BaseModel):
+    image_base64: Optional[str] = Field(None, description="输入图片的 Base64 字符串（支持 data:image/...;base64, 头部或纯 Base64）")
+    image_path: Optional[str] = Field(None, description="服务器端图片相对路径（如 /figures/...）或绝对路径")
+    mode: str = Field("dual", description="分离模式: 'red' (仅擦除红笔), 'black' (仅擦除黑笔手写), 'dual' (双通道擦除，生成纯净空白重练题)")
+    block_size: int = Field(15, description="黑笔分离自适应局部窗口大小（奇数）")
+    c_thresh: float = Field(12.0, description="黑笔分离局部自适应阈值常数")
+    gray_printed_max: int = Field(35, description="印刷黑字与线条的最大灰度判定阈值")
+    gray_handwriting_max: int = Field(145, description="中性笔手写墨水最大灰度判定阈值")
+
+
+def _load_image_from_request(req: InkSeparateRequest) -> Image.Image:
+    if req.image_base64:
+        raw_b64 = req.image_base64.strip()
+        if "," in raw_b64 and "base64" in raw_b64[:30]:
+            raw_b64 = raw_b64.split(",", 1)[1]
+        try:
+            img_bytes = base64.b64decode(raw_b64)
+            return Image.open(io.BytesIO(img_bytes)).convert("RGB")
+        except Exception as e:
+            raise HTTPException(status_code=400, detail=f"无法解析传入的 image_base64 数据: {str(e)}")
+    elif req.image_path:
+        p = req.image_path.strip().replace("\\", "/")
+        # 兼容 /figures/ 或 /data/figures/ 静态路径
+        if p.startswith("/figures/"):
+            rel_p = p[len("/figures/"):]
+            full_path = os.path.join(DATA_DIR, "figures", rel_p)
+        elif p.startswith("/data/figures/"):
+            rel_p = p[len("/data/figures/"):]
+            full_path = os.path.join(DATA_DIR, "figures", rel_p)
+        elif os.path.isabs(p):
+            full_path = p
+        else:
+            cand1 = os.path.join(DATA_DIR, "figures", p)
+            cand2 = os.path.join(ROOT, p)
+            full_path = cand1 if os.path.exists(cand1) else cand2
+
+        if not os.path.isfile(full_path):
+            raise HTTPException(status_code=404, detail=f"指定图片路径不存在: {req.image_path}")
+        ext = os.path.splitext(full_path)[1].lower()
+        if ext not in (".png", ".jpg", ".jpeg", ".bmp", ".webp"):
+            raise HTTPException(status_code=400, detail=f"不支持的图片格式: {ext}")
+        try:
+            return Image.open(full_path).convert("RGB")
+        except Exception as e:
+            raise HTTPException(status_code=400, detail=f"无法读取图片文件: {str(e)}")
+    else:
+        raise HTTPException(status_code=400, detail="必须提供 image_base64 或 image_path 之一")
+
+
+def _pil_to_base64(img: Image.Image) -> str:
+    buf = io.BytesIO()
+    img.save(buf, format="PNG")
+    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("utf-8")
+
+
+@app.get("/api/ink/status")
+async def ink_status_endpoint():
+    """检测笔迹分离引擎就绪状态与后端类型"""
+    if InkSeparator is None:
+        return {"ready": False, "backend": None, "message": "InkSeparator 模块未就绪"}
+    try:
+        sep = InkSeparator()
+        return {
+            "ready": True,
+            "backend": sep.backend,
+            "supported_modes": ["red", "black", "dual"],
+            "version": "1.2.0"
+        }
+    except Exception as e:
+        return {"ready": False, "backend": None, "error": str(e)}
+
+
+@app.post("/api/ink/separate")
+async def ink_separate_endpoint(req: InkSeparateRequest = Body(...)):
+    """
+    试卷配图多通道笔迹擦除与空白重练底图生成 API:
+    - mode="red": 剥离批阅红笔，返回无红笔题干底图与红笔图层；
+    - mode="black": 剥离中性笔手写作答，保护印刷字与线条，返回纯净印刷题干底图与手写图层；
+    - mode="dual": 双通道级联分离，输出纯净空白题（供二次重练）、红笔批改层与黑笔手写层。
+    """
+    if InkSeparator is None:
+        raise HTTPException(status_code=500, detail="服务器端 InkSeparator 引擎未安装或导入失败")
+
+    mode = req.mode.lower().strip()
+    if mode not in ("red", "black", "dual"):
+        raise HTTPException(status_code=400, detail=f"不支持的分离模式 '{mode}'，仅支持 'red', 'black', 'dual'")
+
+    pil_img = _load_image_from_request(req)
+    t0 = time.time()
+    separator = InkSeparator()
+    separate_red_fn = getattr(separator, 'separate_red_ink', separator.separate)
+
+    res_clean_b64 = None
+    res_red_b64 = None
+    res_black_b64 = None
+    combined_stats = {
+        "backend": separator.backend,
+        "image_size": list(pil_img.size)
+    }
+
+    if mode == "red":
+        res = separate_red_fn(pil_img, return_pil=True)
+        res_clean_b64 = _pil_to_base64(res["clean_image"])
+        res_red_b64 = _pil_to_base64(res["red_image"])
+        combined_stats.update(res["stats"])
+
+    elif mode == "black":
+        res = separator.separate_black_handwriting(
+            pil_img,
+            block_size=req.block_size,
+            c_thresh=req.c_thresh,
+            gray_printed_max=req.gray_printed_max,
+            gray_handwriting_max=req.gray_handwriting_max,
+            return_pil=True
+        )
+        res_clean_b64 = _pil_to_base64(res["clean_printed_image"])
+        res_black_b64 = _pil_to_base64(res["handwriting_image"])
+        combined_stats.update(res["stats"])
+
+    elif mode == "dual":
+        # 1. 先分离红笔批阅
+        res_red = separate_red_fn(pil_img, return_pil=True)
+        # 2. 在清洗掉红笔的底图上继续分离黑笔手写
+        res_black = separator.separate_black_handwriting(
+            res_red["clean_image"],
+            block_size=req.block_size,
+            c_thresh=req.c_thresh,
+            gray_printed_max=req.gray_printed_max,
+            gray_handwriting_max=req.gray_handwriting_max,
+            return_pil=True
+        )
+        res_clean_b64 = _pil_to_base64(res_black["clean_printed_image"])
+        res_red_b64 = _pil_to_base64(res_red["red_image"])
+        res_black_b64 = _pil_to_base64(res_black["handwriting_image"])
+
+        combined_stats.update({
+            "total_pixels": res_red["stats"]["total_pixels"],
+            "red_pixels": res_red["stats"]["red_pixels"],
+            "red_ratio": res_red["stats"]["red_ratio"],
+            "handwriting_pixels": res_black["stats"]["handwriting_pixels"],
+            "handwriting_ratio": res_black["stats"]["handwriting_ratio"]
+        })
+
+    elapsed_ms = round((time.time() - t0) * 1000, 2)
+
+    return {
+        "success": True,
+        "mode": mode,
+        "processing_time_ms": elapsed_ms,
+        "stats": combined_stats,
+        "clean_image": res_clean_b64,
+        "red_image": res_red_b64,
+        "black_image": res_black_b64
+    }
 
 
 @app.websocket("/ws/tutor")
