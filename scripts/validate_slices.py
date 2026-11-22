@@ -155,6 +155,31 @@ def _semantic_errors(doc, legacy_doc, legacy_sha):
             errs.append("%s: status=%s 与最后一条决策 %s→%s 不一致"
                         % (qid, st, decs[-1]["file"], decs[-1]["set_status"]))
 
+    # 模型标签：必须是 models.json 中的规范 id 或 null（别名只能出现在 model_canonical.json 中）
+    try:
+        with open(os.path.join(DATA, "models.json"), encoding="utf-8") as f:
+            model_ids = {m["id"] for m in json.load(f)["models"]}
+        cp = os.path.join(DATA, "mappings", "model_canonical.json")
+        aliases = _load(cp).get("aliases", {}) if os.path.exists(cp) else {}
+        badm = Counter(x["labels"]["model_id"] for x in items if x["status"] != "retired"
+                       and x["labels"]["model_id"] is not None
+                       and (x["labels"]["model_id"] not in model_ids or x["labels"]["model_id"] in aliases))
+        for mid, n in badm.items():
+            errs.append("模型标签 %s 不是规范 id（%d 条）" % (mid, n))
+    except (OSError, KeyError, ValueError) as e:
+        warns.append("无法读取 models.json 校验模型标签：%s" % e)
+
+    # 技能标签：必须全部是 topics.json 中存在的知识点
+    try:
+        tp = _load(os.path.join(DATA, "topics.json"))
+        tl = tp if isinstance(tp, list) else next(vv for vv in tp.values() if isinstance(vv, list))
+        tids = {t["id"] for t in tl}
+        bads = Counter(k for x in items if x["status"] != "retired" for k in x["labels"]["skills"] if k not in tids)
+        for k, n in bads.items():
+            errs.append("技能 %s 不在 topics.json 中（%d 条）" % (k, n))
+    except (OSError, KeyError, ValueError, StopIteration) as e:
+        warns.append("无法读取 topics.json 校验技能：%s" % e)
+
     # 别名表：覆盖全部退役条目；有替代的必须指向未退役条目
     alias_path = os.path.join(DATA, "slice_id_aliases.json")
     if os.path.exists(alias_path):

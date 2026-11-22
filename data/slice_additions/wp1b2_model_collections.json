@@ -1,0 +1,2364 @@
+{
+ "wp": "WP1b",
+ "title": "专题合集 docx：胡不归 / 阿氏圆 / 瓜豆原理",
+ "generated_by": "scripts/wp1b2_model_collections.py",
+ "sections": {
+  "胡不归-阿氏圆问题-5.31.docx": [
+   {
+    "keyword": "胡不归",
+    "model_id": "model_hu_bu_gui"
+   },
+   {
+    "keyword": "阿氏圆",
+    "model_id": "model_apollonius_circle"
+   }
+  ],
+  "瓜豆原理.docx": [
+   {
+    "keyword": "种直线得直线",
+    "model_id": "model_melon_bean"
+   },
+   {
+    "keyword": "种曲线得曲线",
+    "model_id": "model_melon_bean"
+   },
+   {
+    "keyword": "种圆得圆",
+    "model_id": "model_melon_bean"
+   }
+  ]
+ },
+ "sources": {
+  "瓜豆原理.docx": "5c36ece18f1746e377b825866c670913138b49b31510e49d5a5d54be1ce9a737",
+  "胡不归-阿氏圆问题-5.31.docx": "1e470e6170fa7122a4bda1e3b77b4c53730ccda9d26fe3a3320550d19c2e71c3"
+ },
+ "summary": {
+  "items": 31,
+  "by_model": {
+   "model_melon_bean": 18,
+   "model_hu_bu_gui": 10,
+   "model_apollonius_circle": 3
+  },
+  "manual_review": 5,
+  "brief_answer_only": 13
+ },
+ "manual_review": [
+  {
+   "source_file": "瓜豆原理.docx",
+   "block": "典型例题2-1",
+   "paragraph": 98,
+   "reason": "figure_missing"
+  },
+  {
+   "source_file": "瓜豆原理.docx",
+   "block": "变式训练2-1",
+   "paragraph": 110,
+   "reason": "no_question_in_stem"
+  },
+  {
+   "source_file": "胡不归-阿氏圆问题-5.31.docx",
+   "block": "变式训练1-1",
+   "paragraph": 77,
+   "reason": "no_question_in_stem"
+  },
+  {
+   "source_file": "胡不归-阿氏圆问题-5.31.docx",
+   "block": "中考真题2-0",
+   "paragraph": 179,
+   "reason": "model_ambiguous"
+  },
+  {
+   "source_file": "胡不归-阿氏圆问题-5.31.docx",
+   "block": "中考真题7-0",
+   "paragraph": 261,
+   "reason": "figure_missing"
+  }
+ ],
+ "items": [
+  {
+   "id": "sliced_mc_gd_e1_1",
+   "status": "usable",
+   "issues": [],
+   "title": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分） · 典型例题1-1",
+   "prompt": "![题目配图](figures/mcoll/gd/rId17.png)\n如图，在平面直角坐标系中，A（4,0），B为y轴正半轴上\n一动点，以AB为一边向下作等边△ABC，连接OC，则线段\nOC的最小值为_________.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "【分析】B为主动点，C为从动点；\n方法一：与从动点有关的线段最值，优先转化为与主动点有关的线段最值，将线段OA绕着点A顺时针旋转60°，得到线段O’A，构造全等三角形可实现线段的转化；\n方法二：两动点与定点A连线的夹角为定值（60°），到点A的距离之比为定值1（即CA:BA=1），符合瓜豆原理“定角、定比”的特征，主动点B的轨迹为射线，则从动点C的轨迹也为射线，确定其轨迹后，依据“垂线段最短”求OC得最小值.\n【解答】方法一：如图1，将线段OA绕着点A顺时针旋转60°，得到线段O’A；连接O’B，易证△AO’B≌△AOC，则OC=O’B，即求O’B的最小值；由于O’为定点，点B在y轴正半轴上运动，如图2，由垂线段最短，知O’B⊥y轴时，O’B最小，连接OO’，则\n![题目配图](figures/mcoll/gd/rId18.png)△AOO’为等边三角形，作O’H⊥OA于H，此时O’B=OH=![公式](figures/mcoll/gd/rId20.png)OA=2，即OC的最小值为2.\n![题目配图](figures/mcoll/gd/rId21.png)\n图1\n方法二：如图3，当点B位于原点时，对应的点C位于![公式](figures/mcoll/gd/rId23.png)（2，-2![公式](figures/mcoll/gd/rId25.png)）\n![题目配图](figures/mcoll/gd/rId26.png)处，当点B位于![公式](figures/mcoll/gd/rId28.png)（0，![公式](figures/mcoll/gd/rId30.png)）时，对应的点C位于![公式](figures/mcoll/gd/rId32.png)（0，-![公式](figures/mcoll/gd/rId34.png)）\n处，则点C的运动轨迹为射线![公式](figures/mcoll/gd/rId36.png)，当OC’⊥![公式](figures/mcoll/gd/rId36.png)时，OC’\n最小；易证△![公式](figures/mcoll/gd/rId39.png)≌△![公式](figures/mcoll/gd/rId41.png)，∴∠![公式](figures/mcoll/gd/rId41.png)=∠![公式](figures/mcoll/gd/rId39.png)=60°，\n则∠![公式](figures/mcoll/gd/rId45.png)=60°，∴OC’=![公式](figures/mcoll/gd/rId47.png)=2，即OC的最小值为2.",
+   "figures": [
+    "figures/mcoll/gd/rId17.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 1,
+    "sub_title": "典型例题1-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "6db10420bf708843",
+    "source_paragraphs": [
+     34,
+     59
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_e1_2",
+   "status": "usable",
+   "issues": [],
+   "title": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分） · 典型例题1-2",
+   "prompt": "![题目配图](figures/mcoll/gd/rId50.png)\n如图，正方形 ABCD的边长为4，动点E从A点出发，沿着AB\n边向终点B作无折返运动，连接DE，以DE为边向右上方作正\n方形DEFG，则点E在整个运动过程中，点F经过的路径长为______.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![题目配图](figures/mcoll/gd/rId51.png)【分析】E为主动点，F为从动点，依据正方形的性质，两动点与定点A的连线夹角恒为45°，且始终有DF：DE=![公式](figures/mcoll/gd/rId53.png)，符合瓜豆原理“定角、定比”的特征，故F点的运动轨迹为线段，由临界情况确定该线段的两个端点，结合“共点旋转（手拉手）”相似模型，运用相似比计算该线段长.\n![题目配图](figures/mcoll/gd/rId54.png)【解答】如图1，连接BF、BD和DF，由正方形的性质知![公式](figures/mcoll/gd/rId56.png)=![公式](figures/mcoll/gd/rId58.png),\n∠BDA=∠FDE=45°，则∠ADE=∠BDF，∴△DAE∽△DBF，∴BF=![公式](figures/mcoll/gd/rId60.png)AE，\n当E点位于A点处时，F点位于B点处，当E点位于B点处时，F点的\n位置如图2，则F点的运动轨迹即为图2中的线段BF，BF=![公式](figures/mcoll/gd/rId62.png)AB=4![公式](figures/mcoll/gd/rId64.png)，\n即点F经过的路径长为4![公式](figures/mcoll/gd/rId66.png).\n图2",
+   "figures": [
+    "figures/mcoll/gd/rId50.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 2,
+    "sub_title": "典型例题1-2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "97c619e38030147a",
+    "source_paragraphs": [
+     64,
+     75
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_v1_1",
+   "status": "usable",
+   "issues": [],
+   "title": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分） · 变式训练1-1",
+   "prompt": "![题目配图](figures/mcoll/gd/rId67.png)\n如图，△ABC为等边三角形，AB=4，AD为高，E为直线AD上一动\n点，连接CE并以CE为边向下作等边△CEF，连接DF；则点E在运\n动的过程中，线段DF的最小值为_________.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "1.",
+   "gradable": false,
+   "solution": "【答案】1.",
+   "figures": [
+    "figures/mcoll/gd/rId67.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 1,
+    "sub_title": "变式训练1-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "434e66c382847237",
+    "source_paragraphs": [
+     78,
+     83
+    ],
+    "answer_paragraphs": [
+     286,
+     287
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_v1_2",
+   "status": "usable",
+   "issues": [],
+   "title": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分） · 变式训练1-2",
+   "prompt": "![题目配图](figures/mcoll/gd/rId68.png)（原创）如图，在△ABC中，∠A=105°，∠ABC=30°，AC=![公式](figures/mcoll/gd/rId70.png)，\n动点D从A点出发，沿着AC边向终点C作无折返运动，以BD\n为边向上作△BDE，使∠BDE=∠A，且∠E=45°，则点D运动\n的整个过程中，点E运动的路径长为________；F为直线CE\n上一动点，连接BF，则线段BF的最小值为_______.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "![公式](figures/mcoll/gd/rId168.png)；![公式](figures/mcoll/gd/rId170.png).",
+   "gradable": false,
+   "solution": "【答案】![公式](figures/mcoll/gd/rId168.png)；![公式](figures/mcoll/gd/rId170.png).",
+   "figures": [
+    "figures/mcoll/gd/rId68.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 2,
+    "sub_title": "变式训练1-2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "86e669d481d69582",
+    "source_paragraphs": [
+     83,
+     90
+    ],
+    "answer_paragraphs": [
+     288,
+     289
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_v1_3",
+   "status": "usable",
+   "issues": [],
+   "title": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分） · 变式训练1-3",
+   "prompt": "![题目配图](figures/mcoll/gd/rId71.png)（多种方法）如图，已知AB=12，点C在线段AB上，且AC=4，以AC为一边向上作等边△ACD，再以CD为直角边向右作Rt△DCE，使∠DCE=90°，F为斜边DE的中点，连接DF，随着CE边长的变化，BF长也在改变，则BF长的最小值为_________.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "6.",
+   "gradable": false,
+   "solution": "【答案】6.",
+   "figures": [
+    "figures/mcoll/gd/rId71.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种直线得直线（主动点与从动点的轨迹都是直线或直线上一部分）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 3,
+    "sub_title": "变式训练1-3"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "6cdd0e1c502e8075",
+    "source_paragraphs": [
+     90,
+     96
+    ],
+    "answer_paragraphs": [
+     290,
+     291
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_e3_1",
+   "status": "usable",
+   "issues": [],
+   "title": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧） · 典型例题3-1",
+   "prompt": "![题目配图](figures/mcoll/gd/rId104.png)\n如图，在Rt△ABC中，∠ACB=90°，AC=8，BC=6，点D是以点A为圆心4为半径的圆上一动点，连接BD，点M为BD中点，线段CM长度的最大值为________．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "【分析】方法一：关联三角形法，取AB的中点E，连接EC、EM和AD，放到△CEM中求解CM的范围，三点共线时取最大值；\n方法二：辅助圆法，从动点相关的线段优先转化为主动点相关的线段，将线段BC加倍延长，借助中位线构造出2CM，即求2CM的最大值；\n方法三：符合瓜豆原理基本模型，确定从动点M的轨迹圆，进而求CM的最大值.\n【解答】方法一：如图1，取AB的中点E，连接EC、EM和AD，∵M为BD的中点，∴EM为△BAD的中位线，∴EM=![公式](figures/mcoll/gd/rId106.png)AD=2；∵∠ACB=90°，∴CE=![公式](figures/mcoll/gd/rId106.png)AB=5，CM≤CE+EM，即CM≤7，当且仅当C、E、M共线时（如图2），CM取得最大值7.\n![题目配图](figures/mcoll/gd/rId108.png)![题目配图](figures/mcoll/gd/rId109.png)\n图1\n![题目配图](figures/mcoll/gd/rId110.png)方法二：如图3，延长BC至点F，使CF=BC，则F为定点，连接DF，则CM为△BDF的中位线，∴FD=2CM，当FD最大时，CM最大；如图4，连接FA并延长，与⊙A交于点D，此时FD最大，易知AF=AB=10，则此时FD=14，对应CM的最大值即为7.\n![题目配图](figures/mcoll/gd/rId111.png)\n图3\n方法三：主动点D、从动点M与定点B符合“定角（0°）、定比”特征，因而点M的轨迹为圆；如图5，连接AD，∵M为BD的中点，∴取AB得中点E，连接EM，可知E为定点且EM=![公式](figures/mcoll/gd/rId113.png)AD=2，根据圆的定义知，点M的轨迹为以E为圆心，2为半径的圆；如图6，∵C为⊙E外一定点，∴连接CE并延长，与⊙E交于点M，此时CM最大，此时CM=CE+EM=7.\n![题目配图](figures/mcoll/gd/rId114.png)![题目配图](figures/mcoll/gd/rId115.png)\n图5",
+   "figures": [
+    "figures/mcoll/gd/rId104.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 1,
+    "sub_title": "典型例题3-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "6b565ac72c9d971d",
+    "source_paragraphs": [
+     146,
+     185
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_e3_2",
+   "status": "usable",
+   "issues": [],
+   "title": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧） · 典型例题3-2",
+   "prompt": "![题目配图](figures/mcoll/gd/rId116.png)\n（改编）如图，△ABC中，AB=3，AC=2，以BC为斜边作等腰Rt△BCD（与△ABC分布在直线BC的两侧），连接AD，则线段AD的最大值为___________.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "【分析】方法一：∵△BCD为等腰直角三角形，∴以AB为斜边向下作等腰直角三角形，与△BCD构成“共点旋转（手拉手）”模型，伴随产生一组相似三角形，用“关联三角形”法求出AD的最大值.\n方法二：不妨固定AB边，则主动点C在以A为圆心，2为半径的一段圆弧上运动，它与从动点D、定点B符合“定角、定比”特征，借助模型确定D点的轨迹圆弧，求出AD的最大值.\n![题目配图](figures/mcoll/gd/rId117.png)![题目配图](figures/mcoll/gd/rId118.png)【解答】方法一:如图1，以AB为斜边向下作等腰Rt△BAE，连接DE，则△BAE∽△BCD，从而易证△BAC∽△BED，∴![公式](figures/mcoll/gd/rId120.png)，∴DE=![公式](figures/mcoll/gd/rId122.png)=![公式](figures/mcoll/gd/rId124.png)，又AE=![公式](figures/mcoll/gd/rId126.png)，∴AD≤AE+DE，即AD≤![公式](figures/mcoll/gd/rId128.png)，如图2，当且仅当A、E、D三点共线时，AD取得最大值，最大值为![公式](figures/mcoll/gd/rId128.png).\n图1\n![题目配图](figures/mcoll/gd/rId130.png)方法二：如图3，假定AB边固定，则主动点C在半圆（不包括端点G、H）上运动，从动点D可看作由主动点C绕着点B顺时针旋转45°，且到点B的距离缩至![公式](figures/mcoll/gd/rId132.png)倍而来，则将主动圆心A按照相同的操作可得到从动圆心F，从动圆的半径缩小至主动圆半径的![公式](figures/mcoll/gd/rId132.png)（即构造△BDF∽△BCA，与构造“手拉手”模型本质相同），D点在如图所示的半圆（不包括端点I、J）上运动，A为⊙F外一定点，∴当A、F、D共线时，AD最大，最大值为AF+DF=![公式](figures/mcoll/gd/rId128.png).",
+   "figures": [
+    "figures/mcoll/gd/rId116.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 2,
+    "sub_title": "典型例题3-2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "facb4c8235d90cad",
+    "source_paragraphs": [
+     188,
+     212
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_v3_1",
+   "status": "usable",
+   "issues": [],
+   "title": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧） · 变式训练3-1",
+   "prompt": "![题目配图](figures/mcoll/gd/rId137.png)如图，一次函数y＝2x与反比例函数y＝![公式](figures/mcoll/gd/rId139.png)（k＞0）的图象交于A，B两点，点P在以C（﹣2，0）为圆心，1为半径的⊙C上，连接AP，Q是AP的中点，连接OQ，已知OQ长的最大值为![公式](figures/mcoll/gd/rId141.png)，则k的值为______；BQ的最大值为________.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "![公式](figures/mcoll/gd/rId174.png)，![公式](figures/mcoll/gd/rId176.png).",
+   "gradable": false,
+   "solution": "【答案】![公式](figures/mcoll/gd/rId174.png)，![公式](figures/mcoll/gd/rId176.png).",
+   "figures": [
+    "figures/mcoll/gd/rId137.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 1,
+    "sub_title": "变式训练3-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "d7478f63b8a4d949",
+    "source_paragraphs": [
+     217,
+     221
+    ],
+    "answer_paragraphs": [
+     294,
+     295
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_v3_2",
+   "status": "usable",
+   "issues": [],
+   "title": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧） · 变式训练3-2",
+   "prompt": "![题目配图](figures/mcoll/gd/rId142.png)\n（原创）如图，在平面直角坐标系中，圆心在x轴正半轴上的⊙M交x轴的负半轴于点A（-1,0），交y轴正半轴于点B（0，![公式](figures/mcoll/gd/rId144.png)），交y轴负半轴于点C，动点P从点B出发，沿着⊙M顺时针向终点C做无折返运动，D（-2,0），在点P运动过程中，连接DP，Q为线段DP上一点且始终满足PQ=2DQ，则在整个运动过程中，点Q经过的路径长为_______；线段DQ扫过的区域面积为________.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "![公式](figures/mcoll/gd/rId178.png)；![公式](figures/mcoll/gd/rId180.png).",
+   "gradable": false,
+   "solution": "【答案】![公式](figures/mcoll/gd/rId178.png)；![公式](figures/mcoll/gd/rId180.png).",
+   "figures": [
+    "figures/mcoll/gd/rId142.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 2,
+    "sub_title": "变式训练3-2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "d685d77235a782a4",
+    "source_paragraphs": [
+     221,
+     229
+    ],
+    "answer_paragraphs": [
+     296,
+     297
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_v3_3",
+   "status": "usable",
+   "issues": [],
+   "title": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧） · 变式训练3-3",
+   "prompt": "![题目配图](figures/mcoll/gd/rId145.png)\n（原创）如图，在平面直角坐标系中，A（2,0），B（-1,0），以OA为直径的圆上有两个动点C、D，连接BC，并以BC为直角边向逆时针方向作Rt△BCE，使∠CBE=90°，\n∠BEC=30°，连接CD、ED和BD，则C、D两点的位置在变化的过程中，△BCE面积的最大值与最小值之差为_______；线段DE的最小值为_________；当∠EBD最大时，线段BE和CD的数量关系是_____________.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "4![公式](figures/mcoll/gd/rId182.png)；3-![公式](figures/mcoll/gd/rId184.png)；BE=![公式](figures/mcoll/gd/rId186.png)CD.",
+   "gradable": false,
+   "solution": "【答案】4![公式](figures/mcoll/gd/rId182.png)；3-![公式](figures/mcoll/gd/rId184.png)；BE=![公式](figures/mcoll/gd/rId186.png)CD.",
+   "figures": [
+    "figures/mcoll/gd/rId145.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "种圆得圆（主动点与从动点的轨迹都是圆或圆弧）",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 3,
+    "sub_title": "变式训练3-3"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "671e0a7c9604cfaf",
+    "source_paragraphs": [
+     229,
+     234
+    ],
+    "answer_paragraphs": [
+     298,
+     299
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_z1",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题1",
+   "prompt": "![题目配图](figures/mcoll/gd/rId146.png)如图，点A是双曲线y=-![公式](figures/mcoll/gd/rId148.png)在第二象限分支上的一个动点，连接AO并延长交另一分支于点B，以AB为底作等腰△ABC，且∠ACB=120°，点C在第一象限，随着点A的运动，点C的位置也不断变化，但点C始终在双曲线y=![公式](figures/mcoll/gd/rId150.png)上运动，则k的值为（   ）\nA.1         B.2         C.3        D.4",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "B",
+   "answer_raw": "B",
+   "gradable": false,
+   "solution": "【答案】B",
+   "figures": [
+    "figures/mcoll/gd/rId146.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 1,
+    "sub_title": "中考真题1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "00a6f013923ecc11",
+    "source_paragraphs": [
+     236,
+     248
+    ],
+    "answer_paragraphs": [
+     300,
+     301
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_z2",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题2",
+   "prompt": "如图，抛物线y＝![公式](figures/mcoll/gd/rId151.png)x^{2}﹣4与x轴交于A、B两点，P是以点C（0，3）为圆心，2为半径的圆上的动点，Q是线段PA的中点，连结OQ．则线段OQ的最大值是（　　）\n![题目配图](figures/mcoll/gd/rId152.png)\nA．3 B．![公式](figures/mcoll/gd/rId153.png) C．![公式](figures/mcoll/gd/rId154.png) D．4",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "![公式](figures/mcoll/gd/rId153.png)"
+    },
+    {
+     "key": "C",
+     "text": "![公式](figures/mcoll/gd/rId154.png)"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "C",
+   "answer_raw": "C",
+   "gradable": false,
+   "solution": "【答案】C",
+   "figures": [
+    "figures/mcoll/gd/rId152.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 2,
+    "sub_index": 1,
+    "sub_title": "中考真题2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "3ee1e89c012ac316",
+    "source_paragraphs": [
+     248,
+     251
+    ],
+    "answer_paragraphs": [
+     301,
+     302
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_z3",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题3",
+   "prompt": "如图，在矩形ABCD中，AB＝4，∠DCA＝30°，点F是对角线AC上的一个动点，连接DF，以DF为斜边作∠DFE＝30°的直角三角形DEF，使点E和点A位于DF两侧，点F从点A到点C的运动过程中，点E的运动路径长是　　　　　．\n![题目配图](figures/mcoll/gd/rId155.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "![公式](figures/mcoll/gd/rId188.png)",
+   "gradable": false,
+   "solution": "【答案】![公式](figures/mcoll/gd/rId188.png)",
+   "figures": [
+    "figures/mcoll/gd/rId155.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 1,
+    "sub_title": "中考真题3"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "01af44eba95572e6",
+    "source_paragraphs": [
+     251,
+     254
+    ],
+    "answer_paragraphs": [
+     302,
+     303
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_z4",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题4",
+   "prompt": "如图，矩形ABCD中，AB＝4，AD＝2，E为AB的中点，F为EC上一动点，P为DF中点，连接PB，则PB的最小值是（　　）\n![题目配图](figures/mcoll/gd/rId156.png)\nA．2 B．4 C．![公式](figures/mcoll/gd/rId157.png) D．![公式](figures/mcoll/gd/rId158.png)",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "![公式](figures/mcoll/gd/rId157.png)"
+    },
+    {
+     "key": "D",
+     "text": "![公式](figures/mcoll/gd/rId158.png)"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "D",
+   "answer_raw": "D",
+   "gradable": false,
+   "solution": "【答案】D",
+   "figures": [
+    "figures/mcoll/gd/rId156.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 4,
+    "sub_index": 1,
+    "sub_title": "中考真题4"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "d1a0f636cecddeaa",
+    "source_paragraphs": [
+     254,
+     258
+    ],
+    "answer_paragraphs": [
+     303,
+     304
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_z5",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题5",
+   "prompt": "如图，在等腰Rt△ABC中，AC=BC=2![公式](figures/mcoll/gd/rId160.png)，点P在以斜边AB为直径的半圆上，M为PC的中点，当点P沿着半圆从点A运动到点B时，点M运动的路径长为　　　　．\n![题目配图](figures/mcoll/gd/rId161.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "π",
+   "gradable": false,
+   "solution": "【答案】π",
+   "figures": [
+    "figures/mcoll/gd/rId161.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 5,
+    "sub_index": 1,
+    "sub_title": "中考真题5"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "2ac6c59b56916adb",
+    "source_paragraphs": [
+     258,
+     267
+    ],
+    "answer_paragraphs": [
+     304,
+     305
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_z6",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题6",
+   "prompt": "如图，在矩形ABCD中，AB＝![公式](figures/mcoll/gd/rId162.png)，AD＝3，点P是AD边上的一个动点，连接BP，作点A关于直线BP的对称点A_{1}，连接A_{1}C，设A_{1}C的中点为Q，当点P从点A出发，沿边AD运动到点D时停止运动，点Q的运动路径长为　　　　．\n![题目配图](figures/mcoll/gd/rId163.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "![公式](figures/mcoll/gd/rId190.png)π",
+   "gradable": false,
+   "solution": "【答案】![公式](figures/mcoll/gd/rId190.png)π",
+   "figures": [
+    "figures/mcoll/gd/rId163.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 6,
+    "sub_index": 1,
+    "sub_title": "中考真题6"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "e6d9e2dd685ad817",
+    "source_paragraphs": [
+     267,
+     272
+    ],
+    "answer_paragraphs": [
+     305,
+     306
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_z7",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题7",
+   "prompt": "如图，正方形ABCD的边长为4，E为BC上一点，且BE＝1，F为AB边上的一个动点，连接EF，以EF为边向右侧作等边△EFG，连接CG，则CG的最小值为　　　　．\n![题目配图](figures/mcoll/gd/rId164.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "![公式](figures/mcoll/gd/rId192.png)",
+   "gradable": false,
+   "solution": "【答案】![公式](figures/mcoll/gd/rId192.png)",
+   "figures": [
+    "figures/mcoll/gd/rId164.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 7,
+    "sub_index": 1,
+    "sub_title": "中考真题7"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "5bb319b96519f404",
+    "source_paragraphs": [
+     272,
+     276
+    ],
+    "answer_paragraphs": [
+     306,
+     307
+    ],
+    "solution_source": "answer_key_brief"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_gd_z8",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题8",
+   "prompt": "如图，正方形ABCD中，AB=2![公式](figures/mcoll/gd/rId165.png)，O是BC边的中点，点E是正方形内一动点，OE=2，连接DE，将线段DE绕点D逆时针旋转90°得DF，连接AE，CF．\n![题目配图](figures/mcoll/gd/rId166.png)\n（1）求证：AE=CF；\n（2）若A，E，O三点共线，连接OF，求线段OF的长．\n（3）求线段OF长的最小值．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "![题目配图](figures/mcoll/gd/rId193.png)（1）证明：如图1，由题意知：∠EDF=90°，ED=DF，",
+   "gradable": false,
+   "solution": "【答案】![题目配图](figures/mcoll/gd/rId193.png)（1）证明：如图1，由题意知：∠EDF=90°，ED=DF，\n∵四边形ABCD是正方形，∴∠ADC=90°，AD=CD，∴∠ADC=∠EDF，\n即∠ADE+∠EDC=∠EDC+∠CDF，∴∠ADE=∠CDF，在△ADE和△DCF中，\n∵![公式](figures/mcoll/gd/rId194.png)，\n∴△ADE≌△DCF，∴AE=CF；\n（2）如图2，过F作OC的垂线，交BC的延长线于P，\n![题目配图](figures/mcoll/gd/rId195.png)∵O是BC的中点，且AB=BC=2![公式](figures/mcoll/gd/rId196.png)，∵A，E，O三点共线，∴OB=![公式](figures/mcoll/gd/rId196.png)，\n由勾股定理得：AO=5，∵OE=2，∴AE=5﹣2=3，由（1）知△ADE≌△DCF，\n∴∠DAE=∠DCF，CF=AE=3，∵∠BAD=∠DCP，∴∠OAB=∠PCF，\n∵∠ABO=∠P=90°，∴△ABO∽△CPF，∴![公式](figures/mcoll/gd/rId197.png)=![公式](figures/mcoll/gd/rId198.png)=2，\n∴CP=2PF，设PF=x，则CP=2x，由勾股定理得：3^{2}=x^{2}+（2x）^{2}，\nx=![公式](figures/mcoll/gd/rId199.png)或﹣![公式](figures/mcoll/gd/rId199.png)（舍去），∴FP=![公式](figures/mcoll/gd/rId199.png)，OP=![公式](figures/mcoll/gd/rId200.png)+![公式](figures/mcoll/gd/rId201.png)=![公式](figures/mcoll/gd/rId202.png)，\n由勾股定理得：OF=![公式](figures/mcoll/gd/rId203.png)=![公式](figures/mcoll/gd/rId204.png)，\n（3）方法一：如图3，由于OE=2，所以E点可以看作是以O为圆心，2为半径的半圆上运![题目配图](figures/mcoll/gd/rId205.png)动，延长BA到P点，使得AP=OC，连接PE，\n∵AE=CF，∠PAE=∠OCF，∴△PAE≌△OCF，\n∴PE=OF，当PE最小时，为O、E、P三点共线，\nOP=![公式](figures/mcoll/gd/rId206.png)=![公式](figures/mcoll/gd/rId207.png)=5![公式](figures/mcoll/gd/rId208.png)，\n∴PE=OF=OP﹣OE=5![公式](figures/mcoll/gd/rId208.png)﹣2，∴OF的最小值是5![公式](figures/mcoll/gd/rId208.png)﹣2．\n![题目配图](figures/mcoll/gd/rId209.png)方法二：如图4，连接OD，将△ODE绕点D逆时针旋转90°得到△IDF，连接OI、OF，\n在Rt△OCD中，OD=![公式](figures/mcoll/gd/rId211.png)=5，\n在Rt△ODI中，OI=![公式](figures/mcoll/gd/rId213.png)=5![公式](figures/mcoll/gd/rId215.png)，∵OF≥OI-FI，而\nFI=OE=2，∴OF≥5![公式](figures/mcoll/gd/rId215.png)-2，即OF的最小值是5![公式](figures/mcoll/gd/rId208.png)﹣2．",
+   "figures": [
+    "figures/mcoll/gd/rId166.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_melon_bean",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "瓜豆原理.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "gd",
+    "topic_name": "瓜豆原理",
+    "chapter": null,
+    "page": null,
+    "mother_index": 8,
+    "sub_index": 1,
+    "sub_title": "中考真题8"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "2e9ebf432b2e5c68",
+    "source_paragraphs": [
+     276,
+     284
+    ],
+    "answer_paragraphs": [
+     307,
+     332
+    ],
+    "solution_source": "answer_key"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_e1_1",
+   "status": "usable",
+   "issues": [],
+   "title": "胡不归问题 · 典型例题1-1",
+   "prompt": "（1）如图1，直线y=x-3与x轴交于点A，与y轴交于点B，点P为x轴上一动点，连接PB，当P点坐标为_________时，![公式](figures/mcoll/hbg/rId33.png)PA+PB取得最小值，最小值为__________；\n![题目配图](figures/mcoll/hbg/rId34.png)  （2）如图2，直线y=3x+3与x轴交于点A，与y轴交于点B，点P为y轴上一动点，连接PA，当P点坐标为________时，2PA+$\\sqrt{2}$PB取得最小值，最小值为_________.\n![题目配图](figures/mcoll/hbg/rId35.png)\n图1",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "【分析】（1）根据模型构造出![公式](figures/mcoll/hbg/rId37.png)PA找出P点，借助含30°角的直角三角形解出OP长和BH长，从而求出P点坐标和![公式](figures/mcoll/hbg/rId37.png)PA+PB的最小值；\n![题目配图](figures/mcoll/hbg/rId39.png)        （2）2PA+$\\sqrt{2}$PB=2（PA+![公式](figures/mcoll/hbg/rId41.png)PB），与（1）类似的方法求解.\n【解答】（1）如图，过点A作射线AC，与y轴正半轴交于点\n使∠OAC=30°，过点B作BH⊥AC于H，交x\n轴于P，则PH=![公式](figures/mcoll/hbg/rId43.png)PA，此时$\\frac{1}{2}$ PA+PB取得最小\n值，即为BH长；已知∠OBP=30°，\n∴OP=![公式](figures/mcoll/hbg/rId45.png)=![公式](figures/mcoll/hbg/rId47.png),则P（![公式](figures/mcoll/hbg/rId47.png)，0）\n又OC=![公式](figures/mcoll/hbg/rId50.png)=![公式](figures/mcoll/hbg/rId47.png)，∴BC=3+![公式](figures/mcoll/hbg/rId47.png)，\n![题目配图](figures/mcoll/hbg/rId53.png)∴BH=![公式](figures/mcoll/hbg/rId55.png)BC=![公式](figures/mcoll/hbg/rId57.png)，\n即$\\frac{1}{2}$ PA+PB的最小值为![公式](figures/mcoll/hbg/rId57.png)；\n（2）如图，过点B作射线BC，与x轴的正半轴交于\n点C，使∠OBC=45°，过点A作AH⊥BC于H，交\ny轴于点P，此时2PA+$\\sqrt{2}$PB取得最小值，\n∵∠BCO=45°，∴AH=$\\frac{\\sqrt{2}}{2}$AC=2$\\sqrt{2}，$\n∴2PA+$\\sqrt{2}$PB=2AH=4$\\sqrt{2}，$又OP=OA=1，∴P（0，1）；即当P点坐标（0，1）\n时，2PA+$\\sqrt{2}$PB取得最小值4![公式](figures/mcoll/hbg/rId60.png).",
+   "figures": [
+    "figures/mcoll/hbg/rId34.png",
+    "figures/mcoll/hbg/rId35.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "胡不归问题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 1,
+    "sub_title": "典型例题1-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "5155e6cca634f2e2",
+    "source_paragraphs": [
+     29,
+     60
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_e1_2",
+   "status": "usable",
+   "issues": [],
+   "title": "胡不归问题 · 典型例题1-2",
+   "prompt": "如图，P为正方形ABCD对角线BD上一动点，AB＝2，则AP＋BP＋CP\n的最小值为（   ）\nA．![公式](figures/mcoll/hbg/rId63.png)＋![公式](figures/mcoll/hbg/rId65.png)        B．![公式](figures/mcoll/hbg/rId63.png)＋![公式](figures/mcoll/hbg/rId68.png)        C．4           D．3![公式](figures/mcoll/hbg/rId63.png)\n![题目配图](figures/mcoll/hbg/rId72.png)",
+   "options": [
+    {
+     "key": "A",
+     "text": "![公式](figures/mcoll/hbg/rId63.png)＋![公式](figures/mcoll/hbg/rId65.png)"
+    },
+    {
+     "key": "B",
+     "text": "![公式](figures/mcoll/hbg/rId63.png)＋![公式](figures/mcoll/hbg/rId68.png)"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "3![公式](figures/mcoll/hbg/rId63.png)"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "B",
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "【分析】由于AP=CP，AP＋BP＋CP=2AP+BP=2（PA+![公式](figures/mcoll/hbg/rId71.png)PB），从而转化为胡不归模型，结合特殊直角三角形和等面积法可解出该最小值.\n【解答】∵正方形ABCD为轴对称图形，∴AP=PC，\n∴AP+BP+CP=2AP+BP=2（PA+![公式](figures/mcoll/hbg/rId71.png)PB），∴即求PA+![公式](figures/mcoll/hbg/rId71.png)PB的最小\n值，连接AE，作∠DBE=30°，交AC于E，过A作AF⊥BE，\n垂足为F，在Rt△PBF中，∵∠PBF=30° ，∴PF=![公式](figures/mcoll/hbg/rId76.png)PB，\n∴PA+![公式](figures/mcoll/hbg/rId71.png)PB的最小值即为AF长，易得∠PAO=30°，\n∴OP=![公式](figures/mcoll/hbg/rId79.png)=![公式](figures/mcoll/hbg/rId81.png)，AP=2OP=![公式](figures/mcoll/hbg/rId83.png)，BP=OB-OP=![公式](figures/mcoll/hbg/rId85.png)-![公式](figures/mcoll/hbg/rId81.png)，       ∴PF=![公式](figures/mcoll/hbg/rId76.png)BP=![公式](figures/mcoll/hbg/rId89.png)-![公式](figures/mcoll/hbg/rId91.png)，∴AP+PF=![公式](figures/mcoll/hbg/rId93.png)，AP+BP+CP的最小值为![公式](figures/mcoll/hbg/rId63.png)＋![公式](figures/mcoll/hbg/rId68.png) ，故选B.",
+   "figures": [
+    "figures/mcoll/hbg/rId72.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "胡不归问题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 2,
+    "sub_title": "典型例题1-2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "9599bfbc2e6f9239",
+    "source_paragraphs": [
+     63,
+     74
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "figure_relocated_from_solution": true
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_v1_2",
+   "status": "usable",
+   "issues": [],
+   "title": "胡不归问题 · 变式训练1-2",
+   "prompt": "如图，菱形ABCD的对角线AC上有一动点P，BC＝6，∠ABC＝150°，则线段\nAP＋BP＋PD的最小值为___________\n![题目配图](figures/mcoll/hbg/rId97.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "6$\\sqrt{2}$.提示：PA+PB+PD=PA+2PB=2($\\frac{1}{2}$PA+PB)",
+   "gradable": false,
+   "solution": "【答案】6$\\sqrt{2}$.提示：PA+PB+PD=PA+2PB=2($\\frac{1}{2}$PA+PB)",
+   "figures": [
+    "figures/mcoll/hbg/rId97.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "胡不归问题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 2,
+    "sub_title": "变式训练1-2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "460dd7f9a5a64560",
+    "source_paragraphs": [
+     84,
+     94
+    ],
+    "answer_paragraphs": [
+     286,
+     287
+    ],
+    "solution_source": "answer_key"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_e2_1",
+   "status": "usable",
+   "issues": [],
+   "title": "胡不归问题 · 典型例题2-1",
+   "prompt": "如图，△ABC在直角坐标系中，AB=AC，A（0，![公式](figures/mcoll/hbg/rId101.png)），   C（1，0），D为射线AO上一点，一动点P从A出发，运动路径为线段AD、DC，点P在AD上的运动速度是在CD上的3倍，要使整个运动时间最少，则点D的坐标应为_______\n![题目配图](figures/mcoll/hbg/rId102.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "【分析】设CD上速度为v，AD上速度为3v，则全程时间t=![公式](figures/mcoll/hbg/rId104.png)=![公式](figures/mcoll/hbg/rId106.png)，当![公式](figures/mcoll/hbg/rId108.png)AD+CD最小时，总时间最少；分析条件知CO=![公式](figures/mcoll/hbg/rId108.png)AC，过点D作DH⊥AC于H，构造△ADH和△ACO相似，则DH=![公式](figures/mcoll/hbg/rId108.png)AD，又CD=BD，则需DH+BD最小，此时B、D、H共线且BH⊥AC，借助相似易得点D坐标.\n【解答】如图，作DH⊥AC于点H，交AO于D，此时整个运动时\n间最少，易证△BOD∽△AOC，则![公式](figures/mcoll/hbg/rId112.png)=![公式](figures/mcoll/hbg/rId114.png)，\n∴OD=![公式](figures/mcoll/hbg/rId114.png)OC=![公式](figures/mcoll/hbg/rId117.png)，∴D（0，![公式](figures/mcoll/hbg/rId117.png)）",
+   "figures": [
+    "figures/mcoll/hbg/rId102.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "胡不归问题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 2,
+    "sub_index": 1,
+    "sub_title": "典型例题2-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "7fdfb4f720daaa1d",
+    "source_paragraphs": [
+     95,
+     101
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "figure_relocated_from_solution": true
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_v2_1",
+   "status": "usable",
+   "issues": [],
+   "title": "胡不归问题 · 变式训练2-1",
+   "prompt": "如图，抛物线y=﹣![公式](figures/mcoll/hbg/rId119.png)x^{2}+![公式](figures/mcoll/hbg/rId120.png)x+3与x轴交于点A，点B，与y轴交于点C，点D与点C关于x轴对称，点P是x轴上的一个动点，设点P的坐标为（m，0），过点P作x轴的垂线l交抛物线于点Q．\n（1）求直线BD的解析式；\n（2）当点P在线段OB上运动时，直线l交BD于点M，当△DQB面积最大时，在x轴上找一点E，使QE+![公式](figures/mcoll/hbg/rId121.png)EB的值最小，求E的坐标和最小值．\n![题目配图](figures/mcoll/hbg/rId122.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "解：（1）当y=0时，-![公式](figures/mcoll/hbg/rId179.png)x^{2}+![公式](figures/mcoll/hbg/rId181.png)x+3=0，解得x_{1}=6，x_{2}=﹣1，∴A（﹣1，0）、B（6，0），当x=0时，y=3，则C（0，3）．∵点 D 与点 C 关于 x 轴对称，∴点D为（0，﹣3）．设直线BD的解析式为y=kx+b，将D（0，﹣3）和B（6，0）分别代入得![公式](figures/mcoll/hbg/rId183.png)，解得：k=![公式](figures/mcoll/hbg/rId185.png)，b=﹣3，                           ∴直线BD的解析式为y=![公式](figures/mcoll/hbg/rId185.png)x﹣3．",
+   "gradable": false,
+   "solution": "【答案】解：（1）当y=0时，-![公式](figures/mcoll/hbg/rId179.png)x^{2}+![公式](figures/mcoll/hbg/rId181.png)x+3=0，解得x_{1}=6，x_{2}=﹣1，∴A（﹣1，0）、B（6，0），当x=0时，y=3，则C（0，3）．∵点 D 与点 C 关于 x 轴对称，∴点D为（0，﹣3）．设直线BD的解析式为y=kx+b，将D（0，﹣3）和B（6，0）分别代入得![公式](figures/mcoll/hbg/rId183.png)，解得：k=![公式](figures/mcoll/hbg/rId185.png)，b=﹣3，                           ∴直线BD的解析式为y=![公式](figures/mcoll/hbg/rId185.png)x﹣3．\n（2）设P（m，0），则Q（m，-![公式](figures/mcoll/hbg/rId179.png)m^{2}+![公式](figures/mcoll/hbg/rId181.png)m+3）          M（m，![公式](figures/mcoll/hbg/rId179.png)m﹣3）．△QBD的面积=![公式](figures/mcoll/hbg/rId179.png)QM•QB=      ![公式](figures/mcoll/hbg/rId179.png)×6（-![公式](figures/mcoll/hbg/rId179.png)m^{2}+![公式](figures/mcoll/hbg/rId181.png)m+3﹣![公式](figures/mcoll/hbg/rId179.png)m+3）=﹣![公式](figures/mcoll/hbg/rId196.png)（m﹣2）^{2}+24，∴当m=2时，△QBD的面积有最大值，此时Q（2，6）．如图1所示：过点E作EF⊥BD，垂足为F．\n![题目配图](figures/mcoll/hbg/rId197.png)\n在Rt△OBD中，OB=6，OD=3，则BD=3![公式](figures/mcoll/hbg/rId199.png)，\n∴tan∠EBF=tan∠OBD=![公式](figures/mcoll/hbg/rId201.png)．\n∴EF=![公式](figures/mcoll/hbg/rId203.png)BE．∴QE+![公式](figures/mcoll/hbg/rId203.png)EB=QE+EF．∴当点Q、E、F在一条直线上时，QE+![公式](figures/mcoll/hbg/rId203.png)EB有最小值．\n过点Q作QF′⊥BC，垂足为F′，QF′交OB与点E′．设QF′的解析式为y=﹣2x+b，将点Q的坐标代入得：﹣4+b=6，解得b=10，\n∴QF′的解析式为y=﹣2x+10．与y=![公式](figures/mcoll/hbg/rId185.png)x﹣3联立解得F（![公式](figures/mcoll/hbg/rId208.png)，-![公式](figures/mcoll/hbg/rId210.png)），当y=0时，x=5，\n∴点E′的坐标为（5，0）．即点E的坐标为（5，0）时QE+![公式](figures/mcoll/hbg/rId203.png)EB有最小值．最小值=QF=![公式](figures/mcoll/hbg/rId213.png)．",
+   "figures": [
+    "figures/mcoll/hbg/rId122.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "胡不归问题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 2,
+    "sub_index": 1,
+    "sub_title": "变式训练2-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "272a5c2d5acc133b",
+    "source_paragraphs": [
+     108,
+     118
+    ],
+    "answer_paragraphs": [
+     288,
+     298
+    ],
+    "solution_source": "answer_key"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_e3_1",
+   "status": "usable",
+   "issues": [],
+   "title": "阿氏圆问题 · 典型例题3-1",
+   "prompt": "如图，Rt△ABC中，∠ACB=90°，AC=3，BC=4，D为直角边AC上一\n点，且CD=2，将CD绕着点C顺时针旋转α（0＜α＜90°），D'为\n点D的对应点，连接AD'和BD'，则AD'+![公式](figures/mcoll/hbg/rId125.png)BD'的最小值是________.\n![题目配图](figures/mcoll/hbg/rId126.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "【分析】D'在以C为圆心，半径为2的圆弧上运动，△CD'B中，CD'=![公式](figures/mcoll/hbg/rId128.png)BC，据此在CB上截取CF=![公式](figures/mcoll/hbg/rId128.png)CD'=1，构造△CFD'∽△CD'B，将![公式](figures/mcoll/hbg/rId125.png)BD'转化为D'F，即求AD'+D'F的最小值，A、D'、F共线时其值最小，由勾股定理易求该值.\n【解答】在线段CB上截取CF=![公式](figures/mcoll/hbg/rId128.png)CD'=1，∴![公式](figures/mcoll/hbg/rId133.png)，又\n∵∠FCD'=∠D'CB，\n∴△CFD'∽△CD'B，∴![公式](figures/mcoll/hbg/rId135.png),即D'F=![公式](figures/mcoll/hbg/rId125.png)BD'，要使\nAD'+![公式](figures/mcoll/hbg/rId125.png)BD'最小，则需AD'+D'F最小，此时A、D'、F\n三点共线，AD'+D'F的最小值即为AF长，在Rt△ACF中，\nAF=![公式](figures/mcoll/hbg/rId139.png)=![公式](figures/mcoll/hbg/rId141.png)=![公式](figures/mcoll/hbg/rId143.png)，\n即AD'+![公式](figures/mcoll/hbg/rId125.png)BD'的最小值是![公式](figures/mcoll/hbg/rId143.png).",
+   "figures": [
+    "figures/mcoll/hbg/rId126.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "阿氏圆问题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 1,
+    "sub_title": "典型例题3-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "55cfe83737992563",
+    "source_paragraphs": [
+     122,
+     136
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "figure_relocated_from_solution": true
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_v3_1",
+   "status": "usable",
+   "issues": [],
+   "title": "阿氏圆问题 · 变式训练3-1",
+   "prompt": "如图1，抛物线y=ax^{2}﹣6ax+6（a≠0）与x轴交于点A（8，0），与y轴交于点B，在x轴上有一动点E（m，0）（0＜m＜8），过点E作x轴的垂线交直线AB于点N，交抛物线于点P，过点P作PM⊥AB于点M．\n![题目配图](figures/mcoll/hbg/rId146.png)\n（1）分别求出直线AB和抛物线的函数表达式．\n（2）设△PMN的面积为S_{1}，△AEN的面积为S_{2}，若S_{1}：S_{2}=36：25，求m的值．\n（3）如图2，在（2）条件下，将线段OE绕点O逆时针旋转得到OE′，旋转角为α（0°＜α＜90°），连接E′A、E′B．\n①在x轴上找一点Q，使△OQE′∽△OE′A，求出Q点坐标．②求BE′+![公式](figures/mcoll/hbg/rId147.png)AE′的最小值.",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "解：（1）把点A（8，0）代入抛物线y=ax^{2}﹣6ax+6，得64a﹣48a+6=0，∴a=﹣![公式](figures/mcoll/hbg/rId215.png)，      ∴y=﹣![公式](figures/mcoll/hbg/rId215.png)x^{2}+![公式](figures/mcoll/hbg/rId218.png)x+6与y轴交点，令x=0，得y=6，∴B（0，6）．设AB为y=kx+b，将A（8，0），B（0，6）代入得，              ∴![公式](figures/mcoll/hbg/rId220.png)，解得：![公式](figures/mcoll/hbg/rId222.png)，∴直线AB的解析式为y=﹣![公式](figures/mcoll/hbg/rId224.png)x+6，              （2）∵E（m，0），∴N（m，﹣![公式](figures/mcoll/hbg/rId224.png)m+6），    P（m，﹣![公式](figures/mcoll/hbg/rId215.png)m^{2}+![公式](figures/mcoll/hbg/rId228.png)m+6）．∵PE∥OB，         ∴△ANE∽△ABO，∴![公式](figures/mcoll/hbg/rId230.png)，           ∴![公式](figures/mcoll/hbg/rId232.png)，解得：AN=![公式](figures/mcoll/hbg/rId234.png)，       ∵PM⊥AB，∴∠PMN=∠NEA=90°．又∵∠PNM=∠ANE，∴△NMP∽△NEA．∵![公式](figures/mcoll/hbg/rId236.png)，     ∴![公式](figures/mcoll/hbg/rId238.png)，∴PM=![公式](figures/mcoll/hbg/rId240.png)AN==12﹣![公式](figures/mcoll/hbg/rId242.png)m．又      ∵PM=﹣![公式](figures/mcoll/hbg/rId244.png)m^{2}+![公式](figures/mcoll/hbg/rId246.png)m+6﹣6+![公式](figures/mcoll/hbg/rId248.png)m=﹣![公式](figures/mcoll/hbg/rId244.png)m^{2}+3m，    ∴12﹣![公式](figures/mcoll/hbg/rId242.png)m=﹣![公式](figures/mcoll/hbg/rId244.png)m^{2}+3m，整理得：             m^{2}﹣12m+32=0，解得：m=4或m=8．∵0＜m＜8∴m=4.                               （3）①在（2）的条件下，m=4，           ∴E（4，0），设Q（d，0）．由旋转的性质可知OE′=OE=4，若△OQE′∽△OE′A．则![公式](figures/mcoll/hbg/rId253.png)．∵0°＜α＜90°，∴d＞0，    ∴![公式](figures/mcoll/hbg/rId255.png)，解得：d=2，∴Q（2，0）.       ②由①可知，当Q为（2，0）时，          △OQE′∽△OE′A，且相似比为![公式](figures/mcoll/hbg/rId257.png)，∴![公式](figures/mcoll/hbg/rId259.png)AE′=QE′，∴BE′+![公式](figures/mcoll/hbg/rId259.png)AE′=BE′+QE′，∴当E′旋转到BQ所在直线上时，BE′+QE′最小，即为BQ长度，  ∵B（0，6），Q（2，0），                ∴BQ=![公式](figures/mcoll/hbg/rId262.png)，∴BE′+![公式](figures/mcoll/hbg/rId259.png)AE′的最小值为2![公式](figures/mcoll/hbg/rId265.png)．",
+   "gradable": false,
+   "solution": "【答案】解：（1）把点A（8，0）代入抛物线y=ax^{2}﹣6ax+6，得64a﹣48a+6=0，∴a=﹣![公式](figures/mcoll/hbg/rId215.png)，      ∴y=﹣![公式](figures/mcoll/hbg/rId215.png)x^{2}+![公式](figures/mcoll/hbg/rId218.png)x+6与y轴交点，令x=0，得y=6，∴B（0，6）．设AB为y=kx+b，将A（8，0），B（0，6）代入得，              ∴![公式](figures/mcoll/hbg/rId220.png)，解得：![公式](figures/mcoll/hbg/rId222.png)，∴直线AB的解析式为y=﹣![公式](figures/mcoll/hbg/rId224.png)x+6，              （2）∵E（m，0），∴N（m，﹣![公式](figures/mcoll/hbg/rId224.png)m+6），    P（m，﹣![公式](figures/mcoll/hbg/rId215.png)m^{2}+![公式](figures/mcoll/hbg/rId228.png)m+6）．∵PE∥OB，         ∴△ANE∽△ABO，∴![公式](figures/mcoll/hbg/rId230.png)，           ∴![公式](figures/mcoll/hbg/rId232.png)，解得：AN=![公式](figures/mcoll/hbg/rId234.png)，       ∵PM⊥AB，∴∠PMN=∠NEA=90°．又∵∠PNM=∠ANE，∴△NMP∽△NEA．∵![公式](figures/mcoll/hbg/rId236.png)，     ∴![公式](figures/mcoll/hbg/rId238.png)，∴PM=![公式](figures/mcoll/hbg/rId240.png)AN==12﹣![公式](figures/mcoll/hbg/rId242.png)m．又      ∵PM=﹣![公式](figures/mcoll/hbg/rId244.png)m^{2}+![公式](figures/mcoll/hbg/rId246.png)m+6﹣6+![公式](figures/mcoll/hbg/rId248.png)m=﹣![公式](figures/mcoll/hbg/rId244.png)m^{2}+3m，    ∴12﹣![公式](figures/mcoll/hbg/rId242.png)m=﹣![公式](figures/mcoll/hbg/rId244.png)m^{2}+3m，整理得：             m^{2}﹣12m+32=0，解得：m=4或m=8．∵0＜m＜8∴m=4.                               （3）①在（2）的条件下，m=4，           ∴E（4，0），设Q（d，0）．由旋转的性质可知OE′=OE=4，若△OQE′∽△OE′A．则![公式](figures/mcoll/hbg/rId253.png)．∵0°＜α＜90°，∴d＞0，    ∴![公式](figures/mcoll/hbg/rId255.png)，解得：d=2，∴Q（2，0）.       ②由①可知，当Q为（2，0）时，          △OQE′∽△OE′A，且相似比为![公式](figures/mcoll/hbg/rId257.png)，∴![公式](figures/mcoll/hbg/rId259.png)AE′=QE′，∴BE′+![公式](figures/mcoll/hbg/rId259.png)AE′=BE′+QE′，∴当E′旋转到BQ所在直线上时，BE′+QE′最小，即为BQ长度，  ∵B（0，6），Q（2，0），                ∴BQ=![公式](figures/mcoll/hbg/rId262.png)，∴BE′+![公式](figures/mcoll/hbg/rId259.png)AE′的最小值为2![公式](figures/mcoll/hbg/rId265.png)．",
+   "figures": [
+    "figures/mcoll/hbg/rId146.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "阿氏圆问题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 1,
+    "sub_title": "变式训练3-1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "b7bdb2692f1f738e",
+    "source_paragraphs": [
+     136,
+     157
+    ],
+    "answer_paragraphs": [
+     299,
+     301
+    ],
+    "solution_source": "answer_key"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_v3_2",
+   "status": "usable",
+   "issues": [],
+   "title": "阿氏圆问题 · 变式训练3-2",
+   "prompt": "在平面直角坐标系中，A（2，0），B（4，0），C（0，4），D（3，2），P是△AOC外部的第一象限内一动点，且∠CPA﹦135°，则2PD﹢PB的最小值是           ．\n![题目配图](figures/mcoll/hbg/rId148.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "4![公式](figures/mcoll/hbg/rId267.png).提示：2PD﹢PB=2（PD +![公式](figures/mcoll/hbg/rId269.png)PB），即求PD +![公式](figures/mcoll/hbg/rId269.png)PB的最小值； 如图，由∠CPA﹦135°知，点P在以O为圆心，OA长为半径的劣弧AC上运动，取OA的中点M，易知△OMP∽△OPB，则PM=![公式](figures/mcoll/hbg/rId269.png)PB，则PD +![公式](figures/mcoll/hbg/rId269.png)PB =PD +PM，当点P为DM与弧AC的交点时，PD+PM取得最小值，即为DM长，由两点之间距离公式易得DM=2![公式](figures/mcoll/hbg/rId267.png).",
+   "gradable": false,
+   "solution": "【答案】4![公式](figures/mcoll/hbg/rId267.png).提示：2PD﹢PB=2（PD +![公式](figures/mcoll/hbg/rId269.png)PB），即求PD +![公式](figures/mcoll/hbg/rId269.png)PB的最小值； 如图，由∠CPA﹦135°知，点P在以O为圆心，OA长为半径的劣弧AC上运动，取OA的中点M，易知△OMP∽△OPB，则PM=![公式](figures/mcoll/hbg/rId269.png)PB，则PD +![公式](figures/mcoll/hbg/rId269.png)PB =PD +PM，当点P为DM与弧AC的交点时，PD+PM取得最小值，即为DM长，由两点之间距离公式易得DM=2![公式](figures/mcoll/hbg/rId267.png).",
+   "figures": [
+    "figures/mcoll/hbg/rId148.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "阿氏圆问题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 2,
+    "sub_title": "变式训练3-2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "da1cf7265c05a1ab",
+    "source_paragraphs": [
+     157,
+     177
+    ],
+    "answer_paragraphs": [
+     302,
+     304
+    ],
+    "solution_source": "answer_key"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_z1",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题1",
+   "prompt": "如图，AB为⊙O的直径，点C是⊙O上的一点，AB=8cm，∠A=30°，点D是弦AC上的一点，动点P从点C沿CA以2cm/s的速度向点D运动，再沿DO以1cm/s的速度向点O运动，设点P在整个运动过程中的时间为t，则t的最小值是　   　s．\n![题目配图](figures/mcoll/hbg/rId149.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "2![公式](figures/mcoll/hbg/rId275.png).解：当DO⊥AB时，2OD+CD有最小值，即t有最小值，∵AB为⊙O的直径，∴∠C=90°，",
+   "gradable": false,
+   "solution": "【答案】2![公式](figures/mcoll/hbg/rId275.png).解：当DO⊥AB时，2OD+CD有最小值，即t有最小值，∵AB为⊙O的直径，∴∠C=90°，\n∵∠A=30°，AB=8cm，∴AC=4![公式](figures/mcoll/hbg/rId275.png)cm，在     Rt△AOD中，AD=2OD，                    ∴t=![公式](figures/mcoll/hbg/rId278.png)，即  t的最小值是2![公式](figures/mcoll/hbg/rId275.png)s．",
+   "figures": [
+    "figures/mcoll/hbg/rId149.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 1,
+    "sub_title": "中考真题1"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "a76aa9598beab821",
+    "source_paragraphs": [
+     177,
+     179
+    ],
+    "answer_paragraphs": [
+     305,
+     307
+    ],
+    "solution_source": "answer_key",
+    "model_rule": "last_part: ⊥"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_z3",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题3",
+   "prompt": "如图，在△ACE中，CA=CE，![公式](figures/mcoll/hbg/rId156.png)CAE=30°，⊙O经过点C，且圆的直径AB在线段AE上。\n（1）试说明CE是⊙O的切线。\n（2）若△ACE中AE边上的高为h,试用含 h的代数式表示⊙O的直径AB;\n（3）设点D是线段AC上任意一点（不含端点），连接OD，当![公式](figures/mcoll/hbg/rId158.png)CD+OD的最小值为6时，       求⊙O的AB的长。\n![题目配图](figures/mcoll/hbg/rId159.gif)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "（1）连接OC，如图1，∵CA=CE，∠CAE=30°",
+   "gradable": false,
+   "solution": "【答案】（1）连接OC，如图1，∵CA=CE，∠CAE=30°\n∴∠E=∠CAE=30°，∠COE=2∠A=60°，\n∴∠OCE=90°，∴CE是⊙O的切线；\n![题目配图](figures/mcoll/hbg/rId307.png)\n（2）过点C作CH⊥AB于H，连接OC，如图2，\n由题可得CH=h．在Rt△OHC中，\nCH=OC•sin∠COH，∴h=OC•sin60°=$\\frac{\\sqrt{3}}{2}$OC，\n∴OC=$\\frac{2h}{\\sqrt{3}}$=$\\frac{2\\sqrt{3}}{3}$h，∴AB=2OC=$\\frac{4\\sqrt{3}}{3}$h；\n![题目配图](figures/mcoll/hbg/rId308.png)\n(3)作OF平分∠AOC，交⊙O于F，连接AF、CF、DF，如图3，则∠AOF=∠COF=$\\frac{1}{2}$∠AOC     =$\\frac{1}{2}$（180°﹣60°）=60°．∵OA=OF=OC，     ∴△AOF、△COF是等边三角形，            ∴AF=AO=OC=FC，∴四边形AOCF是菱形，\n∴由对称性得DF=DO．过点D作DH⊥OC于H，\n∵OA=OC，∴∠OCA=∠OAC=30°，\n∴DH=DC•sin∠DCH=DC•sin30°=$\\frac{1}{2}$DC，\n∴$\\frac{1}{2}$CD+OD=DH+FD．当F、D、H三点共线时，\nDH+FD（即$\\frac{1}{2}$CD+OD）最小，\n此时FH=OF•sin∠FOH=$\\frac{\\sqrt{3}}{2}$OF=6，\n则OF=4$\\sqrt{3}$，AB=2OF=8$\\sqrt{3}$．\n∴当$\\frac{1}{2}$CD+OD的最小值为6时，⊙O的直径AB的长为8$\\sqrt{3}$．\n![题目配图](figures/mcoll/hbg/rId309.png)",
+   "figures": [
+    "figures/mcoll/hbg/rId159.gif"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 1,
+    "sub_title": "中考真题3"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "d3fe4ec61d8e0778",
+    "source_paragraphs": [
+     191,
+     200
+    ],
+    "answer_paragraphs": [
+     308,
+     344
+    ],
+    "solution_source": "answer_key",
+    "model_rule": "last_part: 60°"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_z4",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题4",
+   "prompt": "如图，抛物线y=![公式](figures/mcoll/hbg/rId161.png)（x+2）（x﹣4）（k为常数，且k＞0）与x轴从左至右依次交于A，B两点，与y轴交于点C，经过点B的直线y=﹣![公式](figures/mcoll/hbg/rId162.png)x+b与抛物线的另一交点为D．\n（1）若点D的横坐标为﹣5，求抛物线的函数表达式；\n（2）若在第一象限内的抛物线上有点P，使得以A，B，P为顶点的三角形与△ABC相似，求k的值；\n（3）在（1）的条件下，设F为线段BD上一点（不含端点），连接AF，一动点M从点A出发，沿线段AF以每秒1个单位的速度运动到F，再沿线段FD以每秒2个单位的速度运动到D后停止，当点F的坐标是多少时，点M在整个运动过程中用时最少？\n![题目配图](figures/mcoll/hbg/rId163.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "解：（1）抛物线y=![公式](figures/mcoll/hbg/rId311.png)（x+2）（x﹣4），令y=0，解得x=﹣2或x=4，∴A（﹣2，0），      B（4，0）．∵直线y=﹣![公式](figures/mcoll/hbg/rId313.png)x+b经过点B   （4，0），∴﹣![公式](figures/mcoll/hbg/rId313.png)×4+b=0，解得b=![公式](figures/mcoll/hbg/rId316.png)，  ∴直线BD解析式为：y=﹣![公式](figures/mcoll/hbg/rId313.png)x+![公式](figures/mcoll/hbg/rId316.png)．当     x=﹣5时，y=3![公式](figures/mcoll/hbg/rId320.png)，∴D（﹣5，3![公式](figures/mcoll/hbg/rId320.png)）．∵点 D（﹣5，3![公式](figures/mcoll/hbg/rId320.png)）在抛物线y=![公式](figures/mcoll/hbg/rId311.png)（x+2）（x﹣4）上，∴![公式](figures/mcoll/hbg/rId311.png)（﹣5+2）（﹣5﹣4）=3![公式](figures/mcoll/hbg/rId320.png)，   ∴k=![公式](figures/mcoll/hbg/rId327.png)．∴抛物线的函数表达式为：   y=![公式](figures/mcoll/hbg/rId329.png)（x+2）（x﹣4），                  即y=![公式](figures/mcoll/hbg/rId329.png)x^{2}﹣![公式](figures/mcoll/hbg/rId332.png)x﹣![公式](figures/mcoll/hbg/rId327.png)．",
+   "gradable": false,
+   "solution": "【答案】解：（1）抛物线y=![公式](figures/mcoll/hbg/rId311.png)（x+2）（x﹣4），令y=0，解得x=﹣2或x=4，∴A（﹣2，0），      B（4，0）．∵直线y=﹣![公式](figures/mcoll/hbg/rId313.png)x+b经过点B   （4，0），∴﹣![公式](figures/mcoll/hbg/rId313.png)×4+b=0，解得b=![公式](figures/mcoll/hbg/rId316.png)，  ∴直线BD解析式为：y=﹣![公式](figures/mcoll/hbg/rId313.png)x+![公式](figures/mcoll/hbg/rId316.png)．当     x=﹣5时，y=3![公式](figures/mcoll/hbg/rId320.png)，∴D（﹣5，3![公式](figures/mcoll/hbg/rId320.png)）．∵点 D（﹣5，3![公式](figures/mcoll/hbg/rId320.png)）在抛物线y=![公式](figures/mcoll/hbg/rId311.png)（x+2）（x﹣4）上，∴![公式](figures/mcoll/hbg/rId311.png)（﹣5+2）（﹣5﹣4）=3![公式](figures/mcoll/hbg/rId320.png)，   ∴k=![公式](figures/mcoll/hbg/rId327.png)．∴抛物线的函数表达式为：   y=![公式](figures/mcoll/hbg/rId329.png)（x+2）（x﹣4），                  即y=![公式](figures/mcoll/hbg/rId329.png)x^{2}﹣![公式](figures/mcoll/hbg/rId332.png)x﹣![公式](figures/mcoll/hbg/rId327.png)．\n（2）由抛物线解析式，令x=0，得y=﹣k，  ∴C（0，﹣k），OC=k．因为点P在第一象限内的抛物线上，所以∠ABP为钝角．因此若两个三角形相似，只可能是△ABC∽△APB或△ABC∽ △PAB．①若△ABC∽△APB，则有∠BAC=∠PAB如答图2﹣1所示．设P（x，y），过点P作PN⊥x轴于点N，则ON=x，PN=y．tan∠BAC=    tan∠PAB，即：![公式](figures/mcoll/hbg/rId335.png)=![公式](figures/mcoll/hbg/rId337.png)，∴y=![公式](figures/mcoll/hbg/rId335.png)x+k，      ∴P（x，![公式](figures/mcoll/hbg/rId335.png)x+k），代入抛物线解析式得     ![公式](figures/mcoll/hbg/rId311.png)（x+2）（x﹣4）=![公式](figures/mcoll/hbg/rId335.png)x+k，整理得：x^{2}﹣6x﹣16=0，解得：x=8或x=﹣2（与点A重合，舍去），∴P（8，5k）．∵△ABC∽△APB，    ∴![公式](figures/mcoll/hbg/rId343.png)=![公式](figures/mcoll/hbg/rId345.png)，即![公式](figures/mcoll/hbg/rId347.png)=![公式](figures/mcoll/hbg/rId349.png)，k=![公式](figures/mcoll/hbg/rId351.png)； ②若△ABC∽△PAB，则有∠ABC=∠PAB，如答图2﹣2所示．设P（x，y），过点P作PN⊥x轴于点N，则ON=x，PN=y．tan∠ABC=tan∠PAB，![公式](figures/mcoll/hbg/rId353.png)，∴y=![公式](figures/mcoll/hbg/rId355.png)x+![公式](figures/mcoll/hbg/rId357.png)．∴P（x，![公式](figures/mcoll/hbg/rId355.png)x+![公式](figures/mcoll/hbg/rId357.png)），代入抛物线解析式y=![公式](figures/mcoll/hbg/rId311.png)（x+2）（x﹣4），得 ![公式](figures/mcoll/hbg/rId311.png)（x+2）（x﹣4）=![公式](figures/mcoll/hbg/rId355.png)x+![公式](figures/mcoll/hbg/rId357.png)，整理得：x^{2}﹣4x﹣12=0，解得：x=6或x=﹣2（与点A重合，舍去），∴P（6，2k）．\n![题目配图](figures/mcoll/hbg/rId364.png)∵△ABC∽△PAB，$\\frac{AB}{AP}$=$\\frac{CB}{AB}$，解得k=±![公式](figures/mcoll/hbg/rId366.png)，    ∵k＞0，∴k=![公式](figures/mcoll/hbg/rId366.png)，综上，k=![公式](figures/mcoll/hbg/rId369.png)或k=![公式](figures/mcoll/hbg/rId366.png)．\n（3）方法一：如图3，D（﹣5，3![公式](figures/mcoll/hbg/rId372.png)）\n![题目配图](figures/mcoll/hbg/rId373.png)\n过点D作DN⊥x轴于点N，则DN=3![公式](figures/mcoll/hbg/rId372.png)，ON=5，BN=4+5=9，∴tan∠DBA=![公式](figures/mcoll/hbg/rId376.png)  =![公式](figures/mcoll/hbg/rId378.png)，       ∴∠DBA=30°．过点D作DK∥x轴，则∠KDF=∠DBA=30°．过点F作FG⊥DK于点G，则FG=![公式](figures/mcoll/hbg/rId380.png)DF．由题意，动点M运动的路径为折线AF+DF，运动时间：t=AF+![公式](figures/mcoll/hbg/rId380.png)DF，∴t=AF+FG，即运动的时间值等于折线AF+FG的长度值．由垂线段最短可知，折线AF+FG的长度的最小值为DK与x轴之间的垂线段．过点A作AH⊥DK于点H，则t_{最小}=AH，AH与直线BD的交点，即为所求之F点．∵A点横坐标为﹣2，直线BD解析式为：y=﹣![公式](figures/mcoll/hbg/rId383.png)x+![公式](figures/mcoll/hbg/rId385.png)，∴y=﹣![公式](figures/mcoll/hbg/rId383.png)×（﹣2）+![公式](figures/mcoll/hbg/rId385.png)=2![公式](figures/mcoll/hbg/rId389.png)，∴F（﹣2，2![公式](figures/mcoll/hbg/rId389.png)）．综上所述，当点F坐标为（﹣2，2![公式](figures/mcoll/hbg/rId389.png)）时，点M在整个运动过程中用时最少，                      方法二：作DK∥AB，AH⊥DK，AH交直线BD于点F，∵∠DBA=30°，∴∠BDH=30°，∴FH=DF×sin30°=$\\frac{FD}{2}$，∴当且仅当AH⊥DK时，AF+FH最小，点M在整个运动中用时为：t=![公式](figures/mcoll/hbg/rId393.png)=AF+FH，∵l_{BD}：y=﹣![公式](figures/mcoll/hbg/rId383.png)x+![公式](figures/mcoll/hbg/rId385.png)，∴F_{X}=A_{X}=﹣2，∴F（﹣2，![公式](figures/mcoll/hbg/rId396.png)）．",
+   "figures": [
+    "figures/mcoll/hbg/rId163.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 4,
+    "sub_index": 1,
+    "sub_title": "中考真题4"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "978c0a1d472de427",
+    "source_paragraphs": [
+     200,
+     208
+    ],
+    "answer_paragraphs": [
+     344,
+     350
+    ],
+    "solution_source": "answer_key",
+    "model_rule": "last_part: ⊥"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_z5",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题5",
+   "prompt": "如图1，平面直角坐标系中，直线l与x轴、y轴分别交于点B（4，0）、C（0，3），点A为x轴负半轴上一点，AM⊥BC于点M交y轴于点N，满足4CN=5ON．已知抛物线y=ax^{2}+bx+c经过点A、B、C．\n（1）求抛物线的函数关系式；\n（2）连接AC，点D在线段BC上方的抛物线上，连接DC、DB，若△BCD和△ABC面积满足S_{△BCD}=$\\frac{3}{5}$S_{△ABC}，求点D的坐标；\n（3）如图2，E为OB中点，设F为线段BC上一点（不含端点），连接EF．一动点P从E出发，沿线段EF以每秒1个单位的速度运动到F，再沿着线段FC以每秒$\\frac{5}{3}$个单位的速度运动到C后停止．若点P在整个运动过程中用时最少，请直接写出最少时间和此时点F的坐标．\n![题目配图](figures/mcoll/hbg/rId164.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "解：（1）∵C（0，3），∴OC=3，∵4CN=5ON，∴ON=$\\frac{4}{3}$，∵∠OAN=∠NCM，∴△AON∽△COB， ∴$\\frac{OA}{OC}$=$\\frac{ON}{OB}$，即$\\frac{OA}{3}$=$\\frac{\\frac{4}{3}}{4}$，解得OA=1，∴A（﹣1，0） 设抛物线解析式为y=a（x+1）（x﹣4），把C（0，3）代入得a•1•（﹣4）=3，解得a=﹣$\\frac{3}{4}$，∴抛物线解析式为y=﹣$\\frac{3}{4}$（x+1）（x﹣4）     =﹣$\\frac{3}{4}$x^{2}+$\\frac{9}{4}$x+3；",
+   "gradable": false,
+   "solution": "【答案】解：（1）∵C（0，3），∴OC=3，∵4CN=5ON，∴ON=$\\frac{4}{3}$，∵∠OAN=∠NCM，∴△AON∽△COB， ∴$\\frac{OA}{OC}$=$\\frac{ON}{OB}$，即$\\frac{OA}{3}$=$\\frac{\\frac{4}{3}}{4}$，解得OA=1，∴A（﹣1，0） 设抛物线解析式为y=a（x+1）（x﹣4），把C（0，3）代入得a•1•（﹣4）=3，解得a=﹣$\\frac{3}{4}$，∴抛物线解析式为y=﹣$\\frac{3}{4}$（x+1）（x﹣4）     =﹣$\\frac{3}{4}$x^{2}+$\\frac{9}{4}$x+3；\n（2）设直线BC的解析式为y=mx+n，把        C（0，3），B（4，0）代入得![公式](figures/mcoll/hbg/rId398.png)，解得![公式](figures/mcoll/hbg/rId400.png)，∴直线BC的解析式为      y=﹣$\\frac{3}{4}$x+3，作PQ∥y轴交BC于Q，如图1，设  P（x，﹣$\\frac{3}{4}$ x^{2}+$\\frac{9}{4}$x+3），则Q（x，﹣$\\frac{3}{4}$ x+3），DQ=﹣$\\frac{3}{4}$x^{2}+$\\frac{9}{4}$x+3﹣（﹣$\\frac{3}{4}$x+3）=﹣$\\frac{3}{4}$x^{2}+3x，∴S_{△BCD}= S_{△CDQ}+S_{△BDQ}=$\\frac{1}{2}$×4×（﹣$\\frac{3}{4}$x^{2}+3x）=﹣$\\frac{3}{2}$x^{2}+6x，    ∵S_{△BCD}=$\\frac{3}{5}$S_{△ABC}，∴﹣$\\frac{3}{2}$x^{2}+6x=$\\frac{3}{5}$×$\\frac{1}{2}$×（4+1）×3，整理得x^{2}﹣4x+3=0，解得x_{1}=1，x_{2}=3，∴D点坐标为（1，$\\frac{9}{2}$）或（3，3）；\n（3）点P在整个运动过程中所用的最少时间为3秒，此时点F的坐标为（2，$\\frac{3}{2}$）．提示：即使得EF+$\\frac{3}{5}$CF最小，过点C作CG∥AB，过点E作EH⊥CG于H，交BC于点F，此时△CFH∽△BCO，FH=$\\frac{3}{5}$CF\n![题目配图](figures/mcoll/hbg/rId401.png)",
+   "figures": [
+    "figures/mcoll/hbg/rId164.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 5,
+    "sub_index": 1,
+    "sub_title": "中考真题5"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "e9769bdc8c0683cb",
+    "source_paragraphs": [
+     208,
+     227
+    ],
+    "answer_paragraphs": [
+     350,
+     354
+    ],
+    "solution_source": "answer_key",
+    "model_rule": "last_part: ⊥"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_hbg_z6",
+   "status": "usable",
+   "issues": [],
+   "title": "中考真题 · 中考真题6",
+   "prompt": "已知抛物线![公式](figures/mcoll/hbg/rId166.png)，与x轴从左至右依次相交于A、B两点，与y轴交于点C，经过点A的直线![公式](figures/mcoll/hbg/rId168.png)与抛物线的另一个交点为D。\n（1）若点D的横坐标为2，则抛物线的函数关系式为                             。\n（2）若在第三象限内的抛物线上有一点P，使得以A、B、P为顶点的三角形与△ABC相似，求点P的坐标。\n![题目配图](figures/mcoll/hbg/rId169.png)（3）在（1）的条件下，设点E是线段AD上一点（不含端点），连接BE，一动点Q从点B出发，沿线段BE以每秒1个单位的速度运动到点E，再沿线段ED以每秒![公式](figures/mcoll/hbg/rId171.png)个单位运动到点D停止，问当点E的坐标为多少时，点Q运动的时间最少？",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "解：（1）∵y=a（x+3）（x﹣1），∴点A的坐标为（﹣3，0）、点B两的坐标为（1，0），∵直线y=﹣$\\sqrt{3}$x+b经过点A，∴b=﹣3$\\sqrt{3}$，∴y=﹣$\\sqrt{3}$x﹣3$\\sqrt{3}$，当x=2时，y=﹣5$\\sqrt{3}$，则点D的坐标为（2，﹣5$\\sqrt{3}$），∵点D在抛物线上，∴a（2+3）（2﹣1）=﹣5$\\sqrt{3}$，解得，a=﹣$\\sqrt{3}$，则抛物线的解析式为y=﹣$\\sqrt{3}$（x+3）（x﹣1）= ﹣$\\sqrt{3}$x^{2}﹣2$\\sqrt{3}$x+3$\\sqrt{3}$；",
+   "gradable": false,
+   "solution": "【答案】解：（1）∵y=a（x+3）（x﹣1），∴点A的坐标为（﹣3，0）、点B两的坐标为（1，0），∵直线y=﹣$\\sqrt{3}$x+b经过点A，∴b=﹣3$\\sqrt{3}$，∴y=﹣$\\sqrt{3}$x﹣3$\\sqrt{3}$，当x=2时，y=﹣5$\\sqrt{3}$，则点D的坐标为（2，﹣5$\\sqrt{3}$），∵点D在抛物线上，∴a（2+3）（2﹣1）=﹣5$\\sqrt{3}$，解得，a=﹣$\\sqrt{3}$，则抛物线的解析式为y=﹣$\\sqrt{3}$（x+3）（x﹣1）= ﹣$\\sqrt{3}$x^{2}﹣2$\\sqrt{3}$x+3$\\sqrt{3}$；\n（2）∵A的坐标为（﹣3，0），C（0，3$\\sqrt{3}$）∴直线AC的解析式为：y=$\\sqrt{3}$x+3$\\sqrt{3}$，\n①∵△ACP是以AC为直角边的直角三角形，  ∴CP⊥AC，∴设直线CP的解析式为：       y=﹣$\\frac{\\sqrt{3}}{3}$x+m，把C（0，3$\\sqrt{3}$）代入得m=3$\\sqrt{3}$，  ∴直线CP的解析式为：y=﹣$\\frac{\\sqrt{3}}{3}$x+3$\\sqrt{3}$，解![公式](figures/mcoll/hbg/rId403.png)得![公式](figures/mcoll/hbg/rId405.png)或![公式](figures/mcoll/hbg/rId407.png)（不合题意，舍去），           ∴P（﹣$\\frac{5}{3}$，$\\frac{32\\sqrt{3}}{9}$）；\n②∵△ACP是以AC为直角边的直角三角形，  ∴AP⊥AC，∴设直线CP的解析式为：       y=﹣$\\frac{\\sqrt{3}}{3}$x+n，把A（﹣3，0）代入得n=﹣$\\sqrt{3}$， ∴直线AP的解析式为：y=﹣$\\frac{\\sqrt{3}}{3}$x﹣$\\sqrt{3}$，\n解![公式](figures/mcoll/hbg/rId409.png)得![公式](figures/mcoll/hbg/rId411.png)或![公式](figures/mcoll/hbg/rId413.png)，∴P（$\\frac{4}{3}$，﹣$\\frac{7}{9}\\sqrt{3}$），       综上所述：点  P的坐标为（﹣$\\frac{5}{3}$，$\\frac{32\\sqrt{3}}{9}$）或  （$\\frac{4}{3}$，﹣$\\frac{7}{9}\\sqrt{3}$）；\n![题目配图](figures/mcoll/hbg/rId414.png)（3）如图2中，作DM∥x轴交抛物线于M，作DN⊥x轴于N，作EF⊥DM于F，则tan∠DAN= $\\frac{DN}{AN}$=$\\sqrt{3}$，∴∠DAN=60°，∴∠EDF=60°，     ∴DE=![公式](figures/mcoll/hbg/rId416.png)=$\\frac{2\\sqrt{3}}{3}$EF，∴Q的运动时间t=$\\frac{BE}{1}+\\frac{DE}{\\frac{2\\sqrt{3}}{3}}$=BE+EF，∴当BE和EF共线时，t最小，则BE⊥DM，此时点E坐标（1，﹣4$\\sqrt{3}$）．\n图2",
+   "figures": [
+    "figures/mcoll/hbg/rId169.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hu_bu_gui",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "胡不归-阿氏圆问题-5.31.docx",
+    "source_name": "中考真题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "hbg",
+    "topic_name": "胡不归-阿氏圆问题-5.31",
+    "chapter": null,
+    "page": null,
+    "mother_index": 6,
+    "sub_index": 1,
+    "sub_title": "中考真题6"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b2_model_collections.json",
+    "requires_content_sha16": "1c863d65e2db0a67",
+    "source_paragraphs": [
+     227,
+     261
+    ],
+    "answer_paragraphs": [
+     354,
+     367
+    ],
+    "solution_source": "answer_key",
+    "model_rule": "last_part: ⊥"
+   },
+   "decisions": [],
+   "patches": []
+  }
+ ]
+}

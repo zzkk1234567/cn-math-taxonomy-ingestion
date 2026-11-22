@@ -60,6 +60,8 @@ try:
     from engine.step_first_error_detector import StepFirstErrorDetector
     from engine.g6_guardrail import G6GuardrailFilter, G6_SYSTEM_PROMPT, mock_llm_stream_generator
     from engine.exam_profile import ExamProfileConfig
+    from engine.step_dag import StepDAG, StepInquiryRequest, StepInquiryResponse
+    from engine.step_inquiry_engine import StepInquiryEngine
 except ImportError:
     from diagnostic_engine import (
         HybridDiagnosticEngine,
@@ -72,6 +74,8 @@ except ImportError:
     from step_first_error_detector import StepFirstErrorDetector
     from g6_guardrail import G6GuardrailFilter, G6_SYSTEM_PROMPT, mock_llm_stream_generator
     from exam_profile import ExamProfileConfig
+    from step_dag import StepDAG, StepInquiryRequest, StepInquiryResponse
+    from step_inquiry_engine import StepInquiryEngine
 
 # 动态引入双通道 HSV 红笔与局部自适应黑笔笔迹分离引擎
 try:
@@ -138,9 +142,18 @@ app.add_middleware(
 
 # 全局引擎单例
 ENGINE: Optional[HybridDiagnosticEngine] = None
+STEP_INQUIRY_ENGINE: Optional[StepInquiryEngine] = None
 # 会话持久化与内存缓存
 DB_MANAGER = SessionDBManager()
 SESSIONS: Dict[str, Dict[str, Any]] = {}
+
+
+def get_step_inquiry_engine() -> StepInquiryEngine:
+    global STEP_INQUIRY_ENGINE
+    if STEP_INQUIRY_ENGINE is None:
+        STEP_INQUIRY_ENGINE = StepInquiryEngine()
+    return STEP_INQUIRY_ENGINE
+
 
 
 def get_engine() -> HybridDiagnosticEngine:
@@ -1154,6 +1167,40 @@ async def tutor_stream_endpoint(req: TutorStreamRequest = Body(...)):
             yield f"data: {json.dumps(event, ensure_ascii=False)}\n\n"
 
     return StreamingResponse(sse_event_stream(), media_type="text/event-stream")
+
+
+@app.get("/api/tutor/step-dag/{question_id}")
+def get_step_dag_endpoint(question_id: str):
+    """
+    获取指定题目的步骤级因果推演有向无环图 (StepDAG)
+    """
+    engine = get_step_inquiry_engine()
+    dag = engine.get_dag(question_id)
+    if not dag:
+        raise HTTPException(status_code=404, detail=f"未找到题目 {question_id} 的因果推导图谱 (StepDAG)")
+    return dag.model_dump()
+
+
+@app.post("/api/tutor/step-inquire")
+async def step_inquire_endpoint(
+    req: StepInquiryRequest = Body(...),
+    stream: bool = Query(default=False, description="是否采用 Server-Sent Events (SSE) 流式返回")
+):
+    """
+    步骤级原理追问与名师因果推演接口：
+    - 支持四大意图：HOW_DERIVED (推导细化)、WHY_THEOREM (定理依据与考点)、HOW_THINK (思路启发)、WHAT_IF (反事实探究与反例辨析)
+    - 支持标准 JSON 响应与 SSE 流式返回
+    """
+    engine = get_step_inquiry_engine()
+    if stream:
+        async def sse_event_stream():
+            async for ev in engine.inquire_stream(req):
+                yield f"data: {json.dumps(ev, ensure_ascii=False)}\n\n"
+
+        return StreamingResponse(sse_event_stream(), media_type="text/event-stream")
+    else:
+        resp = engine.inquire(req)
+        return resp.model_dump()
 
 
 # ------------------ 双通道笔迹擦除与空白重练 API ------------------

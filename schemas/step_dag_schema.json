@@ -1,0 +1,135 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "step_dag_schema.json",
+  "title": "StepDAG Schema - 步骤级因果推演与知识图谱对齐规范",
+  "description": "定义数学题目步骤级因果有向无环图 (StepDAG) 数据格式，支撑步骤原理追问、CAS 符号核验与苏格拉底导学",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "question_id",
+    "standard_solution_latex",
+    "steps",
+    "root_premises",
+    "final_conclusion_step_id"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string",
+      "description": "题目唯一标识，如 T06, T20, T24"
+    },
+    "model_name": {
+      "type": "string",
+      "description": "纯中文教学化模型名称（严禁 MOD_ 前缀）"
+    },
+    "standard_solution_latex": {
+      "type": "string",
+      "description": "完整标准解答 LaTeX 字符串"
+    },
+    "root_premises": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "题干初始已知条件或公理列表"
+    },
+    "final_conclusion_step_id": {
+      "type": "string",
+      "description": "终结结论步骤 ID"
+    },
+    "steps": {
+      "type": "array",
+      "description": "具有因果依赖关系的步骤节点拓扑序列",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "step_id",
+          "step_index",
+          "statement_latex",
+          "action_type",
+          "premises",
+          "theorem_justification",
+          "knowledge_point_id",
+          "knowledge_point_name",
+          "exam_point_id",
+          "exam_point_name",
+          "sub_derivations",
+          "common_misconceptions"
+        ],
+        "properties": {
+          "step_id": {
+            "type": "string",
+            "description": "步骤唯一标识，如 step_1"
+          },
+          "step_index": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "步骤展示序号"
+          },
+          "statement_latex": {
+            "type": "string",
+            "description": "步骤核心推导 LaTeX 表达式"
+          },
+          "statement_natural": {
+            "type": "string",
+            "description": "步骤自然语言说明（供语音与可读性展示）"
+          },
+          "action_type": {
+            "type": "string",
+            "description": "数学动作谓词类型"
+          },
+          "premises": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "前置依赖步骤 ID 或已知条件节点列表"
+          },
+          "theorem_justification": {
+            "type": "string",
+            "description": "推导依据的初中数学公理、定理或性质定义"
+          },
+          "knowledge_point_id": {
+            "type": "string",
+            "description": "绑定的知识图谱微技能 ID（如 cnm_089）"
+          },
+          "knowledge_point_name": {
+            "type": "string",
+            "description": "微技能中文规范名"
+          },
+          "exam_point_id": {
+            "type": "string",
+            "description": "关联中考核心考点代号"
+          },
+          "exam_point_name": {
+            "type": "string",
+            "description": "中考考点规范名称"
+          },
+          "pedagogical_model": {
+            "type": "string",
+            "description": "教学模型名称"
+          },
+          "score_weight": {
+            "type": "number",
+            "minimum": 0.0,
+            "description": "考场评分标准中该步参考采分值"
+          },
+          "sub_derivations": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "展开的原子微计算过程，供推导细化追问时展示"
+          },
+          "common_misconceptions": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "该步骤容易出现的典型学生思维偏差与失误陷阱"
+          },
+          "thinking_method": {
+            "type": "string",
+            "description": "启发式思路点拨与审题心法"
+          },
+          "cas_expression": {
+            "type": "string",
+            "description": "CAS 符号等价校验表达式"
+          }
+        }
+      }
+    }
+  }
+}

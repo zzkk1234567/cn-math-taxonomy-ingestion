@@ -1,12 +1,12 @@
 {
  "description": "切片题库退役 id → 现存替代 id。下游（训练包、测试、FSRS 历史）遇到退役 id 时按 target 跳转；target 为 null 表示没有替代（标题、模板题、残片），应从引用中移除。由 migrate_slices_v3.py 生成，勿手改。",
  "generated_by": "scripts/migrate_slices_v3.py",
- "source_sha256": "66d8873dbb4bd54420762df597a84e78cefc59ffa2c40676934c39cec12aec9c",
+ "source_sha256": "058b5bbf7710a74a3e5479d9f2b1cc4abb0436d77e6272d74232fb9d752b068c",
  "count": 1951,
  "with_target": 996,
  "aliases": {
-  "sliced_10yr_p10_q24_single": {
-   "target": "sliced_10yr_p111_q14_single",
+  "sliced_10yr_p111_q14_single": {
+   "target": "sliced_10yr_p10_q24_single",
    "target_status": "usable",
    "reason": "duplicate_of",
    "wp": "WP7"
@@ -354,7 +354,7 @@
    "wp": "WP7"
   },
   "sliced_10yr_p50_q24_single": {
-   "target": "sliced_10yr_p111_q14_single",
+   "target": "sliced_10yr_p10_q24_single",
    "target_status": "usable",
    "reason": "duplicate_of",
    "wp": "WP7"

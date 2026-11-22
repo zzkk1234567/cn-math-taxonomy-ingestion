@@ -75,32 +75,6 @@
  ],
  "decisions": [
   {
-   "id": "sliced_10yr_p10_q24_single",
-   "set_status": "retired",
-   "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p111_q14_single",
-   "requires_stem_hash": "798b3f7691c10523",
-   "evidence": {
-    "solution_similarity": 1.0,
-    "formula_images": [
-     6,
-     6
-    ],
-    "formula_ahash_max": 8,
-    "canonical": "sliced_10yr_p111_q14_single",
-    "group_size": 3,
-    "skills_union": [
-     "cnm_032",
-     "cnm_094"
-    ],
-    "member_status": "usable",
-    "canonical_rank": [
-     "usable",
-     1
-    ]
-   }
-  },
-  {
    "id": "sliced_10yr_p41_q1_single",
    "set_status": "retired",
    "reason": "duplicate_of",
@@ -661,7 +635,7 @@
    "id": "sliced_10yr_p50_q24_single",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p111_q14_single",
+   "canonical_id": "sliced_10yr_p10_q24_single",
    "requires_stem_hash": "798b3f7691c10523",
    "evidence": {
     "solution_similarity": 1.0,
@@ -669,8 +643,8 @@
      6,
      6
     ],
-    "formula_ahash_max": 8,
-    "canonical": "sliced_10yr_p111_q14_single",
+    "formula_ahash_max": 0,
+    "canonical": "sliced_10yr_p10_q24_single",
     "group_size": 3,
     "skills_union": [
      "cnm_032",
@@ -2170,6 +2144,32 @@
     "canonical_rank": [
      "usable",
      0
+    ]
+   }
+  },
+  {
+   "id": "sliced_10yr_p111_q14_single",
+   "set_status": "retired",
+   "reason": "duplicate_of",
+   "canonical_id": "sliced_10yr_p10_q24_single",
+   "requires_stem_hash": "798b3f7691c10523",
+   "evidence": {
+    "solution_similarity": 1.0,
+    "formula_images": [
+     6,
+     6
+    ],
+    "formula_ahash_max": 8,
+    "canonical": "sliced_10yr_p10_q24_single",
+    "group_size": 3,
+    "skills_union": [
+     "cnm_032",
+     "cnm_094"
+    ],
+    "member_status": "usable",
+    "canonical_rank": [
+     "usable",
+     1
     ]
    }
   },

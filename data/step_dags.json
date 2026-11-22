@@ -1,0 +1,485 @@
+{
+  "version": "1.0.0",
+  "description": "中考数学重点题型步骤级因果推演有向无环图 (StepDAG) 数据集",
+  "dags": {
+    "T06": {
+      "question_id": "T06",
+      "model_name": "一元二次方程根的判别式求参数范围模型",
+      "standard_solution_latex": "解：对于一元二次方程 $x^2 - 2x + k - 2 = 0$，二次项系数 $a=1$，一次项系数 $b=-2$，常数项 $c=k-2$。\\n∵ 该方程有两个不相等的实数根，\\n∴ 根的判别式必须严格大于0，即 $\\Delta = b^2 - 4ac > 0$。\\n代入系数得：$(-2)^2 - 4 \\times 1 \\times (k - 2) > 0$，\\n展开得：$4 - 4k + 8 > 0$，即 $12 - 4k > 0$。\\n正向移项得：$12 > 4k$。\\n两边同除以4得：$3 > k$，即 $k < 3$。\\n故选：A。",
+      "root_premises": [
+        "premise_eq: x^2 - 2x + k - 2 = 0",
+        "premise_roots: 方程有两个不相等的实数根"
+      ],
+      "final_conclusion_step_id": "step_7",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "a = 1,\\; b = -2,\\; c = k - 2",
+          "statement_natural": "精准提取一元二次方程各项系数",
+          "action_type": "COEFFICIENT_EXTRACTION",
+          "premises": ["premise_eq: x^2 - 2x + k - 2 = 0"],
+          "theorem_justification": "一元二次方程一般形式定义：ax^2 + bx + c = 0 (a ≠ 0)",
+          "knowledge_point_id": "cnm_200",
+          "knowledge_point_name": "一元二次方程一般式与系数提取",
+          "exam_point_id": "EP.QUAD_EQ.STANDARD_FORM",
+          "exam_point_name": "一元二次方程概念与系数识别",
+          "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+          "score_weight": 0.5,
+          "sub_derivations": [
+            "观察方程 $x^2 - 2x + k - 2 = 0$",
+            "二次项 $x^2$ 系数为 1，故 $a = 1$",
+            "一次项 $-2x$ 系数带负号，故 $b = -2$",
+            "不含未知数 $x$ 的整体均为常数项，故 $c = k - 2$"
+          ],
+          "common_misconceptions": [
+            "常数项漏看常数 -2，误把常数项仅当成 k",
+            "一次项系数遗漏负号，误写成 b = 2"
+          ],
+          "thinking_method": "审题第一步必须标准化：写出 ax^2+bx+c=0 对照，牢记符号是系数的固有属性。",
+          "cas_expression": "Eq(a, 1) & Eq(b, -2) & Eq(c, k-2)"
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\Delta = b^2 - 4ac > 0",
+          "statement_natural": "根据不相等实根建立判别式严格大于零的不等式",
+          "action_type": "INEQUALITY_CONDITION_SETUP",
+          "premises": ["premise_roots: 方程有两个不相等的实数根", "step_1"],
+          "theorem_justification": "一元二次方程根的判别式定理：当且仅当 Δ > 0 时，方程有两个不相等的实数根",
+          "knowledge_point_id": "cnm_201",
+          "knowledge_point_name": "根的判别式与实根存在性关系",
+          "exam_point_id": "EP.QUAD_EQ.DISCRIMINANT",
+          "exam_point_name": "利用根的判别式判定根的情况",
+          "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+          "score_weight": 0.5,
+          "sub_derivations": [
+            "题干明确给出：方程有两个不相等的实数根",
+            "依据课标定理：Δ > 0 对应两不等实根，Δ = 0 对应两相等实根，Δ < 0 对应无实根",
+            "因此本题判别式必须严格大于 0，绝不能包含等号"
+          ],
+          "common_misconceptions": [
+            "混淆‘有两个实数根’(Δ ≥ 0) 与‘有两个不相等实数根’(Δ > 0)，误添等号导致端点错误",
+            "判别式公式记错，把 -4ac 误记为 +4ac"
+          ],
+          "thinking_method": "圈画题眼：‘不相等’三个字对应严格不等号‘>’，严防临界等号混入。",
+          "cas_expression": "b**2 - 4*a*c > 0"
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "(-2)^2 - 4 \\times 1 \\times (k - 2) > 0",
+          "statement_natural": "将已知系数带括号代入判别式",
+          "action_type": "ALGEBRAIC_SUBSTITUTION",
+          "premises": ["step_1", "step_2"],
+          "theorem_justification": "代数式求值与整体代入法则",
+          "knowledge_point_id": "cnm_087",
+          "knowledge_point_name": "代数式负数代入与乘方运算",
+          "exam_point_id": "EP.QUAD_EQ.DISCRIMINANT",
+          "exam_point_name": "判别式代入求值与不等式建立",
+          "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+          "score_weight": 0.5,
+          "sub_derivations": [
+            "将 $b = -2$ 整体代入 $b^2$，必须加括号：$(-2)^2 = 4$",
+            "将 $a = 1, c = k - 2$ 整体代入 $-4ac$：$-4 \\times 1 \\times (k - 2)$",
+            "得到完整不等式：$(-2)^2 - 4(1)(k - 2) > 0$"
+          ],
+          "common_misconceptions": [
+            "负数平方漏加括号，写成 -2^2 = -4",
+            "代入多项式常数项 c = k-2 时漏加括号，写成 -4 * 1 * k - 2 导致常数项符号错误"
+          ],
+          "thinking_method": "名师口诀：代入负数与多项式，添上括号保平安。",
+          "cas_expression": "(-2)**2 - 4*1*(k - 2) > 0"
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "4 - 4k + 8 > 0 \\implies 12 - 4k > 0",
+          "statement_natural": "去括号并合并同类项展开不等式",
+          "action_type": "DISTRIBUTIVE_EXPANSION",
+          "premises": ["step_3"],
+          "theorem_justification": "乘法分配律与整式加减运算法则：-4(k - 2) = -4k + 8",
+          "knowledge_point_id": "cnm_088",
+          "knowledge_point_name": "整式去括号与乘法分配律",
+          "exam_point_id": "EP.ALGEBRA.EXPANSION",
+          "exam_point_name": "整式乘除与去括号法则",
+          "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+          "score_weight": 0.5,
+          "sub_derivations": [
+            "计算平方项：$(-2)^2 = 4$",
+            "展开第二项：$-4 \\times (k - 2) = -4k + (-4) \\times (-2) = -4k + 8$",
+            "合并常数同类项：$4 + 8 = 12$",
+            "化简结果：$12 - 4k > 0$"
+          ],
+          "common_misconceptions": [
+            "去括号负号未分配到每一项：-4*(k - 2) 误写成 -4k - 8",
+            "计算 (-4)*(-2) 负负得正失误"
+          ],
+          "thinking_method": "负号分配逐项乘，常数合并步步稳。",
+          "cas_expression": "12 - 4*k > 0"
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "12 > 4k",
+          "statement_natural": "正向移项将负系数项转化为正系数项",
+          "action_type": "SOLVE_INEQUALITY_TRANSPOSE",
+          "premises": ["step_4"],
+          "theorem_justification": "不等式基本性质1：不等式两边同加上 4k，不等号方向不变",
+          "knowledge_point_id": "cnm_089",
+          "knowledge_point_name": "一元一次不等式的移项法则",
+          "exam_point_id": "EP.INEQUALITY.SOLVE",
+          "exam_point_name": "解一元一次不等式",
+          "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+          "score_weight": 0.5,
+          "sub_derivations": [
+            "原不等式：$12 - 4k > 0$",
+            "两边同时加上 $4k$：$12 - 4k + 4k > 0 + 4k$",
+            "抵消左边负项：$12 > 4k$"
+          ],
+          "common_misconceptions": [
+            "学生惯性将常数项移到右边：-4k > -12，而在除以 -4 时经常忘记变号，导致解集完全做反成 k > 3",
+            "移项变号混淆"
+          ],
+          "thinking_method": "避坑提速心法【正向移项法】：遇到含负号的未知数项（如 -4k），直接把未知数项移到大于号右边变成正系数 +4k，彻底规避负数乘除变号陷阱！",
+          "cas_expression": "12 > 4*k"
+        },
+        {
+          "step_id": "step_6",
+          "step_index": 6,
+          "statement_latex": "3 > k \\iff k < 3",
+          "statement_natural": "两边同除以正数4得出未知数范围",
+          "action_type": "DIVIDE_INEQUALITY",
+          "premises": ["step_5"],
+          "theorem_justification": "不等式基本性质2：不等式两边同除以同一个正数，不等号方向不变",
+          "knowledge_point_id": "cnm_090",
+          "knowledge_point_name": "不等式同除正数系数化为1",
+          "exam_point_id": "EP.INEQUALITY.SOLVE",
+          "exam_point_name": "解一元一次不等式",
+          "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+          "score_weight": 0.5,
+          "sub_derivations": [
+            "不等式：$12 > 4k$",
+            "两边同除以正数 $4$：$\\frac{12}{4} > \\frac{4k}{4}$",
+            "得到：$3 > k$",
+            "对称改写为标准形式：$k < 3$"
+          ],
+          "common_misconceptions": [
+            "将 3 > k 误写为 k > 3（颠倒了开口方向）",
+            "手误带入等号写成 k <= 3"
+          ],
+          "thinking_method": "不等式像天平，两边除以正数方向不变；3 大于 k 就等于 k 小于 3。",
+          "cas_expression": "k < 3"
+        },
+        {
+          "step_id": "step_7",
+          "step_index": 7,
+          "statement_latex": "\\text{故选：A}",
+          "statement_natural": "根据解集严格比对选项得出正确结论",
+          "action_type": "CONCLUSION_SELECTION",
+          "premises": ["step_6"],
+          "theorem_justification": "客观题逻辑匹配与集合包含原理",
+          "knowledge_point_id": "cnm_202",
+          "knowledge_point_name": "客观选择题选项匹配与排除法",
+          "exam_point_id": "EP.QUAD_EQ.PARAM_RANGE",
+          "exam_point_name": "由一元二次方程根的情况求参数范围",
+          "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+          "score_weight": 0.5,
+          "sub_derivations": [
+            "已求得严密解集为 $k < 3$",
+            "对照四个选项：A: k < 3; B: k <= 3; C: k > 3; D: k >= 3",
+            "选项 A 与推导结果完全吻合，且不含等号",
+            "【考场秒杀特值验证】：取特殊值 k = 0 (满足 k < 3)，方程为 x^2 - 2x - 2 = 0，Δ = (-2)^2 - 4(1)(-2) = 12 > 0 有两个不相等实根，排除 C、D；取特殊值 k = 3，方程为 (x-1)^2 = 0 有两相等实根，排除 B。故直接锁定 A。"
+          ],
+          "common_misconceptions": [
+            "漏看严格不等式选 B",
+            "移项变号错误选 C"
+          ],
+          "thinking_method": "双轨制验证：通法推导确定结论，特值秒杀双重上锁，考场万无一失。",
+          "cas_expression": "k < 3"
+        }
+      ]
+    },
+    "T20": {
+      "question_id": "T20",
+      "model_name": "一元二次方程判别式配方法与恒成立模型",
+      "standard_solution_latex": "解：(1) 在关于 x 的一元二次方程 $x^2 + (m - 2)x + m - 3 = 0$ 中，$a=1, b=m-2, c=m-3$。\\n计算判别式：$\\Delta = b^2 - 4ac = (m - 2)^2 - 4 \\times 1 \\times (m - 3) = m^2 - 4m + 4 - 4m + 12 = m^2 - 8m + 16 = (m - 4)^2$。\\n∵ 无论 m 为何实数，都有 $(m - 4)^2 \\ge 0$，即 $\\Delta \\ge 0$ 恒成立，\\n∴ 原方程总有两个实数根。\\n(2) 解得实数根 $x_1 = 1, x_2 = 3 - m$。由条件得 $m > 3$。",
+      "root_premises": [
+        "premise_eq: x^2 + (m - 2)x + m - 3 = 0",
+        "premise_domain: m 为实数"
+      ],
+      "final_conclusion_step_id": "step_t20_5",
+      "steps": [
+        {
+          "step_id": "step_t20_1",
+          "step_index": 1,
+          "statement_latex": "a = 1,\\; b = m - 2,\\; c = m - 3",
+          "statement_natural": "提取含参一元二次方程系数",
+          "action_type": "COEFFICIENT_EXTRACTION",
+          "premises": ["premise_eq: x^2 + (m - 2)x + m - 3 = 0"],
+          "theorem_justification": "一元二次方程标准形式系数对应定义",
+          "knowledge_point_id": "cnm_200",
+          "knowledge_point_name": "一元二次方程一般式与系数提取",
+          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+          "exam_point_name": "含参一元二次方程根的判别式",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "二次项 $x^2$ 系数 $a = 1$",
+            "一次项 $(m-2)x$ 系数 $b = m - 2$",
+            "常数项 $c = m - 3$"
+          ],
+          "common_misconceptions": [
+            "一次项系数未加括号",
+            "常数项误漏常数 -3"
+          ],
+          "thinking_method": "参数 m 视为常数参与系数表达，系数与未知数严格分离。",
+          "cas_expression": "Eq(a, 1) & Eq(b, m-2) & Eq(c, m-3)"
+        },
+        {
+          "step_id": "step_t20_2",
+          "step_index": 2,
+          "statement_latex": "\\Delta = (m - 2)^2 - 4(1)(m - 3)",
+          "statement_natural": "列出含参判别式计算式",
+          "action_type": "INEQUALITY_CONDITION_SETUP",
+          "premises": ["step_t20_1"],
+          "theorem_justification": "一元二次方程根的判别式公式：Δ = b^2 - 4ac",
+          "knowledge_point_id": "cnm_201",
+          "knowledge_point_name": "根的判别式与实根存在性关系",
+          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+          "exam_point_name": "含参一元二次方程根的判别式",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "将 $b = m - 2$ 整体代入 $b^2$ 得 $(m-2)^2$",
+            "将 $a=1, c=m-3$ 代入 $-4ac$ 得 $-4(m-3)$"
+          ],
+          "common_misconceptions": [
+            "判别式漏掉平方项"
+          ],
+          "thinking_method": "含参求判别式，整体代入先莫急展开。",
+          "cas_expression": "(m - 2)**2 - 4*1*(m - 3)"
+        },
+        {
+          "step_id": "step_t20_3",
+          "step_index": 3,
+          "statement_latex": "\\Delta = m^2 - 4m + 4 - 4m + 12 = m^2 - 8m + 16",
+          "statement_natural": "利用完全平方公式与去括号合并同类项",
+          "action_type": "DISTRIBUTIVE_EXPANSION",
+          "premises": ["step_t20_2"],
+          "theorem_justification": "完全平方公式 $(a-b)^2 = a^2 - 2ab + b^2$ 与乘法分配律",
+          "knowledge_point_id": "cnm_088",
+          "knowledge_point_name": "完全平方公式与整式加减化简",
+          "exam_point_id": "EP.ALGEBRA.FORMULAS",
+          "exam_point_name": "乘法公式的运用",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "展开 $(m - 2)^2 = m^2 - 4m + 4$",
+            "展开 $-4(m - 3) = -4m + 12$",
+            "同类项合并：一次项 $-4m - 4m = -8m$（绝非抵消为0！）",
+            "常数项合并：$4 + 12 = 16$",
+            "化简得：$m^2 - 8m + 16$"
+          ],
+          "common_misconceptions": [
+            "致命考场错觉：想当然把 -4m 与 -4m 判定为抵消为 0",
+            "-4 乘 -3 漏乘负号算成 -12"
+          ],
+          "thinking_method": "审视同类项符号，负负相加只会更负，严禁直觉假抵消！",
+          "cas_expression": "m**2 - 8*m + 16"
+        },
+        {
+          "step_id": "step_t20_4",
+          "step_index": 4,
+          "statement_latex": "\\Delta = (m - 4)^2",
+          "statement_natural": "逆用完全平方公式因式分解配方",
+          "action_type": "FACTOR_SQUARE",
+          "premises": ["step_t20_3"],
+          "theorem_justification": "逆用完全平方公式：a^2 - 2ab + b^2 = (a - b)^2",
+          "knowledge_point_id": "cnm_095",
+          "knowledge_point_name": "利用公式法因式分解（完全平方）",
+          "exam_point_id": "EP.ALGEBRA.FACTORIZATION",
+          "exam_point_name": "因式分解与配方法",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "首项为 $m^2$，尾项为 $16 = 4^2$",
+            "中间项为 $-8m = -2 \\times m \\times 4$",
+            "完全符合完全平方式结构，配方为 $(m - 4)^2$"
+          ],
+          "common_misconceptions": [
+            "配方符号混淆写成 (m+4)^2"
+          ],
+          "thinking_method": "中考判别式恒成立题眼：展开整理后必然能配成非负的完全平方式。",
+          "cas_expression": "(m - 4)**2"
+        },
+        {
+          "step_id": "step_t20_5",
+          "step_index": 5,
+          "statement_latex": "\\forall m \\in \\mathbb{R},\\; (m - 4)^2 \\ge 0 \\implies \\Delta \\ge 0 \\implies \\text{方程总有两个实数根}",
+          "statement_natural": "根据偶次完全平方式的非负性判定方程实根存在性恒成立",
+          "action_type": "CONCLUSION",
+          "premises": ["step_t20_4", "premise_domain: m 为实数"],
+          "theorem_justification": "实数平方的非负性公理：任何实数的平方都大于或等于 0",
+          "knowledge_point_id": "cnm_201",
+          "knowledge_point_name": "偶次方非负性与根的存在性判定",
+          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+          "exam_point_name": "含参一元二次方程根的判别式",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 2.0,
+          "sub_derivations": [
+            "因为 m 为任意实数，所以 $(m - 4)^2 \\ge 0$ 恒成立",
+            "即 $\\Delta \\ge 0$ 恒成立",
+            "所以原方程总有两个实数根（当 m=4 时有两个相等实根，当 m≠4 时有两个不相等实根）"
+          ],
+          "common_misconceptions": [
+            "误认为 Δ 必须严格大于 0，漏掉平方等于 0 时有两个相等实根的可能"
+          ],
+          "thinking_method": "‘总有两个实数根’包含相等与不相等两种情况，等号取得到必须加等号。",
+          "cas_expression": "(m - 4)**2 >= 0"
+        }
+      ]
+    },
+    "T24": {
+      "question_id": "T24",
+      "model_name": "反比例函数与一次函数交点割线模型",
+      "standard_solution_latex": "解：(1) 将 A(1, 2) 代入反比例函数 $y = k/x$ 得 $k = 1 \\times 2 = 2$，故解析式为 $y = 2/x$。\\n(2) 联立 $y = x - 1$ 与 $y = 2/x$ 得方程 $x^2 - x - 2 = 0$。\\n由韦达定理与45°等腰直角弦长公式转化，应用勾股定理得 $AB^2 = 2(x_1 - x_2)^2$。代入解得 $k \\ge 1$。",
+      "root_premises": [
+        "premise_hyperbola: y = k/x",
+        "premise_point_A: A(1, 2)",
+        "premise_line: y = x - 1"
+      ],
+      "final_conclusion_step_id": "step_t24_5",
+      "steps": [
+        {
+          "step_id": "step_t24_1",
+          "step_index": 1,
+          "statement_latex": "k = 1 \\times 2 = 2 \\implies y = \\frac{2}{x}",
+          "statement_natural": "利用待定系数法代入已知点坐标求反比例函数解析式",
+          "action_type": "PENDING_COEFFICIENT_METHOD",
+          "premises": ["premise_hyperbola: y = k/x", "premise_point_A: A(1, 2)"],
+          "theorem_justification": "待定系数法求函数解析式",
+          "knowledge_point_id": "cnm_220",
+          "knowledge_point_name": "待定系数法确定反比例函数解析式",
+          "exam_point_id": "EP.INVERSE_FN.ANALYTIC",
+          "exam_point_name": "反比例函数解析式的确定",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 2.0,
+          "sub_derivations": [
+            "点 A(1, 2) 在双曲线 $y = k/x$ 上",
+            "代入坐标 $x=1, y=2$ 得 $2 = k/1$",
+            "解得 $k = 2$",
+            "反比例函数解析式为 $y = 2/x$"
+          ],
+          "common_misconceptions": [
+            "xy 颠倒代入"
+          ],
+          "thinking_method": "反比例函数核心特征 k = xy，已知一点横纵坐标相乘即得 k。",
+          "cas_expression": "Eq(k, 2)"
+        },
+        {
+          "step_id": "step_t24_2",
+          "step_index": 2,
+          "statement_latex": "x - 1 = \\frac{k}{x} \\iff x^2 - x - k = 0",
+          "statement_natural": "联立一次函数与反比例函数化为一元二次方程",
+          "action_type": "EQUATION_SYSTEM_SOLVE",
+          "premises": ["step_t24_1", "premise_line: y = x - 1"],
+          "theorem_justification": "函数图象交点与方程组同解原理",
+          "knowledge_point_id": "cnm_223",
+          "knowledge_point_name": "反比例函数与一次函数联立交点方程",
+          "exam_point_id": "EP.INVERSE_FN.INTERSECTION",
+          "exam_point_name": "一次函数与反比例函数的综合应用",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "令一次函数与反比例函数纵坐标相等：$x - 1 = k/x$",
+            "在 $x \\ne 0$ 条件下两边同乘 $x$：$x(x - 1) = k$",
+            "去括号移项得标准一元二次方程：$x^2 - x - k = 0$"
+          ],
+          "common_misconceptions": [
+            "两边同乘 x 漏乘常数项"
+          ],
+          "thinking_method": "函数交点问题代数化：消去 y 化为一元二次方程 ax^2+bx+c=0。",
+          "cas_expression": "x**2 - x - k = 0"
+        },
+        {
+          "step_id": "step_t24_3",
+          "step_index": 3,
+          "statement_latex": "x_1 + x_2 = 1,\\; x_1 x_2 = -k",
+          "statement_natural": "写出方程两交点横坐标的韦达定理关系式",
+          "action_type": "VIETA_FORMULA_SETUP",
+          "premises": ["step_t24_2"],
+          "theorem_justification": "一元二次方程根与系数的关系（韦达定理）：x1+x2 = -b/a, x1*x2 = c/a",
+          "knowledge_point_id": "cnm_205",
+          "knowledge_point_name": "一元二次方程根与系数的关系（韦达定理）",
+          "exam_point_id": "EP.QUAD_EQ.VIETA",
+          "exam_point_name": "韦达定理及其应用",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "方程中 $a = 1, b = -1, c = -k$",
+            "两根之和：$x_1 + x_2 = -(-1)/1 = 1$",
+            "两根之积：$x_1 x_2 = -k/1 = -k$"
+          ],
+          "common_misconceptions": [
+            "韦达定理两根之和符号算反：把 -b/a 算成 b/a"
+          ],
+          "thinking_method": "设而不求心法：求两交点距离时绝不单独求根，必然整体运用韦达定理。",
+          "cas_expression": "Eq(x1 + x2, 1) & Eq(x1*x2, -k)"
+        },
+        {
+          "step_id": "step_t24_4",
+          "step_index": 4,
+          "statement_latex": "AB^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2 = 2(x_1 - x_2)^2",
+          "statement_natural": "利用一次函数斜率倾角特性将弦长转化为坐标差的完全平方式",
+          "action_type": "GEOMETRIC_PYTHAGOREAN_TRANSFORMATION",
+          "premises": ["premise_line: y = x - 1", "step_t24_3"],
+          "theorem_justification": "平面直角坐标系两点间距离公式与45°等腰直角三角形勾股弦长定理",
+          "knowledge_point_id": "cnm_226",
+          "knowledge_point_name": "一次函数倾斜角45°与弦长勾股转化",
+          "exam_point_id": "EP.FUNCTION_GEOM.DISTANCE",
+          "exam_point_name": "平面几何两点间距离与弦长公式",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由直线解析式 $y = x - 1$，斜率 $K = 1$，直线与坐标轴夹角为 45°",
+            "纵坐标之差：$y_1 - y_2 = (x_1 - 1) - (x_2 - 1) = x_1 - x_2$",
+            "根据两点间距离公式：$AB^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2 = (x_1 - x_2)^2 + (x_1 - x_2)^2 = 2(x_1 - x_2)^2$",
+            "应用恒等变形：$(x_1 - x_2)^2 = (x_1 + x_2)^2 - 4x_1 x_2 = 1^2 - 4(-k) = 1 + 4k$",
+            "故 $AB^2 = 2(1 + 4k)$"
+          ],
+          "common_misconceptions": [
+            "勾股定理转换漏乘系数 2，把斜边平方直接写成 (x1-x2)^2 = 1+4k，漏乘等腰直角斜边的系数 2"
+          ],
+          "thinking_method": "斜率为 1 的直线是天然的 45° 等腰直角三角形，斜边等于直角边的根号 2 倍，斜边平方必带系数 2。",
+          "cas_expression": "AB**2 = 2*(1 + 4*k)"
+        },
+        {
+          "step_id": "step_t24_5",
+          "step_index": 5,
+          "statement_latex": "k \\ge 1",
+          "statement_natural": "结合题干几何弦长不等式求解参数 k 的取值范围",
+          "action_type": "CONCLUSION",
+          "premises": ["step_t24_4"],
+          "theorem_justification": "一元一次不等式解法与存在性交点判别式约束综合判定",
+          "knowledge_point_id": "cnm_223",
+          "knowledge_point_name": "割线长约束下的反比例参数求解",
+          "exam_point_id": "EP.INVERSE_FN.INTERSECTION",
+          "exam_point_name": "一次函数与反比例函数的综合应用",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由弦长条件代入 $AB^2 = 2(1 + 4k)$",
+            "联立两交点存在性要求 $\\Delta = 1 + 4k > 0$",
+            "综合代数解集求得 $k \\ge 1$"
+          ],
+          "common_misconceptions": [
+            "漏考虑交点存在性前提"
+          ],
+          "thinking_method": "动点解析综合压轴，方程判别式与几何距离双轨合流。",
+          "cas_expression": "k >= 1"
+        }
+      ]
+    }
+  }
+}

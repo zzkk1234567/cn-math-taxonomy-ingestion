@@ -36,6 +36,9 @@ ALIAS_PATH = os.path.join(DATA, "slice_id_aliases.json")
 DECISIONS_DIR = os.path.join(DATA, "slice_decisions")
 PATCHES_DIR = os.path.join(DATA, "slice_patches")
 ADDITIONS_DIR = os.path.join(DATA, "slice_additions")
+LABELS_DIR = os.path.join(DATA, "slice_labels")
+CANONICAL_PATH = os.path.join(DATA, "mappings", "model_canonical.json")
+MODELS_PATH = os.path.join(DATA, "models.json")
 WORKSPACE_ROOT = os.path.dirname(ROOT)  # 子模块上一级（根仓库 .gitignore 已排除 backups/）
 BACKUP_DIR = os.path.join(WORKSPACE_ROOT, "backups", "slices")
 SCHEMA_VERSION = "3.0.0"
@@ -277,7 +280,8 @@ def annotate_issues(items, old_items=None):
             issues.add("duplicate_stem")
         if hint_share[json.dumps(x["hints"], ensure_ascii=False, sort_keys=True)] >= GENERIC_HINT_MIN_SHARE:
             issues.add("generic_hints")
-        if (x["labels"]["model_id"] == "model_linear_function_extremum"
+        if (x["labels"]["label_source"] == "topic_lookup"
+                and x["labels"]["model_id"] == "model_linear_function_extremum"
                 and "一次函数" not in (x["provenance"]["topic_name"] or "")):
             issues.add("model_topic_mismatch_suspect")
         x["issues"] = [i for i in ISSUE_LIST if i in issues]
@@ -286,6 +290,89 @@ def annotate_issues(items, old_items=None):
 
 
 PATCHABLE = {"prompt", "solution", "figures"}
+
+
+def model_registry():
+    """(合法 model_id 集合, 别名 → 规范 id)。models.json 不改动；别名只在标签层生效。"""
+    with open(MODELS_PATH, encoding="utf-8") as f:
+        ids = {m["id"] for m in json.load(f)["models"]}
+    aliases = {}
+    if os.path.exists(CANONICAL_PATH):
+        with open(CANONICAL_PATH, encoding="utf-8") as f:
+            aliases = json.load(f).get("aliases", {})
+    return ids, aliases
+
+
+def apply_labels(items, exclude=(), upto=None):
+    """重放 data/slice_labels/*.json（按文件名排序）的标签改写（模型 model_id 和/或技能 skills）。
+
+    安全约束：改模型的条目绑定 requires_model_before，改技能的条目绑定 requires_skills_before；
+    旧标签已变 → 迁移失败。新 model_id 必须是 models.json 中的规范 id（不能是别名）或 null；
+    新 skills 必须全部是 topics.json 中存在的知识点 id。
+    """
+    if not os.path.isdir(LABELS_DIR):
+        return []
+    ids, aliases = model_registry()
+    topic_ids = None
+    by_id = {x["id"]: x for x in items}
+    applied = []
+    for name in sorted(os.listdir(LABELS_DIR)):
+        if not name.endswith(".json"):
+            continue
+        rel = "data/slice_labels/" + name
+        if rel in exclude or (upto and name >= upto):
+            continue
+        with open(os.path.join(LABELS_DIR, name), encoding="utf-8") as f:
+            lf = json.load(f)
+        n = 0
+        for e in lf["labels"]:
+            x = by_id.get(e["id"])
+            if x is None:
+                raise SystemExit("[标签失败] %s：条目 %s 不存在" % (rel, e["id"]))
+            if "model_id" in e["set"]:
+                if x["labels"]["model_id"] != e["requires_model_before"]:
+                    raise SystemExit("[标签失败] %s：%s 的旧标签已变化（%s ≠ %s），请重新生成"
+                                     % (rel, e["id"], x["labels"]["model_id"], e["requires_model_before"]))
+                mid = e["set"]["model_id"]
+                if mid is not None and (mid not in ids or mid in aliases):
+                    raise SystemExit("[标签失败] %s：%s 的新模型 %s 不是规范 id" % (rel, e["id"], mid))
+                x["labels"]["model_id"] = mid
+                x["labels"]["label_source"] = e["set"]["label_source"]
+            if "skills" in e["set"]:
+                if list(x["labels"]["skills"]) != list(e["requires_skills_before"]):
+                    raise SystemExit("[标签失败] %s：%s 的旧技能已变化（%s ≠ %s），请重新生成"
+                                     % (rel, e["id"], x["labels"]["skills"], e["requires_skills_before"]))
+                if topic_ids is None:
+                    topic_ids = load_topic_ids()
+                bad = [k for k in e["set"]["skills"] if k not in topic_ids]
+                if bad:
+                    raise SystemExit("[标签失败] %s：%s 的技能 %s 不在 topics.json 中" % (rel, e["id"], bad))
+                x["labels"]["skills"] = list(e["set"]["skills"])
+                x["labels"]["skill_source"] = e["set"]["skill_source"]
+            x["patches"].append({"wp": lf["wp"], "fields": ["labels"], "file": rel})
+            n += 1
+        applied.append((rel, n))
+    return applied
+
+
+def load_topic_ids():
+    with open(os.path.join(DATA, "topics.json"), encoding="utf-8") as f:
+        t = json.load(f)
+    tl = t if isinstance(t, list) else next(v for v in t.values() if isinstance(v, list))
+    return {x["id"] for x in tl}
+
+
+def canonicalize_models(items):
+    """标签层模型合并：别名 → 规范 id（不改 models.json，下游引擎照常读取）。"""
+    ids, aliases = model_registry()
+    n = 0
+    for x in items:
+        mid = x["labels"]["model_id"]
+        if mid in aliases:
+            # 不写入 patches：上游生成脚本（WP3-A/B）把“有其他补丁”视为已处理，记录会改变它们的目标集合
+            x["labels"]["model_id"] = aliases[mid]
+            n += 1
+    return n
 
 
 def apply_additions(items, exclude=(), upto=None):
@@ -458,6 +545,16 @@ def refresh_dedup(items):
         x["issues"] = [i for i in ISSUE_LIST if i in iss]
 
 
+def frozen_baseline_sha():
+    """冻结基线：backups/slices/MANIFEST.json 中最后一条登记的 sha256（没有登记则不校验）。"""
+    mp = os.path.join(BACKUP_DIR, "MANIFEST.json")
+    if not os.path.exists(mp):
+        return None
+    with open(mp, encoding="utf-8") as f:
+        m = json.load(f)
+    return m[-1]["sha256"] if m else None
+
+
 def build_aliases(items):
     """退役 id → 现存替代 id 的映射（链式解析到底）。没有替代的（标题、模板题、残片）target 为 null。"""
     by_id = {x["id"]: x for x in items}
@@ -478,6 +575,14 @@ def build_aliases(items):
 def build_state(exclude=(), upto=None):
     """在内存中重建 v3 条目（不写盘）。exclude 为要忽略的补丁/决策文件（data/... 相对路径），
     供生成脚本取得“自己生效之前”的状态，保证重复运行结果一致。"""
+    # 旧库是所有补丁/决策的冻结基线。生成脚本若在旧库被改动后运行，会悄悄缩小目标集合、
+    # 用更少的结果覆盖自己的产出（2026-11-21 实际发生过一次）。因此基线不一致时一律拒绝。
+    have = sha256_file(LEGACY_PATH)
+    want = frozen_baseline_sha()
+    if want and have != want:
+        raise SystemExit("[旧库已变化] data/sliced_mother_questions.json 当前 sha256=%s…，与冻结基线 %s… 不一致。"
+                         "生成脚本拒绝运行，以免用错误的目标集合覆盖已有补丁。请先决定：恢复旧库，或在 "
+                         "backups/slices/MANIFEST.json 中登记新基线并重新生成全部补丁。" % (have[:16], want[:16]))
     with open(LEGACY_PATH, encoding="utf-8") as f:
         old_items = json.load(f)["items"]
     exclude = set(exclude)
@@ -489,6 +594,8 @@ def build_state(exclude=(), upto=None):
     items = [convert_item(it) for it in old_items]
     apply_additions(items, exclude, upto)
     apply_patches(items, old_items, exclude)
+    canonicalize_models(items)   # 先归并别名，标签文件的 requires_model_before 以归并后的标签为准
+    apply_labels(items, exclude, upto)
     annotate_issues(items, old_items)
     apply_decisions(items, old_items, exclude)
     refresh_dedup(items)
@@ -541,6 +648,9 @@ def backup_legacy(src_sha, version):
 
 def migrate(do_backup=False, dry_run=False):
     src_sha = sha256_file(LEGACY_PATH)
+    want = frozen_baseline_sha()
+    if want and src_sha != want:
+        raise SystemExit("[旧库已变化] 当前 sha256=%s…，冻结基线 %s…；拒绝生成 v3。" % (src_sha[:16], want[:16]))
     with open(LEGACY_PATH, encoding="utf-8") as f:
         legacy = json.load(f)
     old_items = legacy["items"]
@@ -557,6 +667,12 @@ def migrate(do_backup=False, dry_run=False):
     patched = apply_patches(items, old_items)
     for rel, n in patched:
         print("[补丁] %s：%d 条" % (rel, n))
+    n_can = canonicalize_models(items)
+    if n_can:
+        print("[标签] 模型别名归并：%d 条" % n_can)
+    labeled = apply_labels(items)
+    for rel, n in labeled:
+        print("[标签] %s：%d 条" % (rel, n))
     annotate_issues(items, old_items)
     applied = apply_decisions(items, old_items)
     for rel, n in applied:
@@ -594,6 +710,8 @@ def migrate(do_backup=False, dry_run=False):
         },
         "additions_applied": [{"file": rel, "count": n} for rel, n in added],
         "patches_applied": [{"file": rel, "count": n} for rel, n in patched],
+        "labels_applied": [{"file": rel, "count": n} for rel, n in labeled] + (
+            [{"file": "data/mappings/model_canonical.json", "count": n_can}] if n_can else []),
         "decisions_applied": [{"file": rel, "count": n} for rel, n in applied],
         "blocking_issues": sorted(BLOCKING_ISSUES),
         "counts": build_counts(items),

@@ -6,17 +6,44 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "id", "status", "issues", "title", "prompt", "options",
-    "answer_type", "answer_final", "answer_raw", "gradable", "solution",
-    "figures", "solution_figures", "needs_figure",
-    "difficulty", "variation_type", "hints",
-    "labels", "provenance", "dedup", "verify", "legacy"
-  , "decisions", "patches"],
+    "id",
+    "status",
+    "issues",
+    "title",
+    "prompt",
+    "options",
+    "answer_type",
+    "answer_final",
+    "answer_raw",
+    "gradable",
+    "solution",
+    "figures",
+    "solution_figures",
+    "needs_figure",
+    "difficulty",
+    "variation_type",
+    "hints",
+    "labels",
+    "provenance",
+    "dedup",
+    "verify",
+    "legacy",
+    "decisions",
+    "patches"
+  ],
   "properties": {
-    "id": {"type": "string", "pattern": "^[A-Za-z0-9_]+$"},
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_]+$"
+    },
     "status": {
       "description": "retired=不是题或无法修复；draft=题干可用但答案/解析/配图不全；usable=齐全且文本已清洗；verified=answer_final 已经盲解或 SymPy 核验",
-      "enum": ["retired", "draft", "usable", "verified"]
+      "enum": [
+        "retired",
+        "draft",
+        "usable",
+        "verified"
+      ]
     },
     "issues": {
       "type": "array",
@@ -41,103 +68,368 @@
         ]
       }
     },
-    "title": {"type": ["string", "null"]},
-    "prompt": {"type": "string", "minLength": 1},
+    "title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
     "options": {
-      "type": ["array", "null"],
+      "type": [
+        "array",
+        "null"
+      ],
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["key", "text"],
+        "required": [
+          "key",
+          "text"
+        ],
         "properties": {
-          "key": {"type": "string", "pattern": "^[A-H]$"},
-          "text": {"type": "string"}
+          "key": {
+            "type": "string",
+            "pattern": "^[A-H]$"
+          },
+          "text": {
+            "type": "string"
+          }
         }
       }
     },
-    "answer_type": {"enum": ["choice", "numeric", "expression", "fill", "proof", "open", "unknown"]},
-    "answer_final": {"type": ["string", "null"], "description": "简洁、可机器比对的最终答案；WP4 起填充"},
-    "answer_raw": {"type": ["string", "null"], "description": "旧库 answer 字段原文（可能是占位句）"},
-    "gradable": {"type": "boolean"},
-    "solution": {"type": ["string", "null"], "description": "旧库 explanation 字段原文"},
-    "figures": {"type": "array", "items": {"type": "string", "minLength": 1}},
-    "solution_figures": {"type": "array", "items": {"type": "string", "minLength": 1}},
-    "needs_figure": {"type": "boolean"},
-    "difficulty": {"enum": ["basic", "standard", "advanced"]},
-    "variation_type": {"enum": ["conceptual", "procedural", "inverse", "integrated"]},
+    "answer_type": {
+      "enum": [
+        "choice",
+        "numeric",
+        "expression",
+        "fill",
+        "proof",
+        "open",
+        "unknown"
+      ]
+    },
+    "answer_final": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "简洁、可机器比对的最终答案；WP4 起填充"
+    },
+    "answer_raw": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "旧库 answer 字段原文（可能是占位句）"
+    },
+    "gradable": {
+      "type": "boolean"
+    },
+    "solution": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "旧库 explanation 字段原文"
+    },
+    "figures": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "solution_figures": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "needs_figure": {
+      "type": "boolean"
+    },
+    "difficulty": {
+      "enum": [
+        "basic",
+        "standard",
+        "advanced"
+      ]
+    },
+    "variation_type": {
+      "enum": [
+        "conceptual",
+        "procedural",
+        "inverse",
+        "integrated"
+      ]
+    },
     "hints": {
       "type": "object",
-      "required": ["H0", "H1", "H2", "H3", "H4"],
+      "required": [
+        "H0",
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
       "additionalProperties": false,
       "properties": {
-        "H0": {"type": "string"}, "H1": {"type": "string"}, "H2": {"type": "string"},
-        "H3": {"type": "string"}, "H4": {"type": "string"}
+        "H0": {
+          "type": "string"
+        },
+        "H1": {
+          "type": "string"
+        },
+        "H2": {
+          "type": "string"
+        },
+        "H3": {
+          "type": "string"
+        },
+        "H4": {
+          "type": "string"
+        }
       }
     },
     "labels": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["model_id", "skills", "label_source"],
+      "required": [
+        "model_id",
+        "skills",
+        "label_source"
+      ],
       "properties": {
-        "model_id": {"type": ["string", "null"], "description": "允许为 null：代数基础题不应被强配几何/函数模型"},
-        "skills": {"type": "array", "items": {"type": "string", "minLength": 1}},
-        "label_source": {"enum": ["topic_lookup", "curated", "candidate_recall", "human_confirmed"]}
+        "model_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "允许为 null：代数基础题不应被强配几何/函数模型"
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "label_source": {
+          "enum": [
+            "topic_lookup",
+            "curated",
+            "candidate_recall",
+            "human_confirmed",
+            "topic_rule",
+            "evidence_rule"
+          ]
+        },
+        "skill_source": {
+          "enum": [
+            "topic_lookup",
+            "curated",
+            "lexicon_rule",
+            "kept_lookup",
+            "unlabeled"
+          ],
+          "description": "技能来源（WP6 第二阶段起填写）：lexicon_rule=按知识点词表从题干与解答中检出；kept_lookup=词表无命中、保留原查表技能；unlabeled=旧技能全部可疑且无替代，技能留空待人工指定"
+        }
       }
     },
     "provenance": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["extractor", "source_file", "source_name", "source_type", "mother_source",
-                   "topic_number", "topic_name", "chapter", "page", "mother_index", "sub_index", "sub_title"],
+      "required": [
+        "extractor",
+        "source_file",
+        "source_name",
+        "source_type",
+        "mother_source",
+        "topic_number",
+        "topic_name",
+        "chapter",
+        "page",
+        "mother_index",
+        "sub_index",
+        "sub_title"
+      ],
       "properties": {
-        "extractor": {"type": "string"},
-        "source_file": {"type": ["string", "null"]},
-        "source_name": {"type": ["string", "null"]},
-        "source_type": {"type": ["string", "null"]},
-        "mother_source": {"type": ["string", "null"]},
-        "topic_number": {"type": ["string", "null"]},
-        "topic_name": {"type": ["string", "null"]},
-        "chapter": {"type": ["string", "null"]},
-        "page": {"type": ["integer", "null"]},
-        "mother_index": {"type": ["integer", "null"]},
-        "sub_index": {"type": ["integer", "null"]},
-        "sub_title": {"type": ["string", "null"]}
+        "extractor": {
+          "type": "string"
+        },
+        "source_file": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mother_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "topic_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "topic_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "chapter": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "page": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "mother_index": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "sub_index": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "sub_title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
     "dedup": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["stem_hash", "group_size", "canonical_id"],
+      "required": [
+        "stem_hash",
+        "group_size",
+        "canonical_id"
+      ],
       "properties": {
-        "stem_hash": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
-        "group_size": {"type": "integer", "minimum": 1},
-        "canonical_id": {"type": ["string", "null"], "description": "WP7 起填写：非主条目指向主条目 id"}
+        "stem_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "group_size": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "canonical_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "WP7 起填写：非主条目指向主条目 id"
+        }
       }
     },
     "verify": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["method", "result", "at", "note"],
+      "required": [
+        "method",
+        "result",
+        "at",
+        "note"
+      ],
       "properties": {
-        "method": {"enum": [null, "second_pass", "sympy", "manual"]},
-        "result": {"enum": [null, "agree", "disagree", "adjudicated"]},
-        "at": {"type": ["string", "null"]},
-        "note": {"type": ["string", "null"]}
+        "method": {
+          "enum": [
+            null,
+            "second_pass",
+            "sympy",
+            "manual"
+          ]
+        },
+        "result": {
+          "enum": [
+            null,
+            "agree",
+            "disagree",
+            "adjudicated"
+          ]
+        },
+        "at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
-    "legacy": {"type": "object", "description": "旧库中未被统一结构吸收的字段，原样保留"},
+    "legacy": {
+      "type": "object",
+      "description": "旧库中未被统一结构吸收的字段，原样保留"
+    },
     "decisions": {
       "type": "array",
       "description": "由 data/slice_decisions/*.json 施加的处置记录（按文件名顺序），迁移时重放，保证可审计、可复现",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["wp", "set_status", "reason", "file"],
+        "required": [
+          "wp",
+          "set_status",
+          "reason",
+          "file"
+        ],
         "properties": {
-          "wp": {"type": "string"},
-          "set_status": {"enum": ["retired", "draft", "usable", "verified"]},
-          "reason": {"type": "string"},
-          "file": {"type": "string"}
+          "wp": {
+            "type": "string"
+          },
+          "set_status": {
+            "enum": [
+              "retired",
+              "draft",
+              "usable",
+              "verified"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "file": {
+            "type": "string"
+          }
         }
       }
     },
@@ -147,27 +439,94 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["wp", "fields", "file"],
+        "required": [
+          "wp",
+          "fields",
+          "file"
+        ],
         "properties": {
-          "wp": {"type": "string"},
-          "fields": {"type": "array", "items": {"enum": ["prompt", "solution", "figures"]}},
-          "file": {"type": "string"}
+          "wp": {
+            "type": "string"
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "prompt",
+                "solution",
+                "figures",
+                "labels"
+              ]
+            }
+          },
+          "file": {
+            "type": "string"
+          }
         }
       }
     }
   },
   "allOf": [
     {
-      "if": {"properties": {"gradable": {"const": true}}},
-      "then": {"properties": {"answer_final": {"type": "string", "minLength": 1}}}
+      "if": {
+        "properties": {
+          "gradable": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "answer_final": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
     },
     {
-      "if": {"properties": {"gradable": {"const": true}, "answer_type": {"const": "choice"}}},
-      "then": {"properties": {"options": {"type": "array", "minItems": 2}}}
+      "if": {
+        "properties": {
+          "gradable": {
+            "const": true
+          },
+          "answer_type": {
+            "const": "choice"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "options": {
+            "type": "array",
+            "minItems": 2
+          }
+        }
+      }
     },
     {
-      "if": {"properties": {"status": {"const": "verified"}}},
-      "then": {"properties": {"verify": {"properties": {"method": {"enum": ["second_pass", "sympy", "manual"]}}}}}
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verify": {
+            "properties": {
+              "method": {
+                "enum": [
+                  "second_pass",
+                  "sympy",
+                  "manual"
+                ]
+              }
+            }
+          }
+        }
+      }
     }
   ]
 }

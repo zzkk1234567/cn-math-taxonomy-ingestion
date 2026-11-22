@@ -1,0 +1,11 @@
+{
+ "description": "解题模型别名（只在切片标签层生效；models.json 不改动，下游引擎照常读取）。由 scripts/wp6_relabel_models.py 生成。",
+ "aliases": {
+  "model_three_perpendicular": "model_three_equal_angles",
+  "model_midpoint_rotation": "model_midpoint_four"
+ },
+ "reasons": {
+  "model_three_perpendicular": "三垂直即“一线三直角”，是一线三等角模型的特例",
+  "model_midpoint_rotation": "“倍长中线”同时出现在两者定义中；中点四大模型是全集"
+ }
+}

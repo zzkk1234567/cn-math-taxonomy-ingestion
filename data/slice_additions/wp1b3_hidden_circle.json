@@ -1,0 +1,923 @@
+{
+ "wp": "WP1b",
+ "title": "专题合集 docx：巧用隐圆（隐形圆，含 1 道手拉手、1 道瓜豆）",
+ "generated_by": "scripts/wp1b3_hidden_circle.py",
+ "question_models": {
+  "1": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "OM⊥PC，M 在以 OC 为直径的圆上（直径所对直角）"
+  },
+  "2": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "∠QNB=90°，N 在以 QB 为直径的圆上"
+  },
+  "3": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "∠AGC=90°，A、C、G、D 四点共圆，G 的轨迹为弧"
+  },
+  "4": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "∠OEB=135° 定弦定角，E 的轨迹为弧"
+  },
+  "5": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "MK 为定长，M 在以 K 为圆心的半圆上（定点定长）"
+  },
+  "6": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "∠APC=120° 定弦定角，P 的轨迹为弧"
+  },
+  "7": {
+   "model_id": "model_hand_in_hand",
+   "reason": "以 AO 为边作等腰直角△AOF，与△BOC 共顶点，△AOB≌△FOC，再用三角形三边关系"
+  },
+  "8": {
+   "model_id": "model_melon_bean",
+   "reason": "主动点 F 在线段上，从动点 G 在直线上（瓜豆：种直线得直线）"
+  },
+  "9": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "∠AQC=90°，Q 在以 AC 为直径的圆上"
+  },
+  "10": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "C 在⊙D 上，∠COB=∠CAB（同弧圆周角）为定值，C 在射线上运动"
+  },
+  "11": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "PQ=4 定长，中点 O 到正方形顶点距离为 2，轨迹为圆弧"
+  },
+  "12": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "∠APB=90°，P 在以 AB 为直径的圆上，求圆外一点到圆的最小距离"
+  },
+  "13": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "OE=2 定长，E 在以 O 为圆心的半圆上，求 OF 最小值"
+  },
+  "14": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "A、P、O、E 四点共圆，O 在△APE 的外接圆上"
+  },
+  "15": {
+   "model_id": "model_hidden_apollonius_circle",
+   "reason": "隐圆问题综合：定点定长、直径所对直角、翻折定长、切线"
+  }
+ },
+ "sources": {
+  "专题02 巧用隐圆（解析版）.docx": "706d7ec4c59fc346a5cad61a836e10e46819d5cbf0c717fe14c1998b4f61b7c8"
+ },
+ "summary": {
+  "items": 11,
+  "by_model": {
+   "model_hidden_apollonius_circle": 10,
+   "model_hand_in_hand": 1
+  },
+  "manual_review": 4
+ },
+ "manual_review": [
+  {
+   "source_file": "专题02 巧用隐圆（解析版）.docx",
+   "block": "选择题1",
+   "paragraph": 2,
+   "reason": "figure_missing"
+  },
+  {
+   "source_file": "专题02 巧用隐圆（解析版）.docx",
+   "block": "填空题5",
+   "paragraph": 84,
+   "reason": "near_duplicate",
+   "existing_id": "sliced_mc_gd_z5",
+   "similarity": 0.941
+  },
+  {
+   "source_file": "专题02 巧用隐圆（解析版）.docx",
+   "block": "填空题8",
+   "paragraph": 133,
+   "reason": "near_duplicate",
+   "existing_id": "sliced_mc_gd_z7",
+   "similarity": 1.0
+  },
+  {
+   "source_file": "专题02 巧用隐圆（解析版）.docx",
+   "block": "解答题13",
+   "paragraph": 193,
+   "reason": "near_duplicate",
+   "existing_id": "sliced_mc_gd_z8",
+   "similarity": 1.0
+  }
+ ],
+ "items": [
+  {
+   "id": "sliced_mc_yy_q2",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 选择题2",
+   "prompt": "如图，△ACB中，CA＝CB＝4，∠ACB＝90°，点P为CA上的动点，连BP，过点A作AM⊥BP于M．当点P从点C运动到点A时，线段BM的中点N运动的路径长为（　　）\n![题目配图](figures/mcoll/yy/rId12.png)\nA．$\\frac{\\sqrt{2}}{2}$π B．$\\sqrt{2}$π C．$\\sqrt{3}$π D．2π",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{\\sqrt{2}}{2}$π"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{2}$π"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt{3}$π"
+    },
+    {
+     "key": "D",
+     "text": "2π"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "A",
+   "answer_raw": "A",
+   "gradable": false,
+   "solution": "解：设AB的中点为Q，连接NQ，如图所示：\n∵N为BM的中点，Q为AB的中点，\n∴NQ为△BAM的中位线，\n∵AM⊥BP，\n∴QN⊥BN，\n∴∠QNB＝90°，\n∴点N的路径是以QB的中点O为圆心，$\\frac{1}{4}$AB长为半径的圆交CB于D的$\\hat{QD}$，\n∵CA＝CB＝4，∠ACB＝90°，\n∴AB$=\\sqrt{2}$CA＝4$\\sqrt{2}$，∠QBD＝45°，\n∴∠DOQ＝90°，\n∴$\\hat{QD}$为⊙O的$\\frac{1}{4}$周长，\n∴线段BM的中点N运动的路径长为：$\\frac{90\\pi \\times \\frac{1}{4}\\times 4\\sqrt{2}}{180}=\\frac{\\sqrt{2}}{2}$π，\n故选：A．\n![题目配图](figures/mcoll/yy/rId13.png)",
+   "figures": [
+    "figures/mcoll/yy/rId12.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "选择题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 2,
+    "sub_index": 1,
+    "sub_title": "选择题2"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "b115c0813a0effca",
+    "source_paragraphs": [
+     18,
+     35
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: ∠QNB=90°，N 在以 QB 为直径的圆上"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q3",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 选择题3",
+   "prompt": "如图，在△ABC中，∠ACB＝90°，AC＝BC，AB＝4cm，CD是中线，点E、F同时从点D出发，以相同的速度分别沿DC、DB方向移动，当点E到达点C时，运动停止，直线AE分别与CF、BC相交于G、H，则在点E、F移动过程中，点G移动路线的长度为（　　）\n![题目配图](figures/mcoll/yy/rId14.png)\nA．2 B．π C．2π D．$\\frac{\\sqrt{2}}{2}$π",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "π"
+    },
+    {
+     "key": "C",
+     "text": "2π"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{\\sqrt{2}}{2}$π"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "D",
+   "answer_raw": "D",
+   "gradable": false,
+   "solution": "解：如图，\n![题目配图](figures/mcoll/yy/rId15.png)\n∵CA＝CB，∠ACB＝90°，AD＝DB，\n∴CD⊥AB，\n∴∠ADE＝∠CDF＝90°，CD＝AD＝DB，\n在△ADE和△CDF中，![公式](figures/mcoll/yy/rId16.png)\n$\\begin{cases}\\begin{matrix}AD=CD\\\\\\angle ADE=\\angle CDF\\\\DE=DF\\end{matrix}\\end{cases}$，\n∴△ADE≌△CDF（SAS），\n∴∠DAE＝∠DCF，\n∵∠AED＝∠CEG，\n∴∠ADE＝∠CGE＝90°，\n∴A、C、G、D四点共圆，\n∴点G的运动轨迹为弧CD，\n∵AB＝4，AB$=\\sqrt{2}$AC，\n∴AC＝2$\\sqrt{2}$，\n∴OA＝OC$=\\sqrt{2}$，\n∵DA＝DC，OA＝OC，\n∴DO⊥AC，\n∴∠DOC＝90°，\n∴点G的运动轨迹的长为$\\frac{90\\pi \\times \\sqrt{2}}{180}=\\frac{\\sqrt{2}}{2}$π．\n故选：D．",
+   "figures": [
+    "figures/mcoll/yy/rId14.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "选择题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 1,
+    "sub_title": "选择题3"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "f3ddf7866f8f94f2",
+    "source_paragraphs": [
+     35,
+     59
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: ∠AGC=90°，A、C、G、D 四点共圆，G 的轨迹为弧"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q4",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 填空题4",
+   "prompt": "如图，扇形AOB，且OB＝4，∠AOB＝90°，C为弧AB上任意一点，过C点作CD⊥OB于点D，设△ODC的内心为E，连接OE、CE．当点C从点B运动到点A时，内心E所经过的路径长为　　　　．\n![题目配图](figures/mcoll/yy/rId17.png)",
+   "options": null,
+   "answer_type": "fill",
+   "answer_final": null,
+   "answer_raw": "$\\sqrt{2}$π",
+   "gradable": false,
+   "solution": "解：如图，连接BE，\n∵点E是△ODC的内心，\n∴∠EOC$=\\frac{1}{2}$∠COD，∠ECO$=\\frac{1}{2}$∠OCD，\n∴∠EOC+∠ECO$=\\frac{1}{2}$（∠COD+∠DCO），\n∵DC⊥OB，\n∴∠CDO＝90°，\n∴∠COD+∠DCO＝90°，\n∴∠EOC+∠ECO$=\\frac{1}{2}$（∠COD+∠DCO）＝45°，\n∴∠OEC＝180°﹣45°＝135°，\n∵OE平分∠COD，\n∴∠COE＝∠BOE，\n∵OB＝OC，OE＝OE，\n∴△COE≌△BOE（SAS），\n∴∠CEO＝∠OEB＝135°，\n∴当点C从点B运动到点A时，内心E所经过的路径长为图中$\\hat{OB}$的长度，\n设△BOE的外接圆为⊙M，\n在优弧BNO上任取一点N，连接BN，ON，则∠N＝45°，\n∴∠M＝90°，\n∴BM＝OM$=\\frac{\\sqrt{2}}{2}$OB＝2$\\sqrt{2}$\n∴$\\hat{OB}$的长$=\\frac{90⋅\\pi ⋅2\\sqrt{2}}{180}=\\sqrt{2}$π，\n故答案为：$\\sqrt{2}$π．\n![题目配图](figures/mcoll/yy/rId18.png)",
+   "figures": [
+    "figures/mcoll/yy/rId17.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "填空题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 4,
+    "sub_index": 1,
+    "sub_title": "填空题4"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "db74da91d48458ee",
+    "source_paragraphs": [
+     60,
+     84
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: ∠OEB=135° 定弦定角，E 的轨迹为弧"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q6",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 填空题6",
+   "prompt": "如图，△ABC为等边三角形，AB＝2，若P为△ABC内一动点，且满足∠PAB＝∠ACP，则点P运动的路径长为　                　．\n![题目配图](figures/mcoll/yy/rId21.png)",
+   "options": null,
+   "answer_type": "fill",
+   "answer_final": null,
+   "answer_raw": "$\\frac{4\\sqrt{3}}{9}$π",
+   "gradable": false,
+   "solution": "解：∵△ABC是等边三角形，![公式](figures/mcoll/yy/rId16.png)\n∴∠ABC＝∠BAC＝60°，AC＝AB＝2，\n∵∠PAB＝∠ACP，\n∴∠PAC+∠ACP＝60°，\n∴∠APC＝120°，\n∴点P的运动轨迹是$\\hat{AC}$，如图所示：\n连接OA、OC，作OD⊥AC于D，\n则AD＝CD$=\\frac{1}{2}$AC＝1，\n∵$\\hat{AEC}$所对的圆心角＝2∠APC＝240°，\n∴劣弧AC所对的圆心角∠AOC＝360°﹣240°＝120°，\n![题目配图](figures/mcoll/yy/rId22.png)∵OA＝OC，\n∴∠OAD＝30°，\n∵OD⊥AC，\n∴OD$=\\frac{\\sqrt{3}}{3}$AD$=\\frac{\\sqrt{3}}{2}$，OA＝2OD$=\\frac{2\\sqrt{3}}{3}$，\n∴$\\hat{AC}$的长为$\\frac{120\\pi \\times \\frac{2\\sqrt{3}}{3}}{180}=\\frac{4\\sqrt{3}}{9}$π；\n故答案为：$\\frac{4\\sqrt{3}}{9}$π．",
+   "figures": [
+    "figures/mcoll/yy/rId21.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "填空题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 6,
+    "sub_index": 1,
+    "sub_title": "填空题6"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "e828513275ac2775",
+    "source_paragraphs": [
+     96,
+     114
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: ∠APC=120° 定弦定角，P 的轨迹为弧"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q7",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 填空题7",
+   "prompt": "△ABC中，AB＝4，AC＝2，以BC为边在△ABC外作正方形BCDE，BD、CE交于点O，则线段AO的最大值为　            　．\n![题目配图](figures/mcoll/yy/rId23.png)",
+   "options": null,
+   "answer_type": "fill",
+   "answer_final": null,
+   "answer_raw": "3$\\sqrt{2}$",
+   "gradable": false,
+   "solution": "解：如图：以AO为边作等腰直角△AOF，且∠AOF＝90°\n∵四边形BCDE是正方形\n∴BO＝CO，∠BOC＝90°\n![题目配图](figures/mcoll/yy/rId24.png)∵△AOF是等腰直角三角形\n∴AO＝FO，AF$=\\sqrt{2}$AO\n∵∠BOC＝∠AOF＝90°\n∴∠AOB＝∠COF，且BO＝CO，AO＝FO\n∴△AOB≌△FOC（SAS）\n∴AB＝CF＝4\n若点A，点C，点F三点不共线时，AF＜AC+CF；\n若点A，点C，点F三点共线时，AF＝AC+CF\n∴AF≤AC+CF＝2+4＝6\n∴AF的最大值为6\n∵AF$=\\sqrt{2}$AO\n∴AO的最大值为3$\\sqrt{2}$．\n故答案为：3$\\sqrt{2}$",
+   "figures": [
+    "figures/mcoll/yy/rId23.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hand_in_hand",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "填空题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 7,
+    "sub_index": 1,
+    "sub_title": "填空题7"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "cebc13b37131f9ee",
+    "source_paragraphs": [
+     114,
+     133
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: 以 AO 为边作等腰直角△AOF，与△BOC 共顶点，△AOB≌△FOC，再用三角形三边关系"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q9",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 填空题9",
+   "prompt": "如图，Rt△ABC中，∠ACB＝90°，∠CAB＝60°，AB＝4，点P是BC边上的动点，过点C作直线AP的垂线，垂足为Q，当点P从点C运动到点B时，点Q的运动路径长为　               　．\n![题目配图](figures/mcoll/yy/rId28.png)",
+   "options": null,
+   "answer_type": "fill",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "解：∵AQ⊥CQ，\n∴∠AQC＝90°，\n∴当点P从点C运动到点B时，点Q的运动的轨迹是以AC为直径的半圆上，路径是120度的弧长，\n在Rt△ABC中，∵AB＝4，∠B＝30°，\n∴AC$=\\frac{1}{2}$AB＝2，\n∴点Q的运动路径长为$\\frac{120⋅\\pi ⋅1}{180}=\\frac{2}{3}$π\n![题目配图](figures/mcoll/yy/rId29.png)",
+   "figures": [
+    "figures/mcoll/yy/rId28.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "填空题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 9,
+    "sub_index": 1,
+    "sub_title": "填空题9"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "24d5052651db5771",
+    "source_paragraphs": [
+     144,
+     153
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "text_fixes": [
+     [
+      "过点c作直线记的垂线",
+      "过点C作直线AP的垂线"
+     ]
+    ],
+    "model_rule": "manual: ∠AQC=90°，Q 在以 AC 为直径的圆上"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q10",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 填空题10",
+   "prompt": "如图，在平面直角坐标系中，有一条长为10的线段AB，其端点A、点B分别在y轴、x轴上滑动，点C为以AB为直径的⊙D上一点（C始终在第一象限），且tan∠BAC$=\\frac{1}{2}$．则当点A从A_{0}（0，10）滑动到O（0，0），B从O（0，0）滑动到B_{0}（10，0）的过程中，点C运动的路径长为　               　．\n![题目配图](figures/mcoll/yy/rId30.png)",
+   "options": null,
+   "answer_type": "fill",
+   "answer_final": null,
+   "answer_raw": "20﹣6$\\sqrt{5}$",
+   "gradable": false,
+   "solution": "解：如图1中，作射线OC．\n![题目配图](figures/mcoll/yy/rId31.png)\n∵tan∠BAC$=\\frac{1}{2}$，\n∴∠CAB是定值，\n∵∠COB＝∠CAB，\n∴∠COB是定值，\n∴点C在射线OC上运动．\n如图2中，当线段AB在y轴上时，设OC_{1}＝k，A_{1}C_{1}＝2k，\n![题目配图](figures/mcoll/yy/rId32.png)\n则有：k^{2}+4k^{2}＝10^{2}，\n∴k＝2$\\sqrt{5}$∴OC_{1}＝2$\\sqrt{5}$，\n如图2中，四边形A_{2}OB_{2}C_{2}是矩形时，OC_{2}＝AB＝10，此时OC_{2}的值最大，\n当线段AB在x轴上时，同法可得OC_{3}＝4$\\sqrt{5}$，\n观察图形可知，点C的运动轨迹是C_{1}→C_{2}→C_{3}，![公式](figures/mcoll/yy/rId33.png)\n∴点C的运动路径为：（10﹣2$\\sqrt{5}$）+（10﹣4$\\sqrt{5}$）＝20﹣6$\\sqrt{5}$，\n故答案为20﹣6$\\sqrt{5}$．",
+   "figures": [
+    "figures/mcoll/yy/rId30.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "填空题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 10,
+    "sub_index": 1,
+    "sub_title": "填空题10"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "fbd78cc9c579b134",
+    "source_paragraphs": [
+     153,
+     171
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: C 在⊙D 上，∠COB=∠CAB（同弧圆周角）为定值，C 在射线上运动"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q11",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 填空题11",
+   "prompt": "如图，正方形ABCD，边长为4，点P和点Q在正方形的边上运动，且PQ＝4，若点P从点B出发沿B→C→D→A的路线向点A运动，到点A停止运动；点Q从点A出发，沿A→B→C→D的路线向点D运动，到达点D停止运动．它们同时出发，且运动速度相同，则在运动过程中PQ的中点O所经过的路径长为　   　．\n![题目配图](figures/mcoll/yy/rId34.png)",
+   "options": null,
+   "answer_type": "fill",
+   "answer_final": null,
+   "answer_raw": "3π",
+   "gradable": false,
+   "solution": "解：画出点O运动的轨迹，如图虚线部分，\n![题目配图](figures/mcoll/yy/rId35.png)\n则点P从B到A的运动过程中，PQ的中点O所经过的路线长等于$2\\pi \\times 2\\times \\frac{3}{4}=$3π，\n故答案为：3π．",
+   "figures": [
+    "figures/mcoll/yy/rId34.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "填空题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 11,
+    "sub_index": 1,
+    "sub_title": "填空题11"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "aa422894779d6543",
+    "source_paragraphs": [
+     171,
+     177
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: PQ=4 定长，中点 O 到正方形顶点距离为 2，轨迹为圆弧"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q12",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 填空题12",
+   "prompt": "如图，在矩形ABCD中，AB＝8，BC＝5，P是矩形内部一动点，且满足∠PAB＝∠PBC，则线段CP的最小值是　              　．\n![题目配图](figures/mcoll/yy/rId36.png)",
+   "options": null,
+   "answer_type": "fill",
+   "answer_final": null,
+   "answer_raw": "$\\sqrt{41}-$4",
+   "gradable": false,
+   "solution": "解：∵∠ABC＝90°，\n![题目配图](figures/mcoll/yy/rId37.png)∴∠ABP+∠PBC＝90°，\n∵∠PAB＝∠PBC，\n∴∠BAP+∠ABP＝90°，\n∴∠APB＝90°，\n∴OP＝OA＝OB（直角三角形斜边中线等于斜边一半），![公式](figures/mcoll/yy/rId16.png)\n∴点P在以AB为直径的⊙O上，连接OC交⊙O于点P，此时PC最小，\n∵在矩形ABCD中，AB＝8，BC＝5，\n在RT△BCO中，∵∠OBC＝90°，BC＝5，OB＝4，\n∴OC$=\\sqrt{B{O}^{2}+B{C}^{2}}=\\sqrt{41}$，\n∴PC＝OC﹣OP$=\\sqrt{41}-$4．\n∴PC最小值为$\\sqrt{41}-$4．\n故答案为：$\\sqrt{41}-$4．",
+   "figures": [
+    "figures/mcoll/yy/rId36.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "填空题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 12,
+    "sub_index": 1,
+    "sub_title": "填空题12"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "fbc0e54afbff6f21",
+    "source_paragraphs": [
+     177,
+     192
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: ∠APB=90°，P 在以 AB 为直径的圆上，求圆外一点到圆的最小距离"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q14",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 解答题14",
+   "prompt": "如图，已知正方形ABCD的边长为4、点P是AB边上的一个动点，连接CP，过点P作PC的垂线交AD于点E，以PE为边作正方形PEFG、顶点G在线段PC上，对角线EG、PF相交于点O．\n（1）若AP＝1，则AE＝　              　；\n（2）①点O与△APE的位置关系是　              　，并说明理由；\n②当点P从点A运动到点B时，点O也随之运动，求点O经过的路径长；\n（3）在点P从点A到点B的运动过程中，线段AE的大小也在改变，当AP＝　              　，AE达到最大值，最大值是　              　．\n![题目配图](figures/mcoll/yy/rId42.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "2，1",
+   "gradable": false,
+   "solution": "解：（1）∵四边形ABCD、四边形PEFG是正方形，\n∴∠A＝∠B＝∠EPG＝90°，PF⊥EG，AB＝BC＝4，∠OEP＝45°，\n∴∠AEP+∠APE＝90°，∠BPC+∠APE＝90°，\n∴∠AEP＝∠BPC，\n∴△APE∽△BCP，\n∴$\\frac{AE}{BP}=\\frac{AP}{BC}$，即$\\frac{AE}{4-1}=\\frac{1}{4}$，\n解得：AE$=\\frac{3}{4}$；\n故答案为：$\\frac{3}{4}$；\n（2）①点O在△APE的外接圆上，理由是：\n证明：如图1，\n![题目配图](figures/mcoll/yy/rId43.png)取PE的中点Q，连接AQ，OQ，\n∵∠POE＝90°，\n∴OQ$=\\frac{1}{2}$PE，\n∵△APE是直角三角形，\n∴点Q是Rt△APE外接圆的圆心，\n∴AQ$=\\frac{1}{2}$PE，\n∴OQ＝AQ＝EQ＝PQ，\n∴O在以Q为圆心，以OQ为半径的圆上，\n即点O在△APE的外接圆上；（到圆心的距离等于半径的点必在此圆上），\n故答案为：点O在△APE的外接圆上；\n②连接OA、AC，如图2所示，\n∵四边形ABCD是正方形，\n∴∠B＝90°，∠BAC＝45°，\n![题目配图](figures/mcoll/yy/rId44.png)∴AC$=\\sqrt{{4}^{2}+{4}^{2}}=$4$\\sqrt{2}$，\n∵A、P、O、E四点共圆，\n∴∠OAP＝∠OEP＝45°，\n∴点O在AC上，\n当P运动到点B时，O为AC的中点，OA$=\\frac{1}{2}$AC＝2$\\sqrt{2}$，\n即点O经过的路径长为2$\\sqrt{2}$；\n（3）设AP＝x，则BP＝4﹣x，\n由（1）得：△APE∽△BCP，\n∴$\\frac{AE}{BP}=\\frac{AP}{BC}$，\n∴$\\frac{AE}{4-x}=\\frac{x}{4}$，\n∴AE$=\\frac{1}{4}$（x﹣2）^{2}+1，\n∴x＝2时，AE的最大值为1，\n即当AP＝2时，AE的最大值为1．\n故答案为：2，1．",
+   "figures": [
+    "figures/mcoll/yy/rId42.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "解答题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 14,
+    "sub_index": 1,
+    "sub_title": "解答题14"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "ce16aefce1c042d1",
+    "source_paragraphs": [
+     238,
+     281
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: A、P、O、E 四点共圆，O 在△APE 的外接圆上"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_mc_yy_q15",
+   "status": "usable",
+   "issues": [],
+   "title": "巧用隐圆 · 解答题15",
+   "prompt": "![题目配图](figures/mcoll/yy/rId45.png)阅读下列材料，回答问题．\n材料：求圆外一定点到圆上距离最小值是安徽省中考数学较为常见的一种题型，此类题型试题有时出题者将圆隐藏，故又称为“隐圆问题”．解决这类问题，关键是要找到动点的运动轨迹，即该动点是绕哪一个定点旋转，且能保持旋转半径不变．从而找到动点所在的隐藏圆，进面转换成圆外一点到圆心的距离减半径，求得最小值．\n解决问题：\n（1）如图①，圆O的半径为1，圆外一点A到圆心的距离为3，圆上一动点B，当A、O、B满足条件　         　时，AB有最小值为　         　．\n（2）如图②，等腰△ABC两腰长为5，底边长为6，以A为圆心，2为半径作圆，圆上动点P到BC的距离最小值为　         　．\n（3）如图③，OA⊥OB，P、Q分别是射线OA、OB上两个动点，C是线段PQ的中点，且PQ＝4，则在线段PQ滑动的过程中，求点C运动形成的路径长，并说明理由．\n（4）如图④，在矩形ABCD中，AB＝4，AD＝8，点E是AB中点，点F是BC上一点，把△BEF沿着EF翻折，点B落在点B'处，求DB'的最小值，并说明理由．\n（5）如图⑤，在△ABC中，AB＝10，AC＝8，BC＝6，以边AB中点O为圆心，作半圆与AC相切，点P，Q分别是边BC和半圆上的动点，连接PQ，求PQ长的最小值，并说明理由．\n![题目配图](figures/mcoll/yy/rId46.png)",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "2",
+   "gradable": false,
+   "solution": "解：（1）如图①，连接OA，OB，OA，\n在△ABO中，AB≤AO﹣BO，\n当点B在线段AO上时，AB有最小值＝3﹣1＝2，\n故答案为：点B在线段AO上，2．\n（2）如图②中，过点A作AH⊥BC于H，交⊙A于P，此时点P到BC的距离最小．\n![题目配图](figures/mcoll/yy/rId47.png)\n∵AB＝AC＝6，AH⊥BC，\n∴BH＝CH$=\\frac{1}{2}$BC＝3，\n∴AH$=\\sqrt{A{B}^{2}-B{H}^{2}}=\\sqrt{{5}^{2}-{3}^{2}}=$4，\n∵PA＝2，\n∴PH＝AH＝AP＝2，\n∴圆上动点P到BC的距离最小值为2，\n故答案为：2．\n![题目配图](figures/mcoll/yy/rId48.png)\n（3）如图③中，连接OC．\n∵∠POQ＝90°，PQ＝4，PC＝CQ，\n∴OC$=\\frac{1}{2}$PQ＝2，\n∴点C的运动轨迹是圆弧，运动路径的长$=\\frac{90⋅\\pi ⋅2}{180}=$π．\n（4）如图④中，连接DE，DB′．\n∵四边形ABCD是矩形，\n![题目配图](figures/mcoll/yy/rId49.png)∴∠A＝90°，\n∵AE＝EB＝2，AD＝8，\n∴DE$=\\sqrt{A{E}^{2}+A{D}^{2}}=\\sqrt{{2}^{2}+{8}^{2}}=$2$\\sqrt{17}$，\n∵BE＝EB′＝2，\n∴DB′≥DE﹣EB′，\n∴DB′≥2$\\sqrt{17}-$2，\n∴DB′的最小值为2$\\sqrt{17}-$2．\n![题目配图](figures/mcoll/yy/rId50.png)（5）当O、Q、P三点一线且OP⊥BC时，PQ有最小值，设AC与圆的切点为D，连接OD，如图⑤中，\n∵AC为圆的切线，\n∴OD⊥AC，\n∵AC＝8，BC＝6，AB＝10，\n∴AC^{2}+BC^{2}＝AB^{2}，\n∴∠ACB＝90°，\n∴OD∥BC，且O为AB中点，\n∴OD为△ABC的中位线，\n∴OD$=\\frac{1}{2}$BC＝3，\n同理可得PO$=\\frac{1}{2}$AC＝4，\n∴PQ＝OP﹣OQ＝4﹣3＝1，\n∴PQ的最小值为1．",
+   "figures": [
+    "figures/mcoll/yy/rId45.png",
+    "figures/mcoll/yy/rId46.png"
+   ],
+   "solution_figures": [],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": "model_hidden_apollonius_circle",
+    "skills": [],
+    "label_source": "curated"
+   },
+   "provenance": {
+    "extractor": "model_collection_docx",
+    "source_file": "专题02 巧用隐圆（解析版）.docx",
+    "source_name": "解答题",
+    "source_type": "geometry_model_collection_docx",
+    "mother_source": null,
+    "topic_number": "yy",
+    "topic_name": "专题02 巧用隐圆（解析版）",
+    "chapter": null,
+    "page": null,
+    "mother_index": 15,
+    "sub_index": 1,
+    "sub_title": "解答题15"
+   },
+   "dedup": {
+    "stem_hash": "0000000000000000",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1b3_hidden_circle.json",
+    "requires_content_sha16": "a3dae90472848f9f",
+    "source_paragraphs": [
+     281,
+     337
+    ],
+    "answer_paragraphs": null,
+    "solution_source": "inline",
+    "model_rule": "manual: 隐圆问题综合：定点定长、直径所对直角、翻折定长、切线"
+   },
+   "decisions": [],
+   "patches": []
+  }
+ ]
+}

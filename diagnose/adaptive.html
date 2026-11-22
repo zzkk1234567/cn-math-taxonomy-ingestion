@@ -6,6 +6,8 @@
 <title>中考数学自适应三轨动态测评系统 · Hybrid Diagnostic Engine</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill%3D%22%230f6e62%22%20d%3D%22M4%2016%20L16%204%20L28%2016%20L16%2028%20Z%22%2F%3E%3C%2Fsvg%3E">
 <link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
 <style>
 :root {
   --primary: #0f6e62;
@@ -642,6 +644,283 @@ body {
   line-height: 1.6;
 }
 
+/* 步骤级因果推演流水卡片 (Step Flow Cards) 样式 */
+.step-dag-wrapper {
+  margin-top: 14px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.step-dag-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1.5px solid #f1f5f9;
+}
+.step-dag-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f766e;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.step-flow-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.step-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  padding: 12px 14px;
+  transition: all 0.2s ease;
+  position: relative;
+}
+.step-card:hover {
+  border-color: #0d9488;
+  background: #ffffff;
+  box-shadow: 0 4px 6px -1px rgba(13, 148, 136, 0.08);
+}
+.step-card.active-inquiry {
+  border: 2px solid #0f766e;
+  background: #f0fdfa;
+}
+.step-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.step-badge-index {
+  background: #0f766e;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.76rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.step-badge-action {
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.step-badge-score {
+  color: #b45309;
+  background: #fef3c7;
+  font-size: 0.72rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.step-badge-exam {
+  color: #4338ca;
+  background: #e0e7ff;
+  font-size: 0.72rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.step-math-box {
+  margin: 8px 0;
+  padding: 8px 12px;
+  background: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #f1f5f9;
+  font-size: 1.05rem;
+  overflow-x: auto;
+}
+.step-natural-desc {
+  font-size: 0.82rem;
+  color: #475569;
+  margin-bottom: 8px;
+}
+.step-sub-derivations {
+  display: none;
+  background: #f1f5f9;
+  border-left: 3px solid #0f766e;
+  padding: 8px 12px;
+  border-radius: 0 6px 6px 0;
+  margin: 8px 0;
+  font-size: 0.82rem;
+  color: #334155;
+  line-height: 1.6;
+}
+.step-actions-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #e2e8f0;
+}
+.step-btn {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  transition: all 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.step-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+.step-btn-primary {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
+  font-weight: 600;
+}
+.step-btn-primary:hover {
+  background: #115e59;
+}
+
+/* 苏格拉底步骤追问抽屉 (Socratic Inquiry Drawer) */
+.socratic-drawer {
+  margin-top: 16px;
+  border: 2px solid #0f766e;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(15, 118, 110, 0.1);
+  display: none;
+}
+.socratic-drawer.open {
+  display: block;
+}
+.socratic-drawer-header {
+  background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+  color: #ffffff;
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.socratic-drawer-header h4 {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.socratic-close-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0 4px;
+}
+.socratic-body {
+  padding: 14px 16px;
+}
+.socratic-step-context {
+  background: #f0fdfa;
+  border: 1px dashed #5eead4;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  color: #134e4a;
+  margin-bottom: 12px;
+}
+.socratic-intent-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.intent-pill {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.intent-pill:hover, .intent-pill.active {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
+}
+.socratic-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.socratic-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+.socratic-input:focus {
+  border-color: #0f766e;
+  outline: none;
+}
+.socratic-send-btn {
+  background: #0f766e;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.socratic-send-btn:hover {
+  background: #115e59;
+}
+.socratic-response-area {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #1e293b;
+  min-height: 80px;
+  white-space: pre-wrap;
+}
+.socratic-cas-box {
+  margin-top: 10px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  color: #1e40af;
+}
+.socratic-scaffolding-box {
+  margin-top: 10px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  color: #92400e;
+  font-weight: 600;
+}
+
 /* 作答控制区 */
 .action-box {
   background: #f8fafc;
@@ -1104,6 +1383,48 @@ body {
         </div>
         <div class="hint-content-box" id="hint-box">
           <span style="color:#94a3b8;">💡 默认收起防剧透：点击上方阶梯按钮按需展开提示，再次点击可折叠</span>
+        </div>
+      </div>
+
+      <!-- 步骤级因果推演与苏格拉底追问系统容器 -->
+      <div id="step-dag-outer-box" style="display:none; margin-bottom: 24px;">
+        <div class="step-dag-wrapper">
+          <div class="step-dag-header">
+            <div class="step-dag-title">
+              <span>🎯 步骤级因果推演流水 (StepDAG)</span>
+              <span id="step-dag-model-name" style="font-size:0.8rem; font-weight:normal; color:#64748b; margin-left:8px;"></span>
+            </div>
+            <div style="font-size:0.78rem; color:#0f766e; background:#f0fdfa; padding:3px 8px; border-radius:4px; border:1px solid #ccfbf1;">
+              ⚡ 纯中考课标 · CAS 符号硬验证 · 零数学幻觉
+            </div>
+          </div>
+          <div id="step-flow-list" class="step-flow-list"></div>
+        </div>
+
+        <!-- 苏格拉底追问抽屉 -->
+        <div id="socratic-drawer" class="socratic-drawer">
+          <div class="socratic-drawer-header">
+            <h4><span>💬 初中特级名师 · 苏格拉底因果追问助教</span></h4>
+            <button type="button" class="socratic-close-btn" onclick="closeSocraticInquiry()">×</button>
+          </div>
+          <div class="socratic-body">
+            <div id="socratic-step-context" class="socratic-step-context">
+              正在追问步骤：<span id="socratic-ctx-step-id"></span>
+            </div>
+            <div class="socratic-intent-pills">
+              <button type="button" class="intent-pill active" data-intent="HOW_DERIVED" onclick="selectInquiryIntent('HOW_DERIVED')">🔍 怎么推导的？(推导细化)</button>
+              <button type="button" class="intent-pill" data-intent="WHY_THEOREM" onclick="selectInquiryIntent('WHY_THEOREM')">📜 用了什么定理？(定理与考点)</button>
+              <button type="button" class="intent-pill" data-intent="HOW_THINK" onclick="selectInquiryIntent('HOW_THINK')">💡 怎么想到这样解？(思路与心法)</button>
+              <button type="button" class="intent-pill" data-intent="WHAT_IF" onclick="selectInquiryIntent('WHAT_IF')">⚡ 能不能换种解法？(反事实辨析)</button>
+            </div>
+            <div class="socratic-input-row">
+              <input type="text" id="socratic-user-msg" class="socratic-input" placeholder="输入你想深入追问的具体疑惑，或直接点击上方快捷意图……" onkeydown="if(event.key==='Enter') sendSocraticInquiry()">
+              <button type="button" class="socratic-send-btn" id="socratic-send-btn" onclick="sendSocraticInquiry()">➤ 追问助教</button>
+            </div>
+            <div id="socratic-response-area" class="socratic-response-area">
+              <span style="color:#94a3b8;">点击上方意图按钮或输入追问，名师助教将基于 CAS 符号验证为您因果解析……</span>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -1944,6 +2265,9 @@ function resetHintsView() {
   if (hintBox) {
     hintBox.innerHTML = '<span style="color:#94a3b8;">💡 默认收起防剧透：点击上方阶梯按钮按需展开提示，再次点击可折叠</span>';
   }
+  const outerBox = document.getElementById('step-dag-outer-box');
+  if (outerBox) outerBox.style.display = 'none';
+  closeSocraticInquiry();
 }
 
 // 交互式阶梯提示切换与折叠
@@ -1976,6 +2300,242 @@ function toggleHint(level) {
       }
     }
     hintBox.innerHTML = `<div style="white-space: pre-wrap; color:#1e293b; font-size:0.92rem; line-height:1.6;">${escapeHtml(hintText)}</div>${alertHtml}`;
+
+    if (level === 'H4') {
+      tryRenderStepDAG(currentQuestionData.question.id);
+    } else {
+      const outerBox = document.getElementById('step-dag-outer-box');
+      if (outerBox) outerBox.style.display = 'none';
+      closeSocraticInquiry();
+    }
+  }
+}
+
+// ============================================================================
+// 步骤级因果推演流水卡片 (StepDAG) 与苏格拉底追问 (Socratic Inquiry) 交互逻辑
+// ============================================================================
+let currentStepDAG = null;
+let activeInquiryStepId = null;
+let activeInquiryIntent = 'HOW_DERIVED';
+let socraticAbortController = null;
+
+function formatMath(latexStr) {
+  if (!latexStr) return '';
+  if (window.katex) {
+    try {
+      return katex.renderToString(latexStr, { throwOnError: false, displayMode: false });
+    } catch (e) {
+      return `<code class="math-latex">${escapeHtml(latexStr)}</code>`;
+    }
+  }
+  return `<code class="math-latex">${escapeHtml(latexStr)}</code>`;
+}
+
+async function tryRenderStepDAG(questionId) {
+  const outerBox = document.getElementById('step-dag-outer-box');
+  if (!outerBox) return;
+
+  // 尝试映射题号（如将 sliced_t06_m1 规范化识别为 T06）
+  let targetQid = questionId;
+  if (targetQid && targetQid.toLowerCase().includes('t06')) targetQid = 'T06';
+  else if (targetQid && targetQid.toLowerCase().includes('t20')) targetQid = 'T20';
+  else if (targetQid && targetQid.toLowerCase().includes('t24')) targetQid = 'T24';
+
+  try {
+    const res = await fetch(`/api/tutor/step-dag/${encodeURIComponent(targetQid)}`);
+    if (!res.ok) {
+      outerBox.style.display = 'none';
+      return;
+    }
+    const dag = await res.json();
+    currentStepDAG = dag;
+    renderStepDAGCards(dag);
+    outerBox.style.display = 'block';
+  } catch (e) {
+    console.warn('获取 StepDAG 失败或未注册:', e);
+    outerBox.style.display = 'none';
+  }
+}
+
+function renderStepDAGCards(dag) {
+  const modelNameEl = document.getElementById('step-dag-model-name');
+  if (modelNameEl) modelNameEl.textContent = `【解题模型：${dag.model_name}】`;
+
+  const listEl = document.getElementById('step-flow-list');
+  if (!listEl) return;
+
+  let html = '';
+  dag.steps.forEach(step => {
+    const mathRendered = formatMath(step.statement_latex);
+    const subStepsHtml = step.sub_derivations.map((s, idx) => `<div>(${idx + 1}) ${escapeHtml(s)}</div>`).join('');
+    const misconceptionsHtml = step.common_misconceptions.map(m => `<li>⚠️ ${escapeHtml(m)}</li>`).join('');
+
+    html += `
+      <div class="step-card" id="step-card-${step.step_id}">
+        <div class="step-card-top">
+          <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+            <span class="step-badge-index">第 ${step.step_index} 步</span>
+            <span class="step-badge-action">${escapeHtml(step.action_type)}</span>
+            <span class="step-badge-score">采分: ${step.score_weight}分</span>
+          </div>
+          <div>
+            <span class="step-badge-exam">${escapeHtml(step.exam_point_name || step.exam_point_id)}</span>
+          </div>
+        </div>
+
+        <div class="step-math-box">${mathRendered}</div>
+        <div class="step-natural-desc">💡 ${escapeHtml(step.statement_natural || '核心数学推导')}</div>
+
+        <!-- 原子微步推导折叠展开区 -->
+        <div class="step-sub-derivations" id="sub-deriv-${step.step_id}">
+          <div style="font-weight:700; margin-bottom:4px; color:#0f766e;">🔍 内部原子微推导演算链：</div>
+          ${subStepsHtml}
+          ${misconceptionsHtml ? `<div style="font-weight:700; margin-top:6px; color:#b91c1c;">⚡ 考场常见易错陷阱：</div><ul style="margin:2px 0 0 16px; padding:0; color:#b91c1c;">${misconceptionsHtml}</ul>` : ''}
+        </div>
+
+        <!-- 动作操作栏 -->
+        <div class="step-actions-bar">
+          <button type="button" class="step-btn step-btn-primary" onclick="openSocraticInquiry('${dag.question_id}', '${step.step_id}', 'HOW_DERIVED')">
+            ❓ 追问原理与推导
+          </button>
+          <button type="button" class="step-btn" onclick="openSocraticInquiry('${dag.question_id}', '${step.step_id}', 'WHY_THEOREM')">
+            🎯 考点与定理依据
+          </button>
+          <button type="button" class="step-btn" onclick="openSocraticInquiry('${dag.question_id}', '${step.step_id}', 'WHAT_IF')">
+            ⚡ 反事实探究 (换种解法)
+          </button>
+          <button type="button" class="step-btn" id="btn-toggle-sub-${step.step_id}" onclick="toggleSubDerivations('${step.step_id}')">
+            🔍 展开推导微步
+          </button>
+        </div>
+      </div>
+    `;
+  });
+
+  listEl.innerHTML = html;
+}
+
+function toggleSubDerivations(stepId) {
+  const el = document.getElementById(`sub-deriv-${stepId}`);
+  const btn = document.getElementById(`btn-toggle-sub-${stepId}`);
+  if (!el) return;
+  const isHidden = el.style.display === '' || el.style.display === 'none';
+  el.style.display = isHidden ? 'block' : 'none';
+  if (btn) btn.textContent = isHidden ? '收起推导微步' : '🔍 展开推导微步';
+}
+
+function openSocraticInquiry(qid, stepId, defaultIntent = 'HOW_DERIVED') {
+  if (!currentStepDAG) return;
+  const drawer = document.getElementById('socratic-drawer');
+  if (!drawer) return;
+
+  activeInquiryStepId = stepId;
+  activeInquiryIntent = defaultIntent;
+
+  // 高亮选中的卡片
+  document.querySelectorAll('.step-card').forEach(c => c.classList.remove('active-inquiry'));
+  const card = document.getElementById(`step-card-${stepId}`);
+  if (card) card.classList.add('active-inquiry');
+
+  // 更新步骤上下文
+  const step = currentStepDAG.get_step ? currentStepDAG.get_step(stepId) : currentStepDAG.steps.find(s => s.step_id === stepId);
+  const ctxEl = document.getElementById('socratic-step-context');
+  if (ctxEl && step) {
+    ctxEl.innerHTML = `<strong>正在追问第 ${step.step_index} 步</strong>：<code>${escapeHtml(step.statement_latex)}</code> (${escapeHtml(step.statement_natural)})`;
+  }
+
+  // 激活对应的意图 Pill
+  selectInquiryIntent(defaultIntent);
+
+  drawer.classList.add('open');
+  drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+  // 自动触发一次预设意图的回答
+  sendSocraticInquiry();
+}
+
+function closeSocraticInquiry() {
+  const drawer = document.getElementById('socratic-drawer');
+  if (drawer) drawer.classList.remove('open');
+  document.querySelectorAll('.step-card').forEach(c => c.classList.remove('active-inquiry'));
+  if (socraticAbortController) {
+    socraticAbortController.abort();
+    socraticAbortController = null;
+  }
+}
+
+function selectInquiryIntent(intent) {
+  activeInquiryIntent = intent;
+  document.querySelectorAll('.intent-pill').forEach(pill => {
+    pill.classList.toggle('active', pill.getAttribute('data-intent') === intent);
+  });
+}
+
+async function sendSocraticInquiry() {
+  if (!currentStepDAG || !activeInquiryStepId) return;
+
+  const respArea = document.getElementById('socratic-response-area');
+  const userMsgInput = document.getElementById('socratic-user-msg');
+  const userMsg = (userMsgInput ? userMsgInput.value : '').trim();
+
+  respArea.innerHTML = `<span style="color:#0f766e;">⏳ 特级名师苏格拉底助教正在基于 CAS 符号沙盒严密推演中，请稍候……</span>`;
+
+  try {
+    const res = await fetch('/api/tutor/step-inquire', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        session_id: currentSessionId,
+        question_id: currentStepDAG.question_id,
+        step_id: activeInquiryStepId,
+        inquiry_type: activeInquiryIntent,
+        user_message: userMsg
+      })
+    });
+
+    const data = await res.json();
+    if (!data.success) {
+      respArea.innerHTML = `<span style="color:#b91c1c;">⚠️ ${escapeHtml(data.explanation)}</span>`;
+      return;
+    }
+
+    let extraHtml = '';
+    if (data.counter_example) {
+      extraHtml += `
+        <div class="socratic-cas-box">
+          <strong>⚡ CAS 符号硬验证特值反例</strong>：<br>
+          • 选取测试特值：<code>${escapeHtml(data.counter_example.test_value || '')}</code><br>
+          • 反事实矛盾结论：${escapeHtml(data.counter_example.contradiction || data.counter_example.reason || '')}
+        </div>
+      `;
+    }
+
+    if (data.cas_verification) {
+      extraHtml += `
+        <div class="socratic-cas-box" style="background:#f0fdf4; border-color:#86efac; color:#166534;">
+          <strong>✓ CAS 符号代数核验通过</strong>：${escapeHtml(data.cas_verification.verified_by || 'JuniorMathCAS')}，前后步骤代数绝对等价！
+        </div>
+      `;
+    }
+
+    if (data.scaffolding_question) {
+      extraHtml += `
+        <div class="socratic-scaffolding-box">
+          💡 <strong>名师启发反思设问</strong>：<br>
+          ${escapeHtml(data.scaffolding_question)}
+        </div>
+      `;
+    }
+
+    respArea.innerHTML = `
+      <div style="font-size:0.92rem; color:#1e293b; line-height:1.7;">
+        ${escapeHtml(data.explanation)}
+      </div>
+      ${extraHtml}
+    `;
+
+  } catch (err) {
+    respArea.innerHTML = `<span style="color:#b91c1c;">网络请求失败，请检查服务器连接: ${escapeHtml(String(err))}</span>`;
   }
 }
 
