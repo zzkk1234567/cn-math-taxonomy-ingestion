@@ -52,8 +52,8 @@ class TestStepDAGTopologyAndContract:
     """StepDAG 拓扑无环与数据契约测试"""
 
     def test_dags_presence_and_topology(self, inquiry_engine):
-        """验证 T06, T20, T24 存在且因果拓扑严格无环"""
-        required_qids = ["T06", "T20", "T24"]
+        """验证 T06, T08, T16, T20, T24, T27, T28 存在且因果拓扑严格无环"""
+        required_qids = ["T06", "T08", "T16", "T20", "T24", "T27", "T28"]
         for qid in required_qids:
             dag = inquiry_engine.get_dag(qid)
             assert dag is not None, f"题目 {qid} 缺失 StepDAG"
