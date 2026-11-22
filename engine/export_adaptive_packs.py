@@ -26,7 +26,9 @@ if ENGINE_DIR not in sys.path:
 
 DATA_DIR = os.path.join(ROOT, "data")
 OUTPUT_DIR = os.path.join(ROOT, "output", "five_stage_pack_sample")
-SLICED_QS_PATH = os.path.join(DATA_DIR, "sliced_mother_questions.json")
+V3_QS_PATH = os.path.join(DATA_DIR, "sliced_questions_v3.json")
+LEGACY_QS_PATH = os.path.join(DATA_DIR, "sliced_mother_questions.json")
+SLICED_QS_PATH = V3_QS_PATH if os.path.exists(V3_QS_PATH) else LEGACY_QS_PATH
 MODELS_PATH = os.path.join(DATA_DIR, "models.json")
 TOPICS_PATH = os.path.join(DATA_DIR, "topics.json")
 
@@ -55,6 +57,25 @@ class AdaptivePackExporter:
         self.models_data = load_json(MODELS_PATH) or {}
         self.topics_data = load_json(TOPICS_PATH) or []
         self.sliced_data = load_json(SLICED_QS_PATH) or {}
+        # 过滤 retired/draft/placeholder 并规范化常用字段
+        if "items" in self.sliced_data:
+            valid_items = []
+            for it in self.sliced_data["items"]:
+                if it.get("status") in ("retired", "draft"):
+                    continue
+                if it.get("content_quality") == "placeholder":
+                    continue
+                clean_it = dict(it)
+                if "content" not in clean_it and "prompt" in clean_it:
+                    clean_it["content"] = clean_it["prompt"]
+                if "explanation" not in clean_it and "solution" in clean_it:
+                    clean_it["explanation"] = clean_it["solution"]
+                if "answer" not in clean_it:
+                    clean_it["answer"] = clean_it.get("answer_final") or clean_it.get("answer_raw")
+                if "type" not in clean_it and "answer_type" in clean_it:
+                    clean_it["type"] = clean_it["answer_type"]
+                valid_items.append(clean_it)
+            self.sliced_data["items"] = valid_items
 
         # 建立快速查找表
         self.topics_by_id = {t["id"]: t for t in self.topics_data}

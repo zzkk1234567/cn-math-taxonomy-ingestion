@@ -13,7 +13,9 @@ sys.path.insert(0, ROOT)
 
 DATA_DIR = os.path.join(ROOT, "data")
 EXAM_POINTS_FILE = os.path.join(DATA_DIR, "zhuyuchen_exam_points.json")
-SLICED_QS_FILE = os.path.join(DATA_DIR, "sliced_mother_questions.json")
+V3_QS_FILE = os.path.join(DATA_DIR, "sliced_questions_v3.json")
+LEGACY_QS_FILE = os.path.join(DATA_DIR, "sliced_mother_questions.json")
+SLICED_QS_FILE = V3_QS_FILE if os.path.exists(V3_QS_FILE) else LEGACY_QS_FILE
 
 from engine.export_adaptive_packs import export_from_exam_analyzer, AdaptivePackExporter
 

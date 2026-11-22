@@ -1,0 +1,34 @@
+{
+ "wp": "wp10",
+ "title": "WP10: 规范化针对性几何步骤题干",
+ "generated_at": "2026-11-21T23:41:55",
+ "patches": [
+  {
+   "id": "sliced_q27_step1_hand_in_hand_skeleton",
+   "fields": [
+    "prompt"
+   ],
+   "set": {
+    "prompt": "【手拉手全等骨架速辨】\n在 $\\triangle ABC$ 和 $\\triangle ADE$ 中，$AB = AC, AD = AE, \\angle BAC = \\angle DAE = 90^\\circ$。连接 $BD, CE$。\n(1) 当 $\\triangle ADE$ 绕公共定点 $A$ 顺时针旋转任意角度（点 $D$ 不在 $AB$ 延长线上）时，请找出图中的一对全等三角形，并给出严格的几何证明；\n(2) 指出证明该全等三角形时所使用的核心旋转不变量（相等的边、公共角与旋转角的等量转化）。"
+   }
+  },
+  {
+   "id": "sliced_q27_step3_midpoint_rotation_doubled_median",
+   "fields": [
+    "prompt"
+   ],
+   "set": {
+    "prompt": "在 $\\triangle ABC$ 和 $\\triangle ADE$ 中，$AB = AC, AD = AE, \\angle BAC = \\angle DAE = 90^\\circ$。\n取线段 $BC$ 的中点 $M$，连接 $AM$ 与 $DE$。当 $\\triangle ADE$ 绕点 $A$ 旋转至任意位置时：\n(1) 猜想线段 $AM$ 与 $DE$ 的数量关系与位置关系；\n(2) 针对你在(1)中的猜想给出证明。（破局引导：遇到线段中点 $M$，尝试延长 $AM$ 到点 $F$，使得 $MF = AM$，连接 $BF$ 构造倍长中线模型）。"
+   }
+  },
+  {
+   "id": "sliced_q27_step4_intercept_supplementary_he",
+   "fields": [
+    "prompt"
+   ],
+   "set": {
+    "prompt": "在四边形 $ABCD$ 中，$AB = AD, \\angle BAD = 60^\\circ, \\angle B + \\angle ADC = 180^\\circ$（对角互补）。连接 $AC$。\n(1) 探究线段 $BC, CD, AC$ 之间的数量关系，并运用“补短法”（延长 $CD$ 至 $E$ 使得 $DE = BC$，连接 $AE$）证明你的猜想；\n(2) 变式推广：若将条件“$\\angle BAD = 60^\\circ$”改为“$\\angle BAD = 90^\\circ$ 且 $AB=AD, \\angle B + \\angle ADC = 180^\\circ$”，线段 $BC, CD, AC$ 之间满足怎样的数量关系？请直接写出结论。"
+   }
+  }
+ ]
+}

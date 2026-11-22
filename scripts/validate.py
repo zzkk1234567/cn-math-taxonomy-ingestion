@@ -192,7 +192,7 @@ def check_mapping_files(ids):
         return 0, 0
     n_files = n_entries = 0
     for fn in sorted(os.listdir(MAPPINGS_DIR)):
-        if not fn.endswith(".json"):
+        if not fn.endswith(".json") or fn == "model_canonical.json":
             continue
         n_files += 1
         where = "data/mappings/%s" % fn

@@ -1,0 +1,230 @@
+{
+ "generated_at": "2026-11-21T23:42:57",
+ "source_sha256": "3864e2b838bb225bd78de198092e5ee201929c41ec138e218379e668961365d0",
+ "schema_version": "3.0.0",
+ "total": 3878,
+ "by_status": {
+  "retired": 2107,
+  "verified": 334,
+  "usable": 1401,
+  "draft": 36
+ },
+ "retired_by_reason": {
+  "heading_only": 106,
+  "missliced_merged_into_sub1": 192,
+  "duplicate_of": 631,
+  "not_question_note_or_fragment": 39,
+  "lost_superscript": 69,
+  "needs_figure": 3,
+  "solution_in_prompt": 2,
+  "fabricated_duplicate": 176,
+  "template_stem": 810,
+  "ocr_garbage": 34,
+  "formula_lost": 27,
+  "answer_in_blank": 18
+ },
+ "active": 1735,
+ "clean_active": 1735,
+ "by_issue_all": {
+  "placeholder_answer": 1087,
+  "heading_only": 106,
+  "template_stem": 810,
+  "lost_superscript_suspect": 120,
+  "formula_lost_suspect": 39,
+  "ocr_garbage_suspect": 45,
+  "ad_watermark": 23,
+  "solution_in_prompt": 61,
+  "answer_in_blank_suspect": 33,
+  "needs_figure": 341,
+  "answer_equals_solution": 1242,
+  "options_unparsed": 46,
+  "duplicate_stem": 993,
+  "generic_hints": 2011,
+  "model_topic_mismatch_suspect": 146
+ },
+ "by_issue_active": {
+  "placeholder_answer": 0,
+  "heading_only": 0,
+  "template_stem": 0,
+  "lost_superscript_suspect": 0,
+  "formula_lost_suspect": 0,
+  "ocr_garbage_suspect": 0,
+  "ad_watermark": 0,
+  "solution_in_prompt": 0,
+  "answer_in_blank_suspect": 0,
+  "needs_figure": 0,
+  "answer_equals_solution": 900,
+  "options_unparsed": 33,
+  "duplicate_stem": 0,
+  "generic_hints": 464,
+  "model_topic_mismatch_suspect": 0
+ },
+ "by_extractor": {
+  "ten_year_pdf": {
+   "verified": 175,
+   "clean_active": 930,
+   "retired": 301,
+   "usable": 755
+  },
+  "mother_topic_exercise": {
+   "verified": 85,
+   "clean_active": 394,
+   "retired": 551,
+   "usable": 309,
+   "draft": 23
+  },
+  "geometry_template": {
+   "retired": 810
+  },
+  "mother_topic_example": {
+   "retired": 260,
+   "verified": 16,
+   "clean_active": 93,
+   "usable": 77,
+   "draft": 2
+  },
+  "beijing_zhongkao": {
+   "draft": 11,
+   "retired": 176
+  },
+  "renjiao_tixing_docx": {
+   "verified": 38,
+   "clean_active": 140,
+   "usable": 102
+  },
+  "mother_handbook_ocr": {
+   "usable": 104,
+   "clean_active": 114,
+   "verified": 10,
+   "retired": 9
+  },
+  "model_collection_docx": {
+   "usable": 32,
+   "clean_active": 42,
+   "verified": 10
+  },
+  "targeted_step": {
+   "usable": 12,
+   "clean_active": 12
+  },
+  "micro_algebra": {
+   "usable": 10,
+   "clean_active": 10
+  }
+ },
+ "answer_type": {
+  "unknown": 3309,
+  "choice": 431,
+  "numeric": 132,
+  "fill": 6
+ },
+ "answer_final_filled": 521,
+ "gradable": 521,
+ "verified": 334,
+ "label_source": {
+  "topic_lookup": 1334,
+  "topic_rule": 2286,
+  "evidence_rule": 54,
+  "curated": 204
+ },
+ "model_id_null": 1820,
+ "model_id_top": [
+  [
+   null,
+   1820
+  ],
+  [
+   "model_quadratic_geometric_synthesis",
+   550
+  ],
+  [
+   "model_hand_in_hand",
+   365
+  ],
+  [
+   "model_inverse_variation_area",
+   206
+  ],
+  [
+   "model_linear_function_extremum",
+   178
+  ],
+  [
+   "model_hidden_apollonius_circle",
+   174
+  ],
+  [
+   "model_three_equal_angles",
+   147
+  ],
+  [
+   "model_midpoint_four",
+   127
+  ],
+  [
+   "model_opposite_supplementary",
+   107
+  ],
+  [
+   "model_half_angle",
+   106
+  ]
+ ],
+ "dup_groups": 779,
+ "dup_items": 1591,
+ "active_redundant_dups": 0,
+ "opportunity": {
+  "options_unparsed": 46,
+  "guxuan_letter_extractable": 459,
+  "answer_tag_letter": 140
+ },
+ "kpi": {
+  "未处置的占位题（非 retired）": [
+   25,
+   "0",
+   "0"
+  ],
+  "结构校验错误": [
+   0,
+   "0",
+   "0"
+  ],
+  "有 answer_final 的题": [
+   521,
+   "≥1500",
+   "≥2500"
+  ],
+  "可自动判分（gradable）": [
+   521,
+   "≥500",
+   "≥900"
+  ],
+  "活跃池上标/乱码嫌疑": [
+   0,
+   "0",
+   "0"
+  ],
+  "活跃池“如图”缺图": [
+   0,
+   "0（排除出练习池）",
+   "补图 ≥50%"
+  ],
+  "活跃池冗余重复题": [
+   0,
+   "0",
+   "0"
+  ],
+  "verified 条目": [
+   334,
+   "可判分题的 ≥30%",
+   "可判分题的 ≥80%"
+  ],
+  "model_id 抽检准确率（100 条）": [
+   "未抽检",
+   "≥85%",
+   "≥90%"
+  ]
+ },
+ "schema_errors": 0,
+ "warnings": []
+}

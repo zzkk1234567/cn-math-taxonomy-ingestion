@@ -746,15 +746,33 @@ class DiagnosticEngine:
             with open(qs_file, "r", encoding="utf-8") as f:
                 questions = json.load(f)
         
-        # 自动加载中考切片母题库
-        sliced_file = os.path.join(data_dir, "sliced_mother_questions.json")
+        # 自动加载中考切片母题库（动态优先加载 v3，向下兼容降级，严格过滤 retired/draft）
+        v3_file = os.path.join(data_dir, "sliced_questions_v3.json")
+        legacy_file = os.path.join(data_dir, "sliced_mother_questions.json")
+        sliced_file = v3_file if os.path.exists(v3_file) else legacy_file
         if os.path.exists(sliced_file):
             with open(sliced_file, "r", encoding="utf-8") as f:
                 s_data = json.load(f)
                 sliced_items = s_data.get("items", [])
+                valid_items = []
+                for it in sliced_items:
+                    if it.get("status") in ("retired", "draft"):
+                        continue
+                    if it.get("content_quality") == "placeholder":
+                        continue
+                    clean_it = dict(it)
+                    if "content" not in clean_it and "prompt" in clean_it:
+                        clean_it["content"] = clean_it["prompt"]
+                    if "explanation" not in clean_it and "solution" in clean_it:
+                        clean_it["explanation"] = clean_it["solution"]
+                    if "answer" not in clean_it:
+                        clean_it["answer"] = clean_it.get("answer_final") or clean_it.get("answer_raw")
+                    if "type" not in clean_it and "answer_type" in clean_it:
+                        clean_it["type"] = clean_it["answer_type"]
+                    valid_items.append(clean_it)
                 if questions is None:
                     questions = []
-                questions.extend(sliced_items)
+                questions.extend(valid_items)
 
         models = None
         if os.path.exists(models_file):

@@ -236,12 +236,20 @@ def health_check():
     engine = get_engine()
     total_topics = len(engine.topics)
     total_bank_qs = sum(len(qlist) for qlist in engine.bank.values())
-    sliced_path = os.path.join(DATA_DIR, "sliced_mother_questions.json")
+    v3_path = os.path.join(DATA_DIR, "sliced_questions_v3.json")
+    legacy_path = os.path.join(DATA_DIR, "sliced_mother_questions.json")
+    sliced_path = v3_path if os.path.exists(v3_path) else legacy_path
     sliced_count = 0
     if os.path.exists(sliced_path):
         with open(sliced_path, "r", encoding="utf-8") as f:
             s_data = json.load(f)
-            sliced_count = len(s_data.get("items", []))
+            # 统计活跃切片数（过滤 retired/draft/placeholder）
+            for it in s_data.get("items", []):
+                if it.get("status") in ("retired", "draft"):
+                    continue
+                if it.get("content_quality") == "placeholder":
+                    continue
+                sliced_count += 1
 
     return {
         "status": "healthy",

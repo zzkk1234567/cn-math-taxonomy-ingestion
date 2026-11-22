@@ -17,7 +17,9 @@ from typing import Dict, Any
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 DATA_DIR = os.path.join(ROOT, "data")
-SLICED_PATH = os.path.join(DATA_DIR, "sliced_mother_questions.json")
+V3_PATH = os.path.join(DATA_DIR, "sliced_questions_v3.json")
+LEGACY_PATH = os.path.join(DATA_DIR, "sliced_mother_questions.json")
+SLICED_PATH = V3_PATH if os.path.exists(V3_PATH) else LEGACY_PATH
 
 from engine.diagnostic_engine import HybridDiagnosticEngine, Session
 from engine.export_adaptive_packs import AdaptivePackExporter
@@ -58,13 +60,15 @@ def test_algebra_micro_tasks_contract():
     for item in algebra_items:
         qid = item["id"]
         # 限时 60 秒
-        assert item.get("time_limit_sec") == 60, f"{qid} time_limit_sec 必须为 60"
+        time_limit = item.get("time_limit_sec") or (item.get("legacy") or {}).get("time_limit_sec")
+        assert time_limit == 60, f"{qid} time_limit_sec 必须为 60"
         # 变式类型与难度
         assert item.get("variation_type") in valid_var_types, f"{qid} 变式类型非法"
         found_var_types.add(item.get("variation_type"))
         assert item.get("difficulty") in valid_difficulties, f"{qid} 难度非法"
         # 微技能列表非空
-        assert isinstance(item.get("skills"), list) and len(item["skills"]) > 0, f"{qid} 缺少 skills"
+        skills = item.get("skills") or (item.get("labels") or {}).get("skills")
+        assert isinstance(skills, list) and len(skills) > 0, f"{qid} 缺少 skills"
         # 阶梯提示 H0-H4 完整
         hints = item.get("hints", {})
         assert set(hints.keys()) == required_hints, f"{qid} 必须具备完整 H0-H4 阶梯微提示"

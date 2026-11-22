@@ -1,0 +1,29 @@
+{
+ "wp": "wp10",
+ "title": "WP10: 集中处置活跃池阻断题与冗余重复题",
+ "generated_at": "2026-11-21T23:41:55",
+ "count": 3,
+ "decisions": [
+  {
+   "id": "sliced_t11_m4_sub3",
+   "set_status": "retired",
+   "reason": "duplicate_of",
+   "canonical_id": "sliced_t28_m361_sub3",
+   "requires_stem_hash": "21bdad548fd878d1"
+  },
+  {
+   "id": "sliced_t22_m1_sub1",
+   "set_status": "retired",
+   "reason": "duplicate_of",
+   "canonical_id": "sliced_t11_m10_sub1",
+   "requires_stem_hash": "c13a1b7babc47f36"
+  },
+  {
+   "id": "sliced_t22_m315_sub3",
+   "set_status": "retired",
+   "reason": "duplicate_of",
+   "canonical_id": "sliced_t11_m209_sub3",
+   "requires_stem_hash": "5490020e41d41458"
+  }
+ ]
+}
