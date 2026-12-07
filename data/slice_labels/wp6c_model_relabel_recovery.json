@@ -1,0 +1,2847 @@
+{
+ "wp": "wp6c_model_relabel_recovery",
+ "title": "WP6c（补充恢复）: 活跃池model_id证据推理重标，258条（事后恢复——原直接写入v3，未留下任何文件记录）",
+ "generated_by": "scripts/wp6c_relabel_models_and_ep.py（infer_model_id_v2函数，与已知11条wp6c_relabel_models_v2.json用的是同一套推理规则）",
+ "generated_at": "2026-12-05",
+ "source_note": "发现v3中258条活跃题目的model_id已从null变为具体模型，但没有任何补丁/标签文件记录这次改动，也不在已知的wp6c_relabel_models_v2.json（那11条专门针对WP1c北京真题新增题）范围内。用wp6c_relabel_models_and_ep.py脚本中内嵌的infer_model_id_v2()确定性规则函数重新对活跃池跑了一遍，在model_id=null的候选项中精确复现了302条推理结果，其中258条与v3当前值完全一致（本文件内容），另44条因为后来被另一批问题题退役清理（wp_retire_blocking_issues_recovery.json）而未被保留model_id（这些题在推理脚本运行时已经是retired状态，脚本按设计跳过非usable/verified的题）——两者数量和内容完全吻合，确认这是同一套规则逻辑的输出，只是运行方式绕过了标准文件记录流程。",
+ "labels": [
+  {
+   "id": "mother_hb_p062",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_angle_bisector",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:angle_bisector"
+   }
+  },
+  {
+   "id": "mother_hb_p122",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "explicit:中点四边形"
+   }
+  },
+  {
+   "id": "mother_hb_p143",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p145",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p146",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p148",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p152",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p156",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p179",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_opposite_supplementary",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "explicit:对角互补"
+   }
+  },
+  {
+   "id": "mother_hb_p221",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p225",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p237",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "mother_hb_p252",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "explicit:手拉手"
+   }
+  },
+  {
+   "id": "sliced_10yr_p13_q32_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_10yr_p14_q33_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p228_q4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p228_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p228_q4_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p230_q5_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p230_q5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p230_q5_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p232_q6_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p232_q6_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p234_q7_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p236_q8_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p236_q8_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p236_q8_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p238_q9_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p238_q9_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p238_q9_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p239_q0_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p242_q11_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p242_q11_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p242_q11_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p247_q3_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p247_q3_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p247_q3_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p249_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p251_q5_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p251_q5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p251_q5_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p253_q6_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p253_q6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p253_q6_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p254_q7_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p254_q7_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p254_q7_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p256_q8_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p256_q8_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p256_q8_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p258_q9_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p258_q9_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p258_q9_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p260_q11_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p260_q11_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p260_q11_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p261_q3_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p426_q5_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p427_q6_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p427_q6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p427_q6_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p429_q7_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_10yr_p429_q8_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_10yr_p430_q10_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_10yr_p430_q9_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p435_q4_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p437_q6_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_10yr_p439_q9_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p440_q10_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p444_q4_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p448_q8_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p448_q9_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p450_q11_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_10yr_p451_q13_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p452_q14_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_10yr_p458_q4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:rotation_hand_in_hand"
+   }
+  },
+  {
+   "id": "sliced_10yr_p461_q5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "explicit:隐圆"
+   }
+  },
+  {
+   "id": "sliced_10yr_p535_q1_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p537_q2_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p539_q3_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p539_q4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p539_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p541_q5_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p542_q6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p543_q7_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p545_q8_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p545_q8_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p545_q8_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p547_q9_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p548_q10_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p548_q10_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p550_q1_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p551_q2_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p551_q2_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p552_q3_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p552_q3_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p553_q4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p553_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p554_q5_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p554_q5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p555_q6_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p555_q6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p556_q7_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p556_q7_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p558_q8_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p558_q8_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p559_q9_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p559_q9_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p559_q9_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p561_q10_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p561_q10_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p562_q11_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p562_q11_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p562_q12_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p562_q12_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p565_q1_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p565_q1_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p565_q1_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p566_q2_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p566_q2_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p566_q2_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p567_q3_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p567_q3_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p567_q3_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p569_q4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p569_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p570_q5_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p571_q7_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p571_q7_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p571_q7_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p572_q8_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p572_q8_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p574_q9_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p575_q10_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p575_q10_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p577_q11_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p577_q11_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p577_q11_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p580_q13_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p580_q13_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p582_q1_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p583_q2_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p584_q3_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p584_q3_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p584_q3_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p586_q4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p586_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p586_q4_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p587_q5_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p587_q5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p588_q6_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p588_q6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p590_q7_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p590_q7_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p591_q8_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p591_q8_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p591_q8_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p592_q9_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p592_q9_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p593_q10_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p593_q10_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p594_q11_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p594_q11_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p595_q12_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p595_q12_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p595_q12_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p596_q13_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p596_q13_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p597_q14_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p597_q14_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_10yr_p616_q1_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_angle_bisector",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:angle_bisector"
+   }
+  },
+  {
+   "id": "sliced_10yr_p629_q7_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "explicit:隐圆"
+   }
+  },
+  {
+   "id": "sliced_10yr_p647_q1_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p656_q3_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p661_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p663_q5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p666_q6_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p666_q6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p666_q6_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p672_q8_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p676_q10_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p681_q2_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p681_q2_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p681_q2_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p686_q3_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p690_q4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p690_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p693_q5_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p693_q5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p697_q6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p697_q6_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p700_q7_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p703_q8_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p703_q8_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p706_q9_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p709_q10_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p714_q12_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p714_q12_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p715_q13_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p715_q13_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p715_q13_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p719_q14_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p719_q14_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p722_q1_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p722_q1_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p724_q2_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p727_q3_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p730_q4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p730_q4_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p733_q5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p733_q5_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p736_q6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p736_q6_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p738_q7_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p738_q7_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p741_q8_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_linear_function_extremum",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:linear_extremum"
+   }
+  },
+  {
+   "id": "sliced_10yr_p744_q9_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p746_q10_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p752_q12_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p755_q13_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p755_q13_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p755_q13_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p758_q14_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_10yr_p758_q14_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:new_def_circle_locus"
+   }
+  },
+  {
+   "id": "sliced_t06_m4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:moving_circle_extremum"
+   }
+  },
+  {
+   "id": "sliced_t06_m4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:moving_circle_extremum"
+   }
+  },
+  {
+   "id": "sliced_t08_ex16_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_t09_ex14_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_linear_function_extremum",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:linear_extremum"
+   }
+  },
+  {
+   "id": "sliced_t09_ex18_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_linear_function_extremum",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:linear_extremum"
+   }
+  },
+  {
+   "id": "sliced_t09_m6_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t10_ex14_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "explicit:隐圆"
+   }
+  },
+  {
+   "id": "sliced_t10_ex19_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "explicit:隐圆"
+   }
+  },
+  {
+   "id": "sliced_t13_ex10_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_ex11_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_ex13_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_ex14_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_ex15_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_ex250_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_ex7_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_ex8_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_ex9_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_m2_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_m4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t13_m6_single",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t14_m257_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t14_m257_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t20_ex6_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_t20_m4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_t27_ex3_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_ex4_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_ex4_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_ex4_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_ex5_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_ex5_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_ex5_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_m2_sub1",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_m356_sub2",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_t27_m356_sub3",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  }
+ ]
+}

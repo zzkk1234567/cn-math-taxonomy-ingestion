@@ -1,0 +1,312 @@
+{
+ "wp": "WP8c",
+ "title": "切片题库独立无答案盲解核验补丁 (second_pass 协议)",
+ "generated_by": "scripts/slice_second_pass.py compare --emit-patch",
+ "generated_at": "2026-12-07T07:24:46",
+ "summary": {
+  "blind_verified_count": 25,
+  "mismatches_count": 0
+ },
+ "verifications": [
+  {
+   "id": "sliced_10yr_p11_q29_single",
+   "requires_content_sha16_before": "c74dda626a66c0d3",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: a-1>0 => a>1 => -a<-1<1<a"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p146_q6_single",
+   "requires_content_sha16_before": "b2e1c674267183c6",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: Δ=4-4m>=0 => m<=1"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p150_q2_single",
+   "requires_content_sha16_before": "c3576e6239846dd6",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 一元二次方程需k!=0且Δ=4-4k>0 => k<1且k!=0"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p152_q10_single",
+   "requires_content_sha16_before": "9613d6ec2770e210",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 一元二次方程需k!=0且Δ=16-4k>0 => k<4且k!=0"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p154_q13_single",
+   "requires_content_sha16_before": "625f28d4a8cf6bab",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: Δ=4-4m>0 => m<1"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p156_q3_single",
+   "requires_content_sha16_before": "612efa7f6166ba09",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: Δ=(-3)^2-4*2*1=1>0，有两个不相等实数根"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p157_q6_single",
+   "requires_content_sha16_before": "b6e64f8b7b56fcee",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: Δ=4+4m>0 => m>-1"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p157_q7_single",
+   "requires_content_sha16_before": "2a1fe6dcacf52edf",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: Δ=16+12=28>0，有两个不相等实数根"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p158_q9_single",
+   "requires_content_sha16_before": "9f523aaaa597ea49",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: Δ=4-4m>=0 => m<=1"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p1_q1_single",
+   "requires_content_sha16_before": "d4c2edfb9d6aa8e9",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 45 * 4e5 = 180e5 = 1.8e7 km"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p1_q2_single",
+   "requires_content_sha16_before": "5f92fee6c1865fbd",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 5 * 4e17 = 20e17 = 2e18"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p23_q11_single",
+   "requires_content_sha16_before": "dfd54b47d85c88a2",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: (6-2)*180/6 = 120"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p23_q12_single",
+   "requires_content_sha16_before": "f902fa5c42a024e8",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 任意多边形外角和恒为360°"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p23_q13_single",
+   "requires_content_sha16_before": "f52fa39bf064c1ef",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 任意多边形外角和恒为360°"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p24_q14_single",
+   "requires_content_sha16_before": "d8a23da4b7e98b03",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: n=360/60=6，内角和=(6-2)*180°=720°"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p24_q15_single",
+   "requires_content_sha16_before": "d4ba22f279b6eb7e",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 外角=180-150=30°，n=360/30=12"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p2_q3_single",
+   "requires_content_sha16_before": "6593dedb9839fbc5",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 239000000 = 2.39 * 10^8"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p2_q4_single",
+   "requires_content_sha16_before": "89d598ff27a20e34",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 262883000000 = 2.62883 * 10^11"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p2_q5_single",
+   "requires_content_sha16_before": "a569599c64e2c25e",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 169200000000 = 1.692 * 10^11"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p383_q1_single",
+   "requires_content_sha16_before": "b74db03bf1a9b67f",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 简单随机抽样需覆盖全校总体且等概率抽取"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p3_q6_single",
+   "requires_content_sha16_before": "daa06c3c5adab8db",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 36000 = 3.6 * 10^4"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p3_q7_single",
+   "requires_content_sha16_before": "0db2e596b40f3fa3",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 439000 = 4.39 * 10^5"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p3_q8_single",
+   "requires_content_sha16_before": "2b3ea7250e59e842",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 35 * 7140 = 249900 ≈ 2.5 * 10^5 m^2"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p429_q8_single",
+   "requires_content_sha16_before": "f86a3340083051c0",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: S=10^4/h 为反比例函数，S=πr^2 为二次函数"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p430_q9_single",
+   "requires_content_sha16_before": "bfca7d98c654ad40",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:46",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 表面积 S=2x^2+4x(x+0.5)=6x^2+2x，费用与底面边长呈二次函数关系"
+    }
+   }
+  }
+ ]
+}

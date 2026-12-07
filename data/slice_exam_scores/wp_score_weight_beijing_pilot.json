@@ -1,0 +1,1744 @@
+{
+ "wp": "wp_score_weight_beijing_pilot",
+ "title": "北京中考真题2017/2018/2019/2022/2023/2024分值标注（视觉转录试点）",
+ "generated_at": "2026-12-05",
+ "method": "逐页视觉渐染原卷空白卷+人工转录确认原题内容与题号；分值分段来自纯文字章节标题；与题库现有条目逐条人工内容核对匹配，不使用自动相似度算法",
+ "scores": [
+  {
+   "id": "sliced_10yr_p107_q3_single",
+   "requires_prompt_sha16_before": "92c996b2d3d0b52c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p108_q4_single",
+   "requires_prompt_sha16_before": "495346264618bae1",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p108_q5_single",
+   "requires_prompt_sha16_before": "6a28c68c24708eac",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p108_q6_single",
+   "requires_prompt_sha16_before": "d3d4da5bcf8bd454",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p108_q7_single",
+   "requires_prompt_sha16_before": "c453bf9cc8b0f378",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p109_q8_single",
+   "requires_prompt_sha16_before": "a54c6d8901d86f7f",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p10_q24_single",
+   "requires_prompt_sha16_before": "74cd3ba9d07f19a3",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p10_q26_single",
+   "requires_prompt_sha16_before": "e85d9a6813f88a5a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p110_q13_single",
+   "requires_prompt_sha16_before": "9a2656b9f3f982dc",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p111_q14_single",
+   "requires_prompt_sha16_before": "1a87836f7bb1205f",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p111_q15_single",
+   "requires_prompt_sha16_before": "9e4438ecc46377d4",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p111_q16_single",
+   "requires_prompt_sha16_before": "e3bd572f74e01dd1",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p11_q27_single",
+   "requires_prompt_sha16_before": "babb1ca01485cefc",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p11_q28_single",
+   "requires_prompt_sha16_before": "a05fa9afa41615b8",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p11_q29_single",
+   "requires_prompt_sha16_before": "3d2ac00097613123",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p129_q2_single",
+   "requires_prompt_sha16_before": "392181739e89b828",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p129_q3_single",
+   "requires_prompt_sha16_before": "105015b3bb19e0ae",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p12_q30_sub1",
+   "requires_prompt_sha16_before": "fa69425f4d961370",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p12_q30_sub2",
+   "requires_prompt_sha16_before": "009564a9317b74b6",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p12_q30_sub3",
+   "requires_prompt_sha16_before": "27b58c566cd2efb9",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p130_q4_single",
+   "requires_prompt_sha16_before": "6ad56702d9560c42",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p131_q7_single",
+   "requires_prompt_sha16_before": "76e0f79da4cde185",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p131_q8_sub1",
+   "requires_prompt_sha16_before": "987a0b9f59e5d59e",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p131_q8_sub2",
+   "requires_prompt_sha16_before": "c8182bff9eca423a",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p132_q9_sub1",
+   "requires_prompt_sha16_before": "f7de064a126a70e0",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p132_q9_sub2",
+   "requires_prompt_sha16_before": "9f8f3d479a834d41",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p14_q33_single",
+   "requires_prompt_sha16_before": "c478f1d942fbad2e",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p17_q2_single",
+   "requires_prompt_sha16_before": "aaac27b78d392ca7",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p18_q3_single",
+   "requires_prompt_sha16_before": "2dc606a45dbfe994",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p18_q4_single",
+   "requires_prompt_sha16_before": "bc8877ed0456613f",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p19_q6_single",
+   "requires_prompt_sha16_before": "60359281e47c12b4",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p1_q2_single",
+   "requires_prompt_sha16_before": "afff14a70c889473",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p201_q2_single",
+   "requires_prompt_sha16_before": "1b47a083f11bafc2",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p202_q3_single",
+   "requires_prompt_sha16_before": "52f555ad8da94fcb",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p20_q7_single",
+   "requires_prompt_sha16_before": "a1fabf6e0348405c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p20_q8_single",
+   "requires_prompt_sha16_before": "001ff6832ba0f423",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p21_q10_sub1",
+   "requires_prompt_sha16_before": "92a331308033280a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p21_q10_sub2",
+   "requires_prompt_sha16_before": "a948927c6f62de86",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p21_q10_sub3",
+   "requires_prompt_sha16_before": "9e6131d1a2ccd61c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p21_q9_single",
+   "requires_prompt_sha16_before": "ab6d8accade71c2d",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p23_q12_single",
+   "requires_prompt_sha16_before": "4d18ba54460a5982",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p23_q13_single",
+   "requires_prompt_sha16_before": "66fdc8c7cd9bd366",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p24_q14_single",
+   "requires_prompt_sha16_before": "b814189369fbf88c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p24_q15_single",
+   "requires_prompt_sha16_before": "c0c31ef7213e93c9",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p263_q2_sub1",
+   "requires_prompt_sha16_before": "5b5a27ebf03960e1",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p263_q2_sub2",
+   "requires_prompt_sha16_before": "0f777b9d7bf99a03",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p263_q2_sub3",
+   "requires_prompt_sha16_before": "076829b6f22c6636",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p264_q3_single",
+   "requires_prompt_sha16_before": "52f709103c70e8b2",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p268_q6_sub1",
+   "requires_prompt_sha16_before": "e510ce6096920a85",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p268_q6_sub2",
+   "requires_prompt_sha16_before": "6cb3861ac91667c1",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p268_q6_sub3",
+   "requires_prompt_sha16_before": "7a45cae8ee624828",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p269_q7_sub1",
+   "requires_prompt_sha16_before": "093b7d724410056c",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p269_q7_sub2",
+   "requires_prompt_sha16_before": "3e983ae4fc778af4",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p269_q7_sub3",
+   "requires_prompt_sha16_before": "0c8d704fc2481d92",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q18_sub1",
+   "requires_prompt_sha16_before": "a1fcdc38a0edc6e0",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q18_sub2",
+   "requires_prompt_sha16_before": "214126300836fe68",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q18_sub3",
+   "requires_prompt_sha16_before": "d678e7ce15a520dc",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q19_sub1",
+   "requires_prompt_sha16_before": "5d5576ca081bc54a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q19_sub2",
+   "requires_prompt_sha16_before": "a79520826aad2b14",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p26_q19_sub3",
+   "requires_prompt_sha16_before": "768034d4065784bc",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p270_q8_sub1",
+   "requires_prompt_sha16_before": "360239a03d341ae9",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p270_q8_sub2",
+   "requires_prompt_sha16_before": "9698217cea75b63d",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p270_q8_sub3",
+   "requires_prompt_sha16_before": "107d5db018fae822",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p28_q20_single",
+   "requires_prompt_sha16_before": "48720378eec0653d",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p28_q21_single",
+   "requires_prompt_sha16_before": "ddc917411584f2d8",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p29_q23_sub1",
+   "requires_prompt_sha16_before": "d2272ba50de975a3",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p29_q23_sub2",
+   "requires_prompt_sha16_before": "c1488a02d3643b34",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p29_q23_sub3",
+   "requires_prompt_sha16_before": "b2b4167e5b213a62",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p2_q3_single",
+   "requires_prompt_sha16_before": "009196a2f9ce1a0c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p2_q4_single",
+   "requires_prompt_sha16_before": "2e894c81eda9322a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p32_q25_single",
+   "requires_prompt_sha16_before": "b754438cb57bdfba",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p32_q26_single",
+   "requires_prompt_sha16_before": "8dd62576202f4182",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p32_q27_single",
+   "requires_prompt_sha16_before": "dc16910f3bcfcd53",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p34_q1_sub1",
+   "requires_prompt_sha16_before": "5ed2bcc4431470ce",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p34_q1_sub2",
+   "requires_prompt_sha16_before": "008c6abd10fe3d54",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p34_q1_sub3",
+   "requires_prompt_sha16_before": "f2dc2ac488c218e4",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p36_q3_single",
+   "requires_prompt_sha16_before": "5b314d8fed917c21",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p37_q4_single",
+   "requires_prompt_sha16_before": "4a057be618f6ab15",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p38_q6_single",
+   "requires_prompt_sha16_before": "2f176e3d431a94eb",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p39_q7_single",
+   "requires_prompt_sha16_before": "f13d88dd77603cec",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p3_q7_single",
+   "requires_prompt_sha16_before": "3655dbb8a0c68b68",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p3_q8_single",
+   "requires_prompt_sha16_before": "c6349c5f20578af5",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p411_q2_sub1",
+   "requires_prompt_sha16_before": "65f5a1e5f6c8e1b9",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p411_q2_sub2",
+   "requires_prompt_sha16_before": "1a0f58e0362d9134",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p411_q2_sub3",
+   "requires_prompt_sha16_before": "d50be0bf57ba0439",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p412_q3_sub1",
+   "requires_prompt_sha16_before": "da8a3470121f8c9e",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p412_q3_sub2",
+   "requires_prompt_sha16_before": "574357756a2c7e7d",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p412_q3_sub3",
+   "requires_prompt_sha16_before": "553743c247a00ed8",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p414_q4_sub1",
+   "requires_prompt_sha16_before": "626bf4ade0573444",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p414_q4_sub2",
+   "requires_prompt_sha16_before": "edbf2981b4c17dfa",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p414_q4_sub3",
+   "requires_prompt_sha16_before": "3be99c6f936ac2c8",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p416_q7_sub1",
+   "requires_prompt_sha16_before": "88b56b9e048837d7",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p416_q7_sub2",
+   "requires_prompt_sha16_before": "11c51b22d643d01a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p416_q7_sub3",
+   "requires_prompt_sha16_before": "c19f27810482eeb7",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p418_q8_sub1",
+   "requires_prompt_sha16_before": "5afc4d0586a9edbf",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p418_q8_sub2",
+   "requires_prompt_sha16_before": "0f2b9de8261a8fba",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p418_q8_sub3",
+   "requires_prompt_sha16_before": "bd85f995ea275f31",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p419_q9_sub1",
+   "requires_prompt_sha16_before": "dfa0b1268503247c",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p419_q9_sub2",
+   "requires_prompt_sha16_before": "5f6fc46039e2d3ba",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p419_q9_sub3",
+   "requires_prompt_sha16_before": "eef1d6233ffe7b1a",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p41_q2_single",
+   "requires_prompt_sha16_before": "afff14a70c889473",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p42_q3_single",
+   "requires_prompt_sha16_before": "009196a2f9ce1a0c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p42_q4_single",
+   "requires_prompt_sha16_before": "2e894c81eda9322a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p43_q7_single",
+   "requires_prompt_sha16_before": "3655dbb8a0c68b68",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p43_q8_single",
+   "requires_prompt_sha16_before": "c6349c5f20578af5",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p44_q11_single",
+   "requires_prompt_sha16_before": "27130d1aca201dc7",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p45_q12_single",
+   "requires_prompt_sha16_before": "3eb3813fa279d4be",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p46_q15_single",
+   "requires_prompt_sha16_before": "16eb73e38e896882",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p474_q2_single",
+   "requires_prompt_sha16_before": "fc74d3884e8e70bb",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p474_q3_sub1",
+   "requires_prompt_sha16_before": "b77d5106f9f6bf18",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p474_q3_sub2",
+   "requires_prompt_sha16_before": "cc36a6469a8dc2f2",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p474_q3_sub3",
+   "requires_prompt_sha16_before": "033f8d3f7dda730f",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p475_q4_sub1",
+   "requires_prompt_sha16_before": "94f48b36e06e5e83",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p475_q4_sub2",
+   "requires_prompt_sha16_before": "4b23b5251faa3a69",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p478_q7_sub1",
+   "requires_prompt_sha16_before": "681165dcf86001a4",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p478_q7_sub2",
+   "requires_prompt_sha16_before": "a2a8952b038233ce",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p478_q7_sub3",
+   "requires_prompt_sha16_before": "c565d5f8ec259b4f",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p479_q8_single",
+   "requires_prompt_sha16_before": "2d565992b999903d",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p47_q16_single",
+   "requires_prompt_sha16_before": "948e69b94a706355",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p480_q9_sub1",
+   "requires_prompt_sha16_before": "eb5a062b339c568f",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p480_q9_sub2",
+   "requires_prompt_sha16_before": "07bbae452eab9d2e",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p480_q9_sub3",
+   "requires_prompt_sha16_before": "220a518bfdf58326",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p48_q19_single",
+   "requires_prompt_sha16_before": "443c3d5525245dee",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p48_q20_single",
+   "requires_prompt_sha16_before": "d21620781759e883",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p48_q21_single",
+   "requires_prompt_sha16_before": "3f81e9a860498c6b",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p49_q22_single",
+   "requires_prompt_sha16_before": "47949a9cfe109fc2",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p4_q11_single",
+   "requires_prompt_sha16_before": "6a485d36ca046e3a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p50_q24_single",
+   "requires_prompt_sha16_before": "096dffadb6dc9912",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p50_q26_single",
+   "requires_prompt_sha16_before": "e85d9a6813f88a5a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p51_q27_single",
+   "requires_prompt_sha16_before": "6cf92a358747a6ca",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p51_q28_single",
+   "requires_prompt_sha16_before": "76a0ba6f0dc8de62",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p51_q29_single",
+   "requires_prompt_sha16_before": "3d2ac00097613123",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p52_q30_sub1",
+   "requires_prompt_sha16_before": "ba6680a17ee59302",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p52_q30_sub2",
+   "requires_prompt_sha16_before": "0e98a1538970e15e",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p52_q30_sub3",
+   "requires_prompt_sha16_before": "82c608ce2dd0b486",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p537_q2_sub1",
+   "requires_prompt_sha16_before": "fb2dc1021cf34351",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p537_q2_sub2",
+   "requires_prompt_sha16_before": "fcf0ed055f0daf36",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p539_q3_sub1",
+   "requires_prompt_sha16_before": "eb57f9db431e3897",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p539_q3_sub2",
+   "requires_prompt_sha16_before": "10fc3085d2edbc6b",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p539_q4_sub1",
+   "requires_prompt_sha16_before": "5f3137be656e098b",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p539_q4_sub2",
+   "requires_prompt_sha16_before": "04065a137f8389bd",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p543_q7_sub1",
+   "requires_prompt_sha16_before": "f3ecae737e33198a",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p543_q7_sub2",
+   "requires_prompt_sha16_before": "1ec6bbfb7d67858b",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p543_q7_sub3",
+   "requires_prompt_sha16_before": "dda9323a17d74711",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p545_q8_sub1",
+   "requires_prompt_sha16_before": "f4af1e6a12b8297e",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p545_q8_sub2",
+   "requires_prompt_sha16_before": "6e82210b90ca5863",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p545_q8_sub3",
+   "requires_prompt_sha16_before": "bd50fb109c46186b",
+   "set": {
+    "exam_score": 6,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p547_q9_sub1",
+   "requires_prompt_sha16_before": "2451807a2e717196",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p547_q9_sub2",
+   "requires_prompt_sha16_before": "ed2d691bf397f5b7",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p54_q33_single",
+   "requires_prompt_sha16_before": "3f558e1a097f5997",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p57_q2_single",
+   "requires_prompt_sha16_before": "ca4990327dbc944c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p58_q3_single",
+   "requires_prompt_sha16_before": "9f51cfb34e37c69f",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p58_q4_single",
+   "requires_prompt_sha16_before": "ccc9a09bf208b509",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p59_q6_single",
+   "requires_prompt_sha16_before": "550f4e1ee0ace306",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p5_q12_single",
+   "requires_prompt_sha16_before": "2eb664b9f842a4f2",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p60_q7_single",
+   "requires_prompt_sha16_before": "69f8086d666e6b60",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p60_q8_single",
+   "requires_prompt_sha16_before": "84ffcd7c8b9140bb",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p61_q10_sub1",
+   "requires_prompt_sha16_before": "28b02958db253249",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p61_q10_sub2",
+   "requires_prompt_sha16_before": "0ec0904593d4c0fb",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p61_q10_sub3",
+   "requires_prompt_sha16_before": "a1c78feda1fccb56",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p61_q9_single",
+   "requires_prompt_sha16_before": "9fb1dec5230a2ae3",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p63_q12_single",
+   "requires_prompt_sha16_before": "4d18ba54460a5982",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p63_q13_single",
+   "requires_prompt_sha16_before": "66fdc8c7cd9bd366",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p64_q14_single",
+   "requires_prompt_sha16_before": "b814189369fbf88c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p64_q15_single",
+   "requires_prompt_sha16_before": "c0c31ef7213e93c9",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p651_q2_sub1",
+   "requires_prompt_sha16_before": "dbfdc2ffc8bba2b5",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p651_q2_sub2",
+   "requires_prompt_sha16_before": "1db46b9b6c7ddbda",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p656_q3_sub1",
+   "requires_prompt_sha16_before": "addba53a7b5da3d9",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p656_q3_sub2",
+   "requires_prompt_sha16_before": "17b18ca06ce63f45",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p661_q4_sub1",
+   "requires_prompt_sha16_before": "fcae32b101678f49",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p661_q4_sub2",
+   "requires_prompt_sha16_before": "7118ea2f85d0c30f",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p669_q7_sub1",
+   "requires_prompt_sha16_before": "1fc127b1b0b7ec17",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p669_q7_sub2",
+   "requires_prompt_sha16_before": "4d98c39ec73654bf",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q18_sub1",
+   "requires_prompt_sha16_before": "5284e5cc4919458d",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q18_sub2",
+   "requires_prompt_sha16_before": "167e8db5b4aacfa1",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q18_sub3",
+   "requires_prompt_sha16_before": "87e894bb7df20ba1",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q19_sub1",
+   "requires_prompt_sha16_before": "edbee458da5f9db8",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q19_sub2",
+   "requires_prompt_sha16_before": "fa4be09c86b2ce99",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p66_q19_sub3",
+   "requires_prompt_sha16_before": "163025eada7f9712",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p672_q8_sub1",
+   "requires_prompt_sha16_before": "308e6cad45dc578c",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p672_q8_sub2",
+   "requires_prompt_sha16_before": "a00273ba650bae13",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p672_q8_sub3",
+   "requires_prompt_sha16_before": "b198bfea3517e695",
+   "set": {
+    "exam_score": 7,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p673_q9_sub1",
+   "requires_prompt_sha16_before": "ca5973b1ca323bef",
+   "set": {
+    "exam_score": 8,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p673_q9_sub2",
+   "requires_prompt_sha16_before": "caeaa6cec0b02a73",
+   "set": {
+    "exam_score": 8,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p68_q20_single",
+   "requires_prompt_sha16_before": "fda7a2861881359e",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p68_q21_single",
+   "requires_prompt_sha16_before": "1420235dfd015327",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p69_q23_sub1",
+   "requires_prompt_sha16_before": "8178f58496e9a2ec",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p69_q23_sub2",
+   "requires_prompt_sha16_before": "44a7fd166bf29bc0",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p69_q23_sub3",
+   "requires_prompt_sha16_before": "a7e512045ae1db1a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p6_q15_single",
+   "requires_prompt_sha16_before": "0025c375510af652",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p72_q25_single",
+   "requires_prompt_sha16_before": "e716d5540aeb34c6",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p72_q26_single",
+   "requires_prompt_sha16_before": "22c8ba0fa976210f",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p72_q27_single",
+   "requires_prompt_sha16_before": "fb3ac47b5c032260",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p74_q1_sub1",
+   "requires_prompt_sha16_before": "527623c770cf749a",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p74_q1_sub2",
+   "requires_prompt_sha16_before": "73f1404244ce9139",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p74_q1_sub3",
+   "requires_prompt_sha16_before": "d7b38e8ae5cb0d77",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p76_q3_single",
+   "requires_prompt_sha16_before": "5b314d8fed917c21",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p77_q4_single",
+   "requires_prompt_sha16_before": "168e170a193e207e",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p78_q6_single",
+   "requires_prompt_sha16_before": "603bcc9adb880241",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p79_q7_single",
+   "requires_prompt_sha16_before": "a75bff4ac2ec1bf0",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p7_q16_single",
+   "requires_prompt_sha16_before": "0486cf184ba5c4b6",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p81_q2_single",
+   "requires_prompt_sha16_before": "e73c9d13214d0c0c",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p81_q3_single",
+   "requires_prompt_sha16_before": "aa57e884c2ddc54e",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p81_q4_single",
+   "requires_prompt_sha16_before": "2fd18c486f0aa002",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p82_q7_single",
+   "requires_prompt_sha16_before": "9c41dac5fbc6d38e",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p82_q8_single",
+   "requires_prompt_sha16_before": "a7e5ac6d4521feb5",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p82_q9_single",
+   "requires_prompt_sha16_before": "db43e509b2678171",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p8_q19_single",
+   "requires_prompt_sha16_before": "23dabaa4aca1cf9c",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p8_q20_single",
+   "requires_prompt_sha16_before": "33d6e4667ae46cae",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p8_q21_single",
+   "requires_prompt_sha16_before": "97423a04a6836163",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p92_q2_single",
+   "requires_prompt_sha16_before": "2722abc791dc2212",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p92_q3_single",
+   "requires_prompt_sha16_before": "55a3ed25a1b1c3f0",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p93_q4_single",
+   "requires_prompt_sha16_before": "d4be714c506910b4",
+   "set": {
+    "exam_score": 5,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p94_q7_single",
+   "requires_prompt_sha16_before": "8ef981e8f09e6970",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p94_q8_single",
+   "requires_prompt_sha16_before": "8768dce4cf8c656c",
+   "set": {
+    "exam_score": 2,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p95_q9_single",
+   "requires_prompt_sha16_before": "f590673ce6fe7ee4",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  },
+  {
+   "id": "sliced_10yr_p9_q22_single",
+   "requires_prompt_sha16_before": "cd628b0529b63542",
+   "set": {
+    "exam_score": 3,
+    "exam_score_source": "visual_transcription_beijing_pilot"
+   }
+  }
+ ]
+}

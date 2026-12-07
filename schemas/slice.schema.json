@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "slice.schema.json",
   "title": "切片题库条目 v3（sliced_questions_v3.json 的 items[*]）",
-  "description": "WP0 统一结构。旧库 6 种字段变体全部映射到此结构；无法归类的旧字段原样保存在 legacy 下，迁移无损。",
+  "description": "WP0 统一结构（v3.1 起 provenance 新增 exam_score/exam_score_source，供可追溯到原卷题号的中考真题标注分值）。旧库 6 种字段变体全部映射到此结构；无法归类的旧字段原样保存在 legacy 下，迁移无损。",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -238,6 +238,10 @@
             "unlabeled"
           ],
           "description": "技能来源（WP6 第二阶段起填写）：lexicon_rule=按知识点词表从题干与解答中检出；kept_lookup=词表无命中、保留原查表技能；unlabeled=旧技能全部可疑且无替代，技能留空待人工指定"
+        },
+        "locked": {
+          "type": "boolean",
+          "description": "为 true 时，WP6b 等规则重标脚本不得覆盖该题的技能标签"
         }
       }
     },
@@ -256,7 +260,9 @@
         "page",
         "mother_index",
         "sub_index",
-        "sub_title"
+        "sub_title",
+        "exam_score",
+        "exam_score_source"
       ],
       "properties": {
         "extractor": {
@@ -327,6 +333,20 @@
             "string",
             "null"
           ]
+        },
+        "exam_score": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "该题在原始试卷中的分值（分）。仅对能追溯到具体原卷题号的中考真题生效；null 表示未核验或不适用。来源方法见 exam_score_source。"
+        },
+        "exam_score_source": {
+          "enum": [
+            null,
+            "visual_transcription_beijing_pilot"
+          ],
+          "description": "exam_score 的核验方法来源；visual_transcription_beijing_pilot=逐页视觉渐染原卷+人工转录核对（北京2017/2018/2019/2022/2023/2024试点）"
         }
       }
     },
@@ -369,10 +389,14 @@
         "method": {
           "enum": [
             null,
+            "extract_checked",
+            "blind_verified",
+            "cas_verified",
             "second_pass",
             "sympy",
             "manual"
-          ]
+          ],
+          "description": "extract_checked=仅格式与解析文本一致性自检（不得升格为 verified）；blind_verified/second_pass=独立无答案盲解一致；cas_verified/sympy=题干方程/符号求解验算一致；manual=人工逐题数学复核"
         },
         "result": {
           "enum": [
@@ -455,7 +479,11 @@
                 "prompt",
                 "solution",
                 "figures",
-                "labels"
+                "labels",
+                "exam_score",
+                "answer_extraction",
+                "verify",
+                "hints"
               ]
             }
           },
@@ -518,6 +546,8 @@
             "properties": {
               "method": {
                 "enum": [
+                  "blind_verified",
+                  "cas_verified",
                   "second_pass",
                   "sympy",
                   "manual"

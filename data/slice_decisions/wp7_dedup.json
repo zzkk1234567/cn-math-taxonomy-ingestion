@@ -560,7 +560,7 @@
    "id": "sliced_10yr_p48_q21_single",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p8_q21_single",
+   "canonical_id": null,
    "requires_stem_hash": "5df4caff89422d7f",
    "evidence": {
     "solution_similarity": 1.0,
@@ -569,7 +569,7 @@
      2
     ],
     "formula_ahash_max": 0,
-    "canonical": "sliced_10yr_p8_q21_single",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_032"
@@ -579,13 +579,14 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p8_q21_single后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p49_q22_single",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p9_q22_single",
+   "canonical_id": null,
    "requires_stem_hash": "f5e83dfbeb72662a",
    "evidence": {
     "solution_similarity": 1.0,
@@ -594,7 +595,7 @@
      2
     ],
     "formula_ahash_max": 0,
-    "canonical": "sliced_10yr_p9_q22_single",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_032"
@@ -604,7 +605,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p9_q22_single后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p49_q23_single",
@@ -635,7 +637,7 @@
    "id": "sliced_10yr_p50_q24_single",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p10_q24_single",
+   "canonical_id": null,
    "requires_stem_hash": "798b3f7691c10523",
    "evidence": {
     "solution_similarity": 1.0,
@@ -644,7 +646,7 @@
      6
     ],
     "formula_ahash_max": 0,
-    "canonical": "sliced_10yr_p10_q24_single",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_032",
@@ -655,7 +657,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p10_q24_single后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p50_q25_single",
@@ -1173,7 +1176,7 @@
    "id": "sliced_10yr_p61_q10_sub2",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p21_q10_sub2",
+   "canonical_id": null,
    "requires_stem_hash": "ebcdf2d16b25b8b8",
    "evidence": {
     "solution_similarity": 1.0,
@@ -1182,7 +1185,7 @@
      1
     ],
     "formula_ahash_max": 0,
-    "canonical": "sliced_10yr_p21_q10_sub2",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_132",
@@ -1193,7 +1196,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p21_q10_sub2后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p61_q10_sub3",
@@ -1465,7 +1469,7 @@
    "id": "sliced_10yr_p66_q19_sub1",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p26_q19_sub1",
+   "canonical_id": null,
    "requires_stem_hash": "3f3c021d07a2f2b6",
    "evidence": {
     "solution_similarity": 1.0,
@@ -1473,7 +1477,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p26_q19_sub1",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_131",
@@ -1484,13 +1488,14 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p26_q19_sub1后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p66_q19_sub2",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p26_q19_sub2",
+   "canonical_id": null,
    "requires_stem_hash": "2831b34c17348770",
    "evidence": {
     "solution_similarity": 1.0,
@@ -1498,7 +1503,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p26_q19_sub2",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_132",
@@ -1509,7 +1514,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p26_q19_sub2后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p66_q19_sub3",
@@ -1783,7 +1789,7 @@
    "id": "sliced_10yr_p74_q1_sub1",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p34_q1_sub1",
+   "canonical_id": null,
    "requires_stem_hash": "ff791a65354504bb",
    "evidence": {
     "solution_similarity": 1.0,
@@ -1791,7 +1797,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p34_q1_sub1",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_050"
@@ -1801,7 +1807,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p34_q1_sub1后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p74_q1_sub2",
@@ -1855,7 +1862,7 @@
    "id": "sliced_10yr_p75_q2_sub1",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p35_q2_sub1",
+   "canonical_id": null,
    "requires_stem_hash": "809a8f1aec786318",
    "evidence": {
     "solution_similarity": 1.0,
@@ -1863,7 +1870,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p35_q2_sub1",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_050"
@@ -1873,13 +1880,14 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p35_q2_sub1后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p75_q2_sub2",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p35_q2_sub2",
+   "canonical_id": null,
    "requires_stem_hash": "7d93348ca4d875c5",
    "evidence": {
     "solution_similarity": 1.0,
@@ -1887,7 +1895,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p35_q2_sub2",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_084"
@@ -1897,7 +1905,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p35_q2_sub2后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p75_q2_sub3",
@@ -2151,7 +2160,7 @@
    "id": "sliced_10yr_p111_q14_single",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p10_q24_single",
+   "canonical_id": null,
    "requires_stem_hash": "798b3f7691c10523",
    "evidence": {
     "solution_similarity": 1.0,
@@ -2160,7 +2169,7 @@
      6
     ],
     "formula_ahash_max": 8,
-    "canonical": "sliced_10yr_p10_q24_single",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_032",
@@ -2171,7 +2180,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p10_q24_single后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p129_q1_single",
@@ -2300,7 +2310,7 @@
    "id": "sliced_10yr_p268_q6_sub1",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p26_q19_sub1",
+   "canonical_id": null,
    "requires_stem_hash": "3f3c021d07a2f2b6",
    "evidence": {
     "solution_similarity": 0.951,
@@ -2308,7 +2318,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p26_q19_sub1",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_131",
@@ -2319,13 +2329,14 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p26_q19_sub1后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p268_q6_sub2",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p26_q19_sub2",
+   "canonical_id": null,
    "requires_stem_hash": "2831b34c17348770",
    "evidence": {
     "solution_similarity": 0.951,
@@ -2333,7 +2344,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p26_q19_sub2",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_132",
@@ -2344,7 +2355,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p26_q19_sub2后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p268_q6_sub3",
@@ -2475,7 +2487,7 @@
    "id": "sliced_10yr_p412_q3_sub2",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p21_q10_sub2",
+   "canonical_id": null,
    "requires_stem_hash": "ebcdf2d16b25b8b8",
    "evidence": {
     "solution_similarity": 1.0,
@@ -2484,7 +2496,7 @@
      1
     ],
     "formula_ahash_max": 11,
-    "canonical": "sliced_10yr_p21_q10_sub2",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_132",
@@ -2495,7 +2507,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p21_q10_sub2后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p412_q3_sub3",
@@ -2651,7 +2664,7 @@
    "id": "sliced_10yr_p416_q7_sub1",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p34_q1_sub1",
+   "canonical_id": null,
    "requires_stem_hash": "ff791a65354504bb",
    "evidence": {
     "solution_similarity": 1.0,
@@ -2659,7 +2672,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p34_q1_sub1",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_050"
@@ -2669,7 +2682,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p34_q1_sub1后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p416_q7_sub2",
@@ -2723,7 +2737,7 @@
    "id": "sliced_10yr_p420_q10_sub1",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p35_q2_sub1",
+   "canonical_id": null,
    "requires_stem_hash": "809a8f1aec786318",
    "evidence": {
     "solution_similarity": 1.0,
@@ -2731,7 +2745,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p35_q2_sub1",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_050"
@@ -2741,13 +2755,14 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p35_q2_sub1后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p420_q10_sub2",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p35_q2_sub2",
+   "canonical_id": null,
    "requires_stem_hash": "7d93348ca4d875c5",
    "evidence": {
     "solution_similarity": 1.0,
@@ -2755,7 +2770,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p35_q2_sub2",
+    "canonical": null,
     "group_size": 3,
     "skills_union": [
      "cnm_084"
@@ -2765,7 +2780,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p35_q2_sub2后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p420_q10_sub3",
@@ -3013,7 +3029,7 @@
    "id": "sliced_10yr_p510_q2_single",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p205_q2_single",
+   "canonical_id": null,
    "requires_stem_hash": "0b27934916d25460",
    "evidence": {
     "solution_similarity": 1.0,
@@ -3021,7 +3037,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p205_q2_single",
+    "canonical": null,
     "group_size": 2,
     "skills_union": [
      "cnm_032"
@@ -3031,7 +3047,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p205_q2_single后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p511_q4_sub1",
@@ -3421,7 +3438,7 @@
    "id": "sliced_10yr_p599_q1_sub2",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p582_q1_sub2",
+   "canonical_id": null,
    "requires_stem_hash": "582a267510257b6f",
    "evidence": {
     "solution_similarity": 1.0,
@@ -3429,7 +3446,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p582_q1_sub2",
+    "canonical": null,
     "group_size": 2,
     "skills_union": [
      "cnm_202"
@@ -3439,7 +3456,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p582_q1_sub2后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p600_q2_sub1",
@@ -3469,7 +3487,7 @@
    "id": "sliced_10yr_p600_q2_sub2",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_10yr_p583_q2_sub2",
+   "canonical_id": null,
    "requires_stem_hash": "738f82c65207ef87",
    "evidence": {
     "solution_similarity": 1.0,
@@ -3477,7 +3495,7 @@
      0,
      0
     ],
-    "canonical": "sliced_10yr_p583_q2_sub2",
+    "canonical": null,
     "group_size": 2,
     "skills_union": [
      "cnm_334"
@@ -3487,7 +3505,8 @@
      "usable",
      1
     ]
-   }
+   },
+   "note_fix_20261205_v2": "原canonical_id指向的sliced_10yr_p583_q2_sub2后被wp6d_retire_blocking_issues_recovery.json因独立的阻断性问题退役，组内已无存活主条目，canonical_id改为null"
   },
   {
    "id": "sliced_10yr_p601_q3_sub1",
@@ -10614,7 +10633,7 @@
    "id": "sliced_t11_m203_sub3",
    "set_status": "retired",
    "reason": "duplicate_of",
-   "canonical_id": "sliced_t11_m4_sub3",
+   "canonical_id": "sliced_t28_m361_sub3",
    "requires_stem_hash": "21bdad548fd878d1",
    "evidence": {
     "solution_similarity": 0.951,
@@ -10622,7 +10641,7 @@
      0,
      0
     ],
-    "canonical": "sliced_t11_m4_sub3",
+    "canonical": "sliced_t28_m361_sub3",
     "group_size": 3,
     "skills_union": [
      "cnm_235",
@@ -10636,7 +10655,8 @@
      "usable",
      0
     ]
-   }
+   },
+   "note_fix_20261205": "原canonical_id指向的sliced_t11_m4_sub3后被wp10_resolve_strict_blockers.json重新判定为重复题退役（指向sliced_t28_m361_sub3），本条随之改为直接指向最终存活主条目，避免链式退役冲突"
   },
   {
    "id": "sliced_t11_m205_sub1",

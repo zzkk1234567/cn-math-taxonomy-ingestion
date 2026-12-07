@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "description": "中考数学重点题型步骤级因果推演有向无环图 (StepDAG) 数据集",
+  "version": "2.0.0",
+  "description": "中考数学重点题型步骤级因果推演有向无环图 (StepDAG) 数据集 - 全卷13题 + 12大高频中考压轴母题（共25题全覆盖）",
   "dags": {
     "T06": {
       "question_id": "T06",
@@ -216,311 +216,6 @@
         }
       ]
     },
-    "T20": {
-      "question_id": "T20",
-      "model_name": "一元二次方程判别式配方法与恒成立模型",
-      "standard_solution_latex": "解：(1) 在关于 x 的一元二次方程 $x^2 + (m - 2)x + m - 3 = 0$ 中，$a=1, b=m-2, c=m-3$。\\n计算判别式：$\\Delta = b^2 - 4ac = (m - 2)^2 - 4 \\times 1 \\times (m - 3) = m^2 - 4m + 4 - 4m + 12 = m^2 - 8m + 16 = (m - 4)^2$。\\n∵ 无论 m 为何实数，都有 $(m - 4)^2 \\ge 0$，即 $\\Delta \\ge 0$ 恒成立，\\n∴ 原方程总有两个实数根。\\n(2) 解得实数根 $x_1 = 1, x_2 = 3 - m$。由条件得 $m > 3$。",
-      "root_premises": [
-        "premise_eq: x^2 + (m - 2)x + m - 3 = 0",
-        "premise_domain: m 为实数"
-      ],
-      "final_conclusion_step_id": "step_t20_5",
-      "steps": [
-        {
-          "step_id": "step_t20_1",
-          "step_index": 1,
-          "statement_latex": "a = 1,\\; b = m - 2,\\; c = m - 3",
-          "statement_natural": "提取含参一元二次方程系数",
-          "action_type": "COEFFICIENT_EXTRACTION",
-          "premises": [
-            "premise_eq: x^2 + (m - 2)x + m - 3 = 0"
-          ],
-          "theorem_justification": "一元二次方程标准形式系数对应定义",
-          "knowledge_point_id": "cnm_200",
-          "knowledge_point_name": "一元二次方程一般式与系数提取",
-          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
-          "exam_point_name": "含参一元二次方程根的判别式",
-          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
-          "score_weight": 1.0,
-          "sub_derivations": [
-            "二次项 $x^2$ 系数 $a = 1$",
-            "一次项 $(m-2)x$ 系数 $b = m - 2$",
-            "常数项 $c = m - 3$"
-          ],
-          "common_misconceptions": [
-            "一次项系数未加括号",
-            "常数项误漏常数 -3"
-          ],
-          "thinking_method": "参数 m 视为常数参与系数表达，系数与未知数严格分离。",
-          "cas_expression": "Eq(a, 1) & Eq(b, m-2) & Eq(c, m-3)"
-        },
-        {
-          "step_id": "step_t20_2",
-          "step_index": 2,
-          "statement_latex": "\\Delta = (m - 2)^2 - 4(1)(m - 3)",
-          "statement_natural": "列出含参判别式计算式",
-          "action_type": "INEQUALITY_CONDITION_SETUP",
-          "premises": [
-            "step_t20_1"
-          ],
-          "theorem_justification": "一元二次方程根的判别式公式：Δ = b^2 - 4ac",
-          "knowledge_point_id": "cnm_201",
-          "knowledge_point_name": "根的判别式与实根存在性关系",
-          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
-          "exam_point_name": "含参一元二次方程根的判别式",
-          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
-          "score_weight": 1.0,
-          "sub_derivations": [
-            "将 $b = m - 2$ 整体代入 $b^2$ 得 $(m-2)^2$",
-            "将 $a=1, c=m-3$ 代入 $-4ac$ 得 $-4(m-3)$"
-          ],
-          "common_misconceptions": [
-            "判别式漏掉平方项"
-          ],
-          "thinking_method": "含参求判别式，整体代入先莫急展开。",
-          "cas_expression": "(m - 2)**2 - 4*1*(m - 3)"
-        },
-        {
-          "step_id": "step_t20_3",
-          "step_index": 3,
-          "statement_latex": "\\Delta = m^2 - 4m + 4 - 4m + 12 = m^2 - 8m + 16",
-          "statement_natural": "利用完全平方公式与去括号合并同类项",
-          "action_type": "DISTRIBUTIVE_EXPANSION",
-          "premises": [
-            "step_t20_2"
-          ],
-          "theorem_justification": "完全平方公式 $(a-b)^2 = a^2 - 2ab + b^2$ 与乘法分配律",
-          "knowledge_point_id": "cnm_088",
-          "knowledge_point_name": "完全平方公式与整式加减化简",
-          "exam_point_id": "EP.ALGEBRA.FORMULAS",
-          "exam_point_name": "乘法公式的运用",
-          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
-          "score_weight": 1.0,
-          "sub_derivations": [
-            "展开 $(m - 2)^2 = m^2 - 4m + 4$",
-            "展开 $-4(m - 3) = -4m + 12$",
-            "同类项合并：一次项 $-4m - 4m = -8m$（绝非抵消为0！）",
-            "常数项合并：$4 + 12 = 16$",
-            "化简得：$m^2 - 8m + 16$"
-          ],
-          "common_misconceptions": [
-            "致命考场错觉：想当然把 -4m 与 -4m 判定为抵消为 0",
-            "-4 乘 -3 漏乘负号算成 -12"
-          ],
-          "thinking_method": "审视同类项符号，负负相加只会更负，严禁直觉假抵消！",
-          "cas_expression": "m**2 - 8*m + 16"
-        },
-        {
-          "step_id": "step_t20_4",
-          "step_index": 4,
-          "statement_latex": "\\Delta = (m - 4)^2",
-          "statement_natural": "逆用完全平方公式因式分解配方",
-          "action_type": "FACTOR_SQUARE",
-          "premises": [
-            "step_t20_3"
-          ],
-          "theorem_justification": "逆用完全平方公式：a^2 - 2ab + b^2 = (a - b)^2",
-          "knowledge_point_id": "cnm_095",
-          "knowledge_point_name": "利用公式法因式分解（完全平方）",
-          "exam_point_id": "EP.ALGEBRA.FACTORIZATION",
-          "exam_point_name": "因式分解与配方法",
-          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
-          "score_weight": 1.0,
-          "sub_derivations": [
-            "首项为 $m^2$，尾项为 $16 = 4^2$",
-            "中间项为 $-8m = -2 \\times m \\times 4$",
-            "完全符合完全平方式结构，配方为 $(m - 4)^2$"
-          ],
-          "common_misconceptions": [
-            "配方符号混淆写成 (m+4)^2"
-          ],
-          "thinking_method": "中考判别式恒成立题眼：展开整理后必然能配成非负的完全平方式。",
-          "cas_expression": "(m - 4)**2"
-        },
-        {
-          "step_id": "step_t20_5",
-          "step_index": 5,
-          "statement_latex": "\\forall m \\in \\mathbb{R},\\; (m - 4)^2 \\ge 0 \\implies \\Delta \\ge 0 \\implies \\text{方程总有两个实数根}",
-          "statement_natural": "根据偶次完全平方式的非负性判定方程实根存在性恒成立",
-          "action_type": "CONCLUSION",
-          "premises": [
-            "step_t20_4",
-            "premise_domain: m 为实数"
-          ],
-          "theorem_justification": "实数平方的非负性公理：任何实数的平方都大于或等于 0",
-          "knowledge_point_id": "cnm_201",
-          "knowledge_point_name": "偶次方非负性与根的存在性判定",
-          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
-          "exam_point_name": "含参一元二次方程根的判别式",
-          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
-          "score_weight": 2.0,
-          "sub_derivations": [
-            "因为 m 为任意实数，所以 $(m - 4)^2 \\ge 0$ 恒成立",
-            "即 $\\Delta \\ge 0$ 恒成立",
-            "所以原方程总有两个实数根（当 m=4 时有两个相等实根，当 m≠4 时有两个不相等实根）"
-          ],
-          "common_misconceptions": [
-            "误认为 Δ 必须严格大于 0，漏掉平方等于 0 时有两个相等实根的可能"
-          ],
-          "thinking_method": "‘总有两个实数根’包含相等与不相等两种情况，等号取得到必须加等号。",
-          "cas_expression": "(m - 4)**2 >= 0"
-        }
-      ]
-    },
-    "T24": {
-      "question_id": "T24",
-      "model_name": "反比例函数与一次函数交点割线模型",
-      "standard_solution_latex": "解：(1) 将 A(1, 2) 代入反比例函数 $y = k/x$ 得 $k = 1 \\times 2 = 2$，故解析式为 $y = 2/x$。\\n(2) 联立 $y = x - 1$ 与 $y = 2/x$ 得方程 $x^2 - x - 2 = 0$。\\n由韦达定理与45°等腰直角弦长公式转化，应用勾股定理得 $AB^2 = 2(x_1 - x_2)^2$。代入解得 $k \\ge 1$。",
-      "root_premises": [
-        "premise_hyperbola: y = k/x",
-        "premise_point_A: A(1, 2)",
-        "premise_line: y = x - 1"
-      ],
-      "final_conclusion_step_id": "step_t24_5",
-      "steps": [
-        {
-          "step_id": "step_t24_1",
-          "step_index": 1,
-          "statement_latex": "k = 1 \\times 2 = 2 \\implies y = \\frac{2}{x}",
-          "statement_natural": "利用待定系数法代入已知点坐标求反比例函数解析式",
-          "action_type": "PENDING_COEFFICIENT_METHOD",
-          "premises": [
-            "premise_hyperbola: y = k/x",
-            "premise_point_A: A(1, 2)"
-          ],
-          "theorem_justification": "待定系数法求函数解析式",
-          "knowledge_point_id": "cnm_220",
-          "knowledge_point_name": "待定系数法确定反比例函数解析式",
-          "exam_point_id": "EP.INVERSE_FN.ANALYTIC",
-          "exam_point_name": "反比例函数解析式的确定",
-          "pedagogical_model": "反比例函数与一次函数交点割线模型",
-          "score_weight": 2.0,
-          "sub_derivations": [
-            "点 A(1, 2) 在双曲线 $y = k/x$ 上",
-            "代入坐标 $x=1, y=2$ 得 $2 = k/1$",
-            "解得 $k = 2$",
-            "反比例函数解析式为 $y = 2/x$"
-          ],
-          "common_misconceptions": [
-            "xy 颠倒代入"
-          ],
-          "thinking_method": "反比例函数核心特征 k = xy，已知一点横纵坐标相乘即得 k。",
-          "cas_expression": "Eq(k, 2)"
-        },
-        {
-          "step_id": "step_t24_2",
-          "step_index": 2,
-          "statement_latex": "x - 1 = \\frac{k}{x} \\iff x^2 - x - k = 0",
-          "statement_natural": "联立一次函数与反比例函数化为一元二次方程",
-          "action_type": "EQUATION_SYSTEM_SOLVE",
-          "premises": [
-            "step_t24_1",
-            "premise_line: y = x - 1"
-          ],
-          "theorem_justification": "函数图象交点与方程组同解原理",
-          "knowledge_point_id": "cnm_223",
-          "knowledge_point_name": "反比例函数与一次函数联立交点方程",
-          "exam_point_id": "EP.INVERSE_FN.INTERSECTION",
-          "exam_point_name": "一次函数与反比例函数的综合应用",
-          "pedagogical_model": "反比例函数与一次函数交点割线模型",
-          "score_weight": 1.0,
-          "sub_derivations": [
-            "令一次函数与反比例函数纵坐标相等：$x - 1 = k/x$",
-            "在 $x \\ne 0$ 条件下两边同乘 $x$：$x(x - 1) = k$",
-            "去括号移项得标准一元二次方程：$x^2 - x - k = 0$"
-          ],
-          "common_misconceptions": [
-            "两边同乘 x 漏乘常数项"
-          ],
-          "thinking_method": "函数交点问题代数化：消去 y 化为一元二次方程 ax^2+bx+c=0。",
-          "cas_expression": "x**2 - x - k = 0"
-        },
-        {
-          "step_id": "step_t24_3",
-          "step_index": 3,
-          "statement_latex": "x_1 + x_2 = 1,\\; x_1 x_2 = -k",
-          "statement_natural": "写出方程两交点横坐标的韦达定理关系式",
-          "action_type": "VIETA_FORMULA_SETUP",
-          "premises": [
-            "step_t24_2"
-          ],
-          "theorem_justification": "一元二次方程根与系数的关系（韦达定理）：x1+x2 = -b/a, x1*x2 = c/a",
-          "knowledge_point_id": "cnm_205",
-          "knowledge_point_name": "一元二次方程根与系数的关系（韦达定理）",
-          "exam_point_id": "EP.QUAD_EQ.VIETA",
-          "exam_point_name": "韦达定理及其应用",
-          "pedagogical_model": "反比例函数与一次函数交点割线模型",
-          "score_weight": 1.0,
-          "sub_derivations": [
-            "方程中 $a = 1, b = -1, c = -k$",
-            "两根之和：$x_1 + x_2 = -(-1)/1 = 1$",
-            "两根之积：$x_1 x_2 = -k/1 = -k$"
-          ],
-          "common_misconceptions": [
-            "韦达定理两根之和符号算反：把 -b/a 算成 b/a"
-          ],
-          "thinking_method": "设而不求心法：求两交点距离时绝不单独求根，必然整体运用韦达定理。",
-          "cas_expression": "Eq(x1 + x2, 1) & Eq(x1*x2, -k)"
-        },
-        {
-          "step_id": "step_t24_4",
-          "step_index": 4,
-          "statement_latex": "AB^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2 = 2(x_1 - x_2)^2",
-          "statement_natural": "利用一次函数斜率倾角特性将弦长转化为坐标差的完全平方式",
-          "action_type": "GEOMETRIC_PYTHAGOREAN_TRANSFORMATION",
-          "premises": [
-            "premise_line: y = x - 1",
-            "step_t24_3"
-          ],
-          "theorem_justification": "平面直角坐标系两点间距离公式与45°等腰直角三角形勾股弦长定理",
-          "knowledge_point_id": "cnm_226",
-          "knowledge_point_name": "一次函数倾斜角45°与弦长勾股转化",
-          "exam_point_id": "EP.FUNCTION_GEOM.DISTANCE",
-          "exam_point_name": "平面几何两点间距离与弦长公式",
-          "pedagogical_model": "反比例函数与一次函数交点割线模型",
-          "score_weight": 1.0,
-          "sub_derivations": [
-            "由直线解析式 $y = x - 1$，斜率 $K = 1$，直线与坐标轴夹角为 45°",
-            "纵坐标之差：$y_1 - y_2 = (x_1 - 1) - (x_2 - 1) = x_1 - x_2$",
-            "根据两点间距离公式：$AB^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2 = (x_1 - x_2)^2 + (x_1 - x_2)^2 = 2(x_1 - x_2)^2$",
-            "应用恒等变形：$(x_1 - x_2)^2 = (x_1 + x_2)^2 - 4x_1 x_2 = 1^2 - 4(-k) = 1 + 4k$",
-            "故 $AB^2 = 2(1 + 4k)$"
-          ],
-          "common_misconceptions": [
-            "勾股定理转换漏乘系数 2，把斜边平方直接写成 (x1-x2)^2 = 1+4k，漏乘等腰直角斜边的系数 2"
-          ],
-          "thinking_method": "斜率为 1 的直线是天然的 45° 等腰直角三角形，斜边等于直角边的根号 2 倍，斜边平方必带系数 2。",
-          "cas_expression": "AB**2 = 2*(1 + 4*k)"
-        },
-        {
-          "step_id": "step_t24_5",
-          "step_index": 5,
-          "statement_latex": "k \\ge 1",
-          "statement_natural": "结合题干几何弦长不等式求解参数 k 的取值范围",
-          "action_type": "CONCLUSION",
-          "premises": [
-            "step_t24_4"
-          ],
-          "theorem_justification": "一元一次不等式解法与存在性交点判别式约束综合判定",
-          "knowledge_point_id": "cnm_223",
-          "knowledge_point_name": "割线长约束下的反比例参数求解",
-          "exam_point_id": "EP.INVERSE_FN.INTERSECTION",
-          "exam_point_name": "一次函数与反比例函数的综合应用",
-          "pedagogical_model": "反比例函数与一次函数交点割线模型",
-          "score_weight": 1.0,
-          "sub_derivations": [
-            "由弦长条件代入 $AB^2 = 2(1 + 4k)$",
-            "联立两交点存在性要求 $\\Delta = 1 + 4k > 0$",
-            "综合代数解集求得 $k \\ge 1$"
-          ],
-          "common_misconceptions": [
-            "漏考虑交点存在性前提"
-          ],
-          "thinking_method": "动点解析综合压轴，方程判别式与几何距离双轨合流。",
-          "cas_expression": "k >= 1"
-        }
-      ]
-    },
     "T08": {
       "question_id": "T08",
       "model_name": "反比例函数割线交点与面积割补模型",
@@ -559,7 +254,34 @@
             "遗漏 x > 0 的自变量定义域限制条件"
           ],
           "thinking_method": "求两函数图象交点，必首选联立方程组化为一元二次方程求解。",
-          "cas_expression": "Eq(a*x**2 + 3*x - 2, 0)"
+          "cas_expression": "Eq(a*x**2 + 3*x - 2, 0)",
+          "trigger_cue": {
+            "cue_type": "INTERSECTION_CURVES",
+            "visual_anchors": [
+              "y = ax + 3",
+              "y = 2/x",
+              "x > 0"
+            ],
+            "cue_statement": "一次函数与双曲线交于 A, B 两点"
+          },
+          "representation_bridge": {
+            "source_domain": "GEOMETRIC_INTERSECTION",
+            "target_domain": "ALGEBRAIC_QUADRATIC_EQUATION",
+            "bridge_rule": "消元法联立方程组化为一元二次方程 ax^2 + 3x - 2 = 0"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_DOMAIN_DEGENERATION_DENOMINATOR",
+              "bug_name": "定义域退化/去分母忽略分母为零或二次项系数为零",
+              "error_manifestation": "去分母时忽略自变量 x > 0 及二次项系数 a != 0 的几何前提，盲目按常规一元二次方程套用",
+              "remediation_hint": "分式去分母必查定义域：x > 0 且 a != 0，几何图形限定了自变量象限！"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.DOMAIN_NON_ZERO",
+            "self_question": "去分母时，我是否确认了分母 x > 0 且二次项系数 a != 0？",
+            "validation_rule": "x > 0 and a != 0"
+          }
         },
         {
           "step_id": "step_2",
@@ -588,7 +310,26 @@
             "代换参数时遗漏负号"
           ],
           "thinking_method": "设而不求是解析几何核心心法：两交点坐标不必求具体根，用韦达定理整体代换。",
-          "cas_expression": "Eq(x1 * x2, -2/a)"
+          "cas_expression": "Eq(x1 * x2, -2/a)",
+          "trigger_cue": {
+            "cue_type": "INTERSECTION_ABSCISSA_PRODUCT",
+            "visual_anchors": [
+              "x_1 \\cdot x_2",
+              "c / a",
+              "-2 / a"
+            ],
+            "cue_statement": "利用两交点横坐标建立关于参数 a 的代数关系"
+          },
+          "representation_bridge": {
+            "source_domain": "ALGEBRAIC_QUADRATIC_EQUATION",
+            "target_domain": "VIETA_RELATION",
+            "bridge_rule": "韦达定理两根之积公式：x_1 x_2 = -2/a \\iff -a = 2 / (x_1 x_2)"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.VIETA_FORMULA_SIGN",
+            "self_question": "两根之积是 c/a 还是 -c/a？常数项符号是否带入？",
+            "validation_rule": "x1 * x2 == c / a == -2 / a"
+          }
         },
         {
           "step_id": "step_3",
@@ -617,7 +358,26 @@
             "漏乘三角形公式系数 1/2"
           ],
           "thinking_method": "坐标轴上有一条边时，优先选取轴上线段作为底边，对应顶点坐标直接作为高。",
-          "cas_expression": "Rational(3, 2) * x1"
+          "cas_expression": "Rational(3, 2) * x1",
+          "trigger_cue": {
+            "cue_type": "COORDINATE_AXIS_TRIANGLE_AREA",
+            "visual_anchors": [
+              "\\triangle AOD",
+              "OD = 3",
+              "x_1"
+            ],
+            "cue_statement": "以 y 轴截距 OD 为底，点 A 的横坐标为高"
+          },
+          "representation_bridge": {
+            "source_domain": "ANALYTIC_COORDINATES",
+            "target_domain": "TRIANGLE_AREA",
+            "bridge_rule": "直角坐标系铅垂底与水平高面积公式：S = 1/2 * 底 * 高 = 1/2 * 3 * x_1"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.BASE_HEIGHT_ORTHOGONALITY",
+            "self_question": "选取的底与高是否互相垂直？高对应的是横坐标还是纵坐标？",
+            "validation_rule": "base == OD and height == x1 and is_orthogonal(y_axis, x_dist)"
+          }
         },
         {
           "step_id": "step_4",
@@ -646,7 +406,34 @@
             "双层分式化简时倒数关系弄错"
           ],
           "thinking_method": "双曲线上任意割线与两坐标轴所围的两个外侧三角形，面积天然相等。",
-          "cas_expression": "Rational(3, 2) * x1"
+          "cas_expression": "Rational(3, 2) * x1",
+          "trigger_cue": {
+            "cue_type": "COORDINATE_PARAMETRIC_SIGN",
+            "visual_anchors": [
+              "C(-3/a, 0)",
+              "a < 0",
+              "OC = -3/a"
+            ],
+            "cue_statement": "点 C 位于 x 轴正半轴，解析式参数 a < 0，坐标转线段长"
+          },
+          "representation_bridge": {
+            "source_domain": "ANALYTIC_COORDINATES",
+            "target_domain": "EUCLIDEAN_METRIC_LENGTH",
+            "bridge_rule": "几何线段长必为非负实数：若点 C 位于 x 轴正半轴，则 OC = |x_C|；因 a < 0，故 OC = -3/a > 0"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_SIGN_BLIND_COORDINATE_TO_LENGTH",
+              "bug_name": "代数负号失盲/坐标转线段长忽略参数负号",
+              "error_manifestation": "看到 C 点坐标为 (-3/a, 0) 时，强行去掉负号写成 OC = 3/a，未认识到 a < 0 时 -3/a 本身即为正数，导致长度表达式出现负值逻辑崩溃",
+              "remediation_hint": "参数正负决定代数式符号：a 为负数时，-3/a 正好是正数！几何长度永不为负，务必用绝对值 |x| 进行验真。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.GEOMETRIC_NON_NEGATIVE",
+            "self_question": "我写出的几何线段长度代数表达式，代入参数实际取值（如 a = -1）后结果是否严格大于 0？",
+            "validation_rule": "length(OC) > 0 and (a < 0 implies -3/a > 0)"
+          }
         },
         {
           "step_id": "step_5",
@@ -677,7 +464,26 @@
             "缺乏面积恒等几何定理积累，导致结论④不敢判定"
           ],
           "thinking_method": "选择压轴题多结论判定：通法证明恒等式，特值秒杀破可能与排除非。",
-          "cas_expression": "Eq(4, 4)"
+          "cas_expression": "Eq(4, 4)",
+          "trigger_cue": {
+            "cue_type": "MULTI_STATEMENT_EVALUATION",
+            "visual_anchors": [
+              "结论①②③④",
+              "S_{\\triangle AOD} = S_{\\triangle BOC}",
+              "a = -1"
+            ],
+            "cue_statement": "多结论选择题，结合通法恒等性与特值反例法"
+          },
+          "representation_bridge": {
+            "source_domain": "ALGEBRAIC_GEOMETRIC_RELATIONS",
+            "target_domain": "PROPOSITION_TRUTH_DECISION",
+            "bridge_rule": "恒等式通法保真，特值法迅速证伪排除干扰项"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.COUNTEREXAMPLE_SUFFICIENCY",
+            "self_question": "判定结论错误时，反例是否真实落在题目约束范围内？",
+            "validation_rule": "counterexample_valid(a = -1, k = 2)"
+          }
         }
       ]
     },
@@ -844,6 +650,1369 @@
         }
       ]
     },
+    "T19": {
+      "question_id": "T19",
+      "model_name": "网格旋转对称与动点面积模型",
+      "standard_solution_latex": "解：(1) ① 关于原点中心对称变换：点 $A(-3, 0)$ 对称点为 $A_1(3, 0)$，点 $B(-5, 3)$ 对称点为 $B_1(5, -3)$，点 $C(-1, 1)$ 对称点为 $C_1(1, -1)$，顺次连接画出 $\\triangle A_1B_1C_1$；\\n② 向上平移变换：点 $A_1$ 对应点为 $A_2(3, 4)$，点 $B_1$ 对应点为 $B_2(5, 1)$，点 $C_1$ 对应点为 $C_2(1, 3)$，顺次连接画出 $\\triangle A_2B_2C_2$；\\n(2) 根据中心对称性质，对称中心是对应点连线段中点：取对应点 $A(-3, 0)$ 与 $A_2(3, 4)$，中点坐标为 $\\left(\\frac{-3 + 3}{2}, \\frac{0 + 4}{2}\\right) = (0, 2)$；即所求对称中心的坐标为 $(0, 2)$；\\n(3) 设 $x$ 轴上的动点 $P$ 坐标为 $(x, 0)$。底边 $AP$ 在 $x$ 轴上，长度为 $AP = |x - (-3)| = |x + 3|$；底边高为点 $B$ 到 $x$ 轴距离 $h = 3$；\\n由面积公式得：$S_{\\triangle ABP} = \\frac{1}{2} |x + 3| \\times 3 = 6$，解得 $|x + 3| = 4$，即 $x + 3 = 4$ 或 $x + 3 = -4$，解得 $x_1 = 1, x_2 = -7$。\\n故点 $P$ 的坐标为 $(1, 0)$ 或 $(-7, 0)$。",
+      "root_premises": [
+        "premise_grid: 网格由边长为1的小正方形组成，△ABC 顶点为 A(-3, 0), B(-5, 3), C(-1, 1)",
+        "premise_rot: △A1B1C1 与 △ABC 关于原点成中心对称",
+        "premise_trans: △A2B2C2 由 △A1B1C1 沿 y 轴向上平移 4 个单位得到",
+        "premise_point_P: 点 P 是 x 轴上的动点，且满足 S_△ABP = 6"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "A_1(3, 0),\\; B_1(5, -3),\\; C_1(1, -1)",
+          "statement_natural": "求关于原点成中心对称的对应点坐标",
+          "action_type": "COORDINATE_ROTATION_TRANSFORMATION",
+          "premises": [
+            "premise_grid: 网格由边长为1的小正方形组成，△ABC 顶点为 A(-3, 0), B(-5, 3), C(-1, 1)",
+            "premise_rot: △A1B1C1 与 △ABC 关于原点成中心对称"
+          ],
+          "theorem_justification": "关于原点成中心对称的点的坐标规律：横纵坐标互为相反数 (x, y) -> (-x, -y)",
+          "knowledge_point_id": "cnm_244",
+          "knowledge_point_name": "图形的旋转",
+          "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+          "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+          "pedagogical_model": "网格旋转对称与动点面积模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "点 A(-3, 0) 关于原点对称变换得 A1(-(-3), -0) = (3, 0)",
+            "点 B(-5, 3) 关于原点对称变换得 B1(-(-5), -3) = (5, -3)",
+            "点 C(-1, 1) 关于原点对称变换得 C1(-(-1), -1) = (1, -1)"
+          ],
+          "common_misconceptions": [
+            "误将原点中心对称当成轴对称，只改变一个坐标的符号",
+            "纵坐标 0 误写为 -0 产生不必要的困惑"
+          ],
+          "thinking_method": "原点中心对称相当于绕原点逆时针旋转180°，横纵坐标双变号。",
+          "cas_expression": "Eq(A1, (3, 0)) & Eq(B1, (5, -3)) & Eq(C1, (1, -1))"
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "A_2(3, 4),\\; B_2(5, 1),\\; C_2(1, 3)",
+          "statement_natural": "求向上平移4个单位后的对应顶点坐标",
+          "action_type": "COORDINATE_TRANSLATION_TRANSFORMATION",
+          "premises": [
+            "step_1",
+            "premise_trans: △A2B2C2 由 △A1B1C1 沿 y 轴向上平移 4 个单位得到"
+          ],
+          "theorem_justification": "坐标平移变换法则：向上平移横坐标不变，纵坐标加平移量",
+          "knowledge_point_id": "cnm_344",
+          "knowledge_point_name": "中心对称与中心对称图形",
+          "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+          "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+          "pedagogical_model": "网格旋转对称与动点面积模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "A1(3, 0) 向上平移 4 个单位得 A2(3, 0 + 4) = (3, 4)",
+            "B1(5, -3) 向上平移 4 个单位得 B2(5, -3 + 4) = (5, 1)",
+            "C1(1, -1) 向上平移 4 个单位得 C2(1, -1 + 4) = (1, 3)"
+          ],
+          "common_misconceptions": [
+            "平移方向混淆，误将向上平移记为纵坐标减 4",
+            "误将向上平移加在横坐标上"
+          ],
+          "thinking_method": "平移口诀：上加下减纵坐标，左减右加横坐标。",
+          "cas_expression": "Eq(A2, (3, 4)) & Eq(B2, (5, 1)) & Eq(C2, (1, 3))"
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "M\\left(\\frac{-3 + 3}{2}, \\frac{0 + 4}{2}\\right) = (0, 2)",
+          "statement_natural": "利用中点坐标公式求中心对称的对称中心",
+          "action_type": "MIDPOINT_FORMULA_CALCULATION",
+          "premises": [
+            "premise_grid: 网格由边长为1的小正方形组成，△ABC 顶点为 A(-3, 0), B(-5, 3), C(-1, 1)",
+            "step_2"
+          ],
+          "theorem_justification": "中心对称图形的性质：对称中心为任意一对对应点连线段的中点",
+          "knowledge_point_id": "cnm_344",
+          "knowledge_point_name": "中心对称与中心对称图形",
+          "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+          "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+          "pedagogical_model": "网格旋转对称与动点面积模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "取对应点 A(-3, 0) 与 A2(3, 4)",
+            "中点横坐标为 (-3 + 3)/2 = 0",
+            "中点纵坐标为 (0 + 4)/2 = 2",
+            "同理验证 B(-5, 3) 与 B2(5, 1) 的中点同样为 (0, 2)"
+          ],
+          "common_misconceptions": [
+            "中点坐标公式中把加号误记为减号",
+            "仅算一组点不验算其他对应点导致偶然性"
+          ],
+          "thinking_method": "两点连线找中点：横加横除以2，纵加纵除以2。",
+          "cas_expression": "Eq(M, (0, 2))"
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "S_{\\triangle ABP} = \\frac{1}{2} |x + 3| \\times 3 = 6 \\implies |x + 3| = 4",
+          "statement_natural": "以坐标轴线段为底，建立三角形面积绝对值方程",
+          "action_type": "ABSOLUTE_VALUE_EQUATION_SETUP",
+          "premises": [
+            "premise_grid: 网格由边长为1的小正方形组成，△ABC 顶点为 A(-3, 0), B(-5, 3), C(-1, 1)",
+            "premise_point_P: 点 P 是 x 轴上的动点，且满足 S_△ABP = 6"
+          ],
+          "theorem_justification": "数轴两点间距离公式与三角形面积计算公式",
+          "knowledge_point_id": "cnm_244",
+          "knowledge_point_name": "图形的旋转",
+          "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+          "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+          "pedagogical_model": "网格旋转对称与动点面积模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "设 x 轴上的动点 P(x, 0)，底边 AP 在 x 轴上，其长度为 |x - (-3)| = |x + 3|",
+            "点 B(-5, 3) 到 x 轴的高为纵坐标绝对值 h = |3| = 3",
+            "由三角形面积公式得 1/2 * |x + 3| * 3 = 6",
+            "两边同乘 2/3 得 |x + 3| = 4"
+          ],
+          "common_misconceptions": [
+            "表示线段长时漏写绝对值，误写成 AP = x + 3 导致丢失负半轴解",
+            "把点 B 的横坐标 -5 当成高"
+          ],
+          "thinking_method": "坐标轴上线段长必须带绝对值，严防漏掉反向情况。",
+          "cas_expression": "Abs(x + 3) == 4"
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "x + 3 = \\pm 4 \\implies x_1 = 1,\\; x_2 = -7 \\implies P(1, 0) \\text{ 或 } (-7, 0)",
+          "statement_natural": "解绝对值方程求出动点 P 的两组坐标",
+          "action_type": "EQUATION_SOLVE_DISJUNCTION",
+          "premises": [
+            "step_4"
+          ],
+          "theorem_justification": "绝对值方程分类求解法则：|A| = B (B > 0) 则 A = B 或 A = -B",
+          "knowledge_point_id": "cnm_344",
+          "knowledge_point_name": "中心对称与中心对称图形",
+          "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+          "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+          "pedagogical_model": "网格旋转对称与动点面积模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "当 x + 3 = 4 时，解得 x = 1，对应点 P(1, 0)",
+            "当 x + 3 = -4 时，解得 x = -7，对应点 P(-7, 0)",
+            "点 P 坐标为 (1, 0) 或 (-7, 0)"
+          ],
+          "common_misconceptions": [
+            "漏解：只求出正数解 x = 1，漏掉负数解 x = -7",
+            "最后作答时只写横坐标数值，漏写成坐标形式 (x, 0)"
+          ],
+          "thinking_method": "几何动点往往有左右或上下双解，求出代数解后必须转化为规范平面点坐标。",
+          "cas_expression": "Eq(x, 1) | Eq(x, -7)"
+        }
+      ]
+    },
+    "T20": {
+      "question_id": "T20",
+      "model_name": "一元二次方程判别式配方法与恒成立模型",
+      "standard_solution_latex": "解：(1) 在关于 x 的一元二次方程 $x^2 + (m - 2)x + m - 3 = 0$ 中，$a=1, b=m-2, c=m-3$。\\n计算判别式：$\\Delta = b^2 - 4ac = (m - 2)^2 - 4 \\times 1 \\times (m - 3) = m^2 - 4m + 4 - 4m + 12 = m^2 - 8m + 16 = (m - 4)^2$。\\n∵ 无论 m 为何实数，都有 $(m - 4)^2 \\ge 0$，即 $\\Delta \\ge 0$ 恒成立，\\n∴ 原方程总有两个实数根。\\n(2) 解得实数根 $x_1 = 1, x_2 = 3 - m$。由条件得 $m > 3$。",
+      "root_premises": [
+        "premise_eq: x^2 + (m - 2)x + m - 3 = 0",
+        "premise_domain: m 为实数"
+      ],
+      "final_conclusion_step_id": "step_t20_5",
+      "steps": [
+        {
+          "step_id": "step_t20_1",
+          "step_index": 1,
+          "statement_latex": "a = 1,\\; b = m - 2,\\; c = m - 3",
+          "statement_natural": "提取含参一元二次方程系数",
+          "action_type": "COEFFICIENT_EXTRACTION",
+          "premises": [
+            "premise_eq: x^2 + (m - 2)x + m - 3 = 0"
+          ],
+          "theorem_justification": "一元二次方程标准形式系数对应定义",
+          "knowledge_point_id": "cnm_200",
+          "knowledge_point_name": "一元二次方程一般式与系数提取",
+          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+          "exam_point_name": "含参一元二次方程根的判别式",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "二次项 $x^2$ 系数 $a = 1$",
+            "一次项 $(m-2)x$ 系数 $b = m - 2$",
+            "常数项 $c = m - 3$"
+          ],
+          "common_misconceptions": [
+            "一次项系数未加括号",
+            "常数项误漏常数 -3"
+          ],
+          "thinking_method": "参数 m 视为常数参与系数表达，系数与未知数严格分离。",
+          "cas_expression": "Eq(a, 1) & Eq(b, m-2) & Eq(c, m-3)",
+          "trigger_cue": {
+            "cue_type": "QUADRATIC_EQUATION_COEFFICIENT_EXTRACTION",
+            "visual_anchors": [
+              "x^2",
+              "(m-2)x",
+              "(m-3)"
+            ],
+            "cue_statement": "方程为关于 x 的一元二次方程一般式，含字母参数 m"
+          },
+          "representation_bridge": {
+            "source_domain": "ALGEBRAIC_EQUATION",
+            "target_domain": "COEFFICIENT_TUPLE",
+            "bridge_rule": "对齐标准型 ax^2 + bx + c = 0 提取参数系数"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.COEFFICIENT_SIGN",
+            "self_question": "一次项系数符号是否包含在 b 中？常数项符号是否正确？",
+            "validation_rule": "a == 1 and b == m - 2 and c == m - 3"
+          }
+        },
+        {
+          "step_id": "step_t20_2",
+          "step_index": 2,
+          "statement_latex": "\\Delta = (m - 2)^2 - 4(1)(m - 3)",
+          "statement_natural": "列出含参判别式计算式",
+          "action_type": "INEQUALITY_CONDITION_SETUP",
+          "premises": [
+            "step_t20_1"
+          ],
+          "theorem_justification": "一元二次方程根的判别式公式：Δ = b^2 - 4ac",
+          "knowledge_point_id": "cnm_201",
+          "knowledge_point_name": "根的判别式与实根存在性关系",
+          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+          "exam_point_name": "含参一元二次方程根的判别式",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "将 $b = m - 2$ 整体代入 $b^2$ 得 $(m-2)^2$",
+            "将 $a=1, c=m-3$ 代入 $-4ac$ 得 $-4(m-3)$"
+          ],
+          "common_misconceptions": [
+            "判别式漏掉平方项"
+          ],
+          "thinking_method": "含参求判别式，整体代入先莫急展开。",
+          "cas_expression": "(m - 2)**2 - 4*1*(m - 3)",
+          "trigger_cue": {
+            "cue_type": "ROOT_DISCRIMINANT_DEFINITION",
+            "visual_anchors": [
+              "\\Delta = b^2 - 4ac"
+            ],
+            "cue_statement": "由根的存在性探究触发一元二次方程判别式公式"
+          },
+          "representation_bridge": {
+            "source_domain": "COEFFICIENT_TUPLE",
+            "target_domain": "DISCRIMINANT_FORMULA",
+            "bridge_rule": "代入判别式代数定义式 \\Delta = b^2 - 4ac"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.FORMULA_SUBSTITUTION",
+            "self_question": "4ac 中的 4 与负号是否已完整写入？",
+            "validation_rule": "delta_expr == (m - 2)**2 - 4*(1)*(m - 3)"
+          }
+        },
+        {
+          "step_id": "step_t20_3",
+          "step_index": 3,
+          "statement_latex": "\\Delta = m^2 - 4m + 4 - 4m + 12 = m^2 - 8m + 16",
+          "statement_natural": "利用完全平方公式与去括号合并同类项",
+          "action_type": "DISTRIBUTIVE_EXPANSION",
+          "premises": [
+            "step_t20_2"
+          ],
+          "theorem_justification": "完全平方公式 $(a-b)^2 = a^2 - 2ab + b^2$ 与乘法分配律",
+          "knowledge_point_id": "cnm_088",
+          "knowledge_point_name": "完全平方公式与整式加减化简",
+          "exam_point_id": "EP.ALGEBRA.FORMULAS",
+          "exam_point_name": "乘法公式的运用",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "展开 $(m - 2)^2 = m^2 - 4m + 4$",
+            "展开 $-4(m - 3) = -4m + 12$",
+            "同类项合并：一次项 $-4m - 4m = -8m$（绝非抵消为0！）",
+            "常数项合并：$4 + 12 = 16$",
+            "化简得：$m^2 - 8m + 16$"
+          ],
+          "common_misconceptions": [
+            "致命考场错觉：想当然把 -4m 与 -4m 判定为抵消为 0",
+            "-4 乘 -3 漏乘负号算成 -12"
+          ],
+          "thinking_method": "审视同类项符号，负负相加只会更负，严禁直觉假抵消！",
+          "cas_expression": "m**2 - 8*m + 16",
+          "trigger_cue": {
+            "cue_type": "ALGEBRAIC_EXPANSION_SIGN_SYMMETRY",
+            "visual_anchors": [
+              "(m-2)^2",
+              "-4(m-3)",
+              "-4m",
+              "-4m"
+            ],
+            "cue_statement": "展开式中同时出现首项完全平方式中的 -4m 与分配律展开的 -4m，两负项形式高度对称"
+          },
+          "representation_bridge": {
+            "source_domain": "FACTORIZED_POLYNOMIAL",
+            "target_domain": "STANDARD_POLYNOMIAL",
+            "bridge_rule": "乘法分配律逐项展开并严格保持各项符号：(a-b)^2 - 4(c-d) = a^2 - 2ab + b^2 - 4c + 4d"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_ALGEBRA_CANCEL_MIRAGE",
+              "bug_name": "形态对称性致幻假消去",
+              "error_manifestation": "学生误将 -4m 与 -4m 判定为形态对称相反数而直接抵消为 0，导致展开式残缺为 m^2 + 16",
+              "remediation_hint": "同号相加绝对值累加：-4m - 4m = -8m，负负相加绝不抵消！展开时先圈出项前面的运算符号。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.NEGATIVE_ACCUMULATION",
+            "self_question": "合并含有相同字母的负项时，我是否把同号累加误当成了相反数抵消？",
+            "validation_rule": "forall x, y < 0: x + y = -(|x| + |y|) != 0"
+          }
+        },
+        {
+          "step_id": "step_t20_4",
+          "step_index": 4,
+          "statement_latex": "\\Delta = (m - 4)^2",
+          "statement_natural": "逆用完全平方公式因式分解配方",
+          "action_type": "FACTOR_SQUARE",
+          "premises": [
+            "step_t20_3"
+          ],
+          "theorem_justification": "逆用完全平方公式：a^2 - 2ab + b^2 = (a - b)^2",
+          "knowledge_point_id": "cnm_095",
+          "knowledge_point_name": "利用公式法因式分解（完全平方）",
+          "exam_point_id": "EP.ALGEBRA.FACTORIZATION",
+          "exam_point_name": "因式分解与配方法",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "首项为 $m^2$，尾项为 $16 = 4^2$",
+            "中间项为 $-8m = -2 \\times m \\times 4$",
+            "完全符合完全平方式结构，配方为 $(m - 4)^2$"
+          ],
+          "common_misconceptions": [
+            "配方符号混淆写成 (m+4)^2"
+          ],
+          "thinking_method": "中考判别式恒成立题眼：展开整理后必然能配成非负的完全平方式。",
+          "cas_expression": "(m - 4)**2",
+          "trigger_cue": {
+            "cue_type": "TRINOMIAL_SQUARE_PATTERN",
+            "visual_anchors": [
+              "m^2",
+              "-8m",
+              "16"
+            ],
+            "cue_statement": "二次三项式系数满足 1, -8, 16，恰好构成完全平方式"
+          },
+          "representation_bridge": {
+            "source_domain": "STANDARD_POLYNOMIAL",
+            "target_domain": "SQUARE_FACTORIZED_FORM",
+            "bridge_rule": "完全平方公式逆运用：m^2 - 2*4*m + 4^2 = (m - 4)^2"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.FACTORING_CROSS_TERM",
+            "self_question": "配方后展开的中间项是否等于原式中的 -8m？",
+            "validation_rule": "2 * 1 * (-4) == -8"
+          }
+        },
+        {
+          "step_id": "step_t20_5",
+          "step_index": 5,
+          "statement_latex": "\\forall m \\in \\mathbb{R},\\; (m - 4)^2 \\ge 0 \\implies \\Delta \\ge 0 \\implies \\text{方程总有两个实数根}",
+          "statement_natural": "根据偶次完全平方式的非负性判定方程实根存在性恒成立",
+          "action_type": "CONCLUSION",
+          "premises": [
+            "step_t20_4",
+            "premise_domain: m 为实数"
+          ],
+          "theorem_justification": "实数平方的非负性公理：任何实数的平方都大于或等于 0",
+          "knowledge_point_id": "cnm_201",
+          "knowledge_point_name": "偶次方非负性与根的存在性判定",
+          "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+          "exam_point_name": "含参一元二次方程根的判别式",
+          "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+          "score_weight": 2.0,
+          "sub_derivations": [
+            "因为 m 为任意实数，所以 $(m - 4)^2 \\ge 0$ 恒成立",
+            "即 $\\Delta \\ge 0$ 恒成立",
+            "所以原方程总有两个实数根（当 m=4 时有两个相等实根，当 m≠4 时有两个不相等实根）"
+          ],
+          "common_misconceptions": [
+            "误认为 Δ 必须严格大于 0，漏掉平方等于 0 时有两个相等实根的可能"
+          ],
+          "thinking_method": "‘总有两个实数根’包含相等与不相等两种情况，等号取得到必须加等号。",
+          "cas_expression": "(m - 4)**2 >= 0",
+          "trigger_cue": {
+            "cue_type": "REAL_NUMBER_SQUARE_NON_NEGATIVE",
+            "visual_anchors": [
+              "(m-4)^2",
+              "\\ge 0"
+            ],
+            "cue_statement": "完全平方式在实数域内恒大于等于 0"
+          },
+          "representation_bridge": {
+            "source_domain": "SQUARE_FACTORIZED_FORM",
+            "target_domain": "INEQUALITY_LOGICAL_CONCLUSION",
+            "bridge_rule": "偶次方非负性定理：\\forall m \\in \\mathbb{R}, (m-4)^2 \\ge 0 \\implies \\Delta \\ge 0"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.REAL_ROOT_CONDITION",
+            "self_question": "题目问的是有两个实数根（允许相等），是否包含了 \\Delta = 0 的等号？",
+            "validation_rule": "delta >= 0 implies real_roots_exist"
+          }
+        }
+      ]
+    },
+    "T21": {
+      "question_id": "T21",
+      "model_name": "二次函数配方化顶点式与区间最值模型",
+      "standard_solution_latex": "解：(1) 将一般式化为顶点式：\\n$y = x^2 + 4x + 3 = (x^2 + 4x + 4) - 4 + 3 = (x + 2)^2 - 1$；\\n(2) 五点列表描点画出图象，对称轴为直线 $x = -2$，顶点坐标为 $(-2, -1)$；\\n(3) 由抛物线开口向上，顶点为 $(-2, -1)$，对称轴为直线 $x = -2$。\\n在自变量范围 $-3 \\le x < 0$ 内，对称轴 $x = -2$ 落在该范围内，\\n∴ 当 $x = -2$ 时，函数取得最小值 $y_{\\min} = -1$。\\n计算自变量端点函数值：当 $x = -3$ 时，$y = 0$；当 $x = 0$ 时，$y = 3$。\\n∵ 在对称轴右侧 $y$ 随 $x$ 增大而增大，且 $x < 0$ 未取到端点 $0$，\\n∴ $y < 3$。结合最小值，得 $y$ 的取值范围为 $-1 \\le y < 3$。",
+      "root_premises": [
+        "premise_func: 二次函数一般式 y = x^2 + 4x + 3",
+        "premise_domain: 自变量限定区间 -3 <= x < 0"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "y = (x^2 + 4x + 4) - 4 + 3 = (x + 2)^2 - 1",
+          "statement_natural": "运用完全平方公式配方化为顶点式",
+          "action_type": "ALGEBRAIC_SQUARE_COMPLETION",
+          "premises": [
+            "premise_func: 二次函数一般式 y = x^2 + 4x + 3"
+          ],
+          "theorem_justification": "完全平方公式与配方法定义：x^2 + 2px = (x + p)^2 - p^2",
+          "knowledge_point_id": "cnm_221",
+          "knowledge_point_name": "配方法",
+          "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+          "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+          "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "一次项系数为 4，一半为 2，平方为 4",
+            "前两项补常数项 4：x^2 + 4x + 4 = (x + 2)^2",
+            "恒等变形减去 4 并加上常数项 3：-4 + 3 = -1",
+            "整理得顶点式 y = (x + 2)^2 - 1"
+          ],
+          "common_misconceptions": [
+            "配方时常数项漏减 4，导致解析式不恒等",
+            "完全平方符号搞错，误写成 (x - 2)^2"
+          ],
+          "thinking_method": "配方口诀：加上一次项系数一半的平方，再减去该平方保持恒等。",
+          "cas_expression": "Eq(y, (x + 2)**2 - 1)"
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\text{顶点坐标 } (-2, -1),\\; \\text{对称轴 } x = -2,\\; a = 1 > 0 \\text{ 开口向上}",
+          "statement_natural": "从顶点式提取抛物线顶点、对称轴及开口方向",
+          "action_type": "PARABOLA_FEATURE_EXTRACTION",
+          "premises": [
+            "step_1"
+          ],
+          "theorem_justification": "二次函数顶点式 y = a(x - h)^2 + k 中，顶点为 (h, k)，对称轴为 x = h",
+          "knowledge_point_id": "cnm_231",
+          "knowledge_point_name": "y=a(x-h)²+k 的图象与平移",
+          "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+          "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+          "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 y = (x - (-2))^2 + (-1)，提取 h = -2, k = -1",
+            "顶点坐标为 (-2, -1)，对称轴为直线 x = -2",
+            "二次项系数 a = 1 > 0，抛物线开口向上"
+          ],
+          "common_misconceptions": [
+            "顶点横坐标符号看反，误把 (x+2) 当成 h = 2",
+            "对称轴写成数字 -2 而非直线方程 x = -2"
+          ],
+          "thinking_method": "顶点式里括号内是 x - h，因此 (x+2) 对应 h = -2。",
+          "cas_expression": "Eq(h, -2) & Eq(k, -1) & Eq(axis, -2)"
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "x = -2 \\in [-3, 0) \\implies y_{\\min} = -1",
+          "statement_natural": "判定对称轴落在区间内并确定函数最小值",
+          "action_type": "INTERVAL_OPTIMUM_AXIS_CHECK",
+          "premises": [
+            "premise_domain: 自变量限定区间 -3 <= x < 0",
+            "step_2"
+          ],
+          "theorem_justification": "开口向上抛物线在包含对称轴的区间内的性质：在对称轴处取得全局最小值",
+          "knowledge_point_id": "cnm_235",
+          "knowledge_point_name": "二次函数的最值",
+          "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+          "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+          "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "区间为 -3 <= x < 0，对称轴 x = -2 满足 -3 <= -2 < 0",
+            "对称轴在给定区间内部",
+            "因为开口向上，所以在 x = -2 处取得最小值 y_min = -1"
+          ],
+          "common_misconceptions": [
+            "不看对称轴位置盲目代入区间端点算最值",
+            "忽视最小值是在区间内部顶点取到而非端点"
+          ],
+          "thinking_method": "求二次函数区间最值第一原则：先看对称轴在不在区间内！",
+          "cas_expression": "Eq(y_min, -1)"
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "y(-3) = (-3 + 2)^2 - 1 = 0,\\; y(0) = (0 + 2)^2 - 1 = 3",
+          "statement_natural": "计算自变量区间端点处的函数值",
+          "action_type": "ENDPOINT_VALUE_EVALUATION",
+          "premises": [
+            "premise_domain: 自变量限定区间 -3 <= x < 0",
+            "step_1"
+          ],
+          "theorem_justification": "函数求值法则与区间端点对应关系",
+          "knowledge_point_id": "cnm_232",
+          "knowledge_point_name": "y=ax²+bx+c 的图象与性质",
+          "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+          "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+          "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "代入左端点 x = -3：y = (-1)^2 - 1 = 0",
+            "代入右端点 x = 0：y = 2^2 - 1 = 3",
+            "比较距离：|0 - (-2)| = 2 > |-3 - (-2)| = 1，故 x = 0 处函数值更大"
+          ],
+          "common_misconceptions": [
+            "端点代入算术失误，负数平方忘变正",
+            "误将端点 y(-3)=0 当成最小值"
+          ],
+          "thinking_method": "离对称轴越远点函数值越大，0 距离 -2 为 2，-3 距离 -2 为 1，故 0 处取上确界。",
+          "cas_expression": "Eq(y_left, 0) & Eq(y_right, 3)"
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "-1 \\le y < 3",
+          "statement_natural": "结合端点开闭状态严格确定函数值取值范围",
+          "action_type": "RANGE_SYNTHESIS_INEQUALITY",
+          "premises": [
+            "step_3",
+            "step_4"
+          ],
+          "theorem_justification": "连续函数的极值定理与半开半闭区间端点取等规则",
+          "knowledge_point_id": "cnm_235",
+          "knowledge_point_name": "二次函数的最值",
+          "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+          "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+          "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "最小值 y = -1 在 x = -2 处能够实实在在取到，故下界含等号：y >= -1",
+            "自变量范围是 x < 0（不含 0），函数在 x > -2 单调递增，故 y < y(0) = 3（严格小于，不含等号）",
+            "综合得 y 的取值范围为 -1 <= y < 3"
+          ],
+          "common_misconceptions": [
+            "混淆等号：误将 3 处写上等号变为 -1 <= y <= 3，扣掉关键步骤分",
+            "误将下界写成 0 <= y < 3，彻底漏掉顶点的最小值 -1"
+          ],
+          "thinking_method": "实心点带等号，空心点不带等号，顶点在内必取等。",
+          "cas_expression": "(-1 <= y) & (y < 3)"
+        }
+      ]
+    },
+    "T22": {
+      "question_id": "T22",
+      "model_name": "共顶点等腰旋转手拉手与内角和模型",
+      "standard_solution_latex": "解：(1) ∵ 将 $\\triangle ABC$ 绕点 $B$ 逆时针旋转得到 $\\triangle DBE$，点 $C$ 对应点为 $E$，点 $A$ 对应点为 $D$，\\n∴ 由旋转性质可知对应边相等：$BE = BC = 12$，$BD = BA = 18$。\\n∵ 点 $E$ 落在 $AB$ 上，∴ $AE = BA - BE = 18 - 12 = 6$；\\n(2) 在 $\\triangle ABC$ 中，已知 $\\angle BAC = 43^\\circ, \\angle C = 115^\\circ$。\\n由三角形内角和定理得：$\\angle ABC = 180^\\circ - 43^\\circ - 115^\\circ = 22^\\circ$。\\n由旋转角传递关系可知对应边夹角 $\\angle ABD = \\angle ABC = 22^\\circ$。\\n∵ $BA = BD = 18$，∴ $\\triangle ABD$ 是以 $B$ 为顶点的等腰三角形，底角相等：$\\angle BDA = \\angle BAD$。\\n由等腰三角形内角和性质得：$\\angle BDA = \\frac{180^\\circ - \\angle ABD}{2} = \\frac{180^\\circ - 22^\\circ}{2} = 79^\\circ$。",
+      "root_premises": [
+        "premise_rot: △ABC 绕点 B 逆时针旋转得到 △DBE，点 C 的对应点 E 落在 AB 上，点 A 的对应点为 D",
+        "premise_len: BC = 12, BD = 18",
+        "premise_angle: ∠BAC = 43°, ∠C = 115°"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "BE = BC = 12,\\; BA = BD = 18",
+          "statement_natural": "依据旋转全等得出对应边相等",
+          "action_type": "ROTATION_CONGRUENCE_SEGMENT_EQUALITY",
+          "premises": [
+            "premise_rot: △ABC 绕点 B 逆时针旋转得到 △DBE，点 C 的对应点 E 落在 AB 上，点 A 的对应点为 D",
+            "premise_len: BC = 12, BD = 18"
+          ],
+          "theorem_justification": "旋转变换的刚体性质：图形旋转前后的对应边严格相等",
+          "knowledge_point_id": "cnm_244",
+          "knowledge_point_name": "图形的旋转",
+          "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+          "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+          "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "△ABC 绕点 B 旋转得到 △DBE，因此 △ABC ≌ △DBE",
+            "对应边 BE = BC = 12",
+            "对应边 BA = BD = 18"
+          ],
+          "common_misconceptions": [
+            "找错对应边，误把 BD 当成与 BC 对应",
+            "未能利用 E 落在 AB 上这一共线几何事实"
+          ],
+          "thinking_method": "找准旋转中心 B，连到旋转前后的两个对应点即为一组等长线段。",
+          "cas_expression": "Eq(BE, 12) & Eq(BA, 18)"
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "AE = BA - BE = 18 - 12 = 6",
+          "statement_natural": "利用共线线段作差求 AE 长度",
+          "action_type": "COLLINEAR_SEGMENT_SUBTRACTION",
+          "premises": [
+            "step_1"
+          ],
+          "theorem_justification": "点在线段上的线段和差公理：若点 E 在线段 AB 上，则 AE = BA - BE",
+          "knowledge_point_id": "cnm_130",
+          "knowledge_point_name": "全等三角形的常见辅助线与模型",
+          "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+          "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+          "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "题设点 E 恰好落在边 AB 上，因此 A, E, B 三点共线",
+            "线段 AE = AB - BE = 18 - 12 = 6"
+          ],
+          "common_misconceptions": [
+            "未说明三点共线直接作差，或算术计算失误 18-12=4"
+          ],
+          "thinking_method": "落在边上即共线，整段减部分得所求。",
+          "cas_expression": "Eq(AE, 6)"
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\angle ABC = 180^\\circ - 43^\\circ - 115^\\circ = 22^\\circ",
+          "statement_natural": "运用三角形内角和定理计算 ∠ABC 的度数",
+          "action_type": "TRIANGLE_ANGLE_SUM_CALCULATION",
+          "premises": [
+            "premise_angle: ∠BAC = 43°, ∠C = 115°"
+          ],
+          "theorem_justification": "三角形内角和定理：任意三角形的三个内角和等于 180°",
+          "knowledge_point_id": "cnm_130",
+          "knowledge_point_name": "全等三角形的常见辅助线与模型",
+          "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+          "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+          "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "在 △ABC 中，∠BAC = 43°，∠C = 115°",
+            "∠ABC = 180° - 43° - 115° = 22°"
+          ],
+          "common_misconceptions": [
+            "减法减错，180 - 158 算成 32°",
+            "钝角三角形内角识别错误"
+          ],
+          "thinking_method": "知二求一内角和，列式减去两已知。",
+          "cas_expression": "Eq(angle_ABC, 22)"
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "\\angle ABD = \\angle ABC = 22^\\circ",
+          "statement_natural": "根据旋转角定义传递得到顶角 ∠ABD",
+          "action_type": "ROTATION_ANGLE_TRANSFER",
+          "premises": [
+            "premise_rot: △ABC 绕点 B 逆时针旋转得到 △DBE，点 C 的对应点 E 落在 AB 上，点 A 的对应点为 D",
+            "step_3"
+          ],
+          "theorem_justification": "旋转角的定义：对应线段所成的夹角等于旋转角",
+          "knowledge_point_id": "cnm_244",
+          "knowledge_point_name": "图形的旋转",
+          "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+          "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+          "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "边 BC 旋转到 BE，旋转角为 ∠CBE",
+            "边 BA 旋转到 BD，旋转角为 ∠ABD",
+            "点 E 在 AB 上，故 ∠CBE 与 ∠ABC 互为同一角，因此旋转角为 22°",
+            "所以对应边夹角 ∠ABD = 22°"
+          ],
+          "common_misconceptions": [
+            "分不清旋转角对应哪两个边，误把 ∠ADB 当旋转角",
+            "未看出点 E 在 AB 上导致旋转角等于 ∠ABC 的关系"
+          ],
+          "thinking_method": "旋转角是对应线段的夹角：BA 变 BD，夹角就是 ∠ABD。",
+          "cas_expression": "Eq(angle_ABD, 22)"
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\angle BDA = \\frac{180^\\circ - 22^\\circ}{2} = \\frac{158^\\circ}{2} = 79^\\circ",
+          "statement_natural": "在等腰三角形 △ABD 中求底角 ∠BDA",
+          "action_type": "ISOSCELES_BASE_ANGLE_SOLVE",
+          "premises": [
+            "step_1",
+            "step_4"
+          ],
+          "theorem_justification": "等腰三角形两底角相等与三角形内角和定理",
+          "knowledge_point_id": "cnm_132",
+          "knowledge_point_name": "轴对称的性质",
+          "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+          "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+          "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "在 △ABD 中，BA = BD = 18，故 △ABD 为等腰三角形",
+            "底角相等：∠BDA = ∠BAD",
+            "底角公式：∠BDA = (180° - ∠ABD) / 2 = (180° - 22°) / 2 = 158° / 2 = 79°"
+          ],
+          "common_misconceptions": [
+            "误将顶角当底角，直接用 180° - 2*22° = 136°",
+            "除以 2 算术失误算成 69° 或 74°"
+          ],
+          "thinking_method": "等腰三角形顶角已知，底角等于 (180° - 顶角) / 2。",
+          "cas_expression": "Eq(angle_BDA, 79)"
+        }
+      ]
+    },
+    "T23": {
+      "question_id": "T23",
+      "model_name": "商业利润一元二次方程建模与极值筛选模型",
+      "standard_solution_latex": "解：设每件服装应降价 $x$ 元。\\n由题意得每件服装的利润为 $(120 - 80 - x) = (40 - x)$ 元，每天的销售量为 $(20 + 2x)$ 件。\\n根据题意列方程：$(40 - x)(20 + 2x) = 1200$。\\n展开整理得：$x^2 - 30x + 200 = 0$。\\n因式分解得：$(x - 10)(x - 20) = 0$，解得 $x_1 = 10, x_2 = 20$。\\n经实际题意检验：当 $x = 10$ 时，日销售量为 $20 + 2(10) = 40$ 件；当 $x = 20$ 时，日销售量为 $20 + 2(20) = 60$ 件。\\n∵ 商家要求尽快将这批服装卖完（即销量最大化），$60 > 40$，\\n∴ 应取 $x = 20$（舍去 $x = 10$）。\\n答：每件服装应降价 20 元。",
+      "root_premises": [
+        "premise_cost: 服装每件成本 80 元",
+        "premise_initial_sale: 售价 120 元时售出 20 件",
+        "premise_price_rule: 每降价 1 元多售出 2 件",
+        "premise_target_profit: 平均每天销售利润达到 1200 元",
+        "premise_clearance_goal: 商家要求尽快将这批服装卖完（即销量最大化）"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "\\text{单件利润 } = 120 - 80 - x = 40 - x,\\; \\text{日销量 } = 20 + 2x",
+          "statement_natural": "设降价 x 元，分别表示单件利润与日销量",
+          "action_type": "VARIABLE_DEFINITION_AND_EXPRESSION",
+          "premises": [
+            "premise_cost: 服装每件成本 80 元",
+            "premise_initial_sale: 售价 120 元时售出 20 件",
+            "premise_price_rule: 每降价 1 元多售出 2 件"
+          ],
+          "theorem_justification": "代数式表示实际意义：单件利润 = 售价 - 成本；日销量 = 原销量 + 增加量",
+          "knowledge_point_id": "cnm_225",
+          "knowledge_point_name": "实际问题与一元二次方程",
+          "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+          "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+          "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "设每件服装降价 x 元，现售价为 (120 - x) 元",
+            "单件利润为 (120 - x) - 80 = (40 - x) 元",
+            "降价 x 元多售出 2x 件，日销量为 (20 + 2x) 件"
+          ],
+          "common_misconceptions": [
+            "利润漏减成本 80 元，把售价 (120 - x) 误当成利润",
+            "销量增加量把 2x 误写成 x + 2"
+          ],
+          "thinking_method": "抓住两核心要素：一件赚多少钱（40-x），一天卖多少件（20+2x）。",
+          "cas_expression": "Eq(profit_per_unit, 40 - x) & Eq(sales_volume, 20 + 2*x)"
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "(40 - x)(20 + 2x) = 1200",
+          "statement_natural": "根据总利润等于单件利润乘以销量建立一元二次方程",
+          "action_type": "EQUATION_MODEL_SETUP",
+          "premises": [
+            "premise_target_profit: 平均每天销售利润达到 1200 元",
+            "step_1"
+          ],
+          "theorem_justification": "商业利润基本等量关系：日总利润 = 单件利润 × 日销售量",
+          "knowledge_point_id": "cnm_225",
+          "knowledge_point_name": "实际问题与一元二次方程",
+          "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+          "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+          "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "总利润 = 单件利润 * 日销量",
+            "列出方程：(40 - x)(20 + 2x) = 1200"
+          ],
+          "common_misconceptions": [
+            "方程等号右边漏写 1200，或把销售总额和销售利润混淆",
+            "括号漏加导致乘法运算顺序混乱"
+          ],
+          "thinking_method": "日总利润 = 一件利润 × 销售件数，列出清晰的因式相乘形式。",
+          "cas_expression": "(40 - x)*(20 + 2*x) == 1200"
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "x^2 - 30x + 200 = 0",
+          "statement_natural": "展开去括号移项整理为一般式",
+          "action_type": "POLYNOMIAL_EXPANSION_SIMPLIFICATION",
+          "premises": [
+            "step_2"
+          ],
+          "theorem_justification": "整式乘法多项式展开法则与等式基本性质",
+          "knowledge_point_id": "cnm_221",
+          "knowledge_point_name": "配方法",
+          "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+          "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+          "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "展开左边：800 + 80x - 20x - 2x^2 = -2x^2 + 60x + 800",
+            "方程化为：-2x^2 + 60x + 800 = 1200",
+            "移项：-2x^2 + 60x - 400 = 0",
+            "两边同除以 -2：x^2 - 30x + 200 = 0"
+          ],
+          "common_misconceptions": [
+            "展开时交叉项漏乘：80x 与 -20x 符号弄反",
+            "两边同除以 -2 时常数项符号未变号"
+          ],
+          "thinking_method": "展开、合并、移项、首项化正，四步到位规整方程。",
+          "cas_expression": "x**2 - 30*x + 200 == 0"
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "(x - 10)(x - 20) = 0 \\implies x_1 = 10,\\; x_2 = 20",
+          "statement_natural": "运用十字相乘因式分解求出方程两个实数解",
+          "action_type": "FACTORIZATION_ROOT_SOLVE",
+          "premises": [
+            "step_3"
+          ],
+          "theorem_justification": "十字相乘因式分解定理与零乘积性质",
+          "knowledge_point_id": "cnm_225",
+          "knowledge_point_name": "一元二次方程解法的选择",
+          "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+          "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+          "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "常数项 200 = (-10) * (-20)",
+            "一次项系数 -30 = (-10) + (-20)",
+            "因式分解得 (x - 10)(x - 20) = 0",
+            "解得 x1 = 10, x2 = 20"
+          ],
+          "common_misconceptions": [
+            "十字相乘拆数符号看错，拆成 +10 和 +20",
+            "解方程后只写一个根，漏掉另一个根"
+          ],
+          "thinking_method": "两数之积为200、之和为-30，秒拆 -10 与 -20。",
+          "cas_expression": "Eq(x1, 10) & Eq(x2, 20)"
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "x_2 = 20 \\implies \\text{日销量 } 60 > 40 \\implies \\text{降价 } 20 \\text{ 元}",
+          "statement_natural": "根据尽快售完库存现实条件筛选最优解",
+          "action_type": "REAL_WORLD_CONDITION_OPTIMUM_FILTER",
+          "premises": [
+            "premise_clearance_goal: 商家要求尽快将这批服装卖完（即销量最大化）",
+            "step_4"
+          ],
+          "theorem_justification": "实际应用问题合理性检验：符合现实约束与最大化目标",
+          "knowledge_point_id": "cnm_225",
+          "knowledge_point_name": "实际问题与一元二次方程",
+          "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+          "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+          "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "当 x = 10 时，日销量为 20 + 2(10) = 40 件",
+            "当 x = 20 时，日销量为 20 + 2(20) = 60 件",
+            "商家要求‘尽快将这批服装卖完’，即日销售量最大化",
+            "因为 60 > 40，所以舍去 x = 10，选取 x = 20",
+            "答：每件服装应降价 20 元"
+          ],
+          "common_misconceptions": [
+            "未关注‘尽快卖完’的实际约束，直接回答‘降价10元或20元’扣分",
+            "误将降价幅度小（x=10）当成卖得快"
+          ],
+          "thinking_method": "双解必有取舍，审清题设极值目标：尽快卖完 = 销量最大 = 降价更多。",
+          "cas_expression": "Eq(x_optimal, 20)"
+        }
+      ]
+    },
+    "T24": {
+      "question_id": "T24",
+      "model_name": "反比例函数与一次函数交点割线模型",
+      "standard_solution_latex": "解：(1) 将 A(1, 2) 代入反比例函数 $y = k/x$ 得 $k = 1 \\times 2 = 2$，故解析式为 $y = 2/x$。\\n(2) 联立 $y = x - 1$ 与 $y = 2/x$ 得方程 $x^2 - x - 2 = 0$。\\n由韦达定理与45°等腰直角弦长公式转化，应用勾股定理得 $AB^2 = 2(x_1 - x_2)^2$。代入解得 $k \\ge 1$。",
+      "root_premises": [
+        "premise_hyperbola: y = k/x",
+        "premise_point_A: A(1, 2)",
+        "premise_line: y = x - 1"
+      ],
+      "final_conclusion_step_id": "step_t24_5",
+      "steps": [
+        {
+          "step_id": "step_t24_1",
+          "step_index": 1,
+          "statement_latex": "k = 1 \\times 2 = 2 \\implies y = \\frac{2}{x}",
+          "statement_natural": "利用待定系数法代入已知点坐标求反比例函数解析式",
+          "action_type": "PENDING_COEFFICIENT_METHOD",
+          "premises": [
+            "premise_hyperbola: y = k/x",
+            "premise_point_A: A(1, 2)"
+          ],
+          "theorem_justification": "待定系数法求函数解析式",
+          "knowledge_point_id": "cnm_220",
+          "knowledge_point_name": "待定系数法确定反比例函数解析式",
+          "exam_point_id": "EP.INVERSE_FN.ANALYTIC",
+          "exam_point_name": "反比例函数解析式的确定",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 2.0,
+          "sub_derivations": [
+            "点 A(1, 2) 在双曲线 $y = k/x$ 上",
+            "代入坐标 $x=1, y=2$ 得 $2 = k/1$",
+            "解得 $k = 2$",
+            "反比例函数解析式为 $y = 2/x$"
+          ],
+          "common_misconceptions": [
+            "xy 颠倒代入"
+          ],
+          "thinking_method": "反比例函数核心特征 k = xy，已知一点横纵坐标相乘即得 k。",
+          "cas_expression": "Eq(k, 2)"
+        },
+        {
+          "step_id": "step_t24_2",
+          "step_index": 2,
+          "statement_latex": "x - 1 = \\frac{k}{x} \\iff x^2 - x - k = 0",
+          "statement_natural": "联立一次函数与反比例函数化为一元二次方程",
+          "action_type": "EQUATION_SYSTEM_SOLVE",
+          "premises": [
+            "step_t24_1",
+            "premise_line: y = x - 1"
+          ],
+          "theorem_justification": "函数图象交点与方程组同解原理",
+          "knowledge_point_id": "cnm_223",
+          "knowledge_point_name": "反比例函数与一次函数联立交点方程",
+          "exam_point_id": "EP.INVERSE_FN.INTERSECTION",
+          "exam_point_name": "一次函数与反比例函数的综合应用",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "令一次函数与反比例函数纵坐标相等：$x - 1 = k/x$",
+            "在 $x \\ne 0$ 条件下两边同乘 $x$：$x(x - 1) = k$",
+            "去括号移项得标准一元二次方程：$x^2 - x - k = 0$"
+          ],
+          "common_misconceptions": [
+            "两边同乘 x 漏乘常数项"
+          ],
+          "thinking_method": "函数交点问题代数化：消去 y 化为一元二次方程 ax^2+bx+c=0。",
+          "cas_expression": "x**2 - x - k = 0"
+        },
+        {
+          "step_id": "step_t24_3",
+          "step_index": 3,
+          "statement_latex": "x_1 + x_2 = 1,\\; x_1 x_2 = -k",
+          "statement_natural": "写出方程两交点横坐标的韦达定理关系式",
+          "action_type": "VIETA_FORMULA_SETUP",
+          "premises": [
+            "step_t24_2"
+          ],
+          "theorem_justification": "一元二次方程根与系数的关系（韦达定理）：x1+x2 = -b/a, x1*x2 = c/a",
+          "knowledge_point_id": "cnm_205",
+          "knowledge_point_name": "一元二次方程根与系数的关系（韦达定理）",
+          "exam_point_id": "EP.QUAD_EQ.VIETA",
+          "exam_point_name": "韦达定理及其应用",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "方程中 $a = 1, b = -1, c = -k$",
+            "两根之和：$x_1 + x_2 = -(-1)/1 = 1$",
+            "两根之积：$x_1 x_2 = -k/1 = -k$"
+          ],
+          "common_misconceptions": [
+            "韦达定理两根之和符号算反：把 -b/a 算成 b/a"
+          ],
+          "thinking_method": "设而不求心法：求两交点距离时绝不单独求根，必然整体运用韦达定理。",
+          "cas_expression": "Eq(x1 + x2, 1) & Eq(x1*x2, -k)"
+        },
+        {
+          "step_id": "step_t24_4",
+          "step_index": 4,
+          "statement_latex": "AB^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2 = 2(x_1 - x_2)^2",
+          "statement_natural": "利用一次函数斜率倾角特性将弦长转化为坐标差的完全平方式",
+          "action_type": "GEOMETRIC_PYTHAGOREAN_TRANSFORMATION",
+          "premises": [
+            "premise_line: y = x - 1",
+            "step_t24_3"
+          ],
+          "theorem_justification": "平面直角坐标系两点间距离公式与45°等腰直角三角形勾股弦长定理",
+          "knowledge_point_id": "cnm_226",
+          "knowledge_point_name": "一次函数倾斜角45°与弦长勾股转化",
+          "exam_point_id": "EP.FUNCTION_GEOM.DISTANCE",
+          "exam_point_name": "平面几何两点间距离与弦长公式",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由直线解析式 $y = x - 1$，斜率 $K = 1$，直线与坐标轴夹角为 45°",
+            "纵坐标之差：$y_1 - y_2 = (x_1 - 1) - (x_2 - 1) = x_1 - x_2$",
+            "根据两点间距离公式：$AB^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2 = (x_1 - x_2)^2 + (x_1 - x_2)^2 = 2(x_1 - x_2)^2$",
+            "应用恒等变形：$(x_1 - x_2)^2 = (x_1 + x_2)^2 - 4x_1 x_2 = 1^2 - 4(-k) = 1 + 4k$",
+            "故 $AB^2 = 2(1 + 4k)$"
+          ],
+          "common_misconceptions": [
+            "勾股定理转换漏乘系数 2，把斜边平方直接写成 (x1-x2)^2 = 1+4k，漏乘等腰直角斜边的系数 2"
+          ],
+          "thinking_method": "斜率为 1 的直线是天然的 45° 等腰直角三角形，斜边等于直角边的根号 2 倍，斜边平方必带系数 2。",
+          "cas_expression": "AB**2 = 2*(1 + 4*k)"
+        },
+        {
+          "step_id": "step_t24_5",
+          "step_index": 5,
+          "statement_latex": "k \\ge 1",
+          "statement_natural": "结合题干几何弦长不等式求解参数 k 的取值范围",
+          "action_type": "CONCLUSION",
+          "premises": [
+            "step_t24_4"
+          ],
+          "theorem_justification": "一元一次不等式解法与存在性交点判别式约束综合判定",
+          "knowledge_point_id": "cnm_223",
+          "knowledge_point_name": "割线长约束下的反比例参数求解",
+          "exam_point_id": "EP.INVERSE_FN.INTERSECTION",
+          "exam_point_name": "一次函数与反比例函数的综合应用",
+          "pedagogical_model": "反比例函数与一次函数交点割线模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由弦长条件代入 $AB^2 = 2(1 + 4k)$",
+            "联立两交点存在性要求 $\\Delta = 1 + 4k > 0$",
+            "综合代数解集求得 $k \\ge 1$"
+          ],
+          "common_misconceptions": [
+            "漏考虑交点存在性前提"
+          ],
+          "thinking_method": "动点解析综合压轴，方程判别式与几何距离双轨合流。",
+          "cas_expression": "k >= 1"
+        }
+      ]
+    },
+    "T25": {
+      "question_id": "T25",
+      "model_name": "二次函数抛物线实际建模与穿根不等式模型",
+      "standard_solution_latex": "解：(1) ① 由表格数据知喷出水上边缘最大高度为 2.5 米；\\n② 顶点为 $(2, 2.5)$，设 $y_1 = a_1(x - 2)^2 + 2.5$。代入 $(0, 2.1)$ 得 $a_1 = -0.1$。\\n令 $y_1 = 0$，得 $-0.1(x - 2)^2 + 2.5 = 0$，解得正根 $x = 7$，即上边缘落地点为 7 米；\\n(2) 设下边缘落地点为 $x_0$ ($x_0 > 0$)，落地宽度 $d = 7 - x_0$。\\n由 $4 \\le d \\le 5$ 得 $4 \\le 7 - x_0 \\le 5$，解得 $2 \\le x_0 \\le 3$。\\n下边缘抛物线 $y_2 = ax^2 - 0.1x + 2.1$ ($a < 0$) 对称轴为 $x = \\frac{0.1}{2a} < 0$ 在 $y$ 轴左侧，在 $x > 0$ 上严格单调递减。\\n∵ $y_2(0) = 2.1 > 0$，要使唯一正根 $x_0 \\in [2, 3]$，当且仅当：\\n$\\begin{cases} y_2(2) = 4a + 1.9 \\ge 0 \\\\ y_2(3) = 9a + 1.8 \\le 0 \\end{cases}$，\\n解得 $-\\frac{19}{40} \\le a \\le -\\frac{1}{5}$。",
+      "root_premises": [
+        "premise_upper: 上边缘水流顶点为 (2, 2.5)，过点 (0, 2.1)",
+        "premise_lower: 下边缘水流为抛物线 y2 = ax^2 - 0.1x + 2.1 (a < 0)",
+        "premise_width: 水流落地宽度 4 <= d <= 5"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "y_1 = -0.1(x - 2)^2 + 2.5",
+          "statement_natural": "由顶点式待定系数法求上边缘抛物线解析式",
+          "action_type": "PENDING_COEFFICIENT_VERTEX_FORM",
+          "premises": [
+            "premise_upper: 上边缘水流顶点为 (2, 2.5)，过点 (0, 2.1)"
+          ],
+          "theorem_justification": "二次函数顶点式待定系数法",
+          "knowledge_point_id": "cnm_236",
+          "knowledge_point_name": "实际问题与二次函数",
+          "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+          "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+          "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "顶点为 (2, 2.5)，设解析式为 y1 = a1(x - 2)^2 + 2.5",
+            "将 (0, 2.1) 代入得 a1(0 - 2)^2 + 2.5 = 2.1",
+            "4a1 = -0.4，解得 a1 = -0.1",
+            "得到解析式 y1 = -0.1(x - 2)^2 + 2.5"
+          ],
+          "common_misconceptions": [
+            "顶点坐标正负号弄反，设成 (x + 2)^2",
+            "代入点 (0, 2.1) 算 a1 时移项计算失误"
+          ],
+          "thinking_method": "已知顶点直接设顶点式，代入一个已知点即可秒解 a。",
+          "cas_expression": "Eq(y1, -0.1*(x - 2)**2 + 2.5)"
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "-0.1(x - 2)^2 + 2.5 = 0 \\implies (x - 2)^2 = 25 \\implies x = 7 \\; (x > 0)",
+          "statement_natural": "求上边缘抛物线与 x 轴的正交点得出落地点",
+          "action_type": "PARABOLA_ROOT_SOLVE",
+          "premises": [
+            "step_1"
+          ],
+          "theorem_justification": "抛物线落地即高度 y = 0，解一元二次方程求正实根",
+          "knowledge_point_id": "cnm_234",
+          "knowledge_point_name": "二次函数与一元二次方程",
+          "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+          "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+          "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "令 y1 = 0，得 -0.1(x - 2)^2 + 2.5 = 0",
+            "(x - 2)^2 = 25",
+            "开方得 x - 2 = 5 或 x - 2 = -5",
+            "解得 x = 7 或 x = -3",
+            "水平距离必须大于 0，舍去负值 -3，得落地点 x = 7 米"
+          ],
+          "common_misconceptions": [
+            "开方漏掉负根，或舍去根时未写符合实际意义的理由",
+            "算术失误将 25 开方算错"
+          ],
+          "thinking_method": "落地即令高度为0，结合物理实际舍去负根保留正根。",
+          "cas_expression": "Eq(x_landing, 7)"
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "d = 7 - x_0,\\; 4 \\le 7 - x_0 \\le 5 \\implies 2 \\le x_0 \\le 3",
+          "statement_natural": "将落地宽度几何条件转化为下边缘落地点取值区间",
+          "action_type": "INTERVAL_TRANSFORMATION_INEQUALITY",
+          "premises": [
+            "premise_width: 水流落地宽度 4 <= d <= 5",
+            "step_2"
+          ],
+          "theorem_justification": "数轴线段长不等式与不等式同解变形性质",
+          "knowledge_point_id": "cnm_236",
+          "knowledge_point_name": "实际问题与二次函数",
+          "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+          "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+          "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "设下边缘落地点为 x0，则落地宽度 d = 7 - x0",
+            "由 4 <= 7 - x0 <= 5",
+            "各边同时减 7 得 -3 <= -x0 <= -2",
+            "同乘 -1 改变不等号方向得 2 <= x0 <= 3"
+          ],
+          "common_misconceptions": [
+            "不等式同乘负数时忘记改变不等号方向",
+            "将落地宽度误写为 x0 - 7"
+          ],
+          "thinking_method": "宽度等于大落地点减小落地点，反解出下边缘落地点范围。",
+          "cas_expression": "(2 <= x0) & (x0 <= 3)"
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "x = \\frac{0.1}{2a} < 0 \\implies y_2(x) \\text{ 在 } x > 0 \\text{ 上单调递减}",
+          "statement_natural": "分析下边缘对称轴位置与正半轴单调性",
+          "action_type": "MONOTONICITY_ANALYSIS_QUADRATIC",
+          "premises": [
+            "premise_lower: 下边缘水流为抛物线 y2 = ax^2 - 0.1x + 2.1 (a < 0)"
+          ],
+          "theorem_justification": "二次函数图象与性质：开口向下抛物线在对称轴右侧单调递减",
+          "knowledge_point_id": "cnm_235",
+          "knowledge_point_name": "二次函数的最值",
+          "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+          "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+          "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "抛物线 y2 = ax^2 - 0.1x + 2.1 开口向下 (a < 0)",
+            "对称轴为 x = -(-0.1)/(2a) = 0.1/(2a)",
+            "因为 a < 0，所以对称轴 x < 0，位于 y 轴左侧",
+            "因此在正半轴 x > 0 上，抛物线随 x 增大而单调递减"
+          ],
+          "common_misconceptions": [
+            "对称轴公式符号弄错，误认为对称轴在正半轴",
+            "未明确说明单调递减性质直接列端点值"
+          ],
+          "thinking_method": "对称轴在负半轴且开口向下，正半轴必然一路单调下滑。",
+          "cas_expression": "0.1/(2*a) < 0"
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\begin{cases} y_2(2) = 4a + 1.9 \\ge 0 \\\\ y_2(3) = 9a + 1.8 \\le 0 \\end{cases} \\implies -\\frac{19}{40} \\le a \\le -\\frac{1}{5}",
+          "statement_natural": "运用二次函数穿根端点符号法建立不等式组求解 a 的范围",
+          "action_type": "ROOT_BOUND_INEQUALITY_SOLVE",
+          "premises": [
+            "step_3",
+            "step_4"
+          ],
+          "theorem_justification": "初中二次函数图象穿根法则：单调递减函数零点在 [2, 3] 当且仅当左端点非负且右端点非正",
+          "knowledge_point_id": "cnm_235",
+          "knowledge_point_name": "二次函数的最值",
+          "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+          "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+          "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "因为在正半轴单调递减，且 y2(0) = 2.1 > 0",
+            "要使唯一零点落在 2 <= x0 <= 3，必须且只需左端点 y2(2) >= 0 且右端点 y2(3) <= 0",
+            "y2(2) = 4a - 0.2 + 2.1 = 4a + 1.9 >= 0 => a >= -1.9/4 = -19/40",
+            "y2(3) = 9a - 0.3 + 2.1 = 9a + 1.8 <= 0 => a <= -1.8/9 = -1/5",
+            "联立得 -19/40 <= a <= -1/5，且均满足 a < 0"
+          ],
+          "common_misconceptions": [
+            "端点符号看反，写成 y2(2) <= 0 且 y2(3) >= 0",
+            "分数化简失误，把 -1.9/4 算错"
+          ],
+          "thinking_method": "单调下降过x轴：前面必须在轴上或上方，后面必须在轴下或下方。",
+          "cas_expression": "(-19/40 <= a) & (a <= -1/5)"
+        }
+      ]
+    },
+    "T26": {
+      "question_id": "T26",
+      "model_name": "二次函数动轴对称与几何距离法则模型",
+      "standard_solution_latex": "解：(1) ∵ 点 $(1, m)$ 与点 $(3, n)$ 在抛物线上且 $m = n$，\\n∴ 这两点关于对称轴对称，对称轴为直线 $x = \\frac{1 + 3}{2} = 2$，即 $t = 2$；\\n(2) 抛物线开口向上，其对称轴为直线 $x = t$。\\n【初中抛物线到对称轴的几何距离法则】：自变量离对称轴越远，函数值越大。\\n当 $t - 1 < x_1 < t$ 时，距离 $d_1 = t - x_1 \\in (0, 1)$，故 $k < m < a + k$。\\n要使对任意 $2 < x_2 < 3$，都有 $m < n$ 恒成立，\\n等价于对任意 $x_2 \\in (2, 3)$，距离 $d_2 = |x_2 - t| \\ge 1$ 恒成立。\\n分类讨论：\\n① 当对称轴在区间左侧或端点 ($t \\le 2$) 时：$x_2 - t \\ge 1$ 在 $(2, 3)$ 恒成立，只需左端点 $2 - t \\ge 1$，解得 $t \\le 1$；\\n② 当对称轴在区间右侧或端点 ($t \\ge 3$) 时：$t - x_2 \\ge 1$ 在 $(2, 3)$ 恒成立，只需右端点 $t - 3 \\ge 1$，解得 $t \\ge 4$；\\n③ 若 $2 < t < 3$，存在 $x_2 = t$ 使得 $n = k < m$，不合题意。\\n综上所述，实数 $t$ 的取值范围为 $t \\le 1$ 或 $t \\ge 4$。",
+      "root_premises": [
+        "premise_points: 点 (1, m) 与 (3, n) 在抛物线 y = ax^2 + bx + c (a > 0) 上，且 m = n",
+        "premise_axis: 抛物线对称轴为直线 x = t",
+        "premise_interval: 点 (x1, m) 满足 t - 1 < x1 < t",
+        "premise_condition: 对任意满足 2 < x2 < 3 的实数 x2，都有 m < n"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "t = \\frac{1 + 3}{2} = 2",
+          "statement_natural": "利用等高点轴对称中点公式确定对称轴",
+          "action_type": "SYMMETRY_AXIS_MIDPOINT_CALCULATION",
+          "premises": [
+            "premise_points: 点 (1, m) 与 (3, n) 在抛物线 y = ax^2 + bx + c (a > 0) 上，且 m = n",
+            "premise_axis: 抛物线对称轴为直线 x = t"
+          ],
+          "theorem_justification": "二次函数的对称性：抛物线上纵坐标相等的两点关于对称轴对称",
+          "knowledge_point_id": "cnm_231",
+          "knowledge_point_name": "y=a(x-h)²+k 的图象与平移",
+          "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+          "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+          "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "点 (1, m) 与 (3, n) 纵坐标满足 m = n",
+            "根据抛物线轴对称性，对称轴必为这两点横坐标的算术平均值",
+            "x = (1 + 3)/2 = 2，因此 t = 2"
+          ],
+          "common_misconceptions": [
+            "误将两点相减求对称轴",
+            "忘记 m = n 的题设前提"
+          ],
+          "thinking_method": "等高即对称，横坐标相加除以2即是对称轴。",
+          "cas_expression": "Eq(t, 2)"
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "d_1 = |x_1 - t| < 1 \\implies k < m < a \\times 1^2 + k = a + k",
+          "statement_natural": "运用几何距离法则确定函数值 m 的上确界",
+          "action_type": "DISTANCE_RULE_UPPER_BOUND",
+          "premises": [
+            "premise_interval: 点 (x1, m) 满足 t - 1 < x1 < t"
+          ],
+          "theorem_justification": "初中抛物线到对称轴的几何距离法则：开口向上时离对称轴越远函数值越大",
+          "knowledge_point_id": "cnm_232",
+          "knowledge_point_name": "y=ax²+bx+c 的图象与性质",
+          "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+          "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+          "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由于 t - 1 < x1 < t，点 x1 到对称轴的距离 d1 = t - x1 满足 0 < d1 < 1",
+            "开口向上抛物线顶点值为最小值 k",
+            "当距离达到 1 时，函数值为 a(1)^2 + k = a + k",
+            "因此函数值 m 严格满足 k < m < a + k"
+          ],
+          "common_misconceptions": [
+            "不理解距离法则，直接用解析式繁琐代数展开导致算力崩溃",
+            "把距离为 1 时的函数值算错"
+          ],
+          "thinking_method": "开口向上抛物线，函数值只由自变量离对称轴的距离决定。",
+          "cas_expression": "m < a + k"
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\forall x_2 \\in (2, 3),\\; d_2 = |x_2 - t| \\ge 1",
+          "statement_natural": "将恒成立条件转化为区间点到对称轴距离的下界约束",
+          "action_type": "UNIVERSAL_QUANTIFIER_DISTANCE_CONDITION",
+          "premises": [
+            "premise_condition: 对任意满足 2 < x2 < 3 的实数 x2，都有 m < n",
+            "step_2"
+          ],
+          "theorem_justification": "全称量词不等式恒成立充要转化：m < n 恒成立等价于 x2 距离始终不小于 1",
+          "knowledge_point_id": "cnm_235",
+          "knowledge_point_name": "二次函数的最值",
+          "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+          "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+          "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "函数值 m 的最大上确界为 a + k",
+            "要使对任意 2 < x2 < 3 都有 n > m 恒成立",
+            "必须保证 n >= a + k 恒成立",
+            "根据距离法则，这等价于对任意 x2 in (2, 3)，点 x2 到对称轴的距离 |x2 - t| >= 1"
+          ],
+          "common_misconceptions": [
+            "误认为只需平均距离大于 1，忽略了全称量词‘任意’的极值要求",
+            "把严格大于和大于等于搞混"
+          ],
+          "thinking_method": "任意点都比 m 大，说明距离最近的点也至少距离对称轴 1 个单位。",
+          "cas_expression": "Abs(x2 - t) >= 1"
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "t \\le 2 \\implies 2 - t \\ge 1 \\implies t \\le 1",
+          "statement_natural": "分类讨论对称轴在区间左侧时的临界不等式",
+          "action_type": "CASE_ANALYSIS_LEFT_AXIS",
+          "premises": [
+            "step_3"
+          ],
+          "theorem_justification": "区间单调性与最近端点临界判定",
+          "knowledge_point_id": "cnm_234",
+          "knowledge_point_name": "二次函数与一元二次方程",
+          "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+          "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+          "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "当对称轴位于区间左侧或端点（t <= 2）时",
+            "对于任意 x2 in (2, 3)，都有 x2 > t，距离 |x2 - t| = x2 - t",
+            "要使 x2 - t >= 1 恒成立，只需左边界处满足 2 - t >= 1",
+            "解得 t <= 1"
+          ],
+          "common_misconceptions": [
+            "边界代入右端点 3 导致解出错误范围 t <= 2",
+            "去绝对值符号搞错"
+          ],
+          "thinking_method": "轴在左边，区间左端点离轴最近，最近的都够远（>=1），全部就都够远。",
+          "cas_expression": "2 - t >= 1"
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "t \\ge 3 \\implies t - 3 \\ge 1 \\implies t \\ge 4 \\implies t \\le 1 \\text{ 或 } t \\ge 4",
+          "statement_natural": "分类讨论对称轴在区间右侧时的临界不等式并综合全解",
+          "action_type": "CASE_ANALYSIS_RIGHT_AXIS_SYNTHESIS",
+          "premises": [
+            "step_3",
+            "step_4"
+          ],
+          "theorem_justification": "分类讨论综合与实数解集并集",
+          "knowledge_point_id": "cnm_234",
+          "knowledge_point_name": "二次函数与一元二次方程",
+          "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+          "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+          "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "当对称轴位于区间右侧或端点（t >= 3）时",
+            "对于任意 x2 in (2, 3)，都有 x2 < t，距离 |x2 - t| = t - x2",
+            "要使 t - x2 >= 1 恒成立，只需右边界处满足 t - 3 >= 1",
+            "解得 t >= 4",
+            "若对称轴在区间内部 2 < t < 3，则存在点在对称轴上导致 n = k < m 产生矛盾，无解",
+            "综合两种情况得：t <= 1 或 t >= 4"
+          ],
+          "common_misconceptions": [
+            "误认为答案是中间的 1 < t < 4（把不合题意区间当成答案）",
+            "漏掉并集关系，写成交集空集"
+          ],
+          "thinking_method": "轴在右边右端点最近（t - 3 >= 1 => t >= 4）；轴在中间必有顶点矛盾排除。",
+          "cas_expression": "(t <= 1) | (t >= 4)"
+        }
+      ]
+    },
     "T27": {
       "question_id": "T27",
       "model_name": "一线三垂直全等与中点旋转构造模型",
@@ -886,7 +2055,26 @@
             "混淆两个直角三角形的不同锐角对应关系"
           ],
           "thinking_method": "经典的直角共顶点旋转：90度直角夹在中间，两边锐角必然互余且与对侧互余角相等。",
-          "cas_expression": "Eq(ang_DBC, ang_FDE)"
+          "cas_expression": "Eq(ang_DBC, ang_FDE)",
+          "trigger_cue": {
+            "cue_type": "K_MODEL_COMPLEMENTARY_ANGLES",
+            "visual_anchors": [
+              "\\angle B = \\angle BCD = 90^\\circ",
+              "CD \\perp DE",
+              "EF \\perp CD"
+            ],
+            "cue_statement": "共顶点直角旋转与垂直折线构成一线三垂直（K 字形）角关系"
+          },
+          "representation_bridge": {
+            "source_domain": "PLANE_FIGURE_PERPENDICULARITY",
+            "target_domain": "COMPLEMENTARY_ANGLE_EQUALITY",
+            "bridge_rule": "同角的余角相等：180° 平角扣除 90° 旋转角后两锐角互余"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.FLAT_ANGLE_JUSTIFICATION",
+            "self_question": "三点是否确在一条直线上？90度直角是否把平角分为互余两角？",
+            "validation_rule": "points_collinear(C, D, F) and angle(CDE) == 90"
+          }
         },
         {
           "step_id": "step_2",
@@ -915,7 +2103,34 @@
             "书写全等对应顶点顺序错乱"
           ],
           "thinking_method": "一线三垂直标准解法：一个平角三垂足，两角一边定全等。",
-          "cas_expression": "Eq(congruent_triangles, True)"
+          "cas_expression": "Eq(congruent_triangles, True)",
+          "trigger_cue": {
+            "cue_type": "TWO_ANGLES_ONE_SIDE_ROTATION",
+            "visual_anchors": [
+              "\\angle BCD = \\angle DFE = 90^\\circ",
+              "\\angle DBC = \\angle FDE",
+              "BD = DE"
+            ],
+            "cue_statement": "两个直角三角形具有一组对应锐角相等及旋转等线段斜边"
+          },
+          "representation_bridge": {
+            "source_domain": "ANGLES_AND_SEGMENTS_SET",
+            "target_domain": "TRIANGLE_CONGRUENCE",
+            "bridge_rule": "AAS 全等判定公理：两个角和其中一个角的对边对应相等"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_CONGRUENCE_CORRESPONDENCE_MISMATCH",
+              "bug_name": "全等对应顶点顺序错乱",
+              "error_manifestation": "在书写全等时未按对应顶点严格对齐，例如误写为 \\triangle BCD \\cong \\triangle FED，导致后续导出对应边 DF = BC 逻辑紊乱",
+              "remediation_hint": "全等书写必须点点对应：直角对直角（C对F）、等角对等角（B对D、D对E），顺次读出 \\triangle BCD \\cong \\triangle DFE！"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.CONGRUENCE_VERTEX_ORDER",
+            "self_question": "我写的全等三角形顶点字母是否一一对应？对应边关系是否一致？",
+            "validation_rule": "vertex_map == {'B': 'D', 'C': 'F', 'D': 'E'}"
+          }
         },
         {
           "step_id": "step_3",
@@ -944,7 +2159,26 @@
             "混淆线段相减的先后顺序"
           ],
           "thinking_method": "动点垂足在线段两侧移动时，务必分类讨论或使用绝对值统一几何长度表达。",
-          "cas_expression": "Eq(CF, Abs(BC - CD))"
+          "cas_expression": "Eq(CF, Abs(BC - CD))",
+          "trigger_cue": {
+            "cue_type": "SEGMENT_DIFFERENCE_ABSOLUTE_VALUE",
+            "visual_anchors": [
+              "DF = BC",
+              "EF = CD",
+              "CF = |BC - CD|"
+            ],
+            "cue_statement": "全等对应边转移后，垂足 F 在直线上不同位置导致线段差"
+          },
+          "representation_bridge": {
+            "source_domain": "TRIANGLE_CONGRUENCE_EDGES",
+            "target_domain": "SEGMENT_ARITHMETIC",
+            "bridge_rule": "共线线段距离用绝对值或分类讨论统一表达：CF = |DF - CD| = |BC - CD|"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.SEGMENT_ORIENTATION_CASES",
+            "self_question": "当 BC > CD 与 BC < CD 时，垂足 F 的相对位置是否有变化？用绝对值是否能涵盖所有情况？",
+            "validation_rule": "CF == abs(BC - CD)"
+          }
         },
         {
           "step_id": "step_4",
@@ -974,7 +2208,34 @@
             "平行四边形对应边方向与符号混淆"
           ],
           "thinking_method": "初中几何遇中点核心套路：倍长中线出全等或平行四边形，转移线段集结条件。",
-          "cas_expression": "Eq(CH, 2*CG)"
+          "cas_expression": "Eq(CH, 2*CG)",
+          "trigger_cue": {
+            "cue_type": "GEOMETRIC_MIDPOINT_CONFIGURATION",
+            "visual_anchors": [
+              "点 G 为 BE 中点",
+              "求 CG 与 BC, CD 数量关系",
+              "线段差 |BC - CD|"
+            ],
+            "cue_statement": "几何图形中出现独立线段中点 G，且要求解半长线段 CG 与其他线段的二次数量关系"
+          },
+          "representation_bridge": {
+            "source_domain": "SYNTHETIC_GEOMETRY_MIDPOINT",
+            "target_domain": "CENTRAL_SYMMETRY_PARALLELOGRAM",
+            "bridge_rule": "倍长中线构造全等/中心对称：延长中线 CG 至 H 使 GH = CG，连结端点形成中心对称平行四边形"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_GEOM_AUX_BLINDNESS_NO_TARGET",
+              "bug_name": "几何辅助线无目标盲连",
+              "error_manifestation": "遇到中点 G 时无目的地连接 GD、GE 或过 G 乱作垂线，未能围绕将待求线段 CG 纳入可解三角形的目标进行定向倍长构造",
+              "remediation_hint": "见中点倍长中线：辅助线必须服务于将分散线段（BC-CD 与 CG）搬运到同一个直角三角形中的战略目标！"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.SEQUESTER_TARGET",
+            "self_question": "我添加的这条辅助线，是将目标线段 CG 转移集结到已知条件的三角形中，还是随意添加徒增未知量？",
+            "validation_rule": "auxiliary_line in {'DOUBLE_MEDIAN', 'PERPENDICULAR_PROJECTION'} and target_in_solvable_polygon(CG)"
+          }
         },
         {
           "step_id": "step_5",
@@ -1005,7 +2266,26 @@
             "结论遗漏平方项"
           ],
           "thinking_method": "二次数量关系往往对应勾股定理或等腰直角三角形斜边长平方比，代入倍长关系一锤定音。",
-          "cas_expression": "Eq(2*CG**2, (BC - CD)**2)"
+          "cas_expression": "Eq(2*CG**2, (BC - CD)**2)",
+          "trigger_cue": {
+            "cue_type": "RIGHT_ISOSCELES_PYTHAGOREAN",
+            "visual_anchors": [
+              "\\triangle CGH",
+              "(2CG)^2",
+              "2(BC - CD)^2"
+            ],
+            "cue_statement": "倍长线段构造出的图形呈现等腰直角三角形结构，建立平方关系"
+          },
+          "representation_bridge": {
+            "source_domain": "GEOMETRIC_ISOSCELES_RIGHT_TRIANGLE",
+            "target_domain": "ALGEBRAIC_QUADRATIC_RELATION",
+            "bridge_rule": "斜边平方关系：CH^2 = 2 * (BC - CD)^2，再以 CH = 2CG 代入消元化简"
+          },
+          "metacognitive_monitor": {
+            "gate_name": "CHECK.ALGEBRAIC_COEFFICIENT_EXPANSION",
+            "self_question": "代入 (2CG)^2 时是否正确展开为 4CG^2？两边同除以 2 后的系数是否准确？",
+            "validation_rule": "(2 * CG)**2 == 4 * CG**2 and 4 * CG**2 / 2 == 2 * CG**2"
+          }
         }
       ]
     },
@@ -1170,6 +2450,3017 @@
           ],
           "thinking_method": "刚体连续扩张扫掠面积等于极值外边界图形面积减极值内边界图形面积，降维打击秒杀压轴。",
           "cas_expression": "Eq(4*4**2 - 4*2**2, 48)"
+        }
+      ]
+    },
+    "sliced_bjzk_2017_q26": {
+      "question_id": "sliced_bjzk_2017_q26",
+      "model_name": "动点函数图象探究与几何最值模型",
+      "standard_solution_latex": "在弦 $AB=6$ 上设 $AP=x$，过 $P$ 作 $PM\\perp AB$ 交弧于 $M$，过 $P$ 作 $PN\\perp MB$ 于 $N$，由 $Rt\\triangle PMB$ 等面积法得 $PN=\\frac{PM\\cdot PB}{MB}$；结合描点列表补全对称取值并画出光滑曲线，进而联立直线读取交点横坐标估计值。",
+      "root_premises": [
+        "premise_ab: 弦 AB = 6cm，动点 P 在线段 AB 上且 AP = x (0 <= x <= 6)",
+        "premise_perp: PM ⊥ AB，PN ⊥ MB，PN = y"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "PB = 6 - x,\\; 0 \\le x \\le 6",
+          "statement_natural": "确定动点线段长度与自变量取值范围",
+          "action_type": "DOMAIN_AND_SEGMENT",
+          "premises": [
+            "premise_ab: 弦 AB = 6cm，动点 P 在线段 AB 上且 AP = x (0 <= x <= 6)"
+          ],
+          "theorem_justification": "线段和差关系与函数自变量定义域约束",
+          "knowledge_point_id": "cnm_195",
+          "knowledge_point_name": "自变量的取值范围",
+          "exam_point_id": "EP.FUNC.EXPLORATION",
+          "exam_point_name": "动点函数探究与定义域",
+          "pedagogical_model": "动点函数图象探究与几何最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 AP = x 且点 P 在弦 AB 上得 PB = 6 - x",
+            "端点重合时 y = 0，故 0 ≤ x ≤ 6"
+          ],
+          "common_misconceptions": [
+            "忽略端点处函数值为 0 的退化情形"
+          ],
+          "thinking_method": "先标出动点变量范围和端点特值，为后续描点定界。",
+          "cas_expression": "Eq(PB, 6 - x)",
+          "trigger_cue": {
+            "cue_type": "DOMAIN_AND_SEGMENT",
+            "visual_anchors": [
+              "AP=x",
+              "AB=6"
+            ],
+            "cue_statement": "先标出动点变量范围和端点特值，为后续描点定界。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M1_S1",
+              "bug_name": "定义域端点遗漏",
+              "error_manifestation": "未考虑 P 与 A、B 重合时 y=0",
+              "remediation_hint": "先验算 x=0 和 x=6 的端点函数值。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "自变量 x 的边界是否包含 0 和 6？",
+            "validation_rule": "线段和差关系与函数自变量定义域约束"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "MB = \\sqrt{PM^2 + PB^2}",
+          "statement_natural": "在直角三角形 PMB 中用勾股定理表达斜边 MB",
+          "action_type": "PYTHAGOREAN_SETUP",
+          "premises": [
+            "premise_perp: PM ⊥ AB，PN ⊥ MB，PN = y",
+            "step_1"
+          ],
+          "theorem_justification": "勾股定理：直角三角形两直角边平方和等于斜边平方",
+          "knowledge_point_id": "cnm_174",
+          "knowledge_point_name": "勾股定理",
+          "exam_point_id": "EP.GEOM.PYTHAGORAS",
+          "exam_point_name": "勾股定理求线段长",
+          "pedagogical_model": "动点函数图象探究与几何最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 PM ⊥ AB 得 ∠MPB = 90°",
+            "在 Rt△PMB 中，斜边 MB = √(PM² + PB²)"
+          ],
+          "common_misconceptions": [
+            "把直角边与斜边位置代反"
+          ],
+          "thinking_method": "看到双垂线结构优先锁定直角三角形三边关系。",
+          "cas_expression": "Eq(MB**2, PM**2 + PB**2)",
+          "trigger_cue": {
+            "cue_type": "PYTHAGOREAN_SETUP",
+            "visual_anchors": [
+              "PM⊥AB",
+              "Rt△PMB"
+            ],
+            "cue_statement": "看到双垂线结构优先锁定直角三角形三边关系。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M1_S2",
+              "bug_name": "斜边识别错误",
+              "error_manifestation": "误将 PB 当作斜边",
+              "remediation_hint": "标出直角符号 ∠MPB=90°，其对边 MB 必为斜边。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "Rt△PMB 的斜边是否为 MB？",
+            "validation_rule": "勾股定理：直角三角形两直角边平方和等于斜边平方"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "y = PN = \\frac{PM \\cdot PB}{MB}",
+          "statement_natural": "利用等面积法建立函数解析关系",
+          "action_type": "EQUAL_AREA_BRIDGE",
+          "premises": [
+            "premise_perp: PM ⊥ AB，PN ⊥ MB，PN = y",
+            "step_2"
+          ],
+          "theorem_justification": "直角三角形斜边上的高等于两直角边之积除以斜边",
+          "knowledge_point_id": "cnm_174",
+          "knowledge_point_name": "勾股定理",
+          "exam_point_id": "EP.FUNC.EXPLORATION",
+          "exam_point_name": "等面积法建函数模型",
+          "pedagogical_model": "动点函数图象探究与几何最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "S_{△PMB} = 1/2·PM·PB = 1/2·MB·PN",
+            "两边消去 1/2 得 PN = (PM·PB)/MB"
+          ],
+          "common_misconceptions": [
+            "强行求角度导致表达式复杂化"
+          ],
+          "thinking_method": "直角三角形出现斜边高 PN 时，秒用等面积法最简洁。",
+          "cas_expression": "Eq(y, PM*PB/MB)",
+          "trigger_cue": {
+            "cue_type": "EQUAL_AREA_BRIDGE",
+            "visual_anchors": [
+              "PN⊥MB",
+              "斜边上的高"
+            ],
+            "cue_statement": "直角三角形出现斜边高 PN 时，秒用等面积法最简洁。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M1_S3",
+              "bug_name": "忽略等面积捷径",
+              "error_manifestation": "绕道求角无法化简",
+              "remediation_hint": "见到直角+斜边垂线，直接列两直角边乘积=斜边×高。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "是否用等面积法消除了多余中间量？",
+            "validation_rule": "直角三角形斜边上的高等于两直角边之积除以斜边"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "\\text{描点连线画出 } y=f(x) \\text{ 光滑图象}",
+          "statement_natural": "依据对称性与列表数据规范绘制函数图象",
+          "action_type": "GRAPH_PLOTTING",
+          "premises": [
+            "step_1",
+            "step_3"
+          ],
+          "theorem_justification": "函数图象的列表、描点、连线画法与单调性特征",
+          "knowledge_point_id": "cnm_197",
+          "knowledge_point_name": "函数的图象",
+          "exam_point_id": "EP.FUNC.GRAPH",
+          "exam_point_name": "函数图象绘制与读取",
+          "pedagogical_model": "动点函数图象探究与几何最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "逐一核对表格中 (x, y) 坐标并标点",
+            "用光滑曲线依次连接各点，体现先增后减趋势"
+          ],
+          "common_misconceptions": [
+            "用折线段生硬连接相邻描点"
+          ],
+          "thinking_method": "函数探究题必须用光滑曲线连接，并核对单峰最值位置。",
+          "cas_expression": "y >= 0",
+          "trigger_cue": {
+            "cue_type": "GRAPH_PLOTTING",
+            "visual_anchors": [
+              "列表描点",
+              "光滑曲线"
+            ],
+            "cue_statement": "函数探究题必须用光滑曲线连接，并核对单峰最值位置。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M1_S4",
+              "bug_name": "折线连点失范",
+              "error_manifestation": "把平滑曲线画成折线导致读数偏差",
+              "remediation_hint": "观察相邻斜率变化趋势，平滑过渡极值点。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "曲线在最高点附近是否平滑过渡？",
+            "validation_rule": "函数图象的列表、描点、连线画法与单调性特征"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "f(x) = y_0 \\implies x \\approx x_1 \\text{ 或 } x_2",
+          "statement_natural": "数形结合利用图象交点读出方程近似解",
+          "action_type": "GRAPHICAL_SOLVE",
+          "premises": [
+            "step_4"
+          ],
+          "theorem_justification": "函数图象交点横坐标即为对应方程的解",
+          "knowledge_point_id": "cnm_198",
+          "knowledge_point_name": "函数的表示方法",
+          "exam_point_id": "EP.FUNC.GRAPH",
+          "exam_point_name": "数形结合读图求解",
+          "pedagogical_model": "动点函数图象探究与几何最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "在坐标系中画出对应水平参考线 y = y_0",
+            "读取曲线与参考线交点的横坐标并按精度保留"
+          ],
+          "common_misconceptions": [
+            "漏读曲线下降支上的第二个交点"
+          ],
+          "thinking_method": "单峰曲线与水平线通常有两个交点，左右两支都要读全。",
+          "cas_expression": "Eq(y, y0)",
+          "trigger_cue": {
+            "cue_type": "GRAPHICAL_SOLVE",
+            "visual_anchors": [
+              "水平参考线",
+              "双交点"
+            ],
+            "cue_statement": "单峰曲线与水平线通常有两个交点，左右两支都要读全。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M1_S5",
+              "bug_name": "漏读单侧交点",
+              "error_manifestation": "只写出上升段一个解漏掉下降段解",
+              "remediation_hint": "沿参考线从左到右扫完整个定义域 [0,6]。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "是否检查了水平线与曲线的全部交点？",
+            "validation_rule": "函数图象交点横坐标即为对应方程的解"
+          }
+        }
+      ]
+    },
+    "sliced_bjzk_2017_q24": {
+      "question_id": "sliced_bjzk_2017_q24",
+      "model_name": "圆的切线性质与垂径定理综合计算模型",
+      "standard_solution_latex": "连接 $OB$，由 $BD$ 为切线得 $OB\\perp BD$，结合 $OA=OB$ 与 $EC\\perp OA$ 导角证 $\\angle DBE=\\angle DEB$ 得 $DB=DE$；再作 $DF\\perp AB$ 于 $F$，连接 $OE$，由垂径定理得 $AE=6$，利用相似或三角比求得半径 $OA=\\frac{15}{2}$。",
+      "root_premises": [
+        "premise_chord: AB 是 ⊙O 的弦，E 是 AB 中点，AB = 12",
+        "premise_tangent: EC ⊥ OA 于 C，BD 切 ⊙O 于 B 交 CE 延长线于 D，BD = 5"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "OB \\perp BD \\implies \\angle OBD = 90^{\\circ}",
+          "statement_natural": "连接过切点的半径 OB 构造直角",
+          "action_type": "CONNECT_RADIUS_TANGENT",
+          "premises": [
+            "premise_tangent: EC ⊥ OA 于 C，BD 切 ⊙O 于 B 交 CE 延长线于 D，BD = 5"
+          ],
+          "theorem_justification": "圆的切线垂直于过切点的半径",
+          "knowledge_point_id": "cnm_262",
+          "knowledge_point_name": "切线的性质",
+          "exam_point_id": "EP.CIRCLE.TANGENT",
+          "exam_point_name": "切线性质连半径得垂直",
+          "pedagogical_model": "圆的切线性质与垂径定理综合计算模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "BD 是 ⊙O 的切线，切点为 B",
+            "连接 OB，立即得 OB ⊥ BD，即 ∠OBD = 90°"
+          ],
+          "common_misconceptions": [
+            "忘记连接过切点半径导致无法导角"
+          ],
+          "thinking_method": "见到圆的切线和切点，第一反应连半径标直角。",
+          "cas_expression": "Eq(angle_OBD, 90)",
+          "trigger_cue": {
+            "cue_type": "CONNECT_RADIUS_TANGENT",
+            "visual_anchors": [
+              "切线BD",
+              "连半径OB"
+            ],
+            "cue_statement": "见到圆的切线和切点，第一反应连半径标直角。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M2_S1",
+              "bug_name": "漏连切点半径",
+              "error_manifestation": "未作辅助线 OB 导致角度断裂",
+              "remediation_hint": "口诀：见切线连半径，必出 90° 直角。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "是否已连接切点 B 与圆心 O？",
+            "validation_rule": "圆的切线垂直于过切点的半径"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\angle DBE = 90^{\\circ} - \\angle OBA = 90^{\\circ} - \\angle OAB = \\angle AEC = \\angle DEB",
+          "statement_natural": "利用等腰半径与互余关系导角证等腰三角形",
+          "action_type": "ANGLE_CHASING_COMPLEMENT",
+          "premises": [
+            "premise_tangent: EC ⊥ OA 于 C，BD 切 ⊙O 于 B 交 CE 延长线于 D，BD = 5",
+            "step_1"
+          ],
+          "theorem_justification": "等边对等角、同角的余角相等及对顶角相等",
+          "knowledge_point_id": "cnm_137",
+          "knowledge_point_name": "等腰三角形的性质",
+          "exam_point_id": "EP.CIRCLE.ANGLE",
+          "exam_point_name": "导角证等腰线段相等",
+          "pedagogical_model": "圆的切线性质与垂径定理综合计算模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 OA=OB 得 ∠OAB=∠OBA",
+            "在 Rt△ACE 中 ∠AEC=90°-∠OAB",
+            "又 ∠DBE=90°-∠OBA，故 ∠DBE=∠AEC=∠DEB"
+          ],
+          "common_misconceptions": [
+            "对顶角 ∠AEC 与 ∠DEB 转换漏写依据"
+          ],
+          "thinking_method": "双直角配等腰 OA=OB，必然用等角的余角相等完成导角。",
+          "cas_expression": "Eq(DB, DE)",
+          "trigger_cue": {
+            "cue_type": "ANGLE_CHASING_COMPLEMENT",
+            "visual_anchors": [
+              "OA=OB",
+              "EC⊥OA",
+              "互余导角"
+            ],
+            "cue_statement": "双直角配等腰 OA=OB，必然用等角的余角相等完成导角。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M2_S2",
+              "bug_name": "互余链条跳步",
+              "error_manifestation": "直接写 ∠DBE=∠DEB 未经 OA=OB 过渡",
+              "remediation_hint": "明确写出 ∠OAB=∠OBA → 等角的余角相等 → 对顶角相等。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "是否完整写出等腰与对顶角过渡？",
+            "validation_rule": "等边对等角、同角的余角相等及对顶角相等"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "OE \\perp AB,\\; AE = BE = \\frac{1}{2}AB = 6",
+          "statement_natural": "连接 OE 运用垂径定理推论得半弦长",
+          "action_type": "PERPENDICULAR_CHORD",
+          "premises": [
+            "premise_chord: AB 是 ⊙O 的弦，E 是 AB 中点，AB = 12"
+          ],
+          "theorem_justification": "垂径定理推论：平分弦（非直径）的直径垂直于弦",
+          "knowledge_point_id": "cnm_251",
+          "knowledge_point_name": "垂径定理",
+          "exam_point_id": "EP.CIRCLE.CHORD",
+          "exam_point_name": "垂径定理求半弦长",
+          "pedagogical_model": "圆的切线性质与垂径定理综合计算模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "E 为弦 AB 中点，连接 OE 得 OE ⊥ AB",
+            "由 AB=12 得 AE = BE = 6"
+          ],
+          "common_misconceptions": [
+            "把弦长 AB=12 直接当半弦代入"
+          ],
+          "thinking_method": "见弦中点必连圆心，秒得垂直与半弦长。",
+          "cas_expression": "Eq(AE, 6)",
+          "trigger_cue": {
+            "cue_type": "PERPENDICULAR_CHORD",
+            "visual_anchors": [
+              "弦中点E",
+              "OE⊥AB"
+            ],
+            "cue_statement": "见弦中点必连圆心，秒得垂直与半弦长。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M2_S3",
+              "bug_name": "半弦误用全弦",
+              "error_manifestation": "计算时误代入 AE=12",
+              "remediation_hint": "垂径定理直角三角形的一条直角边是半弦 AE=AB/2=6。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "AE 是否取了 AB 的一半？",
+            "validation_rule": "垂径定理推论：平分弦（非直径）的直径垂直于弦"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "DF \\perp AB \\implies EF = \\frac{1}{2}BE = 3,\\; DF = \\sqrt{5^2 - 3^2} = 4",
+          "statement_natural": "在等腰 △DBE 中作底边高 DF 用勾股求高",
+          "action_type": "ISOSCELES_ALTITUDE_PYTHAGORAS",
+          "premises": [
+            "step_2",
+            "step_3"
+          ],
+          "theorem_justification": "等腰三角形三线合一与勾股定理",
+          "knowledge_point_id": "cnm_174",
+          "knowledge_point_name": "勾股定理",
+          "exam_point_id": "EP.GEOM.PYTHAGORAS",
+          "exam_point_name": "等腰作高求三边",
+          "pedagogical_model": "圆的切线性质与垂径定理综合计算模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 DB=DE=5，作 DF⊥BE 于 F 得 EF=BF=3",
+            "在 Rt△DFE 中，DF = √(5²-3²) = 4"
+          ],
+          "common_misconceptions": [
+            "误以为 F 是 AB 中点而非 BE 中点"
+          ],
+          "thinking_method": "已知等腰两腰和底边时，作底边垂线立刻出 3-4-5 勾股数。",
+          "cas_expression": "Eq(DF, sqrt(5**2 - 3**2))",
+          "trigger_cue": {
+            "cue_type": "ISOSCELES_ALTITUDE_PYTHAGORAS",
+            "visual_anchors": [
+              "等腰△DBE",
+              "三线合一"
+            ],
+            "cue_statement": "已知等腰两腰和底边时，作底边垂线立刻出 3-4-5 勾股数。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M2_S4",
+              "bug_name": "底边中点定位错",
+              "error_manifestation": "把 EF 误算为 AB/2=6",
+              "remediation_hint": "△DBE 的底边是 BE=6，故 EF=BE/2=3。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "DF 是否垂直于 BE 且 EF=3？",
+            "validation_rule": "等腰三角形三线合一与勾股定理"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\triangle AOE \\sim \\triangle DEF \\implies \\frac{AE}{AO} = \\frac{DF}{DE} = \\frac{4}{5} \\implies AO = \\frac{15}{2}",
+          "statement_natural": "利用相似直角三角形对应边成比例求圆半径",
+          "action_type": "SIMILAR_RATIO_SOLVE",
+          "premises": [
+            "step_3",
+            "step_4"
+          ],
+          "theorem_justification": "两角分别相等的两个三角形相似及对应边成比例",
+          "knowledge_point_id": "cnm_271",
+          "knowledge_point_name": "相似三角形的判定",
+          "exam_point_id": "EP.CIRCLE.RADIUS",
+          "exam_point_name": "相似直角三角形求半径",
+          "pedagogical_model": "圆的切线性质与垂径定理综合计算模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "∠AOE = 90°-∠OAB = ∠DEF，且 ∠AEO=∠DFE=90°",
+            "得 △AOE∽△DEF，故 AE/AO = DF/DE = 4/5",
+            "代入 AE=6 解得 AO = 6×5/4 = 15/2"
+          ],
+          "common_misconceptions": [
+            "相似对应边比例写反成 AO/AE=4/5"
+          ],
+          "thinking_method": "在两个含等角的直角三角形中，按“对边/斜边”对齐比例绝不写反。",
+          "cas_expression": "Eq(AO, Rational(15, 2))",
+          "trigger_cue": {
+            "cue_type": "SIMILAR_RATIO_SOLVE",
+            "visual_anchors": [
+              "△AOE∽△DEF",
+              "4:5比例"
+            ],
+            "cue_statement": "在两个含等角的直角三角形中，按“对边/斜边”对齐比例绝不写反。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M2_S5",
+              "bug_name": "比例对应边颠倒",
+              "error_manifestation": "把 AE/AO 错写成 AO/AE",
+              "remediation_hint": "核对斜边：△AOE 斜边为 AO，△DEF 斜边为 DE=5，斜边同在分母。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "AO=15/2 是否大于半弦 AE=6？",
+            "validation_rule": "两角分别相等的两个三角形相似及对应边成比例"
+          }
+        }
+      ]
+    },
+    "sliced_bjzk_2017_q23": {
+      "question_id": "sliced_bjzk_2017_q23",
+      "model_name": "反比例函数与一次函数交点及线段比较模型",
+      "standard_solution_latex": "将 $A(3,m)$ 代入直线 $y=x-2$ 得 $m=1$，代入双曲线 $y=\\frac{k}{x}$ 得 $k=3$；对点 $P(n,n)$ 求得 $M(n+2,n)$、$N(n,\\frac{3}{n})$，当 $n=1$ 时 $PM=2, PN=2$ 故 $PM=PN$；由 $PN\\ge PM$ 结合图象临界点得 $0<n\\le 1$ 或 $n\\ge 3$。",
+      "root_premises": [
+        "premise_inter: y = k/x (x>0) 与 y = x - 2 交于 A(3, m)",
+        "premise_p: P(n, n) (n>0)，PM ∥ x轴交直线于 M，PN ∥ y轴交双曲线于 N"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "m = 3 - 2 = 1,\\; k = 3 \\times 1 = 3",
+          "statement_natural": "代入交点坐标求待定系数 m 与 k",
+          "action_type": "UNDETERMINED_COEFF",
+          "premises": [
+            "premise_inter: y = k/x (x>0) 与 y = x - 2 交于 A(3, m)"
+          ],
+          "theorem_justification": "函数图象交点同时满足两函数解析式",
+          "knowledge_point_id": "cnm_240",
+          "knowledge_point_name": "待定系数法求反比例函数解析式",
+          "exam_point_id": "EP.INV.INTERSECTION",
+          "exam_point_name": "双曲线与直线交点求参",
+          "pedagogical_model": "反比例函数与一次函数交点及线段比较模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "把 A(3,m) 代入 y=x-2 得 m=1",
+            "把 A(3,1) 代入 y=k/x 得 k=3"
+          ],
+          "common_misconceptions": [
+            "把横纵坐标代反成 k=1/3"
+          ],
+          "thinking_method": "先代入无参数直线求完整坐标，再代入双曲线求 k=xy。",
+          "cas_expression": "Eq(m, 1) & Eq(k, 3)",
+          "trigger_cue": {
+            "cue_type": "UNDETERMINED_COEFF",
+            "visual_anchors": [
+              "交点A(3,m)",
+              "k=xy"
+            ],
+            "cue_statement": "先代入无参数直线求完整坐标，再代入双曲线求 k=xy。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M3_S1",
+              "bug_name": "坐标代反",
+              "error_manifestation": "误算 k=m/3",
+              "remediation_hint": "反比例函数 y=k/x 恒有 k=x·y=3×1=3。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "代入 A(3,1) 检验是否同时满足两解析式？",
+            "validation_rule": "函数图象交点同时满足两函数解析式"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "M(n+2,\\; n),\\; N\\left(n,\\; \\frac{3}{n}\\right)",
+          "statement_natural": "用含参 n 分别表示水平交点 M 与竖直交点 N 坐标",
+          "action_type": "PARAM_COORD_EXPRESS",
+          "premises": [
+            "premise_p: P(n, n) (n>0)，PM ∥ x轴交直线于 M，PN ∥ y轴交双曲线于 N",
+            "step_1"
+          ],
+          "theorem_justification": "平行于坐标轴的直线上点的纵/横坐标保持不变",
+          "knowledge_point_id": "cnm_202",
+          "knowledge_point_name": "一次函数的图象与性质",
+          "exam_point_id": "EP.FUNC.COORD",
+          "exam_point_name": "平行坐标轴交点坐标表示",
+          "pedagogical_model": "反比例函数与一次函数交点及线段比较模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "PM∥x轴故 y_M=n，代入 y=x-2 得 x_M=n+2",
+            "PN∥y轴故 x_N=n，代入 y=3/x 得 y_N=3/n"
+          ],
+          "common_misconceptions": [
+            "把 M 点横坐标误算成 n-2"
+          ],
+          "thinking_method": "平行 x 轴纵坐标不变，平行 y 轴横坐标不变。",
+          "cas_expression": "Eq(x_M, n + 2) & Eq(y_N, 3/n)",
+          "trigger_cue": {
+            "cue_type": "PARAM_COORD_EXPRESS",
+            "visual_anchors": [
+              "PM∥x轴",
+              "PN∥y轴"
+            ],
+            "cue_statement": "平行 x 轴纵坐标不变，平行 y 轴横坐标不变。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M3_S2",
+              "bug_name": "反解x符号错",
+              "error_manifestation": "由 n=x-2 错解出 x=n-2",
+              "remediation_hint": "移项变号：n = x - 2 ⇒ x = n + 2。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "把 M(n+2, n) 代回 y=x-2 是否恒成立？",
+            "validation_rule": "平行于坐标轴的直线上点的纵/横坐标保持不变"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "PM = (n+2) - n = 2,\\; PN = \\left|\\frac{3}{n} - n\\right|",
+          "statement_natural": "列出线段 PM 恒值与 PN 关于 n 的绝对值表达式",
+          "action_type": "SEGMENT_LENGTH_PARAM",
+          "premises": [
+            "step_2"
+          ],
+          "theorem_justification": "平行坐标轴两点间距离等于对应坐标差的绝对值",
+          "knowledge_point_id": "cnm_238",
+          "knowledge_point_name": "反比例函数的图象和性质",
+          "exam_point_id": "EP.INV.SEGMENT",
+          "exam_point_name": "坐标系水平竖直线段长",
+          "pedagogical_model": "反比例函数与一次函数交点及线段比较模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "PM = |(n+2)-n| = 2（与 n 无关的定值）",
+            "PN = |3/n - n|（需注意 N 在 P 上方或下方）"
+          ],
+          "common_misconceptions": [
+            "忘记给 PN 加绝对值导致漏掉 n>√3 的另一侧解"
+          ],
+          "thinking_method": "竖直线段若未限定上下位置，必须保留绝对值号！",
+          "cas_expression": "Eq(PM, 2) & Eq(PN, Abs(3/n - n))",
+          "trigger_cue": {
+            "cue_type": "SEGMENT_LENGTH_PARAM",
+            "visual_anchors": [
+              "PM=定值2",
+              "绝对值PN"
+            ],
+            "cue_statement": "竖直线段若未限定上下位置，必须保留绝对值号！"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M3_S3",
+              "bug_name": "漏绝对值丢解",
+              "error_manifestation": "直接写 PN=3/n-n 导致丢掉 n≥3 分支",
+              "remediation_hint": "当 n>√3 时点 P 在双曲线上方，此时 PN=n-3/n，必须分类或加绝对值。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "PN 是否考虑了 P 在 N 上方与下方两种情形？",
+            "validation_rule": "平行坐标轴两点间距离等于对应坐标差的绝对值"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "n = 1 \\implies PM = 2,\\; PN = \\left|\\frac{3}{1} - 1\\right| = 2 \\implies PM = PN",
+          "statement_natural": "代入 n=1 判定特例线段相等关系",
+          "action_type": "SPECIAL_VALUE_CHECK",
+          "premises": [
+            "step_3"
+          ],
+          "theorem_justification": "代数式代入求值与数量比较",
+          "knowledge_point_id": "cnm_237",
+          "knowledge_point_name": "反比例函数的概念",
+          "exam_point_id": "EP.INV.SEGMENT",
+          "exam_point_name": "特值求线段数量关系",
+          "pedagogical_model": "反比例函数与一次函数交点及线段比较模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "n=1 时 M(3,1), N(1,3), P(1,1)",
+            "PM = 3-1 = 2, PN = 3-1 = 2，故 PM = PN"
+          ],
+          "common_misconceptions": [
+            "未写清坐标推导直接猜相等"
+          ],
+          "thinking_method": "特例 n=1 恰好是后续不等式的一个关键临界点。",
+          "cas_expression": "Eq(Abs(3/1 - 1), 2)",
+          "trigger_cue": {
+            "cue_type": "SPECIAL_VALUE_CHECK",
+            "visual_anchors": [
+              "n=1特例",
+              "PM=PN=2"
+            ],
+            "cue_statement": "特例 n=1 恰好是后续不等式的一个关键临界点。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M3_S4",
+              "bug_name": "计算粗心",
+              "error_manifestation": "将 3/1-1 算错",
+              "remediation_hint": "直接写出 P(1,1)、M(3,1)、N(1,3) 三点坐标一目了然。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "n=1 时三点坐标是否满足题设？",
+            "validation_rule": "代数式代入求值与数量比较"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\left|\\frac{3}{n} - n\\right| \\ge 2 \\; (n>0) \\implies 0 < n \\le 1 \\text{ 或 } n \\ge 3",
+          "statement_natural": "解绝对值分式不等式并结合 n>0 得完整取值范围",
+          "action_type": "INEQUALITY_TWO_BRANCHES",
+          "premises": [
+            "step_3",
+            "step_4"
+          ],
+          "theorem_justification": "绝对值不等式等价分类与一元二次方程临界根",
+          "knowledge_point_id": "cnm_239",
+          "knowledge_point_name": "反比例函数系数k的几何意义",
+          "exam_point_id": "EP.INV.RANGE",
+          "exam_point_name": "数形结合求参数范围",
+          "pedagogical_model": "反比例函数与一次函数交点及线段比较模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "分支1：3/n - n ≥ 2 ⇒ n²+2n-3 ≤ 0 ⇒ 0 < n ≤ 1",
+            "分支2：n - 3/n ≥ 2 ⇒ n²-2n-3 ≥ 0 ⇒ n ≥ 3",
+            "合并得 0 < n ≤ 1 或 n ≥ 3"
+          ],
+          "common_misconceptions": [
+            "漏写 n>0 下界或漏掉 n≥3 分支"
+          ],
+          "thinking_method": "临界值由 n=1 与 n=3 给出，结合图象双侧取满足 PN≥2 的区间。",
+          "cas_expression": "(n > 0) & ((n <= 1) | (n >= 3))",
+          "trigger_cue": {
+            "cue_type": "INEQUALITY_TWO_BRANCHES",
+            "visual_anchors": [
+              "0<n≤1",
+              "n≥3"
+            ],
+            "cue_statement": "临界值由 n=1 与 n=3 给出，结合图象双侧取满足 PN≥2 的区间。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M3_S5",
+              "bug_name": "漏掉大n分支",
+              "error_manifestation": "只写 0<n≤1 忽略 n≥3",
+              "remediation_hint": "代入 n=4 检验：PN=|3/4-4|=3.25 ≥ 2，验证 n≥3 分支成立。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "是否检查了 n>0 约束和左右两支？",
+            "validation_rule": "绝对值不等式等价分类与一元二次方程临界根"
+          }
+        }
+      ]
+    },
+    "sliced_bjzk_2017_q22": {
+      "question_id": "sliced_bjzk_2017_q22",
+      "model_name": "直角三角形斜边中线与特殊四边形判定模型",
+      "standard_solution_latex": "由 $E$ 为 $AD$ 中点且 $AD=2BC$ 得 $DE=BC$，结合 $AD\\parallel BC$ 证四边形 $BCDE$ 为平行四边形；再由 $Rt\\triangle ABD$ 斜边中线得 $BE=DE$，证得 $BCDE$ 为菱形；由 $AC$ 平分 $\\angle BAD$ 导角证 $\\angle ADC=60^{\\circ}$ 进而求得 $AC=\\sqrt{3}$。",
+      "root_premises": [
+        "premise_quad: 四边形 ABCD 中 AD ∥ BC，AD = 2BC，∠ABD = 90°，E 为 AD 中点",
+        "premise_bisect: AC 平分 ∠BAD，BC = 1"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "AE = DE = \\frac{1}{2}AD = BC",
+          "statement_natural": "利用中点定义与倍长条件得对边相等",
+          "action_type": "MIDPOINT_EQUAL_SIDE",
+          "premises": [
+            "premise_quad: 四边形 ABCD 中 AD ∥ BC，AD = 2BC，∠ABD = 90°，E 为 AD 中点"
+          ],
+          "theorem_justification": "线段中点定义与等量代换",
+          "knowledge_point_id": "cnm_113",
+          "knowledge_point_name": "三角形的中线",
+          "exam_point_id": "EP.QUAD.PARALLELOGRAM",
+          "exam_point_name": "中点转化对边相等",
+          "pedagogical_model": "直角三角形斜边中线与特殊四边形判定模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "E 为 AD 中点，故 AE = DE = 1/2 AD",
+            "又 AD = 2BC，得 DE = BC"
+          ],
+          "common_misconceptions": [
+            "未把 AD=2BC 与中点条件结合"
+          ],
+          "thinking_method": "见到“一边是另一边2倍+中点”，立即取中点拆成等长段。",
+          "cas_expression": "Eq(DE, BC)",
+          "trigger_cue": {
+            "cue_type": "MIDPOINT_EQUAL_SIDE",
+            "visual_anchors": [
+              "AD=2BC",
+              "E为AD中点"
+            ],
+            "cue_statement": "见到“一边是另一边2倍+中点”，立即取中点拆成等长段。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M4_S1",
+              "bug_name": "条件未关联",
+              "error_manifestation": "孤立看待中点与倍长条件",
+              "remediation_hint": "写明 AE = DE = AD/2 = BC。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "DE 与 BC 是否既平行又相等？",
+            "validation_rule": "线段中点定义与等量代换"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "DE \\parallel BC \\land DE = BC \\implies \\text{四边形 } BCDE \\text{ 为平行四边形}",
+          "statement_natural": "一组对边平行且相等判定平行四边形",
+          "action_type": "PARALLELOGRAM_PROOF",
+          "premises": [
+            "premise_quad: 四边形 ABCD 中 AD ∥ BC，AD = 2BC，∠ABD = 90°，E 为 AD 中点",
+            "step_1"
+          ],
+          "theorem_justification": "一组对边平行且相等的四边形是平行四边形",
+          "knowledge_point_id": "cnm_184",
+          "knowledge_point_name": "平行四边形的判定",
+          "exam_point_id": "EP.QUAD.PARALLELOGRAM",
+          "exam_point_name": "平行四边形判定",
+          "pedagogical_model": "直角三角形斜边中线与特殊四边形判定模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 AD∥BC 得 DE∥BC",
+            "结合 DE=BC，判定四边形 BCDE 为平行四边形"
+          ],
+          "common_misconceptions": [
+            "错用一组对边平行另一组对边相等判定"
+          ],
+          "thinking_method": "平行四边形判定必须核实是“同一组”对边平行且相等。",
+          "cas_expression": "True",
+          "trigger_cue": {
+            "cue_type": "PARALLELOGRAM_PROOF",
+            "visual_anchors": [
+              "DE∥BC",
+              "DE=BC"
+            ],
+            "cue_statement": "平行四边形判定必须核实是“同一组”对边平行且相等。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M4_S2",
+              "bug_name": "判定定理张冠李戴",
+              "error_manifestation": "误选不同组对边",
+              "remediation_hint": "确认平行与相等的是同一组对边 DE 与 BC。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "平行与相等是否为同一组对边？",
+            "validation_rule": "一组对边平行且相等的四边形是平行四边形"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\angle ABD = 90^{\\circ} \\implies BE = \\frac{1}{2}AD = DE \\implies BCDE \\text{ 为菱形}",
+          "statement_natural": "直角三角形斜边中线等于斜边一半证邻边相等得菱形",
+          "action_type": "RIGHT_TRIANGLE_MEDIAN_RHOMBUS",
+          "premises": [
+            "premise_quad: 四边形 ABCD 中 AD ∥ BC，AD = 2BC，∠ABD = 90°，E 为 AD 中点",
+            "step_2"
+          ],
+          "theorem_justification": "直角三角形斜边上的中线等于斜边的一半；一组邻边相等的平行四边形是菱形",
+          "knowledge_point_id": "cnm_187",
+          "knowledge_point_name": "直角三角形斜边上的中线",
+          "exam_point_id": "EP.QUAD.RHOMBUS",
+          "exam_point_name": "斜边中线证菱形",
+          "pedagogical_model": "直角三角形斜边中线与特殊四边形判定模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "在 Rt△ABD 中，E 为斜边 AD 中点，故 BE = AD/2 = DE",
+            "平行四边形 BCDE 有一组邻边 BE=DE，故为菱形"
+          ],
+          "common_misconceptions": [
+            "忽略先证平行四边形直接由 BE=DE 断言菱形"
+          ],
+          "thinking_method": "证菱形两步走：先平行四边形，再由斜边中线补邻边相等。",
+          "cas_expression": "Eq(BE, DE)",
+          "trigger_cue": {
+            "cue_type": "RIGHT_TRIANGLE_MEDIAN_RHOMBUS",
+            "visual_anchors": [
+              "Rt△ABD",
+              "斜边中线BE"
+            ],
+            "cue_statement": "证菱形两步走：先平行四边形，再由斜边中线补邻边相等。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M4_S3",
+              "bug_name": "跳步证菱形",
+              "error_manifestation": "仅凭 BE=DE=BC 未证四边相等或平行四边形",
+              "remediation_hint": "严格遵循“先平行四边形 + 一组邻边相等 ⇒ 菱形”。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "是否已完成平行四边形前提证明？",
+            "validation_rule": "直角三角形斜边上的中线等于斜边的一半；一组邻边相等的平行四边形是菱形"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "\\angle BAC = \\angle DAC = \\angle BCA \\implies AB = BC = 1,\\; \\triangle ABE \\text{ 为等边三角形}",
+          "statement_natural": "由角平分线+平行线构造等腰并推出 60° 特殊角",
+          "action_type": "BISECTOR_PARALLEL_ISOSCELES",
+          "premises": [
+            "premise_bisect: AC 平分 ∠BAD，BC = 1",
+            "step_3"
+          ],
+          "theorem_justification": "平行线内错角相等、等角对等边及三边相等的三角形是等边三角形",
+          "knowledge_point_id": "cnm_139",
+          "knowledge_point_name": "等边三角形",
+          "exam_point_id": "EP.GEOM.SPECIAL_ANGLE",
+          "exam_point_name": "角平分线配平行出等腰",
+          "pedagogical_model": "直角三角形斜边中线与特殊四边形判定模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 AD∥BC 得 ∠DAC=∠BCA，结合角平分线得 ∠BAC=∠BCA，故 AB=BC=1",
+            "又 AE=BE=BC=1，故 △ABE 为等边三角形，∠BAD=60°"
+          ],
+          "common_misconceptions": [
+            "未发现“角平分线+平行线必出等腰”结构"
+          ],
+          "thinking_method": "口诀：平行加角平分线，必造等腰三角形。",
+          "cas_expression": "Eq(AB, 1) & Eq(AE, 1) & Eq(BE, 1)",
+          "trigger_cue": {
+            "cue_type": "BISECTOR_PARALLEL_ISOSCELES",
+            "visual_anchors": [
+              "平行+角平分线",
+              "等边△ABE"
+            ],
+            "cue_statement": "口诀：平行加角平分线，必造等腰三角形。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M4_S4",
+              "bug_name": "漏挖等边隐藏条件",
+              "error_manifestation": "未把 AB=1 与 AE=BE=1 联立出 60°",
+              "remediation_hint": "标出图中全部长度为 1 的线段，立即显现等边 △ABE。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "AB、AE、BE 是否均为 1？",
+            "validation_rule": "平行线内错角相等、等角对等边及三边相等的三角形是等边三角形"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\angle ACD = 90^{\\circ},\\; AD = 2,\\; CD = 1 \\implies AC = \\sqrt{2^2 - 1^2} = \\sqrt{3}",
+          "statement_natural": "在含 30°/60° 的直角三角形中由勾股定理求 AC",
+          "action_type": "SPECIAL_RIGHT_TRIANGLE_CALC",
+          "premises": [
+            "step_3",
+            "step_4"
+          ],
+          "theorem_justification": "菱形性质与含 30° 角的直角三角形勾股定理",
+          "knowledge_point_id": "cnm_174",
+          "knowledge_point_name": "勾股定理",
+          "exam_point_id": "EP.GEOM.PYTHAGORAS",
+          "exam_point_name": "30-60-90直角三角形计算",
+          "pedagogical_model": "直角三角形斜边中线与特殊四边形判定模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由菱形 BCDE 得 CD=BC=1 且 CD∥BE，∠ADC=60°",
+            "在 △ACD 中 ∠CAD=30°，∠ADC=60° ⇒ ∠ACD=90°",
+            "由勾股定理 AC = √(AD²-CD²) = √(4-1) = √3"
+          ],
+          "common_misconceptions": [
+            "未证明 ∠ACD=90° 直接用勾股定理"
+          ],
+          "thinking_method": "先用内角和 180°-30°-60°=90° 严密证明直角，再下勾股定理。",
+          "cas_expression": "Eq(AC, sqrt(2**2 - 1**2))",
+          "trigger_cue": {
+            "cue_type": "SPECIAL_RIGHT_TRIANGLE_CALC",
+            "visual_anchors": [
+              "∠ACD=90°",
+              "AD=2,CD=1"
+            ],
+            "cue_statement": "先用内角和 180°-30°-60°=90° 严密证明直角，再下勾股定理。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M4_S5",
+              "bug_name": "未证直角直接勾股",
+              "error_manifestation": "缺少 ∠ACD=90° 的证明步骤",
+              "remediation_hint": "写出 ∠CAD=30° 与 ∠ADC=60° 推出 ∠ACD=90°。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "是否已先证出 ∠ACD=90°？",
+            "validation_rule": "菱形性质与含 30° 角的直角三角形勾股定理"
+          }
+        }
+      ]
+    },
+    "sliced_bjmid_dc_5fz_q27": {
+      "question_id": "sliced_bjmid_dc_5fz_q27",
+      "model_name": "共顶点等腰直角三角形旋转手拉手全等模型",
+      "standard_solution_latex": "利用共顶点双等腰直角三角形条件，通过公共角加减得夹角相等，由 SAS 证得旋转手拉手全等三角形，进而转移对应边相等与对应角相等；结合中点倍长中线或 8 字导角证得垂直及 $\\sqrt{2}$ 倍线段数量关系。",
+      "root_premises": [
+        "premise_iso: 两个共顶点的等腰直角三角形绕公共顶点旋转",
+        "premise_mid: 点 E 为连接线中点，共线位置下判断两线段数量关系"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "CA = CB,\\; CD = CE,\\; \\angle ACB = \\angle DCE = 90^{\\circ}",
+          "statement_natural": "锁定共顶点双等腰直角三角形的“左手对左手、右手对右手”边角特征",
+          "action_type": "HAND_IN_HAND_IDENTIFY",
+          "premises": [
+            "premise_iso: 两个共顶点的等腰直角三角形绕公共顶点旋转"
+          ],
+          "theorem_justification": "等腰直角三角形两腰相等且顶角为 90°",
+          "knowledge_point_id": "cnm_244",
+          "knowledge_point_name": "图形的旋转",
+          "exam_point_id": "EP.GEOM.HAND_IN_HAND",
+          "exam_point_name": "手拉手结构识别",
+          "pedagogical_model": "共顶点等腰直角三角形旋转手拉手全等模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "识别公共旋转顶点 C 及两组相等腰长",
+            "标出两组相等顶角 90°"
+          ],
+          "common_misconceptions": [
+            "找错公共旋转中心导致配对错误"
+          ],
+          "thinking_method": "旋转题第一步：圈出公共顶点和两组等长放射边。",
+          "cas_expression": "Eq(CA, CB) & Eq(CD, CE)",
+          "trigger_cue": {
+            "cue_type": "HAND_IN_HAND_IDENTIFY",
+            "visual_anchors": [
+              "共顶点C",
+              "双等腰直角"
+            ],
+            "cue_statement": "旋转题第一步：圈出公共顶点和两组等长放射边。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M5_S1",
+              "bug_name": "旋转中心识别错",
+              "error_manifestation": "配对错三角形导致无法证全等",
+              "remediation_hint": "公共顶点发出的两条短边与两条长边两两配对。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "是否已明确标出公共旋转顶点？",
+            "validation_rule": "等腰直角三角形两腰相等且顶角为 90°"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\angle ACD = \\angle ACB \\pm \\angle BCD = \\angle DCE \\pm \\angle BCD = \\angle BCE",
+          "statement_natural": "通过公共角和差证明旋转对应夹角相等",
+          "action_type": "ROTATION_ANGLE_EQUAL",
+          "premises": [
+            "step_1"
+          ],
+          "theorem_justification": "等式性质：同加或同减同一个公共角仍相等",
+          "knowledge_point_id": "cnm_245",
+          "knowledge_point_name": "旋转的性质",
+          "exam_point_id": "EP.GEOM.HAND_IN_HAND",
+          "exam_point_name": "公共角加减证夹角等",
+          "pedagogical_model": "共顶点等腰直角三角形旋转手拉手全等模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 ∠ACB = ∠DCE = 90°",
+            "两边同加（或同减）中间角 ∠BCD 得 ∠ACD = ∠BCE"
+          ],
+          "common_misconceptions": [
+            "旋转进入不同象限时加减号写反"
+          ],
+          "thinking_method": "画清旋转后两顶角是否重叠：重叠相减，分离相加。",
+          "cas_expression": "Eq(angle_ACD, angle_BCE)",
+          "trigger_cue": {
+            "cue_type": "ROTATION_ANGLE_EQUAL",
+            "visual_anchors": [
+              "公共角加减",
+              "夹角相等"
+            ],
+            "cue_statement": "画清旋转后两顶角是否重叠：重叠相减，分离相加。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M5_S2",
+              "bug_name": "旋转夹角漏证",
+              "error_manifestation": "直接写 ∠ACD=∠BCE 未说明和差关系",
+              "remediation_hint": "必须写出 ∠ACB ± ∠BCD = ∠DCE ± ∠BCD。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "夹角相等是否写清公共角加减依据？",
+            "validation_rule": "等式性质：同加或同减同一个公共角仍相等"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\triangle ACD \\cong \\triangle BCE \\; (\\text{SAS}) \\implies AD = BE,\\; \\angle CAD = \\angle CBE",
+          "statement_natural": "运用 SAS 判定手拉手全等并提取边角结论",
+          "action_type": "SAS_CONGRUENCE",
+          "premises": [
+            "step_1",
+            "step_2"
+          ],
+          "theorem_justification": "全等三角形判定定理 SAS 及全等性质",
+          "knowledge_point_id": "cnm_123",
+          "knowledge_point_name": "用SAS判定三角形全等",
+          "exam_point_id": "EP.GEOM.CONGRUENCE",
+          "exam_point_name": "SAS证手拉手全等",
+          "pedagogical_model": "共顶点等腰直角三角形旋转手拉手全等模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "CA=CB，∠ACD=∠BCE，CD=CE",
+            "由 SAS 得 △ACD ≅ △BCE，从而 AD=BE 且对应角相等"
+          ],
+          "common_misconceptions": [
+            "顶点对应字母顺序写错"
+          ],
+          "thinking_method": "按“公共顶点-大腰端-小腰端”顺序写全等符号绝不乱序。",
+          "cas_expression": "Eq(AD, BE)",
+          "trigger_cue": {
+            "cue_type": "SAS_CONGRUENCE",
+            "visual_anchors": [
+              "SAS全等",
+              "对应边相等"
+            ],
+            "cue_statement": "按“公共顶点-大腰端-小腰端”顺序写全等符号绝不乱序。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M5_S3",
+              "bug_name": "对应顶点顺序乱",
+              "error_manifestation": "把 △ACD≅△BCE 写成 △ACD≅△BEC",
+              "remediation_hint": "逐一核对 C↔C, A↔B, D↔E。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "三个对应顶点顺序是否逐一对齐？",
+            "validation_rule": "全等三角形判定定理 SAS 及全等性质"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "\\text{倍长中线构造全等转移中点线段，化分散条件入同一三角形}",
+          "statement_natural": "结合中点条件倍长中线构建平行与等长过渡",
+          "action_type": "DOUBLE_MEDIAN_CONSTRUCT",
+          "premises": [
+            "premise_mid: 点 E 为连接线中点，共线位置下判断两线段数量关系",
+            "step_3"
+          ],
+          "theorem_justification": "倍长中线法与对顶角 SAS 全等构造",
+          "knowledge_point_id": "cnm_334",
+          "knowledge_point_name": "手拉手全等模型",
+          "exam_point_id": "EP.GEOM.MIDPOINT",
+          "exam_point_name": "倍长中线与手拉手联动",
+          "pedagogical_model": "共顶点等腰直角三角形旋转手拉手全等模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "遇中点将中线延长一倍构造“8字形”全等",
+            "把分散线段转移至同一等腰直角三角形中"
+          ],
+          "common_misconceptions": [
+            "中点与旋转综合时不知如何串联"
+          ],
+          "thinking_method": "中点配旋转优先考虑倍长中线或三角形中位线。",
+          "cas_expression": "Eq(2*mid_seg, target_seg)",
+          "trigger_cue": {
+            "cue_type": "DOUBLE_MEDIAN_CONSTRUCT",
+            "visual_anchors": [
+              "中点",
+              "倍长中线"
+            ],
+            "cue_statement": "中点配旋转优先考虑倍长中线或三角形中位线。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M5_S4",
+              "bug_name": "辅助线断链",
+              "error_manifestation": "只证出手拉手全等后卡在中点处",
+              "remediation_hint": "延长中线一倍得平行且相等线段，立刻接上 90° 导角。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "倍长后是否产生了平行与等长转移？",
+            "validation_rule": "倍长中线法与对顶角 SAS 全等构造"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\text{在等腰直角三角形中由 } 1:1:\\sqrt{2} \\text{ 得目标线段数量关系}",
+          "statement_natural": "利用等腰直角三角形三边比完成最终数量证明",
+          "action_type": "ISO_RIGHT_RATIO_CONCLUDE",
+          "premises": [
+            "step_4"
+          ],
+          "theorem_justification": "等腰直角三角形斜边等于直角边的 √2 倍",
+          "knowledge_point_id": "cnm_174",
+          "knowledge_point_name": "勾股定理",
+          "exam_point_id": "EP.GEOM.HAND_IN_HAND",
+          "exam_point_name": "等腰直角数量收尾",
+          "pedagogical_model": "共顶点等腰直角三角形旋转手拉手全等模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由全等与互余 8 字导角证得夹角为 90°",
+            "两直角边相等故斜边与直角边满足 √2 倍关系"
+          ],
+          "common_misconceptions": [
+            "漏证 90° 夹角直接写 √2 倍关系"
+          ],
+          "thinking_method": "结论出现 √2 时，本质是证出一个隐蔽等腰直角三角形。",
+          "cas_expression": "Eq(hyp, sqrt(2)*leg)",
+          "trigger_cue": {
+            "cue_type": "ISO_RIGHT_RATIO_CONCLUDE",
+            "visual_anchors": [
+              "1:1:√2",
+              "8字导角90°"
+            ],
+            "cue_statement": "结论出现 √2 时，本质是证出一个隐蔽等腰直角三角形。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M5_S5",
+              "bug_name": "缺90°证明",
+              "error_manifestation": "未证夹角直角直接下结论",
+              "remediation_hint": "利用 8 字形对顶角与全等对应角补全 90° 证明。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "是否严格证明了等腰直角三角形的直角？",
+            "validation_rule": "等腰直角三角形斜边等于直角边的 √2 倍"
+          }
+        }
+      ]
+    },
+    "mother_hb_p068": {
+      "question_id": "mother_hb_p068",
+      "model_name": "一线三等角全等与相似导角模型",
+      "standard_solution_latex": "在共线三等角结构中，利用平角 $180^{\\circ}$ 与三角形内角和 $180^{\\circ}$ 导角得 $\\angle 1=\\angle 3$，结合已知等角 $\\angle B=\\angle C$ 及等边/比例边证得两三角形全等或相似，从而求得目标线段长。",
+      "root_premises": [
+        "premise_line: 三点共线形成平角 180°，同侧存在三个相等的角 α",
+        "premise_sides: 已知对应边长或等腰腰长条件"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "\\angle 1 + \\alpha + \\angle 2 = 180^{\\circ}",
+          "statement_natural": "在共线顶角处写出平角三段和为 180°",
+          "action_type": "STRAIGHT_ANGLE_SUM",
+          "premises": [
+            "premise_line: 三点共线形成平角 180°，同侧存在三个相等的角 α"
+          ],
+          "theorem_justification": "平角的定义：一条直线上的相邻角之和为 180°",
+          "knowledge_point_id": "cnm_115",
+          "knowledge_point_name": "三角形的内角和",
+          "exam_point_id": "EP.GEOM.THREE_ANGLES",
+          "exam_point_name": "一线三等角平角关系",
+          "pedagogical_model": "一线三等角全等与相似导角模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "找到直线上中间角的顶点",
+            "列出 ∠1 + α + ∠2 = 180°"
+          ],
+          "common_misconceptions": [
+            "看漏中间等角位置"
+          ],
+          "thinking_method": "口诀：一条直线上排三个等角，先在中间顶点列平角方程。",
+          "cas_expression": "Eq(a1 + alpha + a2, 180)",
+          "trigger_cue": {
+            "cue_type": "STRAIGHT_ANGLE_SUM",
+            "visual_anchors": [
+              "共线平角",
+              "三个等角α"
+            ],
+            "cue_statement": "口诀：一条直线上排三个等角，先在中间顶点列平角方程。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M6_S1",
+              "bug_name": "未识别一线三等角",
+              "error_manifestation": "把图拆碎找不到相似三角形",
+              "remediation_hint": "圈出直线上 3 个相等的角即可锁定两翼三角形。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "是否已标出直线上全部三个等角？",
+            "validation_rule": "平角的定义：一条直线上的相邻角之和为 180°"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\angle 1 + \\alpha + \\angle 3 = 180^{\\circ} \\implies \\angle 2 = \\angle 3",
+          "statement_natural": "联合三角形内角和消去公共角 α 证得对应角相等",
+          "action_type": "TRIANGLE_SUM_ANGLE_CHASE",
+          "premises": [
+            "step_1"
+          ],
+          "theorem_justification": "三角形内角和定理 180° 与等量代换",
+          "knowledge_point_id": "cnm_115",
+          "knowledge_point_name": "三角形的内角和",
+          "exam_point_id": "EP.GEOM.THREE_ANGLES",
+          "exam_point_name": "双180°消元导角",
+          "pedagogical_model": "一线三等角全等与相似导角模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "在左侧三角形中 ∠1 + α + ∠3 = 180°",
+            "与平角式 ∠1 + α + ∠2 = 180° 联立消元得 ∠2 = ∠3"
+          ],
+          "common_misconceptions": [
+            "外角定理与内角和混用算错符号"
+          ],
+          "thinking_method": "两个 180° 一减，秒出两翼三角形第二组等角。",
+          "cas_expression": "Eq(a2, a3)",
+          "trigger_cue": {
+            "cue_type": "TRIANGLE_SUM_ANGLE_CHASE",
+            "visual_anchors": [
+              "内角和180°",
+              "∠2=∠3"
+            ],
+            "cue_statement": "两个 180° 一减，秒出两翼三角形第二组等角。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M6_S2",
+              "bug_name": "导角跳跃",
+              "error_manifestation": "未交代 ∠2=∠3 的推导过程",
+              "remediation_hint": "用两个 180° 等式相减，规范写出 ∠2 = ∠3。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "是否清楚写出平角与内角和两式？",
+            "validation_rule": "三角形内角和定理 180° 与等量代换"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\triangle_{\\text{左}} \\sim \\triangle_{\\text{右}} \\; (\\text{AA}) \\text{ 或 } \\cong \\; (\\text{AAS/ASA})",
+          "statement_natural": "由两组等角判定两翼三角形相似（有等边时全等）",
+          "action_type": "AA_SIMILARITY_OR_AAS",
+          "premises": [
+            "premise_line: 三点共线形成平角 180°，同侧存在三个相等的角 α",
+            "step_2"
+          ],
+          "theorem_justification": "两角分别相等的两个三角形相似（含对应等边时全等）",
+          "knowledge_point_id": "cnm_271",
+          "knowledge_point_name": "相似三角形的判定",
+          "exam_point_id": "EP.GEOM.SIMILARITY",
+          "exam_point_name": "一线三等角证相似",
+          "pedagogical_model": "一线三等角全等与相似导角模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "已有两组对应角：α=α 且 ∠2=∠3",
+            "两角相等立得相似；若对应边相等则升级全等"
+          ],
+          "common_misconceptions": [
+            "相似顶点对应顺序写错导致比例式全错"
+          ],
+          "thinking_method": "按“等角α—∠2/∠3—第三角”对齐顶点顺序。",
+          "cas_expression": "True",
+          "trigger_cue": {
+            "cue_type": "AA_SIMILARITY_OR_AAS",
+            "visual_anchors": [
+              "AA相似",
+              "对应顶点对齐"
+            ],
+            "cue_statement": "按“等角α—∠2/∠3—第三角”对齐顶点顺序。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M6_S3",
+              "bug_name": "对应顺序错位",
+              "error_manifestation": "把相似比分子分母写错位",
+              "remediation_hint": "先列三组等角对应表，再按表写比例式。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "相似三角形三个顶点是否按等角严格对应？",
+            "validation_rule": "两角分别相等的两个三角形相似（含对应等边时全等）"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "\\frac{a_1}{b_2} = \\frac{b_1}{a_2}",
+          "statement_natural": "列出对应边成比例方程代入已知线段",
+          "action_type": "PROPORTION_EQUATION",
+          "premises": [
+            "premise_sides: 已知对应边长或等腰腰长条件",
+            "step_3"
+          ],
+          "theorem_justification": "相似三角形对应边成比例",
+          "knowledge_point_id": "cnm_272",
+          "knowledge_point_name": "相似三角形的性质",
+          "exam_point_id": "EP.GEOM.SIMILARITY",
+          "exam_point_name": "相似比列方程",
+          "pedagogical_model": "一线三等角全等与相似导角模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "从相似式直接读出对应边比值相等",
+            "代入已知线段长化为关于未知线段的一元方程"
+          ],
+          "common_misconceptions": [
+            "交叉相乘时弄混左右两三角形的边"
+          ],
+          "thinking_method": "分子全放左三角形的边，分母全放右三角形的对应边。",
+          "cas_expression": "Eq(a1 * a2, b1 * b2)",
+          "trigger_cue": {
+            "cue_type": "PROPORTION_EQUATION",
+            "visual_anchors": [
+              "对应边成比例",
+              "乘积式"
+            ],
+            "cue_statement": "分子全放左三角形的边，分母全放右三角形的对应边。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M6_S4",
+              "bug_name": "分子分母混放",
+              "error_manifestation": "同一分式里混入两个三角形边",
+              "remediation_hint": "检查两个比值的分子是否同属左三角形。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "比例式两侧分子是否来自同一三角形？",
+            "validation_rule": "相似三角形对应边成比例"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\text{解方程并检验线段正值与在线段上的范围限制}",
+          "statement_natural": "解得目标线段长并检验多解合理性",
+          "action_type": "VERIFY_GEOM_ROOT",
+          "premises": [
+            "step_4"
+          ],
+          "theorem_justification": "几何线段长度为正且不超过所在母线段长",
+          "knowledge_point_id": "cnm_272",
+          "knowledge_point_name": "相似三角形的性质",
+          "exam_point_id": "EP.GEOM.SIMILARITY",
+          "exam_point_name": "几何解检验收尾",
+          "pedagogical_model": "一线三等角全等与相似导角模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "解比例方程或一元二次方程求出未知量",
+            "检验解为正数且满足动点在线段/射线上的位置要求"
+          ],
+          "common_misconceptions": [
+            "动点题出现两个正解时误舍或漏讨论"
+          ],
+          "thinking_method": "若方程有双正根，逐一核对是否落在线段范围内。",
+          "cas_expression": "x > 0",
+          "trigger_cue": {
+            "cue_type": "VERIFY_GEOM_ROOT",
+            "visual_anchors": [
+              "正值检验",
+              "范围核对"
+            ],
+            "cue_statement": "若方程有双正根，逐一核对是否落在线段范围内。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M6_S5",
+              "bug_name": "忽略增根或双解",
+              "error_manifestation": "直接舍去第二个合理解",
+              "remediation_hint": "把两个解都代回原图检验位置合法性。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "是否检验了每个解都在题设线段范围内？",
+            "validation_rule": "几何线段长度为正且不超过所在母线段长"
+          }
+        }
+      ]
+    },
+    "sliced_mc_gd_e1_1": {
+      "question_id": "sliced_mc_gd_e1_1",
+      "model_name": "瓜豆原理主动点与从动点旋转缩放轨迹模型",
+      "standard_solution_latex": "定点 $A$ 处主动点与从动点满足定夹角 $60^{\\circ}$ 与定比 $1:1$，将圆心 $O$ 绕定点 $A$ 同方向旋转 $60^{\\circ}$ 得新圆心 $O'$，由手拉手全等证 $O'C=OB=r$ 锁定从动点圆轨迹，再用“点到圆心距减半径”求最值。",
+      "root_premises": [
+        "premise_active: 主动点在定圆 ⊙O 上运动，定点 A 固定",
+        "premise_slave: 从动点由主动点绕定点 A 旋转定角（如 60°）并按定比缩放得到"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "\\text{识别定点 } A\\text{、主动点轨迹圆 } \\odot O \\text{ 与旋转定角/定比}",
+          "statement_natural": "明确瓜豆原理三要素：定点、定角、定比",
+          "action_type": "MELON_BEAN_IDENTIFY",
+          "premises": [
+            "premise_active: 主动点在定圆 ⊙O 上运动，定点 A 固定",
+            "premise_slave: 从动点由主动点绕定点 A 旋转定角（如 60°）并按定比缩放得到"
+          ],
+          "theorem_justification": "瓜豆原理：主从动点关于定点满足定角定比则轨迹形状相同",
+          "knowledge_point_id": "cnm_244",
+          "knowledge_point_name": "图形的旋转",
+          "exam_point_id": "EP.GEOM.TRAJECTORY",
+          "exam_point_name": "瓜豆三要素识别",
+          "pedagogical_model": "瓜豆原理主动点与从动点旋转缩放轨迹模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "圈定静止定点 A 与主动点运动轨迹",
+            "确认主从动点连线夹角恒定、长度比恒定"
+          ],
+          "common_misconceptions": [
+            "找错定点导致构造不出全等/相似"
+          ],
+          "thinking_method": "口诀：种瓜得瓜、种豆得豆，先找不动定点 A。",
+          "cas_expression": "Eq(ratio, k)",
+          "trigger_cue": {
+            "cue_type": "MELON_BEAN_IDENTIFY",
+            "visual_anchors": [
+              "定点A",
+              "定角定比"
+            ],
+            "cue_statement": "口诀：种瓜得瓜、种豆得豆，先找不动定点 A。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M7_S1",
+              "bug_name": "定点找错",
+              "error_manifestation": "绕动点旋转导致圆心不固定",
+              "remediation_hint": "必须绕完全静止的定点旋转圆心。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "旋转中心是否为完全静止的定点？",
+            "validation_rule": "瓜豆原理：主从动点关于定点满足定角定比则轨迹形状相同"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\text{将圆心 } O \\text{ 绕定点 } A \\text{ 同向旋转定角并按定比缩放得 } O'",
+          "statement_natural": "对主动圆圆心施行完全相同的旋转缩放变换定位从动圆心",
+          "action_type": "TRANSFORM_CENTER",
+          "premises": [
+            "step_1"
+          ],
+          "theorem_justification": "旋转与位似变换保持图形形状与比例",
+          "knowledge_point_id": "cnm_245",
+          "knowledge_point_name": "旋转的性质",
+          "exam_point_id": "EP.GEOM.TRAJECTORY",
+          "exam_point_name": "变换圆心定新圆心",
+          "pedagogical_model": "瓜豆原理主动点与从动点旋转缩放轨迹模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "连接 AO，将线段 AO 绕点 A 顺/逆时针旋转对应定角",
+            "按相同比例截取 AO' 确定静止新圆心 O'"
+          ],
+          "common_misconceptions": [
+            "旋转方向与从动点方向相反"
+          ],
+          "thinking_method": "从动点相对主动点怎么转，圆心 O' 就相对 O 怎么转。",
+          "cas_expression": "Eq(AO_prime, k * AO)",
+          "trigger_cue": {
+            "cue_type": "TRANSFORM_CENTER",
+            "visual_anchors": [
+              "旋转圆心O→O'",
+              "同向定比"
+            ],
+            "cue_statement": "从动点相对主动点怎么转，圆心 O' 就相对 O 怎么转。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M7_S2",
+              "bug_name": "旋转方向画反",
+              "error_manifestation": "把顺时针画成逆时针导致位置错",
+              "remediation_hint": "核对 A→主动点→从动点 的转向，与 A→O→O' 保持一致。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "O→O' 的转向是否与主动点→从动点一致？",
+            "validation_rule": "旋转与位似变换保持图形形状与比例"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\triangle AOB \\sim \\triangle AO'C \\implies O'C = k \\cdot OB = k \\cdot r",
+          "statement_natural": "证手拉手相似（全等）证明从动点到新圆心距离为定值",
+          "action_type": "PROVE_SLAVE_RADIUS",
+          "premises": [
+            "step_1",
+            "step_2"
+          ],
+          "theorem_justification": "两边成比例且夹角相等的两个三角形相似（定比1时SAS全等）",
+          "knowledge_point_id": "cnm_271",
+          "knowledge_point_name": "相似三角形的判定",
+          "exam_point_id": "EP.GEOM.TRAJECTORY",
+          "exam_point_name": "手拉手证定长轨迹",
+          "pedagogical_model": "瓜豆原理主动点与从动点旋转缩放轨迹模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由旋转角相等得 ∠OAB = ∠O'AC",
+            "由 AO'/AO = AC/AB = k 得 △AOB∽△AO'C",
+            "从而 O'C = k·OB = 定值，锁定从动点轨迹为 ⊙O'"
+          ],
+          "common_misconceptions": [
+            "只猜轨迹是圆但未证 O'C 为定值"
+          ],
+          "thinking_method": "解答题必须用手拉手相似/全等严格证出 O'C 为定半径。",
+          "cas_expression": "Eq(R_slave, k * r)",
+          "trigger_cue": {
+            "cue_type": "PROVE_SLAVE_RADIUS",
+            "visual_anchors": [
+              "△AOB∽△AO'C",
+              "定半径"
+            ],
+            "cue_statement": "解答题必须用手拉手相似/全等严格证出 O'C 为定半径。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M7_S3",
+              "bug_name": "缺轨迹证明",
+              "error_manifestation": "直接宣称从动点轨迹是圆",
+              "remediation_hint": "写出 △AOB∽△AO'C 推出 O'C = k·r 才算完整证明。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "是否严格证出了从动点到 O' 距离恒定？",
+            "validation_rule": "两边成比例且夹角相等的两个三角形相似（定比1时SAS全等）"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "\\text{在 } \\triangle \\text{ 中用勾股或特殊角算出定点到新圆心距离 } d",
+          "statement_natural": "计算目标参考点到新圆心 O' 的精确距离",
+          "action_type": "CALC_CENTER_DIST",
+          "premises": [
+            "step_2",
+            "step_3"
+          ],
+          "theorem_justification": "勾股定理与特殊角直角三角形计算",
+          "knowledge_point_id": "cnm_174",
+          "knowledge_point_name": "勾股定理",
+          "exam_point_id": "EP.GEOM.TRAJECTORY",
+          "exam_point_name": "计算参考点到新圆心距",
+          "pedagogical_model": "瓜豆原理主动点与从动点旋转缩放轨迹模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "连接目标定点与新圆心 O'",
+            "利用坐标系或作垂线构造直角三角形算出距离 d"
+          ],
+          "common_misconceptions": [
+            "把旧圆心 O 的距离误当新圆心 O' 的距离"
+          ],
+          "thinking_method": "此时问题已彻底转化为“定点到定圆 ⊙O' 的最值”。",
+          "cas_expression": "d >= 0",
+          "trigger_cue": {
+            "cue_type": "CALC_CENTER_DIST",
+            "visual_anchors": [
+              "新圆心距d",
+              "勾股计算"
+            ],
+            "cue_statement": "此时问题已彻底转化为“定点到定圆 ⊙O' 的最值”。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M7_S4",
+              "bug_name": "圆心混淆",
+              "error_manifestation": "仍用原点到 O 的距离算最值",
+              "remediation_hint": "确认连线端点是目标点与新圆心 O'。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "计算的是否是目标点到新圆心 O' 的距离？",
+            "validation_rule": "勾股定理与特殊角直角三角形计算"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "d_{\\min} = |d - R'|,\\; d_{\\max} = d + R'",
+          "statement_natural": "利用“一箭穿心”（三点共线）求点到圆上动点最值",
+          "action_type": "CIRCLE_EXTREMUM",
+          "premises": [
+            "step_3",
+            "step_4"
+          ],
+          "theorem_justification": "三角形三边关系与圆上点到定点最值原理",
+          "knowledge_point_id": "cnm_328",
+          "knowledge_point_name": "圆中的最值问题",
+          "exam_point_id": "EP.GEOM.TRAJECTORY",
+          "exam_point_name": "一箭穿心求圆最值",
+          "pedagogical_model": "瓜豆原理主动点与从动点旋转缩放轨迹模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "最小值在目标点、从动点、圆心 O' 共线且同侧取得：|d - R'|",
+            "最大值在异侧共线取得：d + R'"
+          ],
+          "common_misconceptions": [
+            "圆心在圆内/圆外未核对符号导致负值"
+          ],
+          "thinking_method": "口诀：定点到定圆，一箭穿心加减半径。",
+          "cas_expression": "Eq(d_min, Abs(d - R_slave))",
+          "trigger_cue": {
+            "cue_type": "CIRCLE_EXTREMUM",
+            "visual_anchors": [
+              "一箭穿心",
+              "|d-R'|"
+            ],
+            "cue_statement": "口诀：定点到定圆，一箭穿心加减半径。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M7_S5",
+              "bug_name": "加减半径搞反",
+              "error_manifestation": "求最小值误加半径",
+              "remediation_hint": "画草图确认三点共线时最短为 |d-R'|，最长为 d+R'。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "是否验证了最值点在有效轨迹弧段上？",
+            "validation_rule": "三角形三边关系与圆上点到定点最值原理"
+          }
+        }
+      ]
+    },
+    "sliced_t19_ex2_sub3": {
+      "question_id": "sliced_t19_ex2_sub3",
+      "model_name": "等腰120°中点旋转与一线三等角相似模型",
+      "standard_solution_latex": "在等腰 $\\triangle ABC$ 中由三线合一得 $AD\\perp BC$ 且 $BD=CD=2\\sqrt{3}$，设 $AF=m$ 则 $AE=4m, BE=4-4m, CF=4-m$；由外角与旋转角 $30^{\\circ}$ 导角证 $\\triangle EBD\\sim\\triangle DCF$，列比例 $\\frac{4-4m}{2\\sqrt{3}}=\\frac{2\\sqrt{3}}{4-m}$ 解得 $AF$。",
+      "root_premises": [
+        "premise_tri: △ABC 中 ∠BAC = 120°，AB = AC = 4，D 为 BC 中点",
+        "premise_rot: 射线 DE 绕 D 顺时针旋转 30° 交射线 CA 于 F，AE = 4AF"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "AD \\perp BC,\\; \\angle B = \\angle C = 30^{\\circ},\\; BD = CD = 2\\sqrt{3}",
+          "statement_natural": "利用等腰三角形三线合一求底角 30° 与半底长",
+          "action_type": "ISOSCELES_THREE_IN_ONE",
+          "premises": [
+            "premise_tri: △ABC 中 ∠BAC = 120°，AB = AC = 4，D 为 BC 中点"
+          ],
+          "theorem_justification": "等腰三角形三线合一及含 30° 角直角三角形三边比 1:√3:2",
+          "knowledge_point_id": "cnm_137",
+          "knowledge_point_name": "等腰三角形的性质",
+          "exam_point_id": "EP.GEOM.ISOSCELES",
+          "exam_point_name": "120°等腰三角形三线合一",
+          "pedagogical_model": "等腰120°中点旋转与一线三等角相似模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "AB=AC=4，∠BAC=120° ⇒ ∠B=∠C=30°",
+            "D 为中点得 AD⊥BC，AD=2，BD=CD=2√3"
+          ],
+          "common_misconceptions": [
+            "把 BD 误算成 2 而非 2√3"
+          ],
+          "thinking_method": "120° 等腰三角形三边比恒为 1:1:√3，底边 BC=4√3，半底 2√3。",
+          "cas_expression": "Eq(BD, 2*sqrt(3))",
+          "trigger_cue": {
+            "cue_type": "ISOSCELES_THREE_IN_ONE",
+            "visual_anchors": [
+              "∠BAC=120°",
+              "BD=CD=2√3"
+            ],
+            "cue_statement": "120° 等腰三角形三边比恒为 1:1:√3，底边 BC=4√3，半底 2√3。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M8_S1",
+              "bug_name": "半底计算错",
+              "error_manifestation": "把 30° 邻边误当对边算成 2",
+              "remediation_hint": "∠B=30° 所对直角边 AD=AB/2=2，邻边 BD=2√3。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "BD=CD=2√3 是否满足 AD²+BD²=AB²？",
+            "validation_rule": "等腰三角形三线合一及含 30° 角直角三角形三边比 1:√3:2"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\angle EDC = \\angle EDF + \\angle FDC = \\angle B + \\angle BED \\implies \\angle FDC = \\angle BED",
+          "statement_natural": "利用三角形外角定理与 ∠EDF=∠B=30° 完成一线三等角导角",
+          "action_type": "EXTERIOR_ANGLE_CHASE",
+          "premises": [
+            "premise_rot: 射线 DE 绕 D 顺时针旋转 30° 交射线 CA 于 F，AE = 4AF",
+            "step_1"
+          ],
+          "theorem_justification": "三角形外角等于不相邻两内角之和",
+          "knowledge_point_id": "cnm_117",
+          "knowledge_point_name": "三角形的外角",
+          "exam_point_id": "EP.GEOM.THREE_ANGLES",
+          "exam_point_name": "30°一线三等角导角",
+          "pedagogical_model": "等腰120°中点旋转与一线三等角相似模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "∠EDC 是 △EBD 的外角，故 ∠EDC = ∠B + ∠BED",
+            "又 ∠EDC = ∠EDF + ∠FDC 且 ∠EDF = ∠B = 30°",
+            "消去 30° 得 ∠FDC = ∠BED"
+          ],
+          "common_misconceptions": [
+            "看不出 ∠EDF=30° 与底角 ∠B=∠C=30° 构成一线三等角"
+          ],
+          "thinking_method": "底角 30° 配旋转角 30°，就是标准的 BC 边上一线三 30° 角！",
+          "cas_expression": "Eq(angle_FDC, angle_BED)",
+          "trigger_cue": {
+            "cue_type": "EXTERIOR_ANGLE_CHASE",
+            "visual_anchors": [
+              "∠EDF=∠B=30°",
+              "外角消元"
+            ],
+            "cue_statement": "底角 30° 配旋转角 30°，就是标准的 BC 边上一线三 30° 角！"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M8_S2",
+              "bug_name": "漏看一线三等角",
+              "error_manifestation": "强行作辅助线绕远路",
+              "remediation_hint": "圈出 B、D、C 共线上的三个 30° 角。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "是否已写出 ∠FDC = ∠BED？",
+            "validation_rule": "三角形外角等于不相邻两内角之和"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\triangle EBD \\sim \\triangle DCF \\; (\\text{AA}) \\implies BE \\cdot CF = BD \\cdot CD = 12",
+          "statement_natural": "由 AA 证相似得定积关系 BE·CF = 12",
+          "action_type": "SIMILAR_CONSTANT_PRODUCT",
+          "premises": [
+            "step_1",
+            "step_2"
+          ],
+          "theorem_justification": "两角分别相等的两个三角形相似及对应边成比例",
+          "knowledge_point_id": "cnm_271",
+          "knowledge_point_name": "相似三角形的判定",
+          "exam_point_id": "EP.GEOM.SIMILARITY",
+          "exam_point_name": "相似得两边定积",
+          "pedagogical_model": "等腰120°中点旋转与一线三等角相似模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "∠B=∠C=30° 且 ∠BED=∠FDC ⇒ △EBD∽△DCF",
+            "得 BE/CD = BD/CF ⇒ BE·CF = BD·CD = (2√3)² = 12"
+          ],
+          "common_misconceptions": [
+            "对应边写反成 BE/CF=BD/CD"
+          ],
+          "thinking_method": "一线三等角夹中点时，两翼斜边/侧边乘积恒等于半底平方！",
+          "cas_expression": "Eq(BE * CF, 12)",
+          "trigger_cue": {
+            "cue_type": "SIMILAR_CONSTANT_PRODUCT",
+            "visual_anchors": [
+              "△EBD∽△DCF",
+              "BE·CF=12"
+            ],
+            "cue_statement": "一线三等角夹中点时，两翼斜边/侧边乘积恒等于半底平方！"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M8_S3",
+              "bug_name": "乘积常数算错",
+              "error_manifestation": "把 (2√3)² 错算为 6",
+              "remediation_hint": "(2√3)² = 4 × 3 = 12。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "BE·CF 是否等于 BD²=12？",
+            "validation_rule": "两角分别相等的两个三角形相似及对应边成比例"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "\\text{设 } AF = m \\implies AE = 4m,\\; BE = |4 - 4m|,\\; CF = |4 - m|",
+          "statement_natural": "设未知数并注意射线 BA、CA 上动点的分段绝对值表达",
+          "action_type": "RAY_PARAM_CASE_SPLIT",
+          "premises": [
+            "premise_rot: 射线 DE 绕 D 顺时针旋转 30° 交射线 CA 于 F，AE = 4AF",
+            "step_3"
+          ],
+          "theorem_justification": "射线动点在线段内与延长线上的分类讨论",
+          "knowledge_point_id": "cnm_317",
+          "knowledge_point_name": "分类讨论思想",
+          "exam_point_id": "EP.ALGEBRA.CASE_SPLIT",
+          "exam_point_name": "射线动点分类列方程",
+          "pedagogical_model": "等腰120°中点旋转与一线三等角相似模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "设 AF=m (m>0)，则 AE=4m",
+            "当 E、F 在线段内时 BE=4-4m, CF=4-m；在延长线上时取相反数"
+          ],
+          "common_misconceptions": [
+            "把“射线 BA、CA”误看成“线段 BA、CA”漏掉延长线解"
+          ],
+          "thinking_method": "审题圈出“射线”二字，必须兼顾在线段上与延长线上两种情形！",
+          "cas_expression": "Eq(AE, 4*m)",
+          "trigger_cue": {
+            "cue_type": "RAY_PARAM_CASE_SPLIT",
+            "visual_anchors": [
+              "射线BA/CA",
+              "分类讨论"
+            ],
+            "cue_statement": "审题圈出“射线”二字，必须兼顾在线段上与延长线上两种情形！"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M8_S4",
+              "bug_name": "忽略射线延长线",
+              "error_manifestation": "漏解 E、F 落在延长线上的情形",
+              "remediation_hint": "分别检验 E 在 AB 上(0<m<1)与 E 在 BA 延长线上(m>1)。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "是否区分了线段内与延长线两种情况？",
+            "validation_rule": "射线动点在线段内与延长线上的分类讨论"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "(4 - 4m)(4 - m) = 12 \\implies 4m^2 - 20m + 4 = 0 \\implies m = \\frac{5 \\pm \\sqrt{21}}{2}",
+          "statement_natural": "解一元二次方程并按射线位置条件筛选有效解",
+          "action_type": "SOLVE_AND_FILTER_ROOTS",
+          "premises": [
+            "step_3",
+            "step_4"
+          ],
+          "theorem_justification": "一元二次方程求根公式与几何位置范围筛选",
+          "knowledge_point_id": "cnm_222",
+          "knowledge_point_name": "公式法解一元二次方程",
+          "exam_point_id": "EP.QUAD_EQ.FORMULA",
+          "exam_point_name": "求根公式与几何检验",
+          "pedagogical_model": "等腰120°中点旋转与一线三等角相似模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "代入 (4-4m)(4-m)=12 展开得 4m²-20m+4=0 即 m²-5m+1=0",
+            "由求根公式得 m=(5±√21)/2，检验与射线位置一致"
+          ],
+          "common_misconceptions": [
+            "展开 (4-4m)(4-m) 漏掉交叉项 -20m"
+          ],
+          "thinking_method": "检验两个根：(5-√21)/2≈0.21(均在线段内) 与 (5+√21)/2≈4.79(均在延长线上) 均满足同号乘积为正。",
+          "cas_expression": "Eq(m**2 - 5*m + 1, 0)",
+          "trigger_cue": {
+            "cue_type": "SOLVE_AND_FILTER_ROOTS",
+            "visual_anchors": [
+              "m²-5m+1=0",
+              "求根公式"
+            ],
+            "cue_statement": "检验两个根：(5-√21)/2≈0.21(均在线段内) 与 (5+√21)/2≈4.79(均在延长线上) 均满足同号乘积为正。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M8_S5",
+              "bug_name": "方程展开符号错",
+              "error_manifestation": "把 -4m-16m 错合并成 -12m",
+              "remediation_hint": "逐项展开：16 - 4m - 16m + 4m² = 12 ⇒ 4m² - 20m + 4 = 0。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "求得的两根代回 (4-4m)(4-m) 是否均等于 12？",
+            "validation_rule": "一元二次方程求根公式与几何位置范围筛选"
+          }
+        }
+      ]
+    },
+    "sliced_t29_ex3_sub3": {
+      "question_id": "sliced_t29_ex3_sub3",
+      "model_name": "90°夹45°等腰直角半角旋转截长补短模型",
+      "standard_solution_latex": "在等腰直角 $\\triangle ABC$ 中求得 $BC=4$，将 $\\triangle AEC$ 绕点 $A$ 逆时针旋转 $90^{\\circ}$ 至 $\\triangle AFB$ 使 $AC$ 与 $AB$ 重合，连接 $DF$，证 $\\triangle FAD\\cong\\triangle EAD$ 得 $DF=DE$，并在 $Rt\\triangle FBD$ 中由勾股定理 $BF^2+BD^2=DF^2$ 解得 $CE$ 及 $AE$。",
+      "root_premises": [
+        "premise_rt: △ABC 中 ∠BAC = 90°，AB = AC = 2√2",
+        "premise_half: D、E 在边 BC 上，∠DAE = 45°，BD = 1"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "BC = \\sqrt{(2\\sqrt{2})^2 + (2\\sqrt{2})^2} = 4,\\; \\angle B = \\angle C = 45^{\\circ}",
+          "statement_natural": "在等腰直角三角形中求斜边 BC 与底角 45°",
+          "action_type": "CALC_HYPOTENUSE",
+          "premises": [
+            "premise_rt: △ABC 中 ∠BAC = 90°，AB = AC = 2√2"
+          ],
+          "theorem_justification": "等腰直角三角形性质与勾股定理",
+          "knowledge_point_id": "cnm_174",
+          "knowledge_point_name": "勾股定理",
+          "exam_point_id": "EP.GEOM.PYTHAGORAS",
+          "exam_point_name": "等腰直角求斜边",
+          "pedagogical_model": "90°夹45°等腰直角半角旋转截长补短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "AB=AC=2√2 且 ∠BAC=90°",
+            "斜边 BC = √2·AB = 4，底角 ∠B=∠C=45°"
+          ],
+          "common_misconceptions": [
+            "把 2√2 的平方算错为 4"
+          ],
+          "thinking_method": "(2√2)² = 4×2 = 8，故 BC = √(8+8) = 4。",
+          "cas_expression": "Eq(BC, 4)",
+          "trigger_cue": {
+            "cue_type": "CALC_HYPOTENUSE",
+            "visual_anchors": [
+              "AB=AC=2√2",
+              "BC=4"
+            ],
+            "cue_statement": "(2√2)² = 4×2 = 8，故 BC = √(8+8) = 4。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M9_S1",
+              "bug_name": "根式平方算错",
+              "error_manifestation": "误算 (2√2)²=4",
+              "remediation_hint": "系数与根号分别平方：2² × (√2)² = 8。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "BC=4 是否满足 1:1:√2？",
+            "validation_rule": "等腰直角三角形性质与勾股定理"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\text{将 } \\triangle AEC \\text{ 绕 } A \\text{ 旋转 } 90^{\\circ} \\text{ 至 } \\triangle AFB \\implies BF = CE,\\; AF = AE,\\; \\angle FBA = 45^{\\circ}",
+          "statement_natural": "半角模型核心构造：绕顶点旋转 90° 拼合两小角",
+          "action_type": "HALF_ANGLE_ROTATION",
+          "premises": [
+            "premise_rt: △ABC 中 ∠BAC = 90°，AB = AC = 2√2",
+            "premise_half: D、E 在边 BC 上，∠DAE = 45°，BD = 1",
+            "step_1"
+          ],
+          "theorem_justification": "图形旋转的性质：旋转前后对应边相等、对应角相等",
+          "knowledge_point_id": "cnm_245",
+          "knowledge_point_name": "旋转的性质",
+          "exam_point_id": "EP.GEOM.HALF_ANGLE",
+          "exam_point_name": "90°夹45°旋转拼角",
+          "pedagogical_model": "90°夹45°等腰直角半角旋转截长补短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "因 AB=AC 且 ∠BAC=90°，把 △AEC 绕 A 旋转 90° 到 △AFB",
+            "得 BF=CE，AF=AE，∠FAB=∠EAC，∠FBA=∠C=45°"
+          ],
+          "common_misconceptions": [
+            "未想到旋转把分散的 BD、DE、CE 聚入直角三角形"
+          ],
+          "thinking_method": "见到“90°角内含45°半角+邻边相等”，必旋转外侧三角形拼出45°和90°！",
+          "cas_expression": "Eq(BF, CE) & Eq(AF, AE)",
+          "trigger_cue": {
+            "cue_type": "HALF_ANGLE_ROTATION",
+            "visual_anchors": [
+              "90°夹45°",
+              "旋转△AEC→△AFB"
+            ],
+            "cue_statement": "见到“90°角内含45°半角+邻边相等”，必旋转外侧三角形拼出45°和90°！"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M9_S2",
+              "bug_name": "辅助线不会构造",
+              "error_manifestation": "原地导角无法建立 BD、DE、CE 关系",
+              "remediation_hint": "半角模型标准口诀：邻边相等夹半角，旋转外翼拼全等。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "旋转后 ∠FBD 是否恰好为 45°+45°=90°？",
+            "validation_rule": "图形旋转的性质：旋转前后对应边相等、对应角相等"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\angle FAD = \\angle FAB + \\angle BAD = \\angle EAC + \\angle BAD = 90^{\\circ} - 45^{\\circ} = 45^{\\circ} = \\angle DAE",
+          "statement_natural": "证明拼合角 ∠FAD 等于 45° 从而与 ∠DAE 相等",
+          "action_type": "HALF_ANGLE_SUM_45",
+          "premises": [
+            "premise_half: D、E 在边 BC 上，∠DAE = 45°，BD = 1",
+            "step_2"
+          ],
+          "theorem_justification": "角的和差与等量代换",
+          "knowledge_point_id": "cnm_340",
+          "knowledge_point_name": "半角旋转模型",
+          "exam_point_id": "EP.GEOM.HALF_ANGLE",
+          "exam_point_name": "拼合45°角证等角",
+          "pedagogical_model": "90°夹45°等腰直角半角旋转截长补短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "∠BAD + ∠EAC = ∠BAC - ∠DAE = 90° - 45° = 45°",
+            "由旋转 ∠FAB = ∠EAC，故 ∠FAD = ∠FAB + ∠BAD = 45° = ∠DAE"
+          ],
+          "common_misconceptions": [
+            "漏证 ∠FAD=45° 直接写全等"
+          ],
+          "thinking_method": "必须清晰写出由 90°-45°=45° 推出 ∠FAD=∠DAE。",
+          "cas_expression": "Eq(angle_FAD, 45)",
+          "trigger_cue": {
+            "cue_type": "HALF_ANGLE_SUM_45",
+            "visual_anchors": [
+              "∠FAD=45°",
+              "半角拼合"
+            ],
+            "cue_statement": "必须清晰写出由 90°-45°=45° 推出 ∠FAD=∠DAE。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M9_S3",
+              "bug_name": "跳步证全等",
+              "error_manifestation": "未交代 ∠FAD=45° 来源",
+              "remediation_hint": "用 ∠FAB=∠EAC 代换即可得 ∠FAD=90°-45°=45°。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "是否完整写出 ∠FAD=45° 的推导？",
+            "validation_rule": "角的和差与等量代换"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "\\triangle FAD \\cong \\triangle EAD \\; (\\text{SAS}) \\implies DF = DE",
+          "statement_natural": "运用 SAS 证明拼合三角形全等得线段相等",
+          "action_type": "SAS_HALF_ANGLE_CONGRUENCE",
+          "premises": [
+            "step_2",
+            "step_3"
+          ],
+          "theorem_justification": "全等三角形判定定理 SAS 及对应边相等",
+          "knowledge_point_id": "cnm_123",
+          "knowledge_point_name": "用SAS判定三角形全等",
+          "exam_point_id": "EP.GEOM.HALF_ANGLE",
+          "exam_point_name": "半角模型SAS全等",
+          "pedagogical_model": "90°夹45°等腰直角半角旋转截长补短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "AF=AE，∠FAD=∠EAD=45°，AD=AD（公共边）",
+            "由 SAS 得 △FAD ≅ △EAD，从而 DF = DE"
+          ],
+          "common_misconceptions": [
+            "错写成 SSA 或遗漏公共边 AD"
+          ],
+          "thinking_method": "三个条件依次为：旋转等边 AF=AE、45°夹角、公共边 AD。",
+          "cas_expression": "Eq(DF, DE)",
+          "trigger_cue": {
+            "cue_type": "SAS_HALF_ANGLE_CONGRUENCE",
+            "visual_anchors": [
+              "SAS全等",
+              "DF=DE"
+            ],
+            "cue_statement": "三个条件依次为：旋转等边 AF=AE、45°夹角、公共边 AD。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M9_S4",
+              "bug_name": "缺少公共边说明",
+              "error_manifestation": "只列两条条件就写全等",
+              "remediation_hint": "显式写出公共边 AD=AD 构成严格 SAS。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "全等条件是否严格满足两边及其夹角？",
+            "validation_rule": "全等三角形判定定理 SAS 及对应边相等"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\angle FBD = 90^{\\circ} \\implies BD^2 + CE^2 = DE^2 \\implies 1^2 + x^2 = (3 - x)^2 \\implies x = \\frac{4}{3}",
+          "statement_natural": "在 Rt△FBD 中建立半角勾股经典关系 BD²+CE²=DE² 并求目标线段",
+          "action_type": "HALF_ANGLE_PYTHAGORAS_SOLVE",
+          "premises": [
+            "step_1",
+            "step_2",
+            "step_4"
+          ],
+          "theorem_justification": "勾股定理与一元一次方程求解",
+          "knowledge_point_id": "cnm_174",
+          "knowledge_point_name": "勾股定理",
+          "exam_point_id": "EP.GEOM.HALF_ANGLE",
+          "exam_point_name": "BD²+CE²=DE²方程求解",
+          "pedagogical_model": "90°夹45°等腰直角半角旋转截长补短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "∠FBD = ∠FBA + ∠ABC = 45°+45° = 90°",
+            "设 CE = BF = x，由 BC=4, BD=1 得 DE = DF = 3-x",
+            "由 1² + x² = (3-x)² 解得 6x = 8 ⇒ x = 4/3，进而由 Rt△ 可算 AE"
+          ],
+          "common_misconceptions": [
+            "把 DE 错写成 4-x 忘记减去 BD=1"
+          ],
+          "thinking_method": "记住等腰直角斜边半角黄金结论：BD² + CE² = DE²。",
+          "cas_expression": "Eq(1**2 + x**2, (3 - x)**2)",
+          "trigger_cue": {
+            "cue_type": "HALF_ANGLE_PYTHAGORAS_SOLVE",
+            "visual_anchors": [
+              "BD²+CE²=DE²",
+              "x=4/3"
+            ],
+            "cue_statement": "记住等腰直角斜边半角黄金结论：BD² + CE² = DE²。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M9_S5",
+              "bug_name": "线段总长漏减BD",
+              "error_manifestation": "把 DE 误表为 4-x",
+              "remediation_hint": "BC=4 由 BD+DE+CE=1+DE+x=4 组成，故 DE=3-x。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "代入 x=4/3 检验 1²+(4/3)²=(5/3)² 是否成立？",
+            "validation_rule": "勾股定理与一元一次方程求解"
+          }
+        }
+      ]
+    },
+    "sliced_t09_ex18_sub3": {
+      "question_id": "sliced_t09_ex18_sub3",
+      "model_name": "一次函数单调性与整数方案最值模型",
+      "standard_solution_latex": "设住三人间人数为 $x$，建立总费用一次函数 $y=-50x+7500$；由 $k=-50<0$ 知 $y$ 随 $x$ 增大而减小，结合人数整除约束 $3\\mid x$ 且 $2\\mid(50-x)$ 得 $x_{\\max}=48$，求得最低费用 $5100$ 元（16 间三人间、1 间双人间）。",
+      "root_premises": [
+        "premise_cost: 总人数 50 人，三人间/双人间折后单价均为 300 元，必须住满",
+        "premise_func: 费用一次函数 y = -50x + 7500（x 为住三人间人数）"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "y = 300 \\cdot \\frac{x}{3} + 300 \\cdot \\frac{50 - x}{2} = -50x + 7500",
+          "statement_natural": "依据折后单价与房间数建立总费用关于 x 的一次函数",
+          "action_type": "LINEAR_COST_MODEL",
+          "premises": [
+            "premise_cost: 总人数 50 人，三人间/双人间折后单价均为 300 元，必须住满",
+            "premise_func: 费用一次函数 y = -50x + 7500（x 为住三人间人数）"
+          ],
+          "theorem_justification": "一次函数解析式建模与整式化简",
+          "knowledge_point_id": "cnm_209",
+          "knowledge_point_name": "一次函数的实际应用",
+          "exam_point_id": "EP.FUNC.LINEAR_APP",
+          "exam_point_name": "方案选择一次函数建模",
+          "pedagogical_model": "一次函数单调性与整数方案最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "折后每间 600×0.5 = 300 元",
+            "三人间 x/3 间，双人间 (50-x)/2 间",
+            "化简得 y = 100x + 150(50-x) = -50x + 7500"
+          ],
+          "common_misconceptions": [
+            "漏算五折优惠仍按 600 元建模"
+          ],
+          "thinking_method": "核对单价是否已乘折扣 0.5，再化简合并同类项。",
+          "cas_expression": "Eq(y, -50*x + 7500)",
+          "trigger_cue": {
+            "cue_type": "LINEAR_COST_MODEL",
+            "visual_anchors": [
+              "五折300元",
+              "y=-50x+7500"
+            ],
+            "cue_statement": "核对单价是否已乘折扣 0.5，再化简合并同类项。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M10_S1",
+              "bug_name": "漏乘折扣",
+              "error_manifestation": "直接用原价600元导致费用翻倍",
+              "remediation_hint": "审题圈画“五折优惠”，每间单价 300 元。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "x=0 时全住双人间 25×300=7500 是否吻合？",
+            "validation_rule": "一次函数解析式建模与整式化简"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "k = -50 < 0 \\implies y \\text{ 随 } x \\text{ 的增大而减小}",
+          "statement_natural": "由一次项系数 k<0 判定函数单调递减",
+          "action_type": "LINEAR_MONOTONICITY",
+          "premises": [
+            "step_1"
+          ],
+          "theorem_justification": "一次函数 y=kx+b 当 k<0 时 y 随 x 增大而减小",
+          "knowledge_point_id": "cnm_203",
+          "knowledge_point_name": "一次函数的增减性",
+          "exam_point_id": "EP.FUNC.LINEAR_MONO",
+          "exam_point_name": "k正负判定最值端点",
+          "pedagogical_model": "一次函数单调性与整数方案最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "识别解析式斜率系数 k = -50 < 0",
+            "要使费用 y 最低，必须使自变量 x 取最大允许值"
+          ],
+          "common_misconceptions": [
+            "把 k<0 误判成 x 越小费用越低"
+          ],
+          "thinking_method": "口诀：k 负递减，求最小找最大 x。",
+          "cas_expression": "k < 0",
+          "trigger_cue": {
+            "cue_type": "LINEAR_MONOTONICITY",
+            "visual_anchors": [
+              "k=-50<0",
+              "x最大则y最小"
+            ],
+            "cue_statement": "口诀：k 负递减，求最小找最大 x。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M10_S2",
+              "bug_name": "增减性方向反",
+              "error_manifestation": "取 x 最小值求最低费用",
+              "remediation_hint": "代入 x=0(y=7500) 和 x=6(y=7200) 直观核对递减趋势。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "k=-50<0 对应的最低费用是在 x 最大处吗？",
+            "validation_rule": "一次函数 y=kx+b 当 k<0 时 y 随 x 增大而减小"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\frac{x}{3} \\in \\mathbb{Z}_{\\ge 0},\\; \\frac{50 - x}{2} \\in \\mathbb{Z}_{\\ge 0} \\implies x \\text{ 为 } 6 \\text{ 的倍数且 } 0 \\le x \\le 50",
+          "statement_natural": "结合“房间必须住满”建立整数整除约束",
+          "action_type": "INTEGER_DIVISIBILITY_CONSTRAINT",
+          "premises": [
+            "premise_cost: 总人数 50 人，三人间/双人间折后单价均为 300 元，必须住满"
+          ],
+          "theorem_justification": "实际问题中房间数必须为非负整数",
+          "knowledge_point_id": "cnm_049",
+          "knowledge_point_name": "方案选择问题",
+          "exam_point_id": "EP.FUNC.LINEAR_APP",
+          "exam_point_name": "整数约束求可行域",
+          "pedagogical_model": "一次函数单调性与整数方案最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "三人间数 x/3 为整数 ⇒ 3 整除 x",
+            "双人间数 (50-x)/2 为整数 ⇒ x 为偶数",
+            "故 x 必须同时是 2 和 3 的倍数即 6 的倍数"
+          ],
+          "common_misconceptions": [
+            "忽略整除条件直接令 x=50 算出非整数房间"
+          ],
+          "thinking_method": "实际方案题最值往往卡在“整数解”约束上，不能直接代端点 50！",
+          "cas_expression": "Eq(Mod(x, 6), 0)",
+          "trigger_cue": {
+            "cue_type": "INTEGER_DIVISIBILITY_CONSTRAINT",
+            "visual_anchors": [
+              "住满整数解",
+              "x为6的倍数"
+            ],
+            "cue_statement": "实际方案题最值往往卡在“整数解”约束上，不能直接代端点 50！"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M10_S3",
+              "bug_name": "忽略整数房间约束",
+              "error_manifestation": "直接取 x=50 得 50/3 间房",
+              "remediation_hint": "同时满足 3|x 与 2|(50-x) 意味着 x 必须是 6 的倍数。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "x=48 时 48/3 与 (50-48)/2 是否均为整数？",
+            "validation_rule": "实际问题中房间数必须为非负整数"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "x_{\\max} = 48 \\implies y_{\\min} = -50 \\times 48 + 7500 = 5100",
+          "statement_natural": "取不超过 50 的最大 6 的倍数 x=48 代入求最低费用",
+          "action_type": "EVAL_OPTIMAL_POINT",
+          "premises": [
+            "step_2",
+            "step_3"
+          ],
+          "theorem_justification": "单调函数在离散可行域端点取得最值",
+          "knowledge_point_id": "cnm_209",
+          "knowledge_point_name": "一次函数的实际应用",
+          "exam_point_id": "EP.FUNC.LINEAR_APP",
+          "exam_point_name": "代入最优整数解求值",
+          "pedagogical_model": "一次函数单调性与整数方案最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "不超过 50 的最大 6 的倍数为 x = 48",
+            "代入 y = -50×48 + 7500 = -2400 + 7500 = 5100 元"
+          ],
+          "common_misconceptions": [
+            "算错 50×48=2400"
+          ],
+          "thinking_method": "检验房间费用：16×300 + 1×300 = 17×300 = 5100 元。",
+          "cas_expression": "Eq(-50*48 + 7500, 5100)",
+          "trigger_cue": {
+            "cue_type": "EVAL_OPTIMAL_POINT",
+            "visual_anchors": [
+              "x=48",
+              "y_min=5100"
+            ],
+            "cue_statement": "检验房间费用：16×300 + 1×300 = 17×300 = 5100 元。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M10_S4",
+              "bug_name": "计算错误",
+              "error_manifestation": "7500-2400 算错",
+              "remediation_hint": "用总房数 17 间 × 300 元 = 5100 元交叉验算。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "16×3 + 1×2 是否正好等于 50 人？",
+            "validation_rule": "单调函数在离散可行域端点取得最值"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "5100 < 6300 \\implies \\text{6300元非最低；最优方案：16间三人间、1间双人间，最低5100元}",
+          "statement_natural": "与题目给定 6300 元对比并完整作答最优方案",
+          "action_type": "COMPARE_AND_CONCLUDE",
+          "premises": [
+            "step_4"
+          ],
+          "theorem_justification": "方案比较与规范应用题作答",
+          "knowledge_point_id": "cnm_049",
+          "knowledge_point_name": "方案选择问题",
+          "exam_point_id": "EP.FUNC.LINEAR_APP",
+          "exam_point_name": "方案结论规范收尾",
+          "pedagogical_model": "一次函数单调性与整数方案最值模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "比较 5100 < 6300，回答“不是最低”",
+            "写出具体房间配置：三人间 16 间，双人间 1 间，最低费用 5100 元"
+          ],
+          "common_misconceptions": [
+            "只算出 5100 元漏写“是否最低”判断与具体房间数"
+          ],
+          "thinking_method": "应用题收尾三件套：是否判断 + 具体方案 + 最终费用。",
+          "cas_expression": "5100 < 6300",
+          "trigger_cue": {
+            "cue_type": "COMPARE_AND_CONCLUDE",
+            "visual_anchors": [
+              "5100<6300",
+              "16间+1间"
+            ],
+            "cue_statement": "应用题收尾三件套：是否判断 + 具体方案 + 最终费用。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M10_S5",
+              "bug_name": "答非所问漏项",
+              "error_manifestation": "只答5100元未写租房方案",
+              "remediation_hint": "回头逐字核对设问的三个子要求是否全部回应。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "是否完整回应了判断、方案和费用三项？",
+            "validation_rule": "方案比较与规范应用题作答"
+          }
+        }
+      ]
+    },
+    "mother_hb_p062": {
+      "question_id": "mother_hb_p062",
+      "model_name": "平行线导角与全等三角形共线线段转化模型",
+      "standard_solution_latex": "由 $AB\\parallel DE$ 得 $\\angle B=\\angle E$，结合 $\\angle A=\\angle D$、$AC=DF$ 由 AAS 证 $\\triangle ABC\\cong\\triangle DEF$ 得 $BC=EF$；两边同减公共线段 $FC$ 得 $BF=EC=4$，故 $BE=BF+FC+EC=4+3+4=11$。",
+      "root_premises": [
+        "premise_para: 点 B、F、C、E 共线，AB ∥ DE，AC = DF，∠A = ∠D",
+        "premise_len: BF = 4，FC = 3"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "AB \\parallel DE \\implies \\angle B = \\angle E",
+          "statement_natural": "由平行线性质转化得到对应等角",
+          "action_type": "PARALLEL_ANGLE_TRANSFER",
+          "premises": [
+            "premise_para: 点 B、F、C、E 共线，AB ∥ DE，AC = DF，∠A = ∠D"
+          ],
+          "theorem_justification": "两直线平行，内错角（或同位角）相等",
+          "knowledge_point_id": "cnm_069",
+          "knowledge_point_name": "平行线的性质",
+          "exam_point_id": "EP.GEOM.PARALLEL",
+          "exam_point_name": "平行线定等角",
+          "pedagogical_model": "平行线导角与全等三角形共线线段转化模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 AB∥DE 且 B、F、C、E 共线",
+            "直接得对应角 ∠B = ∠E"
+          ],
+          "common_misconceptions": [
+            "把平行线判定与性质逻辑写反"
+          ],
+          "thinking_method": "由已知平行推角相等，依据必为“平行线的性质”。",
+          "cas_expression": "Eq(angle_B, angle_E)",
+          "trigger_cue": {
+            "cue_type": "PARALLEL_ANGLE_TRANSFER",
+            "visual_anchors": [
+              "AB∥DE",
+              "∠B=∠E"
+            ],
+            "cue_statement": "由已知平行推角相等，依据必为“平行线的性质”。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M11_S1",
+              "bug_name": "定理因果倒置",
+              "error_manifestation": "错写成内错角相等两直线平行",
+              "remediation_hint": "已知平行推角等用性质，已知角等推平行用判定。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "是否明确引用平行线的性质？",
+            "validation_rule": "两直线平行，内错角（或同位角）相等"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\triangle ABC \\cong \\triangle DEF \\; (\\text{AAS})",
+          "statement_natural": "联合两组等角与一组对边相等用 AAS 证全等",
+          "action_type": "AAS_CONGRUENCE",
+          "premises": [
+            "premise_para: 点 B、F、C、E 共线，AB ∥ DE，AC = DF，∠A = ∠D",
+            "step_1"
+          ],
+          "theorem_justification": "全等三角形判定定理 AAS",
+          "knowledge_point_id": "cnm_124",
+          "knowledge_point_name": "用ASA或AAS判定三角形全等",
+          "exam_point_id": "EP.GEOM.CONGRUENCE",
+          "exam_point_name": "AAS证全等",
+          "pedagogical_model": "平行线导角与全等三角形共线线段转化模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "在 △ABC 与 △DEF 中：∠B=∠E，∠A=∠D，AC=DF",
+            "符合两角及其中一角对边相等（AAS），故 △ABC ≅ △DEF"
+          ],
+          "common_misconceptions": [
+            "把 AAS 误写为 ASA"
+          ],
+          "thinking_method": "AC 是 ∠B 的对边而非 ∠A、∠B 夹边，故为 AAS。",
+          "cas_expression": "True",
+          "trigger_cue": {
+            "cue_type": "AAS_CONGRUENCE",
+            "visual_anchors": [
+              "∠B=∠E,∠A=∠D,AC=DF",
+              "AAS"
+            ],
+            "cue_statement": "AC 是 ∠B 的对边而非 ∠A、∠B 夹边，故为 AAS。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M11_S2",
+              "bug_name": "AAS与ASA混淆",
+              "error_manifestation": "未区分夹边与对边",
+              "remediation_hint": "看边 AC 是否夹在 ∠A 和 ∠B 之间：否，故为 AAS。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "AC 是否是 ∠B 的对边（AAS）？",
+            "validation_rule": "全等三角形判定定理 AAS"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "BC = EF",
+          "statement_natural": "由全等三角形对应边相等提取底边等量",
+          "action_type": "CONGRUENT_CORR_SIDE",
+          "premises": [
+            "step_2"
+          ],
+          "theorem_justification": "全等三角形的对应边相等",
+          "knowledge_point_id": "cnm_121",
+          "knowledge_point_name": "全等三角形的性质",
+          "exam_point_id": "EP.GEOM.CONGRUENCE",
+          "exam_point_name": "全等性质转移线段",
+          "pedagogical_model": "平行线导角与全等三角形共线线段转化模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "由 △ABC ≅ △DEF 得对应边 BC = EF"
+          ],
+          "common_misconceptions": [
+            "找错对应边写成 BC=DE"
+          ],
+          "thinking_method": "按 △ABC ≅ △DEF 字母第 2、3 位对齐：BC ↔ EF。",
+          "cas_expression": "Eq(BC, EF)",
+          "trigger_cue": {
+            "cue_type": "CONGRUENT_CORR_SIDE",
+            "visual_anchors": [
+              "对应边",
+              "BC=EF"
+            ],
+            "cue_statement": "按 △ABC ≅ △DEF 字母第 2、3 位对齐：BC ↔ EF。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M11_S3",
+              "bug_name": "对应边错位",
+              "error_manifestation": "把 BC 对应到 DF",
+              "remediation_hint": "按全等式字母位置一一对应：B↔E, C↔F ⇒ BC=EF。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "BC 与 EF 在全等式中位置是否一致？",
+            "validation_rule": "全等三角形的对应边相等"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "BF + FC = EC + FC \\implies BF = EC = 4",
+          "statement_natural": "同减共线公共段 FC 得对称外段相等",
+          "action_type": "COMMON_SEGMENT_SUBTRACT",
+          "premises": [
+            "premise_len: BF = 4，FC = 3",
+            "step_3"
+          ],
+          "theorem_justification": "等式性质：等量同时减去公共线段 FC 仍相等",
+          "knowledge_point_id": "cnm_121",
+          "knowledge_point_name": "全等三角形的性质",
+          "exam_point_id": "EP.GEOM.SEGMENT",
+          "exam_point_name": "共线公共段加减转化",
+          "pedagogical_model": "平行线导角与全等三角形共线线段转化模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "BC = BF + FC，EF = EC + FC",
+            "由 BC = EF 两边同减 FC 得 BF = EC = 4"
+          ],
+          "common_misconceptions": [
+            "漏减公共段误把 EC 当成 BC=7"
+          ],
+          "thinking_method": "共线四点 B-F-C-E 上重叠段 FC 必用“同加同减公共段”法。",
+          "cas_expression": "Eq(EC, 4)",
+          "trigger_cue": {
+            "cue_type": "COMMON_SEGMENT_SUBTRACT",
+            "visual_anchors": [
+              "公共段FC",
+              "BF=EC=4"
+            ],
+            "cue_statement": "共线四点 B-F-C-E 上重叠段 FC 必用“同加同减公共段”法。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M11_S4",
+              "bug_name": "公共段重复计数",
+              "error_manifestation": "误算 EC=BF+FC=7",
+              "remediation_hint": "画数轴顺序标 B-F-C-E，显然 BF=BC-FC=EF-FC=EC=4。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "B、F、C、E 的共线顺序是否与减法一致？",
+            "validation_rule": "等式性质：等量同时减去公共线段 FC 仍相等"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "BE = BF + FC + EC = 4 + 3 + 4 = 11",
+          "statement_natural": "将三段不重叠共线子段相加求全长 BE",
+          "action_type": "SUM_COLLINEAR_SEGMENTS",
+          "premises": [
+            "premise_len: BF = 4，FC = 3",
+            "step_4"
+          ],
+          "theorem_justification": "共线线段和差运算法则",
+          "knowledge_point_id": "cnm_121",
+          "knowledge_point_name": "全等三角形的性质",
+          "exam_point_id": "EP.GEOM.SEGMENT",
+          "exam_point_name": "共线总长求和",
+          "pedagogical_model": "平行线导角与全等三角形共线线段转化模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "BE = BF + FC + EC",
+            "代入 BF=4, FC=3, EC=4 得 BE = 11"
+          ],
+          "common_misconceptions": [
+            "重复加上 FC 算成 7+7=14"
+          ],
+          "thinking_method": "也可验算 BE = BC + EF - FC = 7 + 7 - 3 = 11。",
+          "cas_expression": "Eq(4 + 3 + 4, 11)",
+          "trigger_cue": {
+            "cue_type": "SUM_COLLINEAR_SEGMENTS",
+            "visual_anchors": [
+              "4+3+4=11",
+              "双法验算"
+            ],
+            "cue_statement": "也可验算 BE = BC + EF - FC = 7 + 7 - 3 = 11。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M11_S5",
+              "bug_name": "重叠段多加一次",
+              "error_manifestation": "直接算 BC+EF=14 忘记减 FC",
+              "remediation_hint": "用三段不重叠拼接 BF+FC+EC=4+3+4=11 杜绝重算。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "BC+EF-FC 是否也等于 11？",
+            "validation_rule": "共线线段和差运算法则"
+          }
+        }
+      ]
+    },
+    "sliced_mc_hbg_e1_1": {
+      "question_id": "sliced_mc_hbg_e1_1",
+      "model_name": "胡不归折线加权最短路径与垂线段最短模型",
+      "standard_solution_latex": "针对 $\\frac{1}{2}PA + PB$（动点 $P$ 在 $x$ 轴上），在 $x$ 轴另一侧过定点 $A(3,0)$ 作射线 $AC$ 使 $\\angle OAC=30^{\\circ}$，过 $P$ 作 $PH\\perp AC$ 得 $PH=\\frac{1}{2}PA$；由垂线段最短知当 $B、P、H$ 共线且 $BH\\perp AC$ 时最小，进而求出 $P$ 点坐标与最小值。",
+      "root_premises": [
+        "premise_line: 直线 y = x - 3 交 x 轴于 A(3,0)，交 y 轴于 B(0,-3)",
+        "premise_obj: 动点 P 在 x 轴上，求 (1/2)PA + PB 的最小值及 P 坐标"
+      ],
+      "final_conclusion_step_id": "step_5",
+      "steps": [
+        {
+          "step_id": "step_1",
+          "step_index": 1,
+          "statement_latex": "A(3, 0),\\; B(0, -3),\\; OA = OB = 3",
+          "statement_natural": "求直线与坐标轴两交点坐标及直角边长",
+          "action_type": "AXIS_INTERCEPTS",
+          "premises": [
+            "premise_line: 直线 y = x - 3 交 x 轴于 A(3,0)，交 y 轴于 B(0,-3)"
+          ],
+          "theorem_justification": "一次函数与坐标轴交点求法（令 y=0 与 x=0）",
+          "knowledge_point_id": "cnm_202",
+          "knowledge_point_name": "一次函数的图象与性质",
+          "exam_point_id": "EP.FUNC.LINEAR_INTERCEPT",
+          "exam_point_name": "求直线截距点坐标",
+          "pedagogical_model": "胡不归折线加权最短路径与垂线段最短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "令 y=0 得 x=3 ⇒ A(3,0)；令 x=0 得 y=-3 ⇒ B(0,-3)",
+            "得 OA = OB = 3，△OAB 为等腰直角三角形"
+          ],
+          "common_misconceptions": [
+            "把 B 点纵坐标负号漏掉写成 (0,3)"
+          ],
+          "thinking_method": "求截距务必代入原式验算坐标符号。",
+          "cas_expression": "Eq(OA, 3) & Eq(OB, 3)",
+          "trigger_cue": {
+            "cue_type": "AXIS_INTERCEPTS",
+            "visual_anchors": [
+              "A(3,0)",
+              "B(0,-3)"
+            ],
+            "cue_statement": "求截距务必代入原式验算坐标符号。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M12_S1",
+              "bug_name": "截距符号漏负号",
+              "error_manifestation": "误标 B(0,3)",
+              "remediation_hint": "x=0 代入 y=x-3 得 y=-3，故 B 在 y 轴负半轴。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤1自检门禁",
+            "self_question": "A(3,0) 与 B(0,-3) 是否都在 y=x-3 上？",
+            "validation_rule": "一次函数与坐标轴交点求法（令 y=0 与 x=0）"
+          }
+        },
+        {
+          "step_id": "step_2",
+          "step_index": 2,
+          "statement_latex": "\\sin 30^{\\circ} = \\frac{1}{2} \\implies \\text{过 } A \\text{ 在 } x \\text{ 轴上方作射线 } AC \\text{ 使 } \\angle OAC = 30^{\\circ}",
+          "statement_natural": "将加权系数 k=1/2 转化为特殊角 sin30° 构造辅助射线",
+          "action_type": "HU_BU_GUI_RAY",
+          "premises": [
+            "premise_obj: 动点 P 在 x 轴上，求 (1/2)PA + PB 的最小值及 P 坐标",
+            "step_1"
+          ],
+          "theorem_justification": "锐角三角函数 sin30° = 1/2 及胡不归模型构造法",
+          "knowledge_point_id": "cnm_277",
+          "knowledge_point_name": "特殊角的三角函数值",
+          "exam_point_id": "EP.GEOM.HU_BU_GUI",
+          "exam_point_name": "系数转正弦构造射线",
+          "pedagogical_model": "胡不归折线加权最短路径与垂线段最短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "系数 1/2 满足 0 < k < 1，对应 sin30° = 1/2",
+            "因 B 在 x 轴下方，在 x 轴上方过 A 作 ∠OAC=30° 射线 AC 使 B 与 AC 分居 x 轴两侧"
+          ],
+          "common_misconceptions": [
+            "把射线 AC 画在和 B 同侧导致无法三点共线拉直"
+          ],
+          "thinking_method": "口诀：系数化正弦，射线画异侧！",
+          "cas_expression": "Eq(sin(pi/6), Rational(1, 2))",
+          "trigger_cue": {
+            "cue_type": "HU_BU_GUI_RAY",
+            "visual_anchors": [
+              "k=1/2=sin30°",
+              "异侧射线AC"
+            ],
+            "cue_statement": "口诀：系数化正弦，射线画异侧！"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M12_S2",
+              "bug_name": "射线画在同侧",
+              "error_manifestation": "把 AC 画在 x 轴下方导致折线无法拉直",
+              "remediation_hint": "检查 B 点与射线 AC 是否分居动点直线（x 轴）两侧。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤2自检门禁",
+            "self_question": "射线 AC 与点 B 是否分居 x 轴两侧？",
+            "validation_rule": "锐角三角函数 sin30° = 1/2 及胡不归模型构造法"
+          }
+        },
+        {
+          "step_id": "step_3",
+          "step_index": 3,
+          "statement_latex": "\\text{作 } PH \\perp AC \\text{ 于 } H \\implies PH = PA \\cdot \\sin 30^{\\circ} = \\frac{1}{2}PA",
+          "statement_natural": "作垂线将加权线段 (1/2)PA 等价转化为无权垂线段 PH",
+          "action_type": "WEIGHTED_TO_PERP_SEG",
+          "premises": [
+            "step_2"
+          ],
+          "theorem_justification": "直角三角形中 30° 角所对直角边等于斜边的一半",
+          "knowledge_point_id": "cnm_140",
+          "knowledge_point_name": "含30°角的直角三角形的性质",
+          "exam_point_id": "EP.GEOM.HU_BU_GUI",
+          "exam_point_name": "加权段化为垂线段",
+          "pedagogical_model": "胡不归折线加权最短路径与垂线段最短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "在 Rt△PAH 中，∠PAH = 30°",
+            "得 PH = (1/2)PA，原式转化为 PB + PH"
+          ],
+          "common_misconceptions": [
+            "误把 PA 当直角边而非斜边"
+          ],
+          "thinking_method": "垂足 H 处为直角，故 PA 恒为 Rt△PAH 斜边。",
+          "cas_expression": "Eq(PH, PA / 2)",
+          "trigger_cue": {
+            "cue_type": "WEIGHTED_TO_PERP_SEG",
+            "visual_anchors": [
+              "Rt△PAH",
+              "PH=PA/2"
+            ],
+            "cue_statement": "垂足 H 处为直角，故 PA 恒为 Rt△PAH 斜边。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M12_S3",
+              "bug_name": "斜边直角边颠倒",
+              "error_manifestation": "错写成 PA=PH/2",
+              "remediation_hint": "∠PHA=90° 对边为 PA，故 PH = PA·sin30° = PA/2。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤3自检门禁",
+            "self_question": "转化后原目标是否彻底消去了 1/2 系数？",
+            "validation_rule": "直角三角形中 30° 角所对直角边等于斜边的一半"
+          }
+        },
+        {
+          "step_id": "step_4",
+          "step_index": 4,
+          "statement_latex": "PB + PH \\ge BH_{\\perp} \\quad (B, P, H \\text{ 共线且 } BH \\perp AC)",
+          "statement_natural": "应用“垂线段最短”锁定三点共线最小位置",
+          "action_type": "PERP_SHORTEST_ALIGN",
+          "premises": [
+            "step_3"
+          ],
+          "theorem_justification": "垂线段最短公理：直线外一点到直线上各点连线中垂线段最短",
+          "knowledge_point_id": "cnm_065",
+          "knowledge_point_name": "垂线段最短",
+          "exam_point_id": "EP.GEOM.HU_BU_GUI",
+          "exam_point_name": "垂线段最短化折为直",
+          "pedagogical_model": "胡不归折线加权最短路径与垂线段最短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "过定点 B 作 BH ⊥ AC 交 x 轴于 P",
+            "此时 B、P、H 共线且 BH ⊥ AC，PB + PH 取得最小值 BH"
+          ],
+          "common_misconceptions": [
+            "未检查交点 P 是否落在线段 OA 射线有效范围内"
+          ],
+          "thinking_method": "画图核实垂线 BH 确实与 x 轴相交于合理位置 P。",
+          "cas_expression": "PB + PH >= BH",
+          "trigger_cue": {
+            "cue_type": "PERP_SHORTEST_ALIGN",
+            "visual_anchors": [
+              "B、P、H共线",
+              "垂线段最短"
+            ],
+            "cue_statement": "画图核实垂线 BH 确实与 x 轴相交于合理位置 P。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M12_S4",
+              "bug_name": "未验证P点位置",
+              "error_manifestation": "垂足方向错导致 P 落在负半轴外",
+              "remediation_hint": "因 ∠OAC=30° 且 B 在 y 轴负半轴，BH 必交 x 轴正半轴。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤4自检门禁",
+            "self_question": "当 BH⊥AC 时 P 是否在 x 轴正半轴？",
+            "validation_rule": "垂线段最短公理：直线外一点到直线上各点连线中垂线段最短"
+          }
+        },
+        {
+          "step_id": "step_5",
+          "step_index": 5,
+          "statement_latex": "\\angle OBP = 30^{\\circ} \\implies OP = OB \\cdot \\tan 30^{\\circ} = \\sqrt{3},\\; P(\\sqrt{3}, 0),\\; BH = \\frac{3 + 3\\sqrt{3}}{2}",
+          "statement_natural": "在含 30° 的直角三角形中解出动点 P 坐标与最短距离 BH",
+          "action_type": "SOLVE_MIN_AND_COORD",
+          "premises": [
+            "step_1",
+            "step_4"
+          ],
+          "theorem_justification": "解直角三角形与 30° 特殊角三角函数计算",
+          "knowledge_point_id": "cnm_278",
+          "knowledge_point_name": "解直角三角形",
+          "exam_point_id": "EP.GEOM.HU_BU_GUI",
+          "exam_point_name": "解直角三角形求坐标与最值",
+          "pedagogical_model": "胡不归折线加权最短路径与垂线段最短模型",
+          "score_weight": 1.0,
+          "sub_derivations": [
+            "在 Rt△BOP 中由互余导角得 ∠OBP = ∠OAC = 30°",
+            "OP = 3·tan30° = √3 ⇒ P(√3, 0)，BP = 2√3",
+            "AP = 3 - √3 ⇒ PH = (3-√3)/2，故最小值 BH = 2√3 + (3-√3)/2 = (3+3√3)/2"
+          ],
+          "common_misconceptions": [
+            "把 tan30° 误记为 √3 导致 OP 算成 3√3"
+          ],
+          "thinking_method": "口诀：tan30°=√3/3，且 OP < OA=3（√3 < 3 合理）。",
+          "cas_expression": "Eq(OP, sqrt(3)) & Eq(BH, (3 + 3*sqrt(3))/2)",
+          "trigger_cue": {
+            "cue_type": "SOLVE_MIN_AND_COORD",
+            "visual_anchors": [
+              "P(√3,0)",
+              "BH=(3+3√3)/2"
+            ],
+            "cue_statement": "口诀：tan30°=√3/3，且 OP < OA=3（√3 < 3 合理）。"
+          },
+          "cognitive_bugs": [
+            {
+              "bug_id": "BUG_M12_S5",
+              "bug_name": "tan30°记错",
+              "error_manifestation": "把 OP 错算成 3√3 超过 OA=3",
+              "remediation_hint": "核对 P(√3,0) 横坐标 √3≈1.732 < 3，确实落在线段 OA 内。"
+            }
+          ],
+          "metacognitive_monitor": {
+            "gate_name": "步骤5自检门禁",
+            "self_question": "最小值 (3+3√3)/2 是否严格小于 A 点特值 3√2？",
+            "validation_rule": "解直角三角形与 30° 特殊角三角函数计算"
+          }
         }
       ]
     }

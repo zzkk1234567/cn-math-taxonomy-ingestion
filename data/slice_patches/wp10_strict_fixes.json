@@ -5,6 +5,7 @@
  "patches": [
   {
    "id": "sliced_q27_step1_hand_in_hand_skeleton",
+   "requires_legacy_prompt_sha16": "02c6b8fbffc93cbf",
    "fields": [
     "prompt"
    ],
@@ -14,6 +15,7 @@
   },
   {
    "id": "sliced_q27_step3_midpoint_rotation_doubled_median",
+   "requires_legacy_prompt_sha16": "929309b667379b24",
    "fields": [
     "prompt"
    ],
@@ -23,6 +25,7 @@
   },
   {
    "id": "sliced_q27_step4_intercept_supplementary_he",
+   "requires_legacy_prompt_sha16": "57a78e9f4b0ab676",
    "fields": [
     "prompt"
    ],
@@ -30,5 +33,6 @@
     "prompt": "在四边形 $ABCD$ 中，$AB = AD, \\angle BAD = 60^\\circ, \\angle B + \\angle ADC = 180^\\circ$（对角互补）。连接 $AC$。\n(1) 探究线段 $BC, CD, AC$ 之间的数量关系，并运用“补短法”（延长 $CD$ 至 $E$ 使得 $DE = BC$，连接 $AE$）证明你的猜想；\n(2) 变式推广：若将条件“$\\angle BAD = 60^\\circ$”改为“$\\angle BAD = 90^\\circ$ 且 $AB=AD, \\angle B + \\angle ADC = 180^\\circ$”，线段 $BC, CD, AC$ 之间满足怎样的数量关系？请直接写出结论。"
    }
   }
- ]
+ ],
+ "note_fix_20261205": "补充此前缺失的 requires_legacy_prompt_sha16 字段（迁移脚本本应拒绝此文件生效但未能检测到，已用旧库原始题干重新计算核验）"
 }

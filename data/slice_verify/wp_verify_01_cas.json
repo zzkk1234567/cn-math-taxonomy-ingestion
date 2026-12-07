@@ -1,0 +1,346 @@
+{
+ "wp": "WP8b",
+ "title": "SymPy CAS 纯题干独立符号求解验算补丁（严禁偷看解答）",
+ "generated_by": "scripts/wp8b_cas_verify_slices.py",
+ "generated_at": "2026-12-07T07:24:45",
+ "summary": {
+  "cas_verified_count": 27,
+  "by_solver_family": {
+   "quadratic_discriminant": 6,
+   "quadratic_range": 3,
+   "quadratic_nature": 2,
+   "polygon_each_interior": 1,
+   "polygon_exterior_sum": 2,
+   "polygon_interior_sum": 1,
+   "scientific_notation": 5,
+   "conditional_eval": 7
+  },
+  "mismatches_count": 0
+ },
+ "verifications": [
+  {
+   "id": "sliced_10yr_p10_q25_single",
+   "requires_content_sha16_before": "fbd6b8fbafe55d28",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): ax^{2}+2x+1＝0 => a = 1 -> 唯一匹配选项 C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p10_q26_single",
+   "requires_content_sha16_before": "2d99bd3d6b5e0a64",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): x^{2}﹣4x+c＝0 => c = 4 -> 唯一匹配选项 C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p131_q6_single",
+   "requires_content_sha16_before": "2a18a867f5643fb5",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): x^{2}+2x+k＝0 => k = 1"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p146_q6_single",
+   "requires_content_sha16_before": "b2e1c674267183c6",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_range(Interval(-oo, 1)): x^{2}+2x+m＝0 -> B"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p151_q5_single",
+   "requires_content_sha16_before": "d1eeb045127be7e4",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): x^{2}+4x﹣m＝0 => m = -4 -> 唯一匹配选项 A"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p152_q7_single",
+   "requires_content_sha16_before": "24db68c532a8c159",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): x^{2}﹣4x+2m＝0 => m = 2 -> 唯一匹配选项 C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p154_q13_single",
+   "requires_content_sha16_before": "625f28d4a8cf6bab",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_range(Interval.open(-oo, 1)): x^{2}+2x+m＝0 -> A"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p156_q3_single",
+   "requires_content_sha16_before": "612efa7f6166ba09",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_nature(Δ=1): 2x^{2}﹣3x+1＝0 -> B"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p156_q4_single",
+   "requires_content_sha16_before": "e79e8f4b00635045",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): （a+1）x^{2}+（a+1）x+1＝0 => a = 3"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p157_q7_single",
+   "requires_content_sha16_before": "2a1fe6dcacf52edf",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_nature(Δ=28): 3x^{2}﹣4x﹣1＝0 -> B"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p158_q9_single",
+   "requires_content_sha16_before": "9f523aaaa597ea49",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | quadratic_range(Interval(-oo, 1)): x^{2}+2x+m＝0 -> B"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p23_q11_single",
+   "requires_content_sha16_before": "dfd54b47d85c88a2",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | polygon_each_interior(n=6, each=120°) -> C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p23_q12_single",
+   "requires_content_sha16_before": "f902fa5c42a024e8",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | polygon_exterior_sum(360°) -> C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p23_q13_single",
+   "requires_content_sha16_before": "f52fa39bf064c1ef",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | polygon_exterior_sum(360°) -> B"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p24_q14_single",
+   "requires_content_sha16_before": "d8a23da4b7e98b03",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | polygon_interior_sum(n=6, sum=720°) -> C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p2_q3_single",
+   "requires_content_sha16_before": "6593dedb9839fbc5",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(239000000) -> B"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p2_q4_single",
+   "requires_content_sha16_before": "89d598ff27a20e34",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(262883000000) -> B"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p2_q5_single",
+   "requires_content_sha16_before": "a569599c64e2c25e",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(169200000000) -> C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p3_q6_single",
+   "requires_content_sha16_before": "daa06c3c5adab8db",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(36000) -> C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p3_q7_single",
+   "requires_content_sha16_before": "0db2e596b40f3fa3",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(439000) -> C"
+    }
+   }
+  },
+  {
+   "id": "sliced_10yr_p96_q2_single",
+   "requires_content_sha16_before": "be371e905ebede86",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): x^{2}﹣x＝3 => （x+1）（x﹣1）+x（x﹣2） = 5"
+    }
+   }
+  },
+  {
+   "id": "sliced_t12_ex12_single",
+   "requires_content_sha16_before": "ec722c71978075a8",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): a+5＝2b => a^{2}﹣4ab+4b^{2}﹣5 = 20 -> 唯一匹配选项 C"
+    }
+   }
+  },
+  {
+   "id": "sliced_t12_ex14_single",
+   "requires_content_sha16_before": "8f1bd449b898711d",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): x﹣3＝2021 => （x﹣3）^{2}﹣2021（x﹣3）+1 = 1"
+    }
+   }
+  },
+  {
+   "id": "sliced_t12_ex7_single",
+   "requires_content_sha16_before": "47d2069dfac61e0d",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(solve): a^{2}＝b+2 => a^{2}﹣b^{2}﹣2b+2 = 3 -> 唯一匹配选项 D"
+    }
+   }
+  },
+  {
+   "id": "sliced_t12_ex8_single",
+   "requires_content_sha16_before": "88222e7cf1f05b8c",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): a^{2}﹣2a＝1 => 3a^{2}﹣6a﹣4 = -1 -> 唯一匹配选项 A"
+    }
+   }
+  },
+  {
+   "id": "sliced_t12_ex9_single",
+   "requires_content_sha16_before": "c84216df230863d1",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): 2x^{2}﹣3y﹣5＝0 => 6y﹣4x^{2}﹣6 = -16 -> 唯一匹配选项 D"
+    }
+   }
+  },
+  {
+   "id": "sliced_t12_m2_single",
+   "requires_content_sha16_before": "3f6b2ce43b275f84",
+   "set": {
+    "verify": {
+     "method": "cas_verified",
+     "result": "agree",
+     "at": "2026-12-07T07:24:45",
+     "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): x^{2}﹣3x﹣12＝0 => ﹣3x^{2}+9x+5 = -31 -> 唯一匹配选项 B"
+    }
+   }
+  }
+ ]
+}

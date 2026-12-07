@@ -1,0 +1,6001 @@
+{
+  "version": "1.0.0",
+  "generated_by": "scripts/wp6c_relabel_models_and_ep.py",
+  "total_mapped": 1844,
+  "ep_distribution": {
+    "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA": 266,
+    "EP.QUAD_FUNC.APPLIED_MODELING_RANGE": 224,
+    "EP.MATH.COMPREHENSIVE_CORE": 218,
+    "EP.QUAD_FUNC.SYMMETRY_INTERVAL": 206,
+    "EP.GEOM.QUAD_FOLD_MOVING": 204,
+    "EP.STATS_PROB.DATA_PROBABILITY": 176,
+    "EP.ALGEBRA.EXPR_EQUATION_INEQ": 143,
+    "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY": 105,
+    "EP.GEOM.ROTATION_PYTHAGORAS": 98,
+    "EP.LINEAR_FUNC.GRAPH_APPLICATION": 86,
+    "EP.CIRCLES.CHORD_TANGENT_ANGLE": 79,
+    "EP.FUNC.INVERSE_LINEAR_INTERSECT": 77,
+    "EP.TRIG.RIGHT_TRIANGLE_APP": 71,
+    "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM": 64,
+    "EP.GEOM.THREE_PERP_MIDLINE": 58,
+    "EP.SEQUENCE.PATTERN_INDUCTION": 46,
+    "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS": 41,
+    "EP.QUAD_EQ.DISCRIMINANT_RANGE": 37,
+    "EP.SIMILARITY.RATIO_PROPORTION": 30,
+    "EP.FUNC.GRAPH_ANALYSIS": 29,
+    "EP.GEOM.RULER_COMPASS_CONSTRUCTION": 23,
+    "EP.TRANSFORM.GRID_ROTATION_CENTRAL": 1
+  },
+  "mappings": {
+    "sliced_t01_m2_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_m4_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_m6_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex7_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex8_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex9_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex10_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex11_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex12_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex13_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex14_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex15_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex16_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex17_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex18_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex19_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex20_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex21_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex22_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex23_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex24_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex25_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex26_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t03_m2_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_m4_single": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t03_ex5_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex6_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex7_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex8_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex9_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex10_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex11_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex12_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t03_ex13_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex14_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex15_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex16_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex17_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex18_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex19_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex20_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex21_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex22_single": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t03_ex23_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t03_ex24_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t04_m2_single": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_t04_m4_single": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_t04_ex5_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t04_ex6_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex7_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex8_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex9_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t04_ex10_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t04_ex11_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex12_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t04_ex13_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex14_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex15_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex16_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex17_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex18_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t04_ex19_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t04_ex20_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex21_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t04_ex22_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t05_m2_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_t05_m4_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex5_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex6_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex7_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex8_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex9_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex10_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t05_ex11_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex12_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex13_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex14_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex15_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex16_sub1": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex16_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t05_ex16_sub3": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t06_m2_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_m4_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_m4_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_m6_sub1": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_t06_ex7_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_ex7_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_ex8_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_ex8_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_ex9_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_ex9_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_ex10_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t06_ex11_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t06_ex12_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t06_ex12_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t06_ex12_sub3": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t06_ex13_sub1": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_t06_ex13_sub2": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_t06_ex13_sub3": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_t06_ex14_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t06_ex14_sub2": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t06_ex14_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t07_m2_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_m4_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_m6_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_m6_sub2": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex7_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex8_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex10_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex11_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex11_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_t07_ex12_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex13_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex14_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex15_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex16_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex17_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex17_sub2": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t07_ex18_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t08_m2_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_m2_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_m4_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_m4_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_m4_sub3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex5_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex5_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex6_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex6_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex7_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex8_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex8_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex9_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex9_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex10_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex11_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex12_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex12_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex13_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex13_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex14_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex14_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex14_sub3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex15_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex15_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex15_sub3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t08_ex16_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t09_m2_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_m2_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_m4_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_m4_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_m4_sub3": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_m6_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_m6_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t09_ex7_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex8_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_t09_ex9_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex9_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex10_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex10_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex11_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex11_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex12_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_t09_ex12_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_t09_ex12_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_t09_ex14_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex14_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex15_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex15_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex15_sub3": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex16_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex16_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex17_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex17_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex17_sub3": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex18_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex18_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex18_sub3": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex19_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex19_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t09_ex19_sub3": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t10_m2_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t10_m7_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_t10_m9_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t10_ex10_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t10_ex10_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t10_ex10_sub3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t10_ex11_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t10_ex13_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t10_ex14_sub1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t10_ex15_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t10_ex16_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t10_ex16_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t10_ex16_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t10_ex17_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t10_ex17_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t10_ex18_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t10_ex18_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t10_ex18_sub3": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t10_ex19_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t10_ex20_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t10_ex21_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t11_m2_sub3": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_m4_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_m4_sub2": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_m6_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_m6_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t11_m6_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t11_m8_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_m8_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t11_m8_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t11_m10_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_ex11_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex11_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t11_ex11_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_ex12_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex12_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex12_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex13_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex13_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t11_ex13_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t11_ex14_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t11_ex14_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_ex14_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex15_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_ex15_sub2": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex15_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex16_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_ex16_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_ex16_sub3": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex17_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex17_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t11_ex18_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex18_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t11_ex18_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t11_ex19_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex19_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex19_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_ex20_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t11_ex20_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t12_m2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_m6_sub1": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t12_ex7_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex8_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex9_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex11_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex12_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex13_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex14_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex15_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t12_ex16_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t12_ex17_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t12_ex18_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t12_ex19_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t13_m2_single": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t13_m4_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t13_m6_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t13_ex7_single": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t13_ex8_single": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t13_ex9_single": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t13_ex10_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t13_ex11_single": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t13_ex13_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t13_ex14_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t13_ex15_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t14_m2_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_t14_m2_sub2": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_t14_ex5_sub1": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t14_ex5_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t14_ex6_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_t14_ex6_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t14_ex7_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t14_ex7_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t14_ex7_sub3": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_t15_m2_single": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t15_m4_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t15_ex5_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t15_ex6_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t15_ex7_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t15_ex8_single": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t15_ex9_single": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t15_ex10_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t15_ex11_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t15_ex12_single": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t16_m2_sub1": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_t16_m4_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t16_ex5_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t16_ex5_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t16_ex5_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t16_ex6_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t16_ex6_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t17_ex2_single": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t17_ex3_single": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t17_ex4_single": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t18_m2_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t18_m2_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_m4_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_m4_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t18_ex5_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_ex6_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_ex7_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_ex8_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_ex8_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_ex8_sub3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_ex9_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_ex9_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t18_ex10_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t18_ex11_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t18_ex11_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t18_ex11_sub3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t19_m1_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t19_ex2_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t19_ex2_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_t19_ex2_sub3": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t19_ex3_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t19_ex4_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t19_ex4_sub2": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t19_ex4_sub3": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t19_ex5_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t19_ex5_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_t19_ex5_sub3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t20_m2_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t20_m4_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t20_ex5_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t20_ex6_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_t20_ex7_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t20_ex7_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t20_ex7_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t20_ex8_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t20_ex8_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t20_ex8_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t20_ex9_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t20_ex11_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t20_ex11_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t20_ex11_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t20_ex12_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t20_ex12_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t20_ex12_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t21_m2_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t21_ex3_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t21_ex3_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t21_ex3_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t21_ex4_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t21_ex4_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t21_ex4_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t21_ex5_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t21_ex5_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t21_ex5_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex2_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex2_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t22_ex3_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex3_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex3_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t22_ex4_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex4_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex4_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t22_ex5_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t22_ex5_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex6_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t22_ex6_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t22_ex6_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t22_ex7_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex7_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t22_ex7_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t23_m2_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t23_m4_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t23_ex5_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t23_ex5_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t23_ex5_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t23_ex6_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t23_ex6_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t23_ex6_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t23_ex7_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t23_ex7_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t23_ex7_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t23_ex8_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t23_ex8_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t23_ex8_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t24_m2_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t24_ex9_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t24_ex9_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t24_ex9_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t24_ex10_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t24_ex10_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t24_ex10_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t24_ex11_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t24_ex11_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t24_ex11_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t24_ex12_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t24_ex12_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t25_m2_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t25_m4_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t25_ex5_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t25_ex5_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t25_ex5_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t25_ex6_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t25_ex6_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t25_ex7_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t25_ex7_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t25_ex7_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t26_m1_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_m1_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_ex2_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_ex2_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_ex2_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t26_ex3_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t26_ex3_sub2": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_ex3_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_ex4_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t26_ex4_sub2": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t26_ex4_sub3": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t26_ex5_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_ex5_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_ex5_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t26_ex6_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t26_ex6_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t26_ex6_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t27_m2_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t27_ex3_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t27_ex4_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t27_ex4_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t27_ex4_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t27_ex5_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t27_ex5_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t27_ex5_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t28_m2_sub1": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t28_ex7_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t28_ex8_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t28_ex8_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t28_ex8_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t28_ex9_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t28_ex9_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t28_ex9_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_t28_ex10_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t28_ex10_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t28_ex10_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t29_m2_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t29_ex3_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t29_ex3_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t29_ex3_sub3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t29_ex4_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t29_ex4_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t29_ex4_sub3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_t29_ex5_sub1": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_micro_algebra_01": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_micro_algebra_02": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_micro_algebra_03": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_micro_algebra_04": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_micro_algebra_05": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_micro_algebra_06": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_micro_algebra_07": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_micro_algebra_08": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_micro_algebra_09": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_micro_algebra_10": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_q20_step1_expand_sign_error": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_q20_step2_discriminant_identity": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_q20_step3_discriminant_complete_square": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_q20_step4_vieta_negative_roots_system": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_q27_step1_hand_in_hand_skeleton": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_q27_step2_hand_in_hand_perpendicular": [
+      "EP.GEOM.THREE_PERP_MIDLINE",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_q27_step3_midpoint_rotation_doubled_median": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_q27_step4_intercept_supplementary_he": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_q28_step1_equilateral_rotate_coords": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_q28_step2_friendly_points_boundary": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_q28_step3_hidden_circle_diameter": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_q28_step4_trajectory_coverage_critical": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p1_q1_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p1_q2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p2_q3_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p2_q4_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p2_q5_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p3_q6_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p3_q7_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p3_q8_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p4_q9_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p4_q10_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p4_q11_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p5_q12_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p5_q13_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p6_q14_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p6_q15_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p7_q16_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p7_q17_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p7_q18_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p8_q19_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p8_q20_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p9_q23_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p10_q25_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p10_q26_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p11_q27_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p11_q28_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p11_q29_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p12_q30_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p12_q30_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p12_q30_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p12_q31_single": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p13_q32_single": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p14_q33_single": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p16_q1_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p17_q2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p18_q3_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p18_q4_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p19_q5_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p19_q6_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p20_q7_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p20_q8_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p21_q9_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p21_q10_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p21_q10_sub3": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p23_q11_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p23_q12_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p23_q13_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p24_q14_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p24_q15_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p24_q16_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p25_q17_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p26_q18_sub1": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p26_q18_sub2": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p26_q18_sub3": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p26_q19_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p28_q20_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p28_q21_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p29_q23_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p29_q23_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p29_q23_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p31_q24_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p32_q25_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p32_q26_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p32_q27_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p33_q28_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p34_q1_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p34_q1_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p35_q2_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p36_q3_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p37_q4_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p38_q5_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p38_q6_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p39_q7_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p39_q8_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p40_q9_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p81_q1_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p81_q2_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p81_q3_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p81_q4_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p82_q5_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p82_q6_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p82_q7_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p82_q8_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p82_q9_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p83_q10_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p84_q1_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p84_q2_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p84_q3_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p85_q4_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p85_q5_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p85_q6_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p85_q7_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p86_q8_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p86_q9_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p86_q10_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p87_q11_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p87_q12_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p88_q1_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p88_q2_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p88_q3_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p89_q4_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p89_q5_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p89_q6_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p89_q7_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p90_q8_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p90_q9_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p90_q10_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p91_q11_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p91_q12_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p91_q13_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p92_q1_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p92_q2_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p93_q5_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p94_q6_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p96_q1_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p96_q2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p97_q3_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p98_q7_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p99_q9_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p99_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p100_q12_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p102_q1_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p102_q2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p102_q3_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p103_q4_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p104_q5_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p105_q8_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p105_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p107_q1_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p107_q2_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p107_q3_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p108_q4_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p108_q5_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p108_q6_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p108_q7_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p109_q8_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p109_q9_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p109_q10_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p110_q12_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p110_q13_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p111_q15_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p111_q16_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p112_q17_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p113_q1_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p113_q2_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p113_q3_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p114_q4_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p114_q5_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p115_q6_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p115_q7_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p115_q8_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p116_q9_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p116_q10_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p116_q11_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p117_q12_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p117_q13_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p117_q14_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p118_q15_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p118_q16_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p118_q17_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p119_q18_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p119_q19_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p119_q20_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p121_q1_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p121_q2_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p121_q3_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p122_q4_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p122_q5_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p123_q6_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p123_q7_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p123_q8_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p124_q9_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p124_q10_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p124_q11_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p125_q12_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p125_q13_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p125_q14_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p126_q15_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p126_q16_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p126_q17_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p127_q18_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p127_q19_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p127_q20_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p127_q21_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p128_q22_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p130_q5_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p131_q6_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p131_q8_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p132_q9_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p133_q10_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p135_q3_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p135_q4_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p135_q4_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p136_q5_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p136_q6_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p136_q6_sub2": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p137_q7_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p139_q1_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p139_q1_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p139_q2_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p139_q2_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p140_q3_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p141_q5_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p141_q5_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p141_q6_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p142_q7_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_10yr_p144_q1_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_10yr_p145_q3_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p145_q4_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p146_q5_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p146_q5_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p146_q6_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p147_q7_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p147_q8_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p147_q8_sub2": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_10yr_p148_q9_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p148_q10_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_10yr_p150_q2_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p150_q3_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p151_q5_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p151_q6_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p152_q7_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p152_q10_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p153_q11_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p153_q12_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p154_q13_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p155_q1_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p155_q1_sub2": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p155_q2_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p156_q3_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p156_q4_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p157_q6_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p157_q7_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p158_q8_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p158_q9_single": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "sliced_10yr_p158_q10_sub1": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "sliced_10yr_p160_q1_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p160_q1_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p161_q2_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p161_q2_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p162_q3_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p162_q3_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p163_q4_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p163_q4_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p163_q5_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p163_q5_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p164_q6_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p164_q6_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p166_q7_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p166_q7_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p166_q8_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p166_q8_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p168_q9_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p168_q9_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p169_q10_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p169_q10_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p171_q1_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p171_q1_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p171_q2_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p171_q2_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p173_q3_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p173_q3_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p175_q4_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p175_q4_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p176_q5_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p176_q5_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p177_q6_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p177_q6_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p178_q7_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p178_q7_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p179_q8_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p179_q8_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p180_q9_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p180_q9_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p182_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p183_q11_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p184_q12_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p184_q12_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p184_q13_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p184_q13_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p187_q1_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p187_q1_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p187_q2_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p187_q2_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p188_q3_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p188_q3_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p189_q4_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p189_q4_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p190_q5_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p190_q5_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p191_q6_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p191_q6_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p192_q7_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p192_q7_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p193_q8_sub1": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p193_q8_sub2": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p193_q9_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p193_q9_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p195_q10_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p195_q10_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p196_q11_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p196_q11_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p197_q12_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p197_q12_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p198_q13_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p198_q13_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p199_q14_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p199_q14_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p201_q1_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p201_q2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p202_q3_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p202_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p203_q4_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p204_q1_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p204_q1_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p206_q3_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p206_q3_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p207_q4_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p207_q4_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p208_q5_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p209_q6_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p210_q7_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p210_q7_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p211_q8_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p212_q9_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p212_q9_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p214_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p214_q11_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p216_q1_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_10yr_p216_q2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p217_q3_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p218_q4_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p218_q4_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p220_q6_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p221_q7_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p221_q7_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p223_q1_sub1": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p223_q1_sub3": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p225_q2_sub1": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p225_q2_sub2": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p228_q4_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p228_q4_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p228_q4_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p230_q5_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p230_q5_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p230_q5_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p232_q6_sub1": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p232_q6_sub2": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p232_q6_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p234_q7_sub1": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p234_q7_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p234_q7_sub3": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p236_q8_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p236_q8_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p236_q8_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p238_q9_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p238_q9_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p238_q9_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p239_q0_single": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p242_q11_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p242_q11_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p242_q11_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p244_q1_sub1": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p244_q1_sub2": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p244_q1_sub3": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p245_q2_sub1": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p245_q2_sub3": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p247_q3_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p247_q3_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p247_q3_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p249_q4_sub1": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p249_q4_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p249_q4_sub3": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p251_q5_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p251_q5_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p251_q5_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p253_q6_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p253_q6_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p253_q6_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p254_q7_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p254_q7_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p254_q7_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p256_q8_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p256_q8_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p256_q8_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p258_q9_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p258_q9_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p258_q9_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p259_q10_sub1": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p259_q10_sub2": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p259_q10_sub3": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p260_q11_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p260_q11_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p260_q11_sub3": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p261_q3_single": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p262_q3_single": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p263_q2_sub1": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p263_q2_sub2": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p263_q2_sub3": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p264_q3_single": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p265_q4_sub1": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p265_q4_sub2": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p266_q5_sub1": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p266_q5_sub2": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p269_q7_sub1": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p269_q7_sub2": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p269_q7_sub3": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p270_q8_sub1": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p270_q8_sub2": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p270_q8_sub3": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p271_q9_sub1": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p271_q9_sub2": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p271_q9_sub3": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_10yr_p273_q1_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p273_q1_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p274_q2_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p274_q2_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p275_q3_single": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p276_q4_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p276_q4_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p277_q5_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p278_q6_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p279_q7_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p279_q7_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p280_q8_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p280_q8_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p281_q9_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p282_q10_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p284_q11_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p285_q12_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p287_q1_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p288_q2_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p289_q3_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p290_q4_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p290_q4_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p292_q5_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p293_q6_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p293_q6_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p294_q7_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p295_q8_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p297_q9_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p297_q9_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p298_q10_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p299_q11_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p301_q12_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p301_q12_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p302_q13_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p302_q13_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p305_q1_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p305_q1_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p306_q2_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p308_q3_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p310_q4_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p312_q5_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p314_q6_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p316_q7_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p316_q7_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p318_q8_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p318_q8_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p319_q9_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p319_q9_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p321_q10_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p323_q11_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p325_q12_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p326_q13_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p326_q13_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p328_q14_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p328_q14_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p330_q1_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p330_q1_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p330_q1_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p332_q2_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p332_q2_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p332_q2_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p333_q3_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p333_q3_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p333_q3_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p335_q4_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p335_q4_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p335_q4_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p336_q5_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p336_q5_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p336_q5_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p337_q6_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p337_q6_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p337_q6_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p339_q7_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p339_q7_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p339_q7_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p342_q8_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p342_q8_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p342_q8_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p343_q9_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p343_q9_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p344_q10_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p344_q10_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p344_q10_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p346_q11_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p346_q11_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p346_q11_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p347_q12_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p347_q12_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p347_q12_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p349_q13_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p349_q13_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p349_q13_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p352_q1_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p352_q1_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p352_q1_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p353_q10_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p354_q2_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p354_q2_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p354_q2_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p355_q3_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p355_q3_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p355_q3_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p357_q4_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p357_q4_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p357_q4_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p359_q5_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p361_q6_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p361_q6_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p361_q6_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p362_q7_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p362_q7_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p362_q7_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p364_q8_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p364_q8_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p364_q8_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p365_q9_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p365_q9_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p365_q9_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p367_q10_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p367_q10_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p367_q11_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p367_q11_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p367_q11_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p369_q12_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p369_q12_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p369_q12_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p371_q13_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p371_q13_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p371_q13_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p374_q1_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p374_q2_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p375_q3_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p375_q4_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p376_q5_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p376_q6_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p377_q7_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p378_q8_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p378_q9_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p379_q10_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p379_q11_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p380_q12_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p381_q13_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p381_q14_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p383_q1_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p383_q2_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p384_q3_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p384_q4_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p385_q5_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p385_q6_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p385_q6_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p387_q7_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p389_q8_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p389_q8_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p391_q9_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p391_q9_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p391_q9_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p394_q10_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p394_q10_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p394_q10_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p395_q11_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p396_q12_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p396_q12_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p396_q12_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p398_q13_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p398_q13_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p399_q14_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p399_q14_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p399_q14_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p401_q15_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p401_q16_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p401_q16_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p401_q16_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p402_q17_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p403_q18_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p403_q19_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p404_q20_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p404_q21_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p405_q22_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p405_q23_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p406_q24_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p406_q25_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p407_q26_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p409_q1_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p409_q1_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p409_q1_sub3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p418_q8_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p418_q8_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p418_q8_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p419_q9_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p419_q9_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p419_q9_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p422_q1_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p422_q1_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p422_q1_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p423_q2_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p423_q2_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p423_q2_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p425_q3_single": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p426_q5_single": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p427_q6_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p427_q6_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p427_q6_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p429_q7_single": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p429_q8_single": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p430_q9_single": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p430_q10_single": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p431_q11_single": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p431_q12_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p433_q1_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p434_q2_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p434_q3_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p434_q3_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p434_q3_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p435_q4_single": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p436_q5_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p437_q6_single": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p437_q7_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p438_q8_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p439_q9_single": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p440_q10_single": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p440_q11_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p442_q1_single": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p443_q2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p443_q1_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p443_q3_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p443_q3_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p443_q3_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p444_q4_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p445_q5_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p445_q5_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p445_q5_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p446_q6_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p446_q6_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p446_q6_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p446_q7_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p448_q8_single": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p448_q9_single": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p449_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p450_q11_single": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p450_q12_sub1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p450_q12_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p450_q12_sub3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p451_q13_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p452_q14_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_10yr_p452_q14_sub2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p452_q14_sub3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_10yr_p453_q1_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p453_q1_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p453_q1_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p454_q2_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p454_q2_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p456_q3_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p456_q3_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p458_q4_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_10yr_p458_q4_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p461_q5_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p461_q5_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p461_q5_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p463_q6_sub1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p463_q6_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p465_q7_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p465_q7_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p467_q8_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p469_q9_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p469_q9_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p473_q1_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p473_q1_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p474_q2_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p474_q3_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p474_q3_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p474_q3_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p475_q4_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p475_q4_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p477_q6_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p478_q7_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p478_q7_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p478_q7_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p479_q8_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p483_q1_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p483_q2_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p484_q3_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p485_q4_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p486_q5_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p487_q6_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p488_q7_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p488_q7_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p490_q8_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p491_q9_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p492_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p492_q11_single": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p496_q1_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p496_q1_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p498_q3_single": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p499_q4_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p500_q5_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p501_q6_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p501_q6_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p501_q7_sub1": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p501_q7_sub2": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p501_q7_sub3": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_10yr_p503_q8_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p503_q8_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p504_q9_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p504_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p505_q11_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p506_q12_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p507_q13_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p511_q3_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p511_q3_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p518_q10_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p519_q11_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p519_q11_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p519_q11_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p524_q1_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p524_q1_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p525_q2_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p525_q2_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p526_q3_single": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p526_q4_single": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p527_q5_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p527_q5_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p529_q7_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p529_q7_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p531_q8_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p531_q8_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p531_q8_sub3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p532_q9_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p532_q9_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p532_q10_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p532_q10_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p535_q1_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p537_q2_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p539_q3_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p539_q4_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p539_q4_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p541_q5_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p542_q6_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p543_q7_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p545_q8_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p545_q8_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p545_q8_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p547_q9_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p548_q10_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p548_q10_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p550_q1_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p551_q2_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p551_q2_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p552_q3_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p552_q3_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p553_q4_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p553_q4_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p554_q5_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p554_q5_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p555_q6_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p555_q6_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p556_q7_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p556_q7_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p558_q8_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p558_q8_sub2": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p559_q9_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p559_q9_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p559_q9_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p561_q10_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p561_q10_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p562_q11_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p562_q11_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p562_q12_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p562_q12_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p565_q1_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p565_q1_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p565_q1_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p566_q2_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p566_q2_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p566_q2_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p567_q3_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p567_q3_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p567_q3_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p569_q4_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p569_q4_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p570_q5_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p571_q7_sub1": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p571_q7_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p571_q7_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p572_q8_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p572_q8_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p574_q9_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p575_q10_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p575_q10_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p577_q11_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p577_q11_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p577_q11_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p580_q13_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p580_q13_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p580_q13_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p582_q1_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p583_q2_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p584_q3_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p584_q3_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p584_q3_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p586_q4_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p586_q4_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p586_q4_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p587_q5_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p587_q5_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p588_q6_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p588_q6_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p590_q7_sub1": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p590_q7_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_10yr_p591_q8_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p591_q8_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p591_q8_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p592_q9_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p592_q9_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p593_q10_sub1": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p593_q10_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p594_q11_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_10yr_p594_q11_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p595_q12_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p595_q12_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p595_q12_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p596_q13_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_10yr_p596_q13_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p597_q14_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p597_q14_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_10yr_p616_q1_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p616_q1_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p618_q2_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p618_q2_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p619_q3_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p619_q3_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p621_q4_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p621_q4_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p624_q5_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p624_q5_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p626_q6_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p626_q6_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p629_q7_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p629_q7_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p631_q8_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p631_q8_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p631_q8_sub3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p632_q9_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_10yr_p632_q9_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_10yr_p635_q10_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_10yr_p635_q10_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_10yr_p637_q11_sub1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_10yr_p637_q11_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_10yr_p639_q12_sub1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p639_q12_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p642_q13_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p642_q13_sub2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_10yr_p644_q14_sub1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p644_q14_sub2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_10yr_p647_q1_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p656_q3_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p661_q4_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p661_q4_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p663_q5_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p666_q6_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p666_q6_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p666_q6_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p672_q8_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p672_q8_sub2": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_10yr_p672_q8_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p676_q10_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p676_q10_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p681_q2_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p681_q2_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p681_q2_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p686_q3_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p686_q3_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p690_q4_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p690_q4_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p693_q5_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p693_q5_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p697_q6_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p697_q6_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p697_q6_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p700_q7_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p703_q8_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p703_q8_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p706_q9_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p709_q10_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p712_q11_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p714_q12_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p714_q12_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p715_q13_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p715_q13_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p715_q13_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p719_q14_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p719_q14_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p722_q1_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p722_q1_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p724_q2_sub2": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_10yr_p724_q2_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p727_q3_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p730_q4_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p730_q4_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p733_q5_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p733_q5_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p736_q6_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p736_q6_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p738_q7_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p738_q7_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p741_q8_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_10yr_p744_q9_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p746_q10_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p746_q10_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p750_q11_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p750_q11_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p752_q12_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p752_q12_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p755_q13_sub1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p755_q13_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p755_q13_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p758_q14_sub2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_10yr_p758_q14_sub3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_t01_m27_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_m29_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex30_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex31_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex32_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex33_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex34_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex35_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex36_single": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t01_ex37_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex38_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex39_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex40_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex41_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex42_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex43_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex44_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex45_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex46_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex47_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex48_single": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t01_ex49_sub1": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "sliced_t06_m114_sub2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t06_m114_sub3": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_t07_m130_sub2": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_t11_m201_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_m201_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_m209_sub1": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_m209_sub2": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t11_m209_sub3": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t12_m223_single": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_t13_ex250_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t14_m257_sub1": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t14_m257_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_t16_m274_sub1": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t16_m274_sub2": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_t16_m274_sub3": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_t17_m279_sub2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t17_m279_sub3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_t26_m349_sub2": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_t27_m356_sub2": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t27_m356_sub3": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_t28_m361_sub3": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "mother_hb_p001": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p003": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p005": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p007": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p010": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p012": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p013": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p014": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p016": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "mother_hb_p018": [
+      "EP.SEQUENCE.PATTERN_INDUCTION"
+    ],
+    "mother_hb_p020": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p023": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p025": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p027": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p029": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p030": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p032": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p034": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p036": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p038": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p039": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p041": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p043": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p045": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p047": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p050": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p052": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p054": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p057": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p058": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p060": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p062": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p064": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p066": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "mother_hb_p068": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "mother_hb_p070": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p072": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "mother_hb_p074": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p075": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p077": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p079": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p082": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p084": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p088": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p090": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p091": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p093": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p097": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p099": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p100": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p102": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p104": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p106": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p110": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p111": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p113": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p115": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p117": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p119": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p121": [
+      "EP.GEOM.THREE_PERP_MIDLINE",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "mother_hb_p122": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p124": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "mother_hb_p126": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "mother_hb_p128": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p130": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "mother_hb_p132": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "mother_hb_p135": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE"
+    ],
+    "mother_hb_p137": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p139": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS"
+    ],
+    "mother_hb_p141": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "mother_hb_p143": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "mother_hb_p145": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "mother_hb_p146": [
+      "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "mother_hb_p148": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "mother_hb_p152": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "mother_hb_p156": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "mother_hb_p159": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p161": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p163": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "mother_hb_p165": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "mother_hb_p167": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "mother_hb_p169": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "mother_hb_p171": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "mother_hb_p173": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "mother_hb_p175": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p177": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "mother_hb_p179": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p181": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "mother_hb_p183": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "mother_hb_p185": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "mother_hb_p187": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "mother_hb_p189": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "mother_hb_p191": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "mother_hb_p193": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "mother_hb_p197": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "mother_hb_p199": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "mother_hb_p201": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "mother_hb_p202": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "mother_hb_p204": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "mother_hb_p206": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "mother_hb_p208": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "mother_hb_p211": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p213": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "mother_hb_p215": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "mother_hb_p217": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "mother_hb_p221": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "mother_hb_p223": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "mother_hb_p225": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "mother_hb_p231": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "mother_hb_p234": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "mother_hb_p237": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "mother_hb_p249": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p250": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "mother_hb_p252": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_mc_gd_e1_1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_e1_2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_v1_1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_v1_2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_v1_3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_e3_1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_e3_2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_mc_gd_v3_1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_v3_2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_v3_3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_gd_z1": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_gd_z2": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_gd_z3": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_gd_z4": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_gd_z5": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_gd_z6": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_gd_z7": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_gd_z8": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_mc_hbg_e1_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_mc_hbg_e1_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_mc_hbg_v1_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_mc_hbg_e2_1": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_hbg_v2_1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_mc_hbg_e3_1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_mc_hbg_v3_1": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_mc_hbg_v3_2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_hbg_z1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_mc_hbg_z3": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_mc_hbg_z4": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_mc_hbg_z5": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_mc_hbg_z6": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_mc_yy_q2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_mc_yy_q3": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_yy_q4": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_mc_yy_q6": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_yy_q7": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_mc_yy_q9": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_yy_q10": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_yy_q11": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_yy_q12": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_mc_yy_q14": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_mc_yy_q15": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_rj_11_6a_t2_e2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_6a_t2_v2_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_11_6a_t2_v2_2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_6a_t2_v2_3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_6a_t4_e4": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_6a_t4_v4_1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_6a_t4_v4_2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_6a_t4_v4_3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_12_3a_t4_e4": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_12_3a_t4_v4_1": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_12_3a_t4_v4_2": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_12_3a_t4_v4_3": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_12_3a_t5_e5": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3a_t5_v5_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3a_t5_v5_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3a_t5_v5_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3a_t6_e6": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t6_v6_1": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t6_v6_2": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t6_v6_3": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t7_e7": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t7_v7_1": [
+      "EP.GEOM.THREE_PERP_MIDLINE",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_12_3a_t7_v7_2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t7_v7_3": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t8_e8": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3a_t8_v8_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3a_t8_v8_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3a_t8_v8_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3a_t9_e9": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t9_v9_1": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t9_v9_2": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_3a_t9_v9_3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_13_10a_t8_e8": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_10a_t8_v8_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_10a_t8_v8_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_10a_t8_v8_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_10a_t10_e10": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_13_10a_t10_v10_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_10a_t10_v10_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_10a_t10_v10_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_2a_t4_e4": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_2a_t4_v4_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_2a_t4_v4_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_5a_t3_e3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_5a_t3_v3_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_5a_t3_v3_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_5a_t6_e6": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_13_5a_t6_v6_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_5a_t6_v6_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_5a_t6_v6_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_13_6a_t10_e10": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_rj_13_6a_t10_v10_1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_13_6a_t10_v10_2": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_13_6a_t10_v10_3": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_11_5b_t3_e3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_5b_t3_v3_1": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_5b_t3_v3_2": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_5b_t3_v3_3": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_5b_t4_e4": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_rj_11_5b_t4_v4_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_11_5b_t4_v4_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_11_5b_t4_v4_3": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_rj_12_3b_t4_e4": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3b_t4_v4_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3b_t4_v4_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_3b_t4_v4_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_4b_t4_e4": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_12_4b_t4_v4_1": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_12_4b_t4_v4_2": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_12_4b_t4_v4_3": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_12_4b_t5_e5": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_4b_t5_v5_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_4b_t5_v5_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_4b_t5_v5_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_12_4b_t6_e6": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_4b_t6_v6_1": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_4b_t6_v6_2": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_12_4b_t6_v6_3": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_16_2b_t14_v14_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_16_2b_t14_v14_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_16_2b_t14_v14_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_16_2b_t15_e15": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_16_2b_t15_v15_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_16_2b_t15_v15_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_16_3b_t8_e8": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_16_3b_t8_v8_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_16_3b_t8_v8_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_4a_t9_e9": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_4a_t9_v9_1": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_rj_18_4a_t9_v9_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_4a_t9_v9_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_6a_t5_e5": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_6a_t5_v5_1": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_rj_18_6a_t5_v5_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_6a_t5_v5_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_6a_t9_e9": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_6a_t9_v9_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_6a_t9_v9_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_18_6a_t9_v9_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_21_3a_t18_e18": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_21_3a_t18_v18_1": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_21_3a_t18_v18_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_21_3a_t18_v18_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_23_1a_t10_v10_1": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_rj_23_1a_t10_v10_2": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_24_1a_t9_e9": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_rj_24_1a_t9_v9_1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_rj_24_1a_t9_v9_2": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_24_1a_t9_v9_3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_24_11a_t3_q1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_rj_24_11a_t3_q2": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_rj_24_11a_t3_q3": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_rj_24_11a_t3_q4": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_24_11a_t3_q5": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_rj_24_11a_t3_q6": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_rj_24_11a_t3_q7": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_24_14a_t4_e4": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_rj_24_14a_t4_v4_1": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_rj_24_14a_t4_v4_2": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_rj_24_14a_t4_v4_3": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_rj_23_1b_t9_v9_2": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_26_1a_t5_e5": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t5_v5_1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t5_v5_2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t5_v5_3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t6_e6": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t6_v6_1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t6_v6_2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t6_v6_3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t10_e10": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t10_v10_1": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t10_v10_2": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_26_1a_t10_v10_3": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_rj_27_8a_t7_e7": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_27_8a_t7_v7_1": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_27_8a_t7_v7_2": [
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_rj_27_8a_t7_v7_3": [
+      "EP.GEOM.THREE_PERP_MIDLINE",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_rj_27_8a_t8_e8": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_27_8a_t8_v8_1": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_rj_27_8a_t8_v8_3": [
+      "EP.SIMILARITY.RATIO_PROPORTION"
+    ],
+    "sliced_bjzk_2017_q07": [
+      "EP.ALGEBRA.EXPR_EQUATION_INEQ"
+    ],
+    "sliced_bjzk_2017_q15": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2017_q16": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_bjzk_2017_q22": [
+      "EP.TRIG.RIGHT_TRIANGLE_APP"
+    ],
+    "sliced_bjzk_2017_q23": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_bjzk_2017_q24": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_bjzk_2017_q25": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_bjzk_2017_q26": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2017_q27": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2017_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjzk_2018_q08": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_bjzk_2018_q15": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2018_q22": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_bjzk_2018_q23": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_bjzk_2018_q24": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_bjzk_2018_q25": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_bjzk_2018_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2018_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjzk_2018_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjzk_2019_q07": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2019_q15": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2019_q16": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_bjzk_2019_q22": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjzk_2019_q23": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2019_q24": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_bjzk_2019_q25": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2019_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2019_q27": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_bjzk_2019_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjzk_2022_q08": [
+      "EP.FUNC.GRAPH_ANALYSIS"
+    ],
+    "sliced_bjzk_2022_q15": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2022_q16": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_bjzk_2022_q22": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_bjzk_2022_q23": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2022_q24": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_bjzk_2022_q25": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2022_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2022_q27": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_bjzk_2022_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_bjzk_2023_q15": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2023_q16": [
+      "EP.MATH.COMPREHENSIVE_CORE"
+    ],
+    "sliced_bjzk_2023_q22": [
+      "EP.LINEAR_FUNC.GRAPH_APPLICATION"
+    ],
+    "sliced_bjzk_2023_q23": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2023_q24": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_bjzk_2023_q25": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_bjzk_2023_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2023_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjzk_2023_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_bjzk_2024_q07": [
+      "EP.GEOM.RULER_COMPASS_CONSTRUCTION"
+    ],
+    "sliced_bjzk_2024_q08": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_bjzk_2024_q15": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2024_q22": [
+      "EP.FUNC.INVERSE_LINEAR_INTERSECT"
+    ],
+    "sliced_bjzk_2024_q23": [
+      "EP.STATS_PROB.DATA_PROBABILITY"
+    ],
+    "sliced_bjzk_2024_q24": [
+      "EP.CIRCLES.CHORD_TANGENT_ANGLE"
+    ],
+    "sliced_bjzk_2024_q25": [
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_bjzk_2024_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjzk_2024_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjzk_2024_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjmid_hd_qhfz_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_hd_qhfz_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_hd_qhfz_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjmid_hd_bdfz_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_hd_bdfz_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_hd_bdfz_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjmid_hd_11school_q26": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_bjmid_hd_11school_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_hd_11school_q28": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ],
+    "sliced_bjmid_hd_ssdfz_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_bjmid_hd_ssdfz_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjmid_hd_ssdfz_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjmid_hd_zgc_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_hd_zgc_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_hd_zgc_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjmid_hd_jxfx_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_hd_jxfx_q28": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjmid_hd_lgfz_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_hd_lgfz_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjmid_hd_lgfz_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.TRANSFORM.GRID_ROTATION_CENTRAL"
+    ],
+    "sliced_bjmid_xc_31_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_xc_31_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_xc_159_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_xc_159_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjmid_xc_159_q28": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_xc_35_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_xc_35_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_xc_35_q28": [
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_bjmid_xc_161_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_xc_161_q27": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_bjmid_xc_161_q28": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_dc_2_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_bjmid_dc_2_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjmid_dc_2_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.GEOM.ROTATION_PYTHAGORAS"
+    ],
+    "sliced_bjmid_dc_hw_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_dc_hw_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_dc_hw_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjmid_dc_171_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.APPLIED_MODELING_RANGE"
+    ],
+    "sliced_bjmid_dc_171_q27": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_bjmid_dc_5fz_q26": [
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA"
+    ],
+    "sliced_bjmid_dc_5fz_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_dc_5fz_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjmid_dc_js_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_dc_js_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_dc_js_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjmid_dc_wh_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_dc_wh_q27": [
+      "EP.GEOM.QUAD_FOLD_MOVING"
+    ],
+    "sliced_bjmid_dc_wh_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY"
+    ],
+    "sliced_bjmid_dc_gqm_q26": [
+      "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+      "EP.QUAD_FUNC.SYMMETRY_INTERVAL"
+    ],
+    "sliced_bjmid_dc_gqm_q27": [
+      "EP.GEOM.ROTATION_PYTHAGORAS",
+      "EP.GEOM.THREE_PERP_MIDLINE"
+    ],
+    "sliced_bjmid_dc_gqm_q28": [
+      "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+      "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM"
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+ "wp": "WP6c",
+ "title": "活跃切片 model_id 证据补充重标 (v2)（已修正为标准 apply_labels 格式，2026-12-05）",
+ "generated_by": "scripts/wp6c_relabel_models_and_ep.py",
+ "summary": {
+  "relabeled_count": 11,
+  "by_model_id": {
+   "model_quadratic_geometric_synthesis": 9,
+   "model_inverse_variation_area": 1,
+   "model_hidden_apollonius_circle": 1
+  },
+  "by_reason": {
+   "topic_domain:quad_synthesis": 9,
+   "topic_domain:inverse_area": 1,
+   "explicit:隐圆": 1
+  }
+ },
+ "labels": [
+  {
+   "id": "sliced_bjzk_2017_q25",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q26",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2017_q27",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2018_q25",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2019_q25",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2023_q25",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q22",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_inverse_variation_area",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:inverse_area"
+   }
+  },
+  {
+   "id": "sliced_bjzk_2024_q25",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_bjmid_hd_11school_q28",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  },
+  {
+   "id": "sliced_bjmid_xc_159_q27",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "explicit:隐圆"
+   }
+  },
+  {
+   "id": "sliced_bjmid_xc_35_q28",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_quadratic_geometric_synthesis",
+    "label_source": "evidence_rule"
+   },
+   "evidence": {
+    "reason": "topic_domain:quad_synthesis"
+   }
+  }
+ ],
+ "note_fix_20261205": "原文件使用 items/before_model_id/after_model_id 的非标准结构，绕过了 apply_labels() 的安全检查，无法参与标准重放流程。已改写为标准 labels/requires_model_before/set 结构，内容（11条model_id重标）保持不变。"
+}

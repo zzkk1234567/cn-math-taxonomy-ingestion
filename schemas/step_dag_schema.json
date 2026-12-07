@@ -127,6 +127,59 @@
           "cas_expression": {
             "type": "string",
             "description": "CAS 符号等价校验表达式"
+          },
+          "trigger_cue": {
+            "type": "object",
+            "description": "CIP 前端感知特征识别触发线索",
+            "properties": {
+              "cue_type": { "type": "string" },
+              "visual_anchors": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "cue_statement": { "type": "string" }
+            },
+            "additionalProperties": true
+          },
+          "representation_bridge": {
+            "type": "object",
+            "description": "认知表征转换桥梁（如代数到几何、坐标到线段长、几何到方程等）",
+            "properties": {
+              "source_domain": { "type": "string" },
+              "target_domain": { "type": "string" },
+              "bridge_rule": { "type": "string" }
+            },
+            "additionalProperties": true
+          },
+          "cognitive_bugs": {
+            "type": "array",
+            "description": "步骤级认知阻抗与心智 Bug 列表",
+            "items": {
+              "type": "object",
+              "required": [
+                "bug_id",
+                "bug_name",
+                "error_manifestation",
+                "remediation_hint"
+              ],
+              "properties": {
+                "bug_id": { "type": "string" },
+                "bug_name": { "type": "string" },
+                "error_manifestation": { "type": "string" },
+                "remediation_hint": { "type": "string" }
+              },
+              "additionalProperties": true
+            }
+          },
+          "metacognitive_monitor": {
+            "type": "object",
+            "description": "元认知监控门禁与自问纠偏规则",
+            "properties": {
+              "gate_name": { "type": "string" },
+              "self_question": { "type": "string" },
+              "validation_rule": { "type": "string" }
+            },
+            "additionalProperties": true
           }
         }
       }
