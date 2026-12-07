@@ -3,27 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>中考数学自适应三轨动态测评系统 · Hybrid Diagnostic Engine</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill%3D%22%230f6e62%22%20d%3D%22M4%2016%20L16%204%20L28%2016%20L16%2028%20Z%22%2F%3E%3C%2Fsvg%3E">
+<meta name="color-scheme" content="light dark">
+<script>
+(function () {
+  var m = document.querySelector('meta[name="color-scheme"]');
+  if (!m) return;
+  try {
+    var s = localStorage.getItem('mal-color-scheme');
+    m.content = (s === 'light' || s === 'dark') ? s : 'light dark';
+  } catch (e) { m.content = 'light dark'; }
+})();
+</script>
+<title>Math Academic Lab · 视图 04 在线自适应三轨测评室</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill%3D%22%231B4D3E%22%20d%3D%22M4%2016%20L16%204%20L28%2016%20L16%2028%20Z%22%2F%3E%3C%2Fsvg%3E">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
 <style>
 :root {
-  --primary: #0f6e62;
-  --primary-light: #e6f4f1;
-  --primary-dark: #09473f;
-  --weak-color: #e65100;
-  --weak-bg: #fff3e0;
-  --unseen-color: #0277bd;
-  --unseen-bg: #e1f5fe;
-  --maint-color: #2e7d32;
-  --maint-bg: #e8f5e9;
-  --bg-card: #ffffff;
-  --border-color: #e0e6e5;
-  --text-main: #2c3e50;
-  --text-muted: #607d8b;
-  --radius: 10px;
+  --primary: #1B4D3E;
+  --primary-light: #EAF2EE;
+  --primary-dark: #12362B;
+  --weak-color: #B45309;
+  --weak-bg: #FEF7EC;
+  --unseen-color: #1B4D3E;
+  --unseen-bg: #EAF2EE;
+  --maint-color: #15803D;
+  --maint-bg: #ECFDF3;
+  --bg-card: #FFFFFF;
+  --border-color: #DCE4DE;
+  --text-main: #111827;
+  --text-muted: #4B5563;
+  --radius: 12px;
+  color-scheme: light dark;
+  accent-color: #1B4D3E;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+  --primary: #10B981;
+  --primary-light: rgba(16, 185, 129, 0.14);
+  --primary-dark: #059669;
+  --bg-card: #141923;
+  --border-color: rgba(255, 255, 255, 0.10);
+  --text-main: #F3F4F6;
+  --text-muted: #94A3B8;
+}
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+body {
+  background-color: #F7F8F6;
+  color: var(--text-main);
+  font-family: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", system-ui, sans-serif;
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) body {
+  background-color: #0B0E14;
 }
 /* 信心评级选择条与延迟反馈开关样式 */
 .confidence-container {
@@ -899,7 +933,7 @@ body {
   line-height: 1.6;
   color: #1e293b;
   min-height: 80px;
-  white-space: pre-wrap;
+  white-space: normal;
 }
 .socratic-cas-box {
   margin-top: 10px;
@@ -919,6 +953,302 @@ body {
   font-size: 0.84rem;
   color: #92400e;
   font-weight: 600;
+}
+
+/* 几何辅助线推荐卡片与高亮徽章体系 (Geometric Model & Auxiliary Line Styles) */
+.socratic-badge-bar {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.socratic-model-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.2px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  animation: badgePopIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.socratic-model-badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
+}
+
+/* 一线三垂直模型：紫蓝渐变 */
+.badge-three-perpendiculars {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+/* 倍长中线模型：金橙渐变 */
+.badge-double-median {
+  background: linear-gradient(135deg, #d97706 0%, #ea580c 100%);
+  box-shadow: 0 4px 12px rgba(234, 88, 12, 0.3);
+}
+
+/* 通用几何模型：翡翠青蓝渐变 */
+.badge-geom-generic {
+  background: linear-gradient(135deg, #0d9488 0%, #0284c7 100%);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3);
+}
+
+.badge-tag-criterion {
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
+  padding: 1px 8px;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.badge-cas-tag {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+/* 步骤流水线中的微型几何徽章 */
+.step-badge-geom-mini {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 12px;
+  color: #ffffff;
+  margin-left: 4px;
+}
+
+/* 几何辅助线动态指南卡片 (Geometric Auxiliary Guidance Card) */
+.geom-guidance-card {
+  margin-top: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.06);
+  animation: geomCardExpand 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.geom-guidance-card.theme-three-perp {
+  border-color: #c7d2fe;
+}
+.geom-guidance-card.theme-double-median {
+  border-color: #fed7aa;
+}
+
+.geom-card-header {
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.theme-three-perp .geom-card-header {
+  background: linear-gradient(135deg, #eef2ff 0%, #f5f3ff 100%);
+  color: #3730a3;
+}
+
+.theme-double-median .geom-card-header {
+  background: linear-gradient(135deg, #fffbeb 0%, #fff7ed 100%);
+  color: #9a3412;
+}
+
+.geom-card-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.geom-card-badge {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.geom-card-body {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 辅助线作法指南 */
+.geom-action-box {
+  background: #eff6ff;
+  border-left: 4px solid #3b82f6;
+  border-radius: 0 8px 8px 0;
+  padding: 10px 14px;
+}
+
+.geom-section-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.geom-action-box .geom-section-title { color: #1e40af; }
+
+.geom-action-text {
+  font-size: 0.87rem;
+  color: #1e3a8a;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* 条件转化动机 */
+.geom-motive-box {
+  background: #f5f3ff;
+  border-left: 4px solid #8b5cf6;
+  border-radius: 0 8px 8px 0;
+  padding: 10px 14px;
+}
+
+.geom-motive-box .geom-section-title { color: #5b21b6; }
+
+.geom-motive-text {
+  font-size: 0.87rem;
+  color: #4c1d95;
+  line-height: 1.6;
+}
+
+/* 核心推演步骤 */
+.geom-steps-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.geom-steps-box .geom-section-title { color: #334155; }
+
+.geom-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.geom-step-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #1e293b;
+}
+
+.geom-step-num {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #475569;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.theme-three-perp .geom-step-num {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.theme-double-median .geom-step-num {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.geom-step-content {
+  flex: 1;
+}
+
+/* 名师口诀标语 */
+.geom-tip-banner {
+  background: #fffbeb;
+  border: 1px dashed #f59e0b;
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #92400e;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.geom-tip-icon {
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+/* 打字机光标动效 */
+.socratic-typing-cursor::after {
+  content: '▋';
+  display: inline-block;
+  color: #0f766e;
+  margin-left: 2px;
+  animation: blinkCursor 0.8s infinite;
+}
+
+@keyframes blinkCursor {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes badgePopIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes geomCardExpand {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* 作答控制区 */
@@ -1234,35 +1564,615 @@ body {
   display: inline-block;
   animation: spinSlow 1s linear infinite;
 }
+
+
+/* =========================================================================
+   全卷 13 题四维正交对照表 & 步骤切片矩阵交互区组件样式
+   ========================================================================= */
+.matrix-dashboard-panel {
+  margin-top: 28px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 16px rgba(15, 110, 98, 0.06);
+}
+.matrix-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1.5px solid #f1f5f9;
+}
+.matrix-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f766e;
+}
+.matrix-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  margin-bottom: 16px;
+}
+.matrix-filter-btn {
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #475569;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.matrix-filter-btn:hover {
+  background: #e2e8f0;
+  color: #0f766e;
+}
+.matrix-filter-btn.active {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
+  box-shadow: 0 2px 4px rgba(15, 118, 110, 0.25);
+}
+.matrix-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+.matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  text-align: left;
+}
+.matrix-table th {
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 700;
+  padding: 10px 12px;
+  border-bottom: 1.5px solid #cbd5e1;
+  white-space: nowrap;
+}
+.matrix-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  vertical-align: middle;
+}
+.matrix-table tbody tr {
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.matrix-table tbody tr:hover {
+  background: #f0fdfa;
+}
+.matrix-table tbody tr.selected-row {
+  background: #e6f4f1;
+  font-weight: 600;
+  border-left: 4px solid #0f766e;
+}
+.badge-dok {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  border-radius: 12px;
+  letter-spacing: 0.2px;
+}
+.badge-dok-1 { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+.badge-dok-2 { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
+.badge-dok-3 { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
+.badge-dok-4 { background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; }
+
+.badge-priority {
+  display: inline-block;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  border-radius: 4px;
+}
+.badge-p1 { background: #fee2e2; color: #b91c1c; }
+.badge-p2 { background: #fef3c7; color: #b45309; }
+.badge-p3 { background: #e0e7ff; color: #4338ca; }
+
+/* 步骤切片矩阵交互区 */
+.step-slice-matrix-container {
+  margin-top: 24px;
+  padding: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+.slice-matrix-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.slice-matrix-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.step-slice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+}
+.step-slice-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+.step-slice-card:hover {
+  border-color: #0f766e;
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.12);
+  transform: translateY(-2px);
+}
+.step-slice-card.active-slice {
+  border-color: #0f766e;
+  border-width: 2px;
+  background: #f0fdfa;
+}
+.slice-step-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #0f766e;
+  background: #ccfbf1;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.slice-action-type {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #64748b;
+}
+.slice-math-content {
+  margin: 10px 0;
+  font-size: 0.88rem;
+  color: #1e293b;
+  min-height: 38px;
+  overflow-x: auto;
+}
+.slice-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  color: #64748b;
+  border-top: 1px dashed #e2e8f0;
+  padding-top: 8px;
+  margin-top: 8px;
+}
+
+/* 步骤深度穿透抽屉 */
+.step-slice-detail-drawer {
+  margin-top: 18px;
+  background: #ffffff;
+  border: 1.5px solid #0f766e;
+  border-radius: 8px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 14px rgba(15, 118, 110, 0.08);
+  display: none;
+}
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 12px;
+}
+.drawer-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f766e;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.drawer-close-btn {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  color: #94a3b8;
+  cursor: pointer;
+}
+.drawer-close-btn:hover {
+  color: #1e293b;
+}
+.drawer-field-row {
+  margin-bottom: 10px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.drawer-label {
+  font-weight: 700;
+  color: #475569;
+  display: inline-block;
+  min-width: 90px;
+}
+.misconception-box {
+  background: #fef2f2;
+  border-left: 4px solid #ef4444;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-top: 8px;
+  color: #991b1b;
+  font-size: 0.82rem;
+}
+.visual-cue-box {
+  background: #f0fdf4;
+  border-left: 4px solid #22c55e;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-top: 8px;
+  color: #166534;
+  font-size: 0.82rem;
+}
+
+/* ============================================================ */
+/* 步骤分解图形高亮、原卷切片对照与动态演播看板样式             */
+/* ============================================================ */
+.step-slice-thumb-box {
+  margin: 6px 0 10px 0;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+}
+.step-slice-thumb-box svg {
+  display: block;
+  max-width: 100%;
+}
+
+.step-detail-figure-card {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+.figure-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.figure-title {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #0f766e;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.color-legend-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin-top: 10px;
+  font-size: 0.76rem;
+  color: #475569;
+}
+.color-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.color-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* 原卷切片折叠对比面板 */
+.original-crop-panel {
+  background: #f1f5f9;
+  border: 1.5px dashed #94a3b8;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  display: none;
+}
+.crop-container-inner {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 12px;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+}
+.crop-img-view {
+  max-height: 240px;
+  max-width: 100%;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* 解题关键步骤动态演播看板 */
+.step-walkthrough-player-container {
+  margin-top: 24px;
+  background: #ffffff;
+  border: 1.5px solid #0f766e;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(15, 118, 110, 0.12);
+  overflow: hidden;
+}
+.player-header {
+  background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+  color: #ffffff;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.player-title {
+  font-weight: 700;
+  font-size: 0.96rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.player-step-badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.player-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.player-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+.player-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
+.player-btn-primary {
+  background: #f59e0b;
+  border-color: #d97706;
+  color: #ffffff;
+  font-weight: 700;
+}
+.player-btn-primary:hover {
+  background: #d97706;
+}
+.player-speed-select {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+.player-speed-select option {
+  color: #1e293b;
+  background: #ffffff;
+}
+
+.player-stage-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 16px;
+  padding: 16px 20px;
+  background: #f8fafc;
+  align-items: stretch;
+}
+@media (max-width: 860px) {
+  .player-stage-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.player-stage-canvas-box {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.03);
+  min-height: 280px;
+}
+.player-stage-commentary-box {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.player-commentary-header {
+  border-bottom: 1px dashed #e2e8f0;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+}
+.player-commentary-step-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #0f766e;
+}
+.player-commentary-math {
+  background: #f0fdfa;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin: 8px 0;
+  overflow-x: auto;
+}
+.player-commentary-mindset {
+  font-size: 0.82rem;
+  color: #334155;
+  line-height: 1.5;
+  background: #fffbeb;
+  border-left: 3px solid #f59e0b;
+  padding: 6px 10px;
+  border-radius: 4px;
+  margin-top: 6px;
+}
+
+.player-timeline-box {
+  background: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+  padding: 14px 24px;
+}
+.player-timeline-track {
+  position: relative;
+  height: 6px;
+  background: #cbd5e1;
+  border-radius: 3px;
+  margin: 14px 0 8px 0;
+}
+.player-timeline-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #0f766e, #10b981);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+.player-timeline-nodes {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  top: -12px;
+}
+.player-step-dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #94a3b8;
+  color: #64748b;
+  font-weight: 700;
+  font-size: 0.78rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+}
+.player-step-dot:hover {
+  transform: scale(1.15);
+  border-color: #0f766e;
+  color: #0f766e;
+}
+.player-step-dot.active {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+  transform: scale(1.2);
+  box-shadow: 0 0 10px rgba(15, 118, 110, 0.5);
+}
+.player-step-dot.completed {
+  background: #10b981;
+  border-color: #10b981;
+  color: #ffffff;
+}
+
+/* 动态生长辅助线动画 */
+@keyframes anim-draw-growth {
+  0% { stroke-dashoffset: 120; opacity: 0; }
+  30% { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
+}
+.anim-grow-line {
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+  animation: anim-draw-growth 1.2s ease-out forwards;
+}
+
+@keyframes anim-pulse-focus {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.03); opacity: 1; }
+}
+.anim-pulse {
+  animation: anim-pulse-focus 1.8s infinite ease-in-out;
+  transform-origin: center;
+}
+
 </style>
 </head>
 <body>
 
 <header class="header-bar">
-  <a class="brand-title" href="./">
-    <svg width="24" height="24" viewBox="0 0 32 32"><path fill="#0f6e62" d="M6.6 4.8H17L27.4 15.2V25Q27.4 27.4 25.2 27.4H6.6Q4.4 27.4 4.4 25.2V7Q4.4 4.8 6.6 4.8Z"/></svg>
-    中考数学母题切片 · 自适应三轨测评
+  <a class="brand-title" href="/diagnose/adaptive.html">
+    <svg width="24" height="24" viewBox="0 0 32 32"><path fill="#1B4D3E" d="M6.6 4.8H17L27.4 15.2V25Q27.4 27.4 25.2 27.4H6.6Q4.4 27.4 4.4 25.2V7Q4.4 4.8 6.6 4.8Z"/></svg>
+    Math Academic Lab · 视图 04 在线自适应三轨测评室
   </a>
-  <div style="display: flex; align-items: center; gap: 10px;">
+  <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
     <!-- P1-2: 监护人隐私授权入口与会话一键擦除按钮 -->
     <button class="btn-erase" id="btn-erase-session" onclick="confirmEraseSession()" title="物理级擦除当前会话的所有答题流水、贝叶斯后验与本地缓存">
-      🗑️ 擦除会话数据
+      擦除会话数据
     </button>
     <button class="btn btn-outline" style="padding: 5px 10px; font-size: 0.8rem;" onclick="openPrivacyModal(false)" title="查看未成年人个人信息保护与监护人知情同意协议">
-      🔒 监护人授权
+      监护人授权
     </button>
     <!-- 行动项 3: 交错练习延迟反馈模式 Toggle -->
     <label class="toggle-switch-label" title="开启后先完成整组测评，提交后一次性展示答题报告与解锁解析">
       <input type="checkbox" id="chk-delayed-mode" onchange="toggleDelayedMode(this.checked)">
       <span class="switch-ui"></span>
-      <span class="switch-text">🔀 交错延迟反馈模式</span>
+      <span class="switch-text">交错延迟反馈模式</span>
     </label>
     <!-- Action 3: 试卷考点直出 35 分钟巩固卷快捷导航 -->
-    <button class="btn btn-outline" style="padding: 5px 10px; font-size: 0.8rem; background: #eff6ff; border-color: #93c5fd; color: #1d4ed8; font-weight: 600;" onclick="focusExamAnalyzerCard()" title="拖拽试卷分析结果（exam_points.json）直出 35 分钟巩固卷">
-      📑 考点直出卷
+    <button class="btn btn-outline" style="padding: 5px 10px; font-size: 0.8rem; background: var(--primary-light); border-color: var(--primary); color: var(--primary); font-weight: 600;" onclick="focusExamAnalyzerCard()" title="拖拽试卷分析结果（exam_points.json）直出 35 分钟巩固卷">
+      考点直出卷
     </button>
     <span class="api-badge"><span class="api-dot"></span> 混合动力引擎运行中</span>
-    <a href="./" class="btn btn-outline" style="padding: 5px 12px; font-size: 0.8rem;">返回图谱</a>
+    <button type="button" class="btn btn-outline" id="malAdaptiveThemeBtn" style="padding: 5px 12px; font-size: 0.8rem;" onclick="(function(){var k='mal-color-scheme',m=document.querySelector('meta[name=color-scheme]'),mq=window.matchMedia('(prefers-color-scheme: dark)'),sys=mq.matches?'dark':'light',cur=null;try{cur=localStorage.getItem(k)}catch(e){}var eff=(cur==='light'||cur==='dark')?cur:sys,nxt=eff==='dark'?'light':'dark';try{if(nxt===sys)localStorage.removeItem(k);else localStorage.setItem(k,nxt)}catch(e){}if(m)m.content=(nxt===sys)?'light dark':nxt;var b=document.getElementById('malAdaptiveThemeBtn');if(b)b.textContent=nxt==='dark'?'日间':'夜间';})()">主题</button>
   </div>
 </header>
 
@@ -1619,6 +2529,149 @@ body {
       </div>
     </aside>
   </div>
+
+
+  <!-- 全卷 13 题四维正交对照表 & 步骤切片矩阵交互区 -->
+  <section class="matrix-dashboard-panel" id="full-exam-matrix-panel">
+    <div class="matrix-panel-header">
+      <div class="matrix-panel-title">
+        <span>📐 全卷 13 题四维正交对照表 & 步骤切片矩阵 (StepDAG Matrix)</span>
+        <span style="font-size: 0.78rem; font-weight: 500; background: #f0fdf4; color: #166534; padding: 2px 8px; border-radius: 4px; border: 1px solid #bbf7d0;">13 题 100% 全拓扑覆盖</span>
+      </div>
+      <div style="font-size: 0.8rem; color: #64748b;">
+        点击任意行或步骤卡片穿透查看原子因果图谱与微技能打标
+      </div>
+    </div>
+
+    <!-- 筛选按钮组 -->
+    <div class="matrix-filter-bar">
+      <span style="font-size:0.8rem; font-weight:700; color:#334155; margin-right:4px;">分类检索：</span>
+      <button type="button" class="matrix-filter-btn active" data-filter="ALL" onclick="filterMatrixQuestions('ALL')">全部 13 题 (100%)</button>
+      <button type="button" class="matrix-filter-btn" data-filter="P1" onclick="filterMatrixQuestions('P1')">🔴 P1 核心攻坚 (7题)</button>
+      <button type="button" class="matrix-filter-btn" data-filter="P2" onclick="filterMatrixQuestions('P2')">🟡 P2 中度强化 (3题)</button>
+      <button type="button" class="matrix-filter-btn" data-filter="P3" onclick="filterMatrixQuestions('P3')">🔵 P3 巩固提升 (3题)</button>
+      <button type="button" class="matrix-filter-btn" data-filter="ALGEBRA" onclick="filterMatrixQuestions('ALGEBRA')">代数专题</button>
+      <button type="button" class="matrix-filter-btn" data-filter="GEOMETRY" onclick="filterMatrixQuestions('GEOMETRY')">几何与综合</button>
+      <button type="button" class="matrix-filter-btn" data-filter="DOK4" onclick="filterMatrixQuestions('DOK4')">DOK 4 拓展探究 (T27, T28)</button>
+    </div>
+
+    <!-- 四维正交对照表 -->
+    <div class="matrix-table-wrap">
+      <table class="matrix-table" id="matrix-q-table">
+        <thead>
+          <tr>
+            <th>题号</th>
+            <th>题型 / 分值</th>
+            <th>核心考点代号与名称</th>
+            <th>解题模型 (纯中文教学)</th>
+            <th>DOK 认知层级</th>
+            <th>KMSV 归因</th>
+            <th>攻坚级</th>
+            <th>操作联动</th>
+          </tr>
+        </thead>
+        <tbody id="matrix-table-body">
+          <!-- 动态渲染 13 题数据行 -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 步骤切片矩阵交互区 -->
+    <div class="step-slice-matrix-container" id="step-slice-matrix-box">
+      <div class="slice-matrix-header">
+        <div class="slice-matrix-title">
+          <span>⚡ <span id="current-slice-qid">T06</span> 步骤因果切片矩阵</span>
+          <span id="current-slice-model" style="font-size:0.82rem; font-weight:500; color:#0f766e; background:#f0fdfa; padding:2px 8px; border-radius:4px; border:1px solid #ccfbf1;">一元二次方程根的判别式求参数范围模型</span>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline" style="font-size:0.78rem; padding:4px 10px; background:#f8fafc; border-color:#cbd5e1;" id="btn-toggle-crop" onclick="toggleOriginalCropView()">
+            📷 对比原卷题目切片与手迹
+          </button>
+          <div style="font-size:0.78rem; color:#64748b;">
+            点击卡片展开原子微步推导、矢量分解图与 CAS 核验
+          </div>
+        </div>
+      </div>
+
+      <!-- 原卷真题切片与基准题图折叠对比面板 -->
+      <div class="original-crop-panel" id="original-crop-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <span style="font-weight:700; font-size:0.88rem; color:#1e293b; display:flex; align-items:center; gap:6px;">
+            📄 试卷原始题干图与朱雨辰答卷切片对照
+          </span>
+          <span id="crop-source-badge" style="font-size:0.75rem; color:#64748b; background:#e2e8f0; padding:2px 8px; border-radius:4px;">
+            题号: <span id="crop-current-qid">T06</span>
+          </span>
+        </div>
+        <div class="crop-container-inner" id="original-crop-content">
+          <!-- 动态加载 crops/ 图像或矢量题目基准图 -->
+        </div>
+      </div>
+
+      <!-- 步骤切片网格 (含每步微缩局部矢量高亮分解图) -->
+      <div class="step-slice-grid" id="step-slice-grid">
+        <!-- 动态生成 step 卡片 -->
+      </div>
+
+      <!-- 步骤深度穿透抽屉 (含高清步骤分解图与四色标注图例) -->
+      <div class="step-slice-detail-drawer" id="step-slice-detail-drawer">
+        <div class="drawer-header">
+          <div class="drawer-title">
+            <span id="drawer-step-badge">第 1 步</span>
+            <span id="drawer-step-action" style="font-size:0.8rem; color:#64748b; font-weight:normal;"></span>
+          </div>
+          <button type="button" class="drawer-close-btn" onclick="closeSliceDrawer()">×</button>
+        </div>
+        <div id="drawer-content-body">
+          <!-- 详细内容填充 -->
+        </div>
+      </div>
+
+      <!-- 🎬 解题关键步骤动态演播看板 (Interactive Dynamic Step Player) -->
+      <div class="step-walkthrough-player-container" id="step-walkthrough-player">
+        <div class="player-header">
+          <div class="player-title">
+            <span>🎬 解题关键步骤渐进式演播看板</span>
+            <span class="player-step-badge" id="player-current-step-badge">步骤 1 / 5</span>
+          </div>
+          <div class="player-controls">
+            <button type="button" class="player-btn" onclick="playerStepPrev()" title="上一步推导">⏮ 上一步</button>
+            <button type="button" class="player-btn player-btn-primary" id="player-btn-toggle" onclick="playerTogglePlay()" title="自动播放/暂停">▶ 自动演播</button>
+            <button type="button" class="player-btn" onclick="playerStepNext()" title="下一步推导">⏭ 下一步</button>
+            <button type="button" class="player-btn" onclick="playerRestart()" title="重新从第1步播放">🔄 重播</button>
+            <select class="player-speed-select" id="player-speed-select" onchange="playerChangeSpeed(this.value)" title="调节演播语速节奏">
+              <option value="2500" selected>1.0x (2.5秒/步)</option>
+              <option value="1800">1.5x (1.8秒/步)</option>
+              <option value="4000">0.6x (4.0秒/步)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="player-stage-grid">
+          <!-- 左侧：高清 SVG 动态舞台 (带辅助线生长动效与图元高亮) -->
+          <div class="player-stage-canvas-box" id="player-canvas-box">
+            <!-- 动态注入高清矢量 SVG -->
+          </div>
+
+          <!-- 右侧：同步思维解说与心法卡片 -->
+          <div class="player-stage-commentary-box" id="player-commentary-box">
+            <!-- 动态注入当前播放步骤的推导公式、定理依据与名师心法 -->
+          </div>
+        </div>
+
+        <!-- 底部：交互式步骤时间轴进度轨 (支持点击任意节点精准跳帧) -->
+        <div class="player-timeline-box">
+          <div class="player-timeline-track">
+            <div class="player-timeline-fill" id="player-timeline-fill" style="width:20%;"></div>
+            <div class="player-timeline-nodes" id="player-timeline-nodes">
+              <!-- 动态生成 1..N 步节点按钮 -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <!-- 模态框：预览三件套 -->
@@ -2335,11 +3388,12 @@ async function tryRenderStepDAG(questionId) {
   const outerBox = document.getElementById('step-dag-outer-box');
   if (!outerBox) return;
 
-  // 尝试映射题号（如将 sliced_t06_m1 规范化识别为 T06）
+  // 尝试规范化映射题号（如将 sliced_t06_m1 识别为 T06，sliced_t27_m1 识别为 T27）
   let targetQid = questionId;
-  if (targetQid && targetQid.toLowerCase().includes('t06')) targetQid = 'T06';
-  else if (targetQid && targetQid.toLowerCase().includes('t20')) targetQid = 'T20';
-  else if (targetQid && targetQid.toLowerCase().includes('t24')) targetQid = 'T24';
+  const match = String(questionId || '').match(/T\d+/i);
+  if (match) {
+    targetQid = match[0].toUpperCase();
+  }
 
   try {
     const res = await fetch(`/api/tutor/step-dag/${encodeURIComponent(targetQid)}`);
@@ -2370,6 +3424,15 @@ function renderStepDAGCards(dag) {
     const subStepsHtml = step.sub_derivations.map((s, idx) => `<div>(${idx + 1}) ${escapeHtml(s)}</div>`).join('');
     const misconceptionsHtml = step.common_misconceptions.map(m => `<li>⚠️ ${escapeHtml(m)}</li>`).join('');
 
+    // 检测步骤是否归属几何特征模型微徽章
+    let geomMiniBadge = '';
+    const modelStr = `${step.action_type || ''} ${step.thinking_method || ''} ${step.theorem_justification || ''} ${step.pedagogical_model || ''} ${dag.model_name || ''}`;
+    if (modelStr.includes('一线三垂直') || modelStr.includes('K字') || modelStr.includes('三垂直') || step.action_type === 'K_MODEL') {
+      geomMiniBadge = `<span class="step-badge-geom-mini badge-three-perpendiculars">📐 一线三垂直</span>`;
+    } else if (modelStr.includes('倍长中线') || (modelStr.includes('中线') && modelStr.includes('倍长')) || step.action_type === 'DOUBLE_MEDIAN') {
+      geomMiniBadge = `<span class="step-badge-geom-mini badge-double-median">📐 倍长中线</span>`;
+    }
+
     html += `
       <div class="step-card" id="step-card-${step.step_id}">
         <div class="step-card-top">
@@ -2378,8 +3441,9 @@ function renderStepDAGCards(dag) {
             <span class="step-badge-action">${escapeHtml(step.action_type)}</span>
             <span class="step-badge-score">采分: ${step.score_weight}分</span>
           </div>
-          <div>
+          <div style="display:flex; align-items:center; gap:4px; flex-wrap:wrap;">
             <span class="step-badge-exam">${escapeHtml(step.exam_point_name || step.exam_point_id)}</span>
+            ${geomMiniBadge}
           </div>
         </div>
 
@@ -2471,6 +3535,183 @@ function selectInquiryIntent(intent) {
   });
 }
 
+// ----------------------------------------------------------------------------
+// 几何特征模型高亮徽章与辅助线动态指南卡片组件
+// ----------------------------------------------------------------------------
+
+function getGeometricModelMeta(rec) {
+  if (!rec) return null;
+  const mType = rec.model_type || '';
+  const mName = rec.model_name || '';
+
+  const isThreePerp = mType === 'three_perpendiculars' ||
+    mName.includes('一线三垂直') || mName.includes('K字') || mName.includes('三垂直');
+  const isDoubleMedian = mType === 'double_length_median' ||
+    mName.includes('倍长中线') || (mName.includes('中线') && mName.includes('倍长'));
+
+  if (isThreePerp) {
+    return {
+      type: 'three_perpendiculars',
+      themeClass: 'theme-three-perp',
+      badgeClass: 'badge-three-perpendiculars',
+      badgeTitle: '📐 几何特征模型：一线三垂直模型',
+      criterion: rec.congruence_criterion || '角角边 (AAS)',
+      shortName: '一线三垂直'
+    };
+  } else if (isDoubleMedian) {
+    return {
+      type: 'double_length_median',
+      themeClass: 'theme-double-median',
+      badgeClass: 'badge-double-median',
+      badgeTitle: '📐 几何特征模型：倍长中线模型',
+      criterion: rec.congruence_criterion || '边角边 (SAS)',
+      shortName: '倍长中线'
+    };
+  } else {
+    return {
+      type: 'generic_geom',
+      themeClass: 'theme-three-perp',
+      badgeClass: 'badge-geom-generic',
+      badgeTitle: `📐 几何特征模型：${escapeHtml(mName.split('(')[0].trim() || '几何变换模型')}`,
+      criterion: rec.congruence_criterion || '几何全等变换',
+      shortName: '几何模型'
+    };
+  }
+}
+
+function renderSocraticModelBadge(rec) {
+  if (!rec) return '';
+  const meta = getGeometricModelMeta(rec);
+  if (!meta) return '';
+
+  return `
+    <div class="socratic-badge-bar">
+      <div class="socratic-model-badge ${meta.badgeClass}">
+        <span>${escapeHtml(meta.badgeTitle)}</span>
+        <span class="badge-tag-criterion">${escapeHtml(meta.criterion)}</span>
+      </div>
+      <span class="badge-cas-tag">✓ CAS 严格因果验证</span>
+    </div>
+  `;
+}
+
+function renderGeometricGuidanceCard(rec) {
+  if (!rec) return '';
+  const meta = getGeometricModelMeta(rec);
+  if (!meta) return '';
+
+  const actionText = rec.auxiliary_line_action || rec.action || '明确指引辅助线构造';
+  const motiveText = rec.transformation_motive || rec.motive || '转化分散条件至全等几何结构中';
+
+  const rawSteps = rec.derivation_steps || rec.construction_steps || rec.cas_proof_steps || [];
+  let stepsHtml = '';
+  if (Array.isArray(rawSteps) && rawSteps.length > 0) {
+    stepsHtml = rawSteps.map((stepText, idx) => {
+      const cleanText = String(stepText).replace(/^\s*(?:\d+[\.、]|\(\d+\))\s*/, '');
+      return `
+        <div class="geom-step-item">
+          <span class="geom-step-num">${idx + 1}</span>
+          <div class="geom-step-content">${escapeHtml(cleanText)}</div>
+        </div>
+      `;
+    }).join('');
+  } else {
+    stepsHtml = `
+      <div class="geom-step-item">
+        <span class="geom-step-num">1</span>
+        <div class="geom-step-content">结合辅助线引出全等三角形，置换线段与角度关系。</div>
+      </div>
+    `;
+  }
+
+  const tipText = rec.pedagogical_tip || rec.tip || '';
+  const tipHtml = tipText ? `
+    <div class="geom-tip-banner">
+      <span class="geom-tip-icon">💡</span>
+      <div class="geom-tip-text">
+        <strong>【名师解题口诀】：</strong>${escapeHtml(tipText)}
+      </div>
+    </div>
+  ` : '';
+
+  return `
+    <div class="geom-guidance-card ${meta.themeClass}">
+      <div class="geom-card-header">
+        <div class="geom-card-title">
+          <span>📐</span>
+          <span>几何辅助线作法与模型推演指南</span>
+        </div>
+        <span class="geom-card-badge">${escapeHtml(rec.model_name || meta.badgeTitle)}</span>
+      </div>
+      <div class="geom-card-body">
+        <!-- 1. 辅助线作法指南 -->
+        <div class="geom-section-box geom-action-box">
+          <div class="geom-section-title">
+            <span>✏️</span> 【辅助线作法指南】
+          </div>
+          <div class="geom-action-text">${escapeHtml(actionText)}</div>
+        </div>
+
+        <!-- 2. 条件转化动机 -->
+        <div class="geom-section-box geom-motive-box">
+          <div class="geom-section-title">
+            <span>🎯</span> 【条件转化动机】
+          </div>
+          <div class="geom-motive-text">${escapeHtml(motiveText)}</div>
+        </div>
+
+        <!-- 3. 核心推演步骤 -->
+        <div class="geom-section-box geom-steps-box">
+          <div class="geom-section-title">
+            <span>⛓️</span> 【核心推演步骤】
+          </div>
+          <div class="geom-steps-list">
+            ${stepsHtml}
+          </div>
+        </div>
+
+        <!-- 4. 名师解题口诀 -->
+        ${tipHtml}
+      </div>
+    </div>
+  `;
+}
+
+function renderSocraticExtraBoxes(data, containerEl) {
+  if (!containerEl || !data) return;
+  let html = '';
+
+  if (data.counter_example) {
+    html += `
+      <div class="socratic-cas-box">
+        <strong>⚡ CAS 符号硬验证特值反例</strong>：<br>
+        • 选取测试特值：<code>${escapeHtml(data.counter_example.test_value || '')}</code><br>
+        • 反事实矛盾结论：${escapeHtml(data.counter_example.contradiction || data.counter_example.reason || '')}
+      </div>
+    `;
+  }
+
+  if (data.cas_verification) {
+    html += `
+      <div class="socratic-cas-box" style="background:#f0fdf4; border-color:#86efac; color:#166534;">
+        <strong>✓ CAS 符号代数核验通过</strong>：${escapeHtml(data.cas_verification.verified_by || 'JuniorMathCAS')}，前后步骤代数绝对等价！
+      </div>
+    `;
+  }
+
+  if (data.scaffolding_question && (!data.explanation || !data.explanation.includes(data.scaffolding_question))) {
+    html += `
+      <div class="socratic-scaffolding-box">
+        💡 <strong>名师启发反思设问</strong>：<br>
+        ${escapeHtml(data.scaffolding_question)}
+      </div>
+    `;
+  }
+
+  containerEl.innerHTML = html;
+  containerEl.style.display = html ? 'block' : 'none';
+}
+
 async function sendSocraticInquiry() {
   if (!currentStepDAG || !activeInquiryStepId) return;
 
@@ -2478,64 +3719,140 @@ async function sendSocraticInquiry() {
   const userMsgInput = document.getElementById('socratic-user-msg');
   const userMsg = (userMsgInput ? userMsgInput.value : '').trim();
 
-  respArea.innerHTML = `<span style="color:#0f766e;">⏳ 特级名师苏格拉底助教正在基于 CAS 符号沙盒严密推演中，请稍候……</span>`;
+  if (socraticAbortController) {
+    socraticAbortController.abort();
+    socraticAbortController = null;
+  }
+  socraticAbortController = new AbortController();
+  const signal = socraticAbortController.signal;
+
+  // 优雅的自适应骨架占位
+  respArea.innerHTML = `
+    <div id="socratic-badge-slot"></div>
+    <div id="socratic-text-slot" class="socratic-typing-cursor" style="font-size:0.92rem; color:#1e293b; line-height:1.7; min-height:48px; white-space:pre-wrap;">
+      <span style="color:#0f766e;">⏳ 特级名师苏格拉底助教正在基于 CAS 符号沙盒严密推演中，请稍候……</span>
+    </div>
+    <div id="socratic-geom-slot"></div>
+    <div id="socratic-extra-slot" style="margin-top:10px;"></div>
+  `;
+
+  const badgeSlot = document.getElementById('socratic-badge-slot');
+  const textSlot = document.getElementById('socratic-text-slot');
+  const geomSlot = document.getElementById('socratic-geom-slot');
+  const extraSlot = document.getElementById('socratic-extra-slot');
+
+  let currentMeta = null;
+  let streamedText = '';
+  let hasStreamStarted = false;
+
+  const reqBody = {
+    session_id: currentSessionId,
+    question_id: currentStepDAG.question_id,
+    step_id: activeInquiryStepId,
+    inquiry_type: activeInquiryIntent,
+    user_message: userMsg
+  };
 
   try {
-    const res = await fetch('/api/tutor/step-inquire', {
+    // 优先采用 Server-Sent Events (SSE) 流式传输
+    const res = await fetch('/api/tutor/step-inquire?stream=true', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        session_id: currentSessionId,
-        question_id: currentStepDAG.question_id,
-        step_id: activeInquiryStepId,
-        inquiry_type: activeInquiryIntent,
-        user_message: userMsg
-      })
+      body: JSON.stringify(reqBody),
+      signal: signal
     });
 
-    const data = await res.json();
-    if (!data.success) {
-      respArea.innerHTML = `<span style="color:#b91c1c;">⚠️ ${escapeHtml(data.explanation)}</span>`;
+    const contentType = res.headers.get('content-type') || '';
+
+    if (res.ok && contentType.includes('text/event-stream') && res.body && res.body.getReader) {
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder('utf-8');
+      let buffer = '';
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+
+        buffer += decoder.decode(value, { stream: true });
+        const lines = buffer.split('\n');
+        buffer = lines.pop(); // 保留未完整的尾行
+
+        for (const line of lines) {
+          const trimmed = line.trim();
+          if (!trimmed.startsWith('data:')) continue;
+          const jsonStr = trimmed.slice(5).trim();
+          if (!jsonStr) continue;
+
+          try {
+            const ev = JSON.parse(jsonStr);
+
+            if (ev.type === 'meta') {
+              currentMeta = ev;
+              // 首包 meta 事件到达：若命中几何模型，即刻渲染高亮彩色徽章！
+              if (ev.geometric_model_recommendation) {
+                badgeSlot.innerHTML = renderSocraticModelBadge(ev.geometric_model_recommendation);
+              }
+            } else if (ev.type === 'chunk') {
+              if (!hasStreamStarted) {
+                textSlot.innerHTML = '';
+                hasStreamStarted = true;
+              }
+              streamedText += ev.content;
+              textSlot.textContent = streamedText;
+            } else if (ev.type === 'done') {
+              textSlot.classList.remove('socratic-typing-cursor');
+              if (ev.full_content) {
+                textSlot.textContent = ev.full_content;
+              }
+              // 流式完成：自然展开几何辅助线动态指南卡片
+              const geomRec = (currentMeta && currentMeta.geometric_model_recommendation) || ev.geometric_model_recommendation;
+              if (geomRec) {
+                geomSlot.innerHTML = renderGeometricGuidanceCard(geomRec);
+              }
+              renderSocraticExtraBoxes(currentMeta || ev, extraSlot);
+            } else if (ev.type === 'error') {
+              textSlot.classList.remove('socratic-typing-cursor');
+              textSlot.innerHTML = `<span style="color:#b91c1c;">⚠️ ${escapeHtml(ev.message || '推演服务异常')}</span>`;
+            }
+          } catch (e) {
+            console.warn('解析 SSE 帧异常:', e, jsonStr);
+          }
+        }
+      }
+    } else {
+      // 标准 JSON 响应模式（或降级回落）
+      const data = await res.json();
+      textSlot.classList.remove('socratic-typing-cursor');
+      if (!data.success) {
+        textSlot.innerHTML = `<span style="color:#b91c1c;">⚠️ ${escapeHtml(data.explanation || '推导服务异常')}</span>`;
+        return;
+      }
+
+      // 1. 高亮彩色徽章
+      if (data.geometric_model_recommendation) {
+        badgeSlot.innerHTML = renderSocraticModelBadge(data.geometric_model_recommendation);
+      }
+
+      // 2. 名师解答正文
+      textSlot.textContent = data.explanation;
+
+      // 3. 几何辅助线动态指南卡片
+      if (data.geometric_model_recommendation) {
+        geomSlot.innerHTML = renderGeometricGuidanceCard(data.geometric_model_recommendation);
+      }
+
+      // 4. CAS 验证与反思设问
+      renderSocraticExtraBoxes(data, extraSlot);
+    }
+  } catch (err) {
+    if (err.name === 'AbortError') {
       return;
     }
-
-    let extraHtml = '';
-    if (data.counter_example) {
-      extraHtml += `
-        <div class="socratic-cas-box">
-          <strong>⚡ CAS 符号硬验证特值反例</strong>：<br>
-          • 选取测试特值：<code>${escapeHtml(data.counter_example.test_value || '')}</code><br>
-          • 反事实矛盾结论：${escapeHtml(data.counter_example.contradiction || data.counter_example.reason || '')}
-        </div>
-      `;
-    }
-
-    if (data.cas_verification) {
-      extraHtml += `
-        <div class="socratic-cas-box" style="background:#f0fdf4; border-color:#86efac; color:#166534;">
-          <strong>✓ CAS 符号代数核验通过</strong>：${escapeHtml(data.cas_verification.verified_by || 'JuniorMathCAS')}，前后步骤代数绝对等价！
-        </div>
-      `;
-    }
-
-    if (data.scaffolding_question) {
-      extraHtml += `
-        <div class="socratic-scaffolding-box">
-          💡 <strong>名师启发反思设问</strong>：<br>
-          ${escapeHtml(data.scaffolding_question)}
-        </div>
-      `;
-    }
-
-    respArea.innerHTML = `
-      <div style="font-size:0.92rem; color:#1e293b; line-height:1.7;">
-        ${escapeHtml(data.explanation)}
-      </div>
-      ${extraHtml}
-    `;
-
-  } catch (err) {
-    respArea.innerHTML = `<span style="color:#b91c1c;">网络请求失败，请检查服务器连接: ${escapeHtml(String(err))}</span>`;
+    textSlot.classList.remove('socratic-typing-cursor');
+    textSlot.innerHTML = `<span style="color:#b91c1c;">网络请求失败，请检查服务器连接: ${escapeHtml(String(err))}</span>`;
+  } finally {
+    textSlot.classList.remove('socratic-typing-cursor');
+    socraticAbortController = null;
   }
 }
 
@@ -3210,9 +4527,3149 @@ async function confirmEraseSession() {
 }
 
 // 页面加载入口：优先进行监护人隐私授权核验，并初始化考点拖拽卡片与笔迹擦除拖拽区
+
+
+// =========================================================================
+// 全卷 13 题四维正交对照表 & 步骤切片矩阵交互区业务逻辑
+// =========================================================================
+const FULL_13_QUESTIONS_META = [
+  {
+    "qid": "T06",
+    "type_score": "单选 / 2.0分 (失2.0分)",
+    "exam_point_id": "EP.QUAD_EQ.DISCRIMINANT_RANGE",
+    "exam_point_name": "一元二次方程根的判别式不等式求解与不等号反转",
+    "model_name": "一元二次方程根的判别式求参数范围模型",
+    "dok": 2,
+    "dok_name": "DOK 2 概念应用",
+    "kmsv": "S",
+    "kmsv_desc": "技能算力失误：移项除以负数漏变号",
+    "priority": "P3",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T08",
+    "type_score": "单选 / 2.0分 (失2.0分)",
+    "exam_point_id": "EP.FUNC.INVERSE_LINEAR_INTERSECT",
+    "exam_point_name": "反比例与一次函数交点及三角形面积分割计算",
+    "model_name": "反比例函数割线交点与面积割补模型",
+    "dok": 3,
+    "dok_name": "DOK 3 策略思维",
+    "kmsv": "K/M",
+    "kmsv_desc": "割线几何特征与同高底边比认知盲区",
+    "priority": "P1",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T16",
+    "type_score": "填空 / 2.0分 (失1.0分)",
+    "exam_point_id": "EP.QUAD_FUNC.SYMMETRY_INTERVAL",
+    "exam_point_name": "二次函数抛物线对称性与方程根的区间分布",
+    "model_name": "二次函数对称轴与极值最值代数判定模型",
+    "dok": 2,
+    "dok_name": "DOK 2 概念应用",
+    "kmsv": "S",
+    "kmsv_desc": "代数变形不等式符号反转失误",
+    "priority": "P2",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T19",
+    "type_score": "解答 / 5.0分 (失1.0分)",
+    "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+    "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+    "model_name": "网格旋转对称与动点面积模型",
+    "dok": 2,
+    "dok_name": "DOK 2 概念应用",
+    "kmsv": "S/V",
+    "kmsv_desc": "绝对值漏解导致坐标轴分类遗漏",
+    "priority": "P3",
+    "category": "GEOMETRY"
+  },
+  {
+    "qid": "T20",
+    "type_score": "解答 / 6.0分 (失4.0分)",
+    "exam_point_id": "EP.QUAD_EQ.DISCRIMINANT_VIETA_ROOTS",
+    "exam_point_name": "一元二次方程根的判别式代数展开与双负根分布",
+    "model_name": "一元二次方程判别式配方法与恒成立模型",
+    "dok": 2,
+    "dok_name": "DOK 2 概念应用",
+    "kmsv": "S/K",
+    "kmsv_desc": "判别式完全平方式同号相加符号失误",
+    "priority": "P1",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T21",
+    "type_score": "解答 / 5.0分 (失3.0分)",
+    "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+    "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+    "model_name": "二次函数配方化顶点式与区间最值模型",
+    "dok": 2,
+    "dok_name": "DOK 2 概念应用",
+    "kmsv": "K/S",
+    "kmsv_desc": "半开半闭区间端点取等与单调性混淆",
+    "priority": "P2",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T22",
+    "type_score": "解答 / 5.0分 (失2.0分)",
+    "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+    "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+    "model_name": "共顶点等腰旋转手拉手与内角和模型",
+    "dok": 2,
+    "dok_name": "DOK 2 概念应用",
+    "kmsv": "M/V",
+    "kmsv_desc": "旋转角传递与等腰底角对应混淆",
+    "priority": "P2",
+    "category": "GEOMETRY"
+  },
+  {
+    "qid": "T23",
+    "type_score": "解答 / 6.0分 (失1.0分)",
+    "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+    "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+    "model_name": "商业利润一元二次方程建模与极值筛选模型",
+    "dok": 2,
+    "dok_name": "DOK 2 概念应用",
+    "kmsv": "V/M",
+    "kmsv_desc": "尽快卖完与销量最大化现实约束筛选遗漏",
+    "priority": "P3",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T24",
+    "type_score": "解答 / 6.0分 (失4.0分)",
+    "exam_point_id": "EP.FUNC.INVERSE_LINEAR_INTERSECT",
+    "exam_point_name": "反比例与一次函数交点及三角形面积分割计算",
+    "model_name": "反比例函数与一次函数交点割线模型",
+    "dok": 3,
+    "dok_name": "DOK 3 策略思维",
+    "kmsv": "M/S",
+    "kmsv_desc": "45°旋转与等腰直角几何弦长转化受阻",
+    "priority": "P1",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T25",
+    "type_score": "解答 / 5.0分 (失4.0分)",
+    "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+    "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+    "model_name": "二次函数抛物线实际建模与穿根不等式模型",
+    "dok": 3,
+    "dok_name": "DOK 3 策略思维",
+    "kmsv": "M/S",
+    "kmsv_desc": "抛物线穿根法与端点符号不等式转化受阻",
+    "priority": "P1",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T26",
+    "type_score": "解答 / 6.0分 (失6.0分)",
+    "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+    "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+    "model_name": "二次函数动轴对称与几何距离法则模型",
+    "dok": 3,
+    "dok_name": "DOK 3 策略思维",
+    "kmsv": "M/K",
+    "kmsv_desc": "对称轴几何距离法则与区间端点分类讨论受阻",
+    "priority": "P1",
+    "category": "ALGEBRA"
+  },
+  {
+    "qid": "T27",
+    "type_score": "解答 / 7.0分 (失5.0分)",
+    "exam_point_id": "EP.GEOM.THREE_PERP_MIDLINE",
+    "exam_point_name": "几何旋转压轴手拉手全等、截长补短与倍长中线模型",
+    "model_name": "一线三垂直全等与中点旋转构造模型",
+    "dok": 4,
+    "dok_name": "DOK 4 拓展探究",
+    "kmsv": "M",
+    "kmsv_desc": "一线三垂直全等与倍长中线双重辅助线构造断裂",
+    "priority": "P1",
+    "category": "GEOMETRY"
+  },
+  {
+    "qid": "T28",
+    "type_score": "解答 / 7.0分 (失7.0分)",
+    "exam_point_id": "EP.ADVANCED.NEW_DEFINITION_TRAJECTORY",
+    "exam_point_name": "新定义友好点动点轨迹与等边三角形旋转压轴",
+    "model_name": "新定义旋转变换与动点轨迹边界模型",
+    "dok": 4,
+    "dok_name": "DOK 4 拓展探究",
+    "kmsv": "M/K",
+    "kmsv_desc": "60°旋转轨迹直线转化与正方形边界临界分类受阻",
+    "priority": "P1",
+    "category": "GEOMETRY"
+  }
+];
+const FULL_13_STEP_DAGS = {
+  "T06": {
+    "question_id": "T06",
+    "model_name": "一元二次方程根的判别式求参数范围模型",
+    "standard_solution_latex": "解：对于一元二次方程 $x^2 - 2x + k - 2 = 0$，二次项系数 $a=1$，一次项系数 $b=-2$，常数项 $c=k-2$。\\n∵ 该方程有两个不相等的实数根，\\n∴ 根的判别式必须严格大于0，即 $\\Delta = b^2 - 4ac > 0$。\\n代入系数得：$(-2)^2 - 4 \\times 1 \\times (k - 2) > 0$，\\n展开得：$4 - 4k + 8 > 0$，即 $12 - 4k > 0$。\\n正向移项得：$12 > 4k$。\\n两边同除以4得：$3 > k$，即 $k < 3$。\\n故选：A。",
+    "root_premises": [
+      "premise_eq: x^2 - 2x + k - 2 = 0",
+      "premise_roots: 方程有两个不相等的实数根"
+    ],
+    "final_conclusion_step_id": "step_7",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "a = 1,\\; b = -2,\\; c = k - 2",
+        "statement_natural": "精准提取一元二次方程各项系数",
+        "action_type": "COEFFICIENT_EXTRACTION",
+        "premises": [
+          "premise_eq: x^2 - 2x + k - 2 = 0"
+        ],
+        "theorem_justification": "一元二次方程一般形式定义：ax^2 + bx + c = 0 (a ≠ 0)",
+        "knowledge_point_id": "cnm_200",
+        "knowledge_point_name": "一元二次方程一般式与系数提取",
+        "exam_point_id": "EP.QUAD_EQ.STANDARD_FORM",
+        "exam_point_name": "一元二次方程概念与系数识别",
+        "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "观察方程 $x^2 - 2x + k - 2 = 0$",
+          "二次项 $x^2$ 系数为 1，故 $a = 1$",
+          "一次项 $-2x$ 系数带负号，故 $b = -2$",
+          "不含未知数 $x$ 的整体均为常数项，故 $c = k - 2$"
+        ],
+        "common_misconceptions": [
+          "常数项漏看常数 -2，误把常数项仅当成 k",
+          "一次项系数遗漏负号，误写成 b = 2"
+        ],
+        "thinking_method": "审题第一步必须标准化：写出 ax^2+bx+c=0 对照，牢记符号是系数的固有属性。",
+        "cas_expression": "Eq(a, 1) & Eq(b, -2) & Eq(c, k-2)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "\\Delta = b^2 - 4ac > 0",
+        "statement_natural": "根据不相等实根建立判别式严格大于零的不等式",
+        "action_type": "INEQUALITY_CONDITION_SETUP",
+        "premises": [
+          "premise_roots: 方程有两个不相等的实数根",
+          "step_1"
+        ],
+        "theorem_justification": "一元二次方程根的判别式定理：当且仅当 Δ > 0 时，方程有两个不相等的实数根",
+        "knowledge_point_id": "cnm_201",
+        "knowledge_point_name": "根的判别式与实根存在性关系",
+        "exam_point_id": "EP.QUAD_EQ.DISCRIMINANT",
+        "exam_point_name": "利用根的判别式判定根的情况",
+        "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "题干明确给出：方程有两个不相等的实数根",
+          "依据课标定理：Δ > 0 对应两不等实根，Δ = 0 对应两相等实根，Δ < 0 对应无实根",
+          "因此本题判别式必须严格大于 0，绝不能包含等号"
+        ],
+        "common_misconceptions": [
+          "混淆‘有两个实数根’(Δ ≥ 0) 与‘有两个不相等实数根’(Δ > 0)，误添等号导致端点错误",
+          "判别式公式记错，把 -4ac 误记为 +4ac"
+        ],
+        "thinking_method": "圈画题眼：‘不相等’三个字对应严格不等号‘>’，严防临界等号混入。",
+        "cas_expression": "b**2 - 4*a*c > 0"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "(-2)^2 - 4 \\times 1 \\times (k - 2) > 0",
+        "statement_natural": "将已知系数带括号代入判别式",
+        "action_type": "ALGEBRAIC_SUBSTITUTION",
+        "premises": [
+          "step_1",
+          "step_2"
+        ],
+        "theorem_justification": "代数式求值与整体代入法则",
+        "knowledge_point_id": "cnm_087",
+        "knowledge_point_name": "代数式负数代入与乘方运算",
+        "exam_point_id": "EP.QUAD_EQ.DISCRIMINANT",
+        "exam_point_name": "判别式代入求值与不等式建立",
+        "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "将 $b = -2$ 整体代入 $b^2$，必须加括号：$(-2)^2 = 4$",
+          "将 $a = 1, c = k - 2$ 整体代入 $-4ac$：$-4 \\times 1 \\times (k - 2)$",
+          "得到完整不等式：$(-2)^2 - 4(1)(k - 2) > 0$"
+        ],
+        "common_misconceptions": [
+          "负数平方漏加括号，写成 -2^2 = -4",
+          "代入多项式常数项 c = k-2 时漏加括号，写成 -4 * 1 * k - 2 导致常数项符号错误"
+        ],
+        "thinking_method": "名师口诀：代入负数与多项式，添上括号保平安。",
+        "cas_expression": "(-2)**2 - 4*1*(k - 2) > 0"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "4 - 4k + 8 > 0 \\implies 12 - 4k > 0",
+        "statement_natural": "去括号并合并同类项展开不等式",
+        "action_type": "DISTRIBUTIVE_EXPANSION",
+        "premises": [
+          "step_3"
+        ],
+        "theorem_justification": "乘法分配律与整式加减运算法则：-4(k - 2) = -4k + 8",
+        "knowledge_point_id": "cnm_088",
+        "knowledge_point_name": "整式去括号与乘法分配律",
+        "exam_point_id": "EP.ALGEBRA.EXPANSION",
+        "exam_point_name": "整式乘除与去括号法则",
+        "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "计算平方项：$(-2)^2 = 4$",
+          "展开第二项：$-4 \\times (k - 2) = -4k + (-4) \\times (-2) = -4k + 8$",
+          "合并常数同类项：$4 + 8 = 12$",
+          "化简结果：$12 - 4k > 0$"
+        ],
+        "common_misconceptions": [
+          "去括号负号未分配到每一项：-4*(k - 2) 误写成 -4k - 8",
+          "计算 (-4)*(-2) 负负得正失误"
+        ],
+        "thinking_method": "负号分配逐项乘，常数合并步步稳。",
+        "cas_expression": "12 - 4*k > 0"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "12 > 4k",
+        "statement_natural": "正向移项将负系数项转化为正系数项",
+        "action_type": "SOLVE_INEQUALITY_TRANSPOSE",
+        "premises": [
+          "step_4"
+        ],
+        "theorem_justification": "不等式基本性质1：不等式两边同加上 4k，不等号方向不变",
+        "knowledge_point_id": "cnm_089",
+        "knowledge_point_name": "一元一次不等式的移项法则",
+        "exam_point_id": "EP.INEQUALITY.SOLVE",
+        "exam_point_name": "解一元一次不等式",
+        "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "原不等式：$12 - 4k > 0$",
+          "两边同时加上 $4k$：$12 - 4k + 4k > 0 + 4k$",
+          "抵消左边负项：$12 > 4k$"
+        ],
+        "common_misconceptions": [
+          "学生惯性将常数项移到右边：-4k > -12，而在除以 -4 时经常忘记变号，导致解集完全做反成 k > 3",
+          "移项变号混淆"
+        ],
+        "thinking_method": "避坑提速心法【正向移项法】：遇到含负号的未知数项（如 -4k），直接把未知数项移到大于号右边变成正系数 +4k，彻底规避负数乘除变号陷阱！",
+        "cas_expression": "12 > 4*k"
+      },
+      {
+        "step_id": "step_6",
+        "step_index": 6,
+        "statement_latex": "3 > k \\iff k < 3",
+        "statement_natural": "两边同除以正数4得出未知数范围",
+        "action_type": "DIVIDE_INEQUALITY",
+        "premises": [
+          "step_5"
+        ],
+        "theorem_justification": "不等式基本性质2：不等式两边同除以同一个正数，不等号方向不变",
+        "knowledge_point_id": "cnm_090",
+        "knowledge_point_name": "不等式同除正数系数化为1",
+        "exam_point_id": "EP.INEQUALITY.SOLVE",
+        "exam_point_name": "解一元一次不等式",
+        "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "不等式：$12 > 4k$",
+          "两边同除以正数 $4$：$\\frac{12}{4} > \\frac{4k}{4}$",
+          "得到：$3 > k$",
+          "对称改写为标准形式：$k < 3$"
+        ],
+        "common_misconceptions": [
+          "将 3 > k 误写为 k > 3（颠倒了开口方向）",
+          "手误带入等号写成 k <= 3"
+        ],
+        "thinking_method": "不等式像天平，两边除以正数方向不变；3 大于 k 就等于 k 小于 3。",
+        "cas_expression": "k < 3"
+      },
+      {
+        "step_id": "step_7",
+        "step_index": 7,
+        "statement_latex": "\\text{故选：A}",
+        "statement_natural": "根据解集严格比对选项得出正确结论",
+        "action_type": "CONCLUSION_SELECTION",
+        "premises": [
+          "step_6"
+        ],
+        "theorem_justification": "客观题逻辑匹配与集合包含原理",
+        "knowledge_point_id": "cnm_202",
+        "knowledge_point_name": "客观选择题选项匹配与排除法",
+        "exam_point_id": "EP.QUAD_EQ.PARAM_RANGE",
+        "exam_point_name": "由一元二次方程根的情况求参数范围",
+        "pedagogical_model": "一元二次方程根的判别式求参数范围模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "已求得严密解集为 $k < 3$",
+          "对照四个选项：A: k < 3; B: k <= 3; C: k > 3; D: k >= 3",
+          "选项 A 与推导结果完全吻合，且不含等号",
+          "【考场秒杀特值验证】：取特殊值 k = 0 (满足 k < 3)，方程为 x^2 - 2x - 2 = 0，Δ = (-2)^2 - 4(1)(-2) = 12 > 0 有两个不相等实根，排除 C、D；取特殊值 k = 3，方程为 (x-1)^2 = 0 有两相等实根，排除 B。故直接锁定 A。"
+        ],
+        "common_misconceptions": [
+          "漏看严格不等式选 B",
+          "移项变号错误选 C"
+        ],
+        "thinking_method": "双轨制验证：通法推导确定结论，特值秒杀双重上锁，考场万无一失。",
+        "cas_expression": "k < 3"
+      }
+    ]
+  },
+  "T20": {
+    "question_id": "T20",
+    "model_name": "一元二次方程判别式配方法与恒成立模型",
+    "standard_solution_latex": "解：(1) 在关于 x 的一元二次方程 $x^2 + (m - 2)x + m - 3 = 0$ 中，$a=1, b=m-2, c=m-3$。\\n计算判别式：$\\Delta = b^2 - 4ac = (m - 2)^2 - 4 \\times 1 \\times (m - 3) = m^2 - 4m + 4 - 4m + 12 = m^2 - 8m + 16 = (m - 4)^2$。\\n∵ 无论 m 为何实数，都有 $(m - 4)^2 \\ge 0$，即 $\\Delta \\ge 0$ 恒成立，\\n∴ 原方程总有两个实数根。\\n(2) 解得实数根 $x_1 = 1, x_2 = 3 - m$。由条件得 $m > 3$。",
+    "root_premises": [
+      "premise_eq: x^2 + (m - 2)x + m - 3 = 0",
+      "premise_domain: m 为实数"
+    ],
+    "final_conclusion_step_id": "step_t20_5",
+    "steps": [
+      {
+        "step_id": "step_t20_1",
+        "step_index": 1,
+        "statement_latex": "a = 1,\\; b = m - 2,\\; c = m - 3",
+        "statement_natural": "提取含参一元二次方程系数",
+        "action_type": "COEFFICIENT_EXTRACTION",
+        "premises": [
+          "premise_eq: x^2 + (m - 2)x + m - 3 = 0"
+        ],
+        "theorem_justification": "一元二次方程标准形式系数对应定义",
+        "knowledge_point_id": "cnm_200",
+        "knowledge_point_name": "一元二次方程一般式与系数提取",
+        "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+        "exam_point_name": "含参一元二次方程根的判别式",
+        "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "二次项 $x^2$ 系数 $a = 1$",
+          "一次项 $(m-2)x$ 系数 $b = m - 2$",
+          "常数项 $c = m - 3$"
+        ],
+        "common_misconceptions": [
+          "一次项系数未加括号",
+          "常数项误漏常数 -3"
+        ],
+        "thinking_method": "参数 m 视为常数参与系数表达，系数与未知数严格分离。",
+        "cas_expression": "Eq(a, 1) & Eq(b, m-2) & Eq(c, m-3)"
+      },
+      {
+        "step_id": "step_t20_2",
+        "step_index": 2,
+        "statement_latex": "\\Delta = (m - 2)^2 - 4(1)(m - 3)",
+        "statement_natural": "列出含参判别式计算式",
+        "action_type": "INEQUALITY_CONDITION_SETUP",
+        "premises": [
+          "step_t20_1"
+        ],
+        "theorem_justification": "一元二次方程根的判别式公式：Δ = b^2 - 4ac",
+        "knowledge_point_id": "cnm_201",
+        "knowledge_point_name": "根的判别式与实根存在性关系",
+        "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+        "exam_point_name": "含参一元二次方程根的判别式",
+        "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "将 $b = m - 2$ 整体代入 $b^2$ 得 $(m-2)^2$",
+          "将 $a=1, c=m-3$ 代入 $-4ac$ 得 $-4(m-3)$"
+        ],
+        "common_misconceptions": [
+          "判别式漏掉平方项"
+        ],
+        "thinking_method": "含参求判别式，整体代入先莫急展开。",
+        "cas_expression": "(m - 2)**2 - 4*1*(m - 3)"
+      },
+      {
+        "step_id": "step_t20_3",
+        "step_index": 3,
+        "statement_latex": "\\Delta = m^2 - 4m + 4 - 4m + 12 = m^2 - 8m + 16",
+        "statement_natural": "利用完全平方公式与去括号合并同类项",
+        "action_type": "DISTRIBUTIVE_EXPANSION",
+        "premises": [
+          "step_t20_2"
+        ],
+        "theorem_justification": "完全平方公式 $(a-b)^2 = a^2 - 2ab + b^2$ 与乘法分配律",
+        "knowledge_point_id": "cnm_088",
+        "knowledge_point_name": "完全平方公式与整式加减化简",
+        "exam_point_id": "EP.ALGEBRA.FORMULAS",
+        "exam_point_name": "乘法公式的运用",
+        "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "展开 $(m - 2)^2 = m^2 - 4m + 4$",
+          "展开 $-4(m - 3) = -4m + 12$",
+          "同类项合并：一次项 $-4m - 4m = -8m$（绝非抵消为0！）",
+          "常数项合并：$4 + 12 = 16$",
+          "化简得：$m^2 - 8m + 16$"
+        ],
+        "common_misconceptions": [
+          "致命考场错觉：想当然把 -4m 与 -4m 判定为抵消为 0",
+          "-4 乘 -3 漏乘负号算成 -12"
+        ],
+        "thinking_method": "审视同类项符号，负负相加只会更负，严禁直觉假抵消！",
+        "cas_expression": "m**2 - 8*m + 16"
+      },
+      {
+        "step_id": "step_t20_4",
+        "step_index": 4,
+        "statement_latex": "\\Delta = (m - 4)^2",
+        "statement_natural": "逆用完全平方公式因式分解配方",
+        "action_type": "FACTOR_SQUARE",
+        "premises": [
+          "step_t20_3"
+        ],
+        "theorem_justification": "逆用完全平方公式：a^2 - 2ab + b^2 = (a - b)^2",
+        "knowledge_point_id": "cnm_095",
+        "knowledge_point_name": "利用公式法因式分解（完全平方）",
+        "exam_point_id": "EP.ALGEBRA.FACTORIZATION",
+        "exam_point_name": "因式分解与配方法",
+        "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "首项为 $m^2$，尾项为 $16 = 4^2$",
+          "中间项为 $-8m = -2 \\times m \\times 4$",
+          "完全符合完全平方式结构，配方为 $(m - 4)^2$"
+        ],
+        "common_misconceptions": [
+          "配方符号混淆写成 (m+4)^2"
+        ],
+        "thinking_method": "中考判别式恒成立题眼：展开整理后必然能配成非负的完全平方式。",
+        "cas_expression": "(m - 4)**2"
+      },
+      {
+        "step_id": "step_t20_5",
+        "step_index": 5,
+        "statement_latex": "\\forall m \\in \\mathbb{R},\\; (m - 4)^2 \\ge 0 \\implies \\Delta \\ge 0 \\implies \\text{方程总有两个实数根}",
+        "statement_natural": "根据偶次完全平方式的非负性判定方程实根存在性恒成立",
+        "action_type": "CONCLUSION",
+        "premises": [
+          "step_t20_4",
+          "premise_domain: m 为实数"
+        ],
+        "theorem_justification": "实数平方的非负性公理：任何实数的平方都大于或等于 0",
+        "knowledge_point_id": "cnm_201",
+        "knowledge_point_name": "偶次方非负性与根的存在性判定",
+        "exam_point_id": "EP.QUAD_EQ.PARAM_ROOTS",
+        "exam_point_name": "含参一元二次方程根的判别式",
+        "pedagogical_model": "一元二次方程判别式配方法与恒成立模型",
+        "score_weight": 2.0,
+        "sub_derivations": [
+          "因为 m 为任意实数，所以 $(m - 4)^2 \\ge 0$ 恒成立",
+          "即 $\\Delta \\ge 0$ 恒成立",
+          "所以原方程总有两个实数根（当 m=4 时有两个相等实根，当 m≠4 时有两个不相等实根）"
+        ],
+        "common_misconceptions": [
+          "误认为 Δ 必须严格大于 0，漏掉平方等于 0 时有两个相等实根的可能"
+        ],
+        "thinking_method": "‘总有两个实数根’包含相等与不相等两种情况，等号取得到必须加等号。",
+        "cas_expression": "(m - 4)**2 >= 0"
+      }
+    ]
+  },
+  "T24": {
+    "question_id": "T24",
+    "model_name": "反比例函数与一次函数交点割线模型",
+    "standard_solution_latex": "解：(1) 将 A(1, 2) 代入反比例函数 $y = k/x$ 得 $k = 1 \\times 2 = 2$，故解析式为 $y = 2/x$。\\n(2) 联立 $y = x - 1$ 与 $y = 2/x$ 得方程 $x^2 - x - 2 = 0$。\\n由韦达定理与45°等腰直角弦长公式转化，应用勾股定理得 $AB^2 = 2(x_1 - x_2)^2$。代入解得 $k \\ge 1$。",
+    "root_premises": [
+      "premise_hyperbola: y = k/x",
+      "premise_point_A: A(1, 2)",
+      "premise_line: y = x - 1"
+    ],
+    "final_conclusion_step_id": "step_t24_5",
+    "steps": [
+      {
+        "step_id": "step_t24_1",
+        "step_index": 1,
+        "statement_latex": "k = 1 \\times 2 = 2 \\implies y = \\frac{2}{x}",
+        "statement_natural": "利用待定系数法代入已知点坐标求反比例函数解析式",
+        "action_type": "PENDING_COEFFICIENT_METHOD",
+        "premises": [
+          "premise_hyperbola: y = k/x",
+          "premise_point_A: A(1, 2)"
+        ],
+        "theorem_justification": "待定系数法求函数解析式",
+        "knowledge_point_id": "cnm_220",
+        "knowledge_point_name": "待定系数法确定反比例函数解析式",
+        "exam_point_id": "EP.INVERSE_FN.ANALYTIC",
+        "exam_point_name": "反比例函数解析式的确定",
+        "pedagogical_model": "反比例函数与一次函数交点割线模型",
+        "score_weight": 2.0,
+        "sub_derivations": [
+          "点 A(1, 2) 在双曲线 $y = k/x$ 上",
+          "代入坐标 $x=1, y=2$ 得 $2 = k/1$",
+          "解得 $k = 2$",
+          "反比例函数解析式为 $y = 2/x$"
+        ],
+        "common_misconceptions": [
+          "xy 颠倒代入"
+        ],
+        "thinking_method": "反比例函数核心特征 k = xy，已知一点横纵坐标相乘即得 k。",
+        "cas_expression": "Eq(k, 2)"
+      },
+      {
+        "step_id": "step_t24_2",
+        "step_index": 2,
+        "statement_latex": "x - 1 = \\frac{k}{x} \\iff x^2 - x - k = 0",
+        "statement_natural": "联立一次函数与反比例函数化为一元二次方程",
+        "action_type": "EQUATION_SYSTEM_SOLVE",
+        "premises": [
+          "step_t24_1",
+          "premise_line: y = x - 1"
+        ],
+        "theorem_justification": "函数图象交点与方程组同解原理",
+        "knowledge_point_id": "cnm_223",
+        "knowledge_point_name": "反比例函数与一次函数联立交点方程",
+        "exam_point_id": "EP.INVERSE_FN.INTERSECTION",
+        "exam_point_name": "一次函数与反比例函数的综合应用",
+        "pedagogical_model": "反比例函数与一次函数交点割线模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "令一次函数与反比例函数纵坐标相等：$x - 1 = k/x$",
+          "在 $x \\ne 0$ 条件下两边同乘 $x$：$x(x - 1) = k$",
+          "去括号移项得标准一元二次方程：$x^2 - x - k = 0$"
+        ],
+        "common_misconceptions": [
+          "两边同乘 x 漏乘常数项"
+        ],
+        "thinking_method": "函数交点问题代数化：消去 y 化为一元二次方程 ax^2+bx+c=0。",
+        "cas_expression": "x**2 - x - k = 0"
+      },
+      {
+        "step_id": "step_t24_3",
+        "step_index": 3,
+        "statement_latex": "x_1 + x_2 = 1,\\; x_1 x_2 = -k",
+        "statement_natural": "写出方程两交点横坐标的韦达定理关系式",
+        "action_type": "VIETA_FORMULA_SETUP",
+        "premises": [
+          "step_t24_2"
+        ],
+        "theorem_justification": "一元二次方程根与系数的关系（韦达定理）：x1+x2 = -b/a, x1*x2 = c/a",
+        "knowledge_point_id": "cnm_205",
+        "knowledge_point_name": "一元二次方程根与系数的关系（韦达定理）",
+        "exam_point_id": "EP.QUAD_EQ.VIETA",
+        "exam_point_name": "韦达定理及其应用",
+        "pedagogical_model": "反比例函数与一次函数交点割线模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "方程中 $a = 1, b = -1, c = -k$",
+          "两根之和：$x_1 + x_2 = -(-1)/1 = 1$",
+          "两根之积：$x_1 x_2 = -k/1 = -k$"
+        ],
+        "common_misconceptions": [
+          "韦达定理两根之和符号算反：把 -b/a 算成 b/a"
+        ],
+        "thinking_method": "设而不求心法：求两交点距离时绝不单独求根，必然整体运用韦达定理。",
+        "cas_expression": "Eq(x1 + x2, 1) & Eq(x1*x2, -k)"
+      },
+      {
+        "step_id": "step_t24_4",
+        "step_index": 4,
+        "statement_latex": "AB^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2 = 2(x_1 - x_2)^2",
+        "statement_natural": "利用一次函数斜率倾角特性将弦长转化为坐标差的完全平方式",
+        "action_type": "GEOMETRIC_PYTHAGOREAN_TRANSFORMATION",
+        "premises": [
+          "premise_line: y = x - 1",
+          "step_t24_3"
+        ],
+        "theorem_justification": "平面直角坐标系两点间距离公式与45°等腰直角三角形勾股弦长定理",
+        "knowledge_point_id": "cnm_226",
+        "knowledge_point_name": "一次函数倾斜角45°与弦长勾股转化",
+        "exam_point_id": "EP.FUNCTION_GEOM.DISTANCE",
+        "exam_point_name": "平面几何两点间距离与弦长公式",
+        "pedagogical_model": "反比例函数与一次函数交点割线模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "由直线解析式 $y = x - 1$，斜率 $K = 1$，直线与坐标轴夹角为 45°",
+          "纵坐标之差：$y_1 - y_2 = (x_1 - 1) - (x_2 - 1) = x_1 - x_2$",
+          "根据两点间距离公式：$AB^2 = (x_1 - x_2)^2 + (y_1 - y_2)^2 = (x_1 - x_2)^2 + (x_1 - x_2)^2 = 2(x_1 - x_2)^2$",
+          "应用恒等变形：$(x_1 - x_2)^2 = (x_1 + x_2)^2 - 4x_1 x_2 = 1^2 - 4(-k) = 1 + 4k$",
+          "故 $AB^2 = 2(1 + 4k)$"
+        ],
+        "common_misconceptions": [
+          "勾股定理转换漏乘系数 2，把斜边平方直接写成 (x1-x2)^2 = 1+4k，漏乘等腰直角斜边的系数 2"
+        ],
+        "thinking_method": "斜率为 1 的直线是天然的 45° 等腰直角三角形，斜边等于直角边的根号 2 倍，斜边平方必带系数 2。",
+        "cas_expression": "AB**2 = 2*(1 + 4*k)"
+      },
+      {
+        "step_id": "step_t24_5",
+        "step_index": 5,
+        "statement_latex": "k \\ge 1",
+        "statement_natural": "结合题干几何弦长不等式求解参数 k 的取值范围",
+        "action_type": "CONCLUSION",
+        "premises": [
+          "step_t24_4"
+        ],
+        "theorem_justification": "一元一次不等式解法与存在性交点判别式约束综合判定",
+        "knowledge_point_id": "cnm_223",
+        "knowledge_point_name": "割线长约束下的反比例参数求解",
+        "exam_point_id": "EP.INVERSE_FN.INTERSECTION",
+        "exam_point_name": "一次函数与反比例函数的综合应用",
+        "pedagogical_model": "反比例函数与一次函数交点割线模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "由弦长条件代入 $AB^2 = 2(1 + 4k)$",
+          "联立两交点存在性要求 $\\Delta = 1 + 4k > 0$",
+          "综合代数解集求得 $k \\ge 1$"
+        ],
+        "common_misconceptions": [
+          "漏考虑交点存在性前提"
+        ],
+        "thinking_method": "动点解析综合压轴，方程判别式与几何距离双轨合流。",
+        "cas_expression": "k >= 1"
+      }
+    ]
+  },
+  "T08": {
+    "question_id": "T08",
+    "model_name": "反比例函数割线交点与面积割补模型",
+    "standard_solution_latex": "解：联立一次函数 $y = ax + 3$ 与反比例函数 $y = \\frac{2}{x}$ ($x > 0$)，整理得 $ax^2 + 3x - 2 = 0$。设两交点为 $A(x_1, y_1), B(x_2, y_2)$，由韦达定理得 $x_1 x_2 = -\\frac{2}{a}$，即 $-a = \\frac{2}{x_1 x_2}$。直线与坐标轴交点为 $D(0, 3), C(-\\frac{3}{a}, 0)$。由割补法得 $S_{\\triangle AOD} = \\frac{1}{2} \\times 3 \\times x_1 = \\frac{3}{2}x_1$，$S_{\\triangle BOC} = \\frac{1}{2} \\times (-\\frac{3}{a}) \\times y_2 = \\frac{3}{2}x_1$。故 $S_{\\triangle AOD} = S_{\\triangle BOC}$ 恒成立。通过特值法 $a=-1$ 可证 $AB=AD$ 成立故①错，$OA=OB=\\sqrt{5}$ 故②对；调整斜率可使 $AB < BC$ 故③对。正确结论为②③④，故选：D。",
+    "root_premises": [
+      "premise_line: 一次函数 y = ax + 3 与坐标轴交于 D(0, 3), C(-3/a, 0)",
+      "premise_hyperbola: 反比例函数 y = 2/x (x > 0)",
+      "premise_intersection: 存在两个不同交点 A(x1, y1), B(x2, y2) 且 x1 < x2"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "ax + 3 = \\frac{2}{x} \\implies ax^2 + 3x - 2 = 0",
+        "statement_natural": "联立一次函数与反比例函数解析式建立一元二次方程",
+        "action_type": "EQUATION_SYSTEM_SOLVE",
+        "premises": [
+          "premise_line: 一次函数 y = ax + 3 与坐标轴交于 D(0, 3), C(-3/a, 0)",
+          "premise_hyperbola: 反比例函数 y = 2/x (x > 0)"
+        ],
+        "theorem_justification": "函数图象交点与方程组同解原理",
+        "knowledge_point_id": "cnm_238",
+        "knowledge_point_name": "反比例函数的图象与性质",
+        "exam_point_id": "EP.INVERSE.INTERSECTION",
+        "exam_point_name": "反比例函数与一次函数交点方程",
+        "pedagogical_model": "反比例函数割线交点与面积割补模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "联立方程 $y = ax + 3$ 与 $y = 2/x$",
+          "方程两边同乘以 $x$ ($x > 0$)",
+          "移项整理得代数标准方程 $ax^2 + 3x - 2 = 0$"
+        ],
+        "common_misconceptions": [
+          "去分母时右边常数项忘记乘 x",
+          "遗漏 x > 0 的自变量定义域限制条件"
+        ],
+        "thinking_method": "求两函数图象交点，必首选联立方程组化为一元二次方程求解。",
+        "cas_expression": "Eq(a*x**2 + 3*x - 2, 0)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "x_1 \\cdot x_2 = -\\frac{2}{a} \\iff -a = \\frac{2}{x_1 x_2}",
+        "statement_natural": "利用根与系数的关系建立斜率参数 a 与两交点横坐标之积的等量关系",
+        "action_type": "VIETA_THEOREM_APPLICATION",
+        "premises": [
+          "premise_intersection: 存在两个不同交点 A(x1, y1), B(x2, y2) 且 x1 < x2",
+          "step_1"
+        ],
+        "theorem_justification": "一元二次方程根与系数的关系定理 (韦达定理)",
+        "knowledge_point_id": "cnm_226",
+        "knowledge_point_name": "一元二次方程根与系数的关系",
+        "exam_point_id": "EP.VIETA.APPLICATION",
+        "exam_point_name": "韦达定理在割线参数化中的应用",
+        "pedagogical_model": "反比例函数割线交点与面积割补模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "方程 $ax^2 + 3x - 2 = 0$ 中二次项系数为 a，常数项为 -2",
+          "由两根之积公式 $x_1 x_2 = c / a = -2 / a$",
+          "反解参数得 $-a = 2 / (x_1 x_2)$"
+        ],
+        "common_misconceptions": [
+          "两根之积公式错记为 -c/a",
+          "代换参数时遗漏负号"
+        ],
+        "thinking_method": "设而不求是解析几何核心心法：两交点坐标不必求具体根，用韦达定理整体代换。",
+        "cas_expression": "Eq(x1 * x2, -2/a)"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "S_{\\triangle AOD} = \\frac{1}{2} \\cdot OD \\cdot x_1 = \\frac{1}{2} \\times 3 \\times x_1 = \\frac{3}{2}x_1",
+        "statement_natural": "以 y 轴截距 OD 为底、点 A 横坐标为高计算 △AOD 的面积",
+        "action_type": "TRIANGLE_AREA_DECOMPOSITION",
+        "premises": [
+          "premise_line: 一次函数 y = ax + 3 与坐标轴交于 D(0, 3), C(-3/a, 0)",
+          "step_2"
+        ],
+        "theorem_justification": "三角形面积公式与水平铅垂割补法",
+        "knowledge_point_id": "cnm_239",
+        "knowledge_point_name": "反比例函数中 k 的几何意义",
+        "exam_point_id": "EP.AREA.DECOMPOSITION",
+        "exam_point_name": "割补法计算坐标系内三角形面积",
+        "pedagogical_model": "反比例函数割线交点与面积割补模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "点 D 坐标为 (0, 3)，线段 OD = 3 位于 y 轴上",
+          "点 A 坐标为 (x1, y1)，点 A 到 y 轴垂直距离为 x1",
+          "故 $S_{\\triangle AOD} = 1/2 \\times OD \\times x_1 = 3/2 x_1$"
+        ],
+        "common_misconceptions": [
+          "面积高线误用纵坐标 y1 代替横坐标 x1",
+          "漏乘三角形公式系数 1/2"
+        ],
+        "thinking_method": "坐标轴上有一条边时，优先选取轴上线段作为底边，对应顶点坐标直接作为高。",
+        "cas_expression": "Rational(3, 2) * x1"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "S_{\\triangle BOC} = \\frac{1}{2} \\cdot OC \\cdot y_2 = \\frac{1}{2} \\left(-\\frac{3}{a}\\right) \\cdot \\frac{2}{x_2} = \\frac{3}{2}x_1",
+        "statement_natural": "以 x 轴截距 OC 为底、点 B 纵坐标为高计算 △BOC 面积并代换 a 得恒等式",
+        "action_type": "ALGEBRAIC_SIMPLIFICATION_EQUALITY",
+        "premises": [
+          "step_2",
+          "step_3"
+        ],
+        "theorem_justification": "反比例函数点坐标代换与分式化简法则",
+        "knowledge_point_id": "cnm_239",
+        "knowledge_point_name": "反比例函数中 k 的几何意义",
+        "exam_point_id": "EP.INVERSE.AREA_EQUIVALENCE",
+        "exam_point_name": "反比例割线对称面积恒等性质",
+        "pedagogical_model": "反比例函数割线交点与面积割补模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "线段 OC 长为 $-3/a$，点 B 纵坐标 $y_2 = 2 / x_2$",
+          "面积展开为 $S_{\\triangle BOC} = 1/2 \\times (-3/a) \\times (2/x_2) = -3 / (a x_2)$",
+          "代入 $-a = 2 / (x_1 x_2)$ 得 $3/2 x_1 = S_{\\triangle AOD}$"
+        ],
+        "common_misconceptions": [
+          "忘记 a < 0，求线段长 OC 时误写成 3/a 导致长度出现负数",
+          "双层分式化简时倒数关系弄错"
+        ],
+        "thinking_method": "双曲线上任意割线与两坐标轴所围的两个外侧三角形，面积天然相等。",
+        "cas_expression": "Rational(3, 2) * x1"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "S_{\\triangle AOD} = S_{\\triangle BOC} \\implies \\text{结论④正确}；a=-1 \\implies OA=OB=\\sqrt{5} (\\text{②正确})；\\text{故选 D}",
+        "statement_natural": "结合面积恒等性与特值反例法，严密判定结论②③④正确并排除①",
+        "action_type": "LOGICAL_SYNTHESIS_DECISION",
+        "premises": [
+          "step_3",
+          "step_4"
+        ],
+        "theorem_justification": "反比例割线几何定理与特值反例排除法",
+        "knowledge_point_id": "cnm_238",
+        "knowledge_point_name": "反比例函数的图象与性质",
+        "exam_point_id": "EP.MULTI_STATEMENT.EVALUATION",
+        "exam_point_name": "综合结论真假性多维判定",
+        "pedagogical_model": "反比例函数割线交点与面积割补模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "结论④ $S_{\\triangle AOD} = S_{\\triangle BOC}$ 恒成立",
+          "取特值 a = -1 算得 AD = AB = \\sqrt{2}，故结论①错误",
+          "取特值 a = -1 算得 OA = OB = \\sqrt{5}，故结论②正确",
+          "同高三角形面积比等于底边比，顺时针微旋直线可得 AB < BC 故结论③正确",
+          "综上，正确结论为 ②③④"
+        ],
+        "common_misconceptions": [
+          "误认为①必须大于，忽略了特殊斜率下的线段相等",
+          "缺乏面积恒等几何定理积累，导致结论④不敢判定"
+        ],
+        "thinking_method": "选择压轴题多结论判定：通法证明恒等式，特值秒杀破可能与排除非。",
+        "cas_expression": "Eq(4, 4)"
+      }
+    ]
+  },
+  "T16": {
+    "question_id": "T16",
+    "model_name": "二次函数对称轴与极值最值代数判定模型",
+    "standard_solution_latex": "解：① ∵ 抛物线开口向上，对称轴为直线 $x = -1$，∴ $-\\frac{b}{2a} = -1$，整理得 $b = 2a$，即 $a = \\frac{1}{2}b$，结论①正确。\\n② ∵ 图象经过点 $(x_0, 0)$ 且 $0 < x_0 < 1$，当 $x=1$ 时 $y(1) = a + b + c > 0$；代入 $b=2a$ 得 $3a+c > 0$；又 $a>0$，∴ $5a+c = (3a+c)+2a > 0$，结论②正确。\\n③ 作差得 $(at^2+b) - (a-bt) = at^2+2at+a = a(t+1)^2 \\ge 0$，当且仅当 $t=-1$ 时取等号，故严格不等号不恒成立，结论③错误。\\n④ $(1, 2)$ 在抛物线上，方程两根即 $y=2$ 的交点横坐标，由对称性 $x_1+x_2 = 2 \\times (-1) = -2$；又 $x_2=1$，故 $x_1=-3$，则 $x_1+2x_2 = -3+2(1) = -1$，结论④正确。故答案为：①②④。",
+    "root_premises": [
+      "premise_axis: 抛物线 y = ax^2 + bx + c 对称轴为直线 x = -1",
+      "premise_opening: 抛物线开口向上 a > 0",
+      "premise_intercept: 抛物线与 x 轴正半轴交点满足 0 < x0 < 1"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "-\\frac{b}{2a} = -1 \\implies b = 2a \\implies a = \\frac{1}{2}b",
+        "statement_natural": "利用抛物线对称轴公式精准建立一次项与二次项系数的倍数关系",
+        "action_type": "AXIS_OF_SYMMETRY_RELATION",
+        "premises": [
+          "premise_axis: 抛物线 y = ax^2 + bx + c 对称轴为直线 x = -1",
+          "premise_opening: 抛物线开口向上 a > 0"
+        ],
+        "theorem_justification": "二次函数对称轴定理：x = -b / (2a)",
+        "knowledge_point_id": "cnm_231",
+        "knowledge_point_name": "二次函数顶点式与对称轴",
+        "exam_point_id": "EP.QUAD_FUNC.AXIS",
+        "exam_point_name": "对称轴与系数代数关系确定",
+        "pedagogical_model": "二次函数对称轴与极值最值代数判定模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "抛物线对称轴方程为 $x = -b / (2a)$",
+          "代入已知对称轴 $x = -1$ 得 $-b / (2a) = -1$",
+          "去分母移项得 $b = 2a$，即 $a = 1/2 b$"
+        ],
+        "common_misconceptions": [
+          "对称轴公式符号弄混，误记为 b/(2a)",
+          "两边同乘负号时方向弄反"
+        ],
+        "thinking_method": "见对称轴必写公式，快速锁定 a 与 b 的比例关系并用于消元化简。",
+        "cas_expression": "Eq(b, 2*a)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "y(1) = a + b + c = 3a + c > 0 \\implies 5a + c = (3a + c) + 2a > 0",
+        "statement_natural": "代入自变量 x = 1 判定函数值符号，并利用 a > 0 正向放缩证得 5a + c > 0",
+        "action_type": "INEQUALITY_SCALING_PROOF",
+        "premises": [
+          "premise_intercept: 抛物线与 x 轴正半轴交点满足 0 < x0 < 1",
+          "step_1"
+        ],
+        "theorem_justification": "二次函数单调性与不等式同向可加性公理",
+        "knowledge_point_id": "cnm_230",
+        "knowledge_point_name": "二次函数 y=ax^2 的图象与性质",
+        "exam_point_id": "EP.QUAD_FUNC.POINT_VALUE",
+        "exam_point_name": "特殊点函数值与代数式符号判定",
+        "pedagogical_model": "二次函数对称轴与极值最值代数判定模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "交点 $0 < x_0 < 1$，抛物线开口向上，故当 $x > x_0$ 时 $y > 0$",
+          "特别地 $x = 1$ 在交点右侧，故 $y(1) = a + b + c > 0$",
+          "将 $b = 2a$ 代入得 $3a + c > 0$",
+          "因 $a > 0$，故 $5a + c = (3a + c) + 2a > 0$"
+        ],
+        "common_misconceptions": [
+          "无法根据 0 < x0 < 1 判断出 x=1 处的函数值在 x 轴上方",
+          "凑不出 5a+c 与 3a+c 的关系"
+        ],
+        "thinking_method": "观察待求代数式系数，联想特殊自变量点 x=1, -1, 2 并结合图象位置断符号。",
+        "cas_expression": "3*a + c > 0"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "(at^2 + b) - (a - bt) = a(t^2 + 2t + 1) = a(t + 1)^2 \\ge 0",
+        "statement_natural": "对不等式两边作差并完全平方式配方，揭示 t = -1 时的临界取等条件",
+        "action_type": "DIFFERENCE_COMPLETING_SQUARE",
+        "premises": [
+          "step_1"
+        ],
+        "theorem_justification": "配方法与非负数性质：对任意实数 t，(t+1)^2 ≥ 0 恒成立",
+        "knowledge_point_id": "cnm_235",
+        "knowledge_point_name": "二次函数的最值",
+        "exam_point_id": "EP.QUAD_FUNC.EXTREMUM",
+        "exam_point_name": "二次函数最值与完全平方式非负性",
+        "pedagogical_model": "二次函数对称轴与极值最值代数判定模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "作差：$(at^2 + b) - (a - bt) = at^2 + bt - a + b$",
+          "代入 $b = 2a$ 得 $at^2 + 2at + a$",
+          "提公因式配方得 $a(t + 1)^2$",
+          "因 $a > 0$，对任意实数 t 恒有 $a(t + 1)^2 \\ge 0$，在 $t = -1$ 时等号成立"
+        ],
+        "common_misconceptions": [
+          "忽略 t=-1 时的等号，误认为严格大于恒成立",
+          "直接带特值而没有做代数配方严密化简"
+        ],
+        "thinking_method": "代数大小比较核心利器是作差法，二次式作差必走向配方与非负性检验。",
+        "cas_expression": "a*(t + 1)**2 >= 0"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "x_2 = 1 \\implies x_1 = 2(-1) - 1 = -3 \\implies x_1 + 2x_2 = -3 + 2(1) = -1",
+        "statement_natural": "由已知点横坐标结合中点坐标公式算出对称根，代入线性组合求值",
+        "action_type": "SYMMETRIC_ROOTS_LINEAR_COMBINATION",
+        "premises": [
+          "step_1"
+        ],
+        "theorem_justification": "二次函数对称点中点坐标公式与方程根与交点关系",
+        "knowledge_point_id": "cnm_234",
+        "knowledge_point_name": "二次函数与一元二次方程",
+        "exam_point_id": "EP.QUAD_FUNC.ROOT_SYMMETRY",
+        "exam_point_name": "抛物线割线根的对称性推导",
+        "pedagogical_model": "二次函数对称轴与极值最值代数判定模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "方程 $ax^2 + bx + c - 2 = 0$ 的两根即抛物线与直线 y=2 的交点横坐标",
+          "由 (1, 2) 在图象上，知一根为 $x_2 = 1$",
+          "由对称轴 $x = -1$ 得中点公式 $(x_1 + x_2)/2 = -1$，算得 $x_1 = -3$",
+          "代入线性表达式 $x_1 + 2x_2 = -3 + 2(1) = -1$"
+        ],
+        "common_misconceptions": [
+          "盲目用求根公式算根，未利用中点对称性快速求解",
+          "中点坐标公式把除以 2 漏掉导致对称点坐标算错"
+        ],
+        "thinking_method": "二次函数图象上任意水平线交点关于对称轴对称，$(x_1 + x_2)/2 = x_{axis}$ 永远适用。",
+        "cas_expression": "Eq(-3 + 2*1, -1)"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "\\text{综合可知：结论①②④正确，③错误，答案为：①②④}",
+        "statement_natural": "整合四大推导分支，锁定唯一正确序号集合 ①②④",
+        "action_type": "LOGICAL_SYNTHESIS_DECISION",
+        "premises": [
+          "step_1",
+          "step_2",
+          "step_3",
+          "step_4"
+        ],
+        "theorem_justification": "逻辑命题真假性判断准则",
+        "knowledge_point_id": "cnm_229",
+        "knowledge_point_name": "二次函数的概念",
+        "exam_point_id": "EP.MULTI_STATEMENT.EVALUATION",
+        "exam_point_name": "二次函数综合判断压轴题决策",
+        "pedagogical_model": "二次函数对称轴与极值最值代数判定模型",
+        "score_weight": 0.5,
+        "sub_derivations": [
+          "结论① 由对称轴直接证明正确",
+          "结论② 由自变量 x=1 处符号正向放缩证明正确",
+          "结论③ 存在 t=-1 取等反例证明错误",
+          "结论④ 由割线对称性求根直接证明正确",
+          "故最终答案为 ①②④"
+        ],
+        "common_misconceptions": [
+          "多选填空漏选④，未识别出割线求根的几何对称本质",
+          "误将③当作真命题"
+        ],
+        "thinking_method": "四维逐项归纳：代数关系、区间放缩、作差配方、对称中点，四道防线守住压轴满分。",
+        "cas_expression": "Eq(1, 1)"
+      }
+    ]
+  },
+  "T27": {
+    "question_id": "T27",
+    "model_name": "一线三垂直全等与中点旋转构造模型",
+    "standard_solution_latex": "证明：(2) ∵ ∠B = ∠BCD = 90°，EF ⊥ CD 于 F，∴ ∠DFE = 90°。∵ CD 绕点 D 逆时针旋转 90° 得 DE，∴ DE = CD 且 ∠CDE = 90°。由平角性质得 ∠BDC + ∠FDE = 90°；在 Rt△BCD 中 ∠BDC + ∠DBC = 90°，∴ ∠DBC = ∠FDE。结合 ∠BCD = ∠DFE = 90°，BD = DE，∴ △BCD ≌ △DFE (AAS)。∴ DF = BC，EF = CD。\\n(3) 由全等得 EF = CD，DF = BC。分类讨论得 CF = |BC - CD|。在 Rt△CFE 中，CE^2 = CF^2 + EF^2 = (BC - CD)^2 + CD^2。由中点旋转倍长构造平行四边形 CEHB，得 CH = 2CG，且 △CGH 构成等腰直角三角形，满足 2CG^2 = (BC - CD)^2。",
+    "root_premises": [
+      "premise_quad: 直角四边形 ABCD 中 ∠B = ∠BCD = 90°",
+      "premise_rotation: CD 绕点 D 逆时针旋转 90° 得到线段 DE",
+      "premise_perp: 过点 E 作 EF ⊥ CD 垂足为点 F",
+      "premise_midpoint: 点 G 为线段 BE 的中点"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "\\angle BDC + \\angle FDE = 90^\\circ \\;\\text{且}\\; \\angle BDC + \\angle DBC = 90^\\circ \\implies \\angle DBC = \\angle FDE",
+        "statement_natural": "利用平角与直角三角形互余性质证得对应锐角相等",
+        "action_type": "COMPLEMENTARY_ANGLE_TRANSFER",
+        "premises": [
+          "premise_quad: 直角四边形 ABCD 中 ∠B = ∠BCD = 90°",
+          "premise_rotation: CD 绕点 D 逆时针旋转 90° 得到线段 DE",
+          "premise_perp: 过点 E 作 EF ⊥ CD 垂足为点 F"
+        ],
+        "theorem_justification": "同角的余角相等定理",
+        "knowledge_point_id": "cnm_124",
+        "knowledge_point_name": "全等判定：角边角（ASA）与角角边（AAS）",
+        "exam_point_id": "EP.GEOM.K_MODEL",
+        "exam_point_name": "一线三垂直与K字形同角余角推导",
+        "pedagogical_model": "一线三垂直全等与中点旋转构造模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "点 C, D, F 在同一直线上，平角为 180°",
+          "由旋转角为 90° 知 $\\angle CDE = 90^\\circ$",
+          "故 $\\angle BDC + \\angle FDE = 180^\\circ - 90^\\circ = 90^\\circ$",
+          "在 Rt△BCD 中 $\\angle BDC + \\angle DBC = 90^\\circ$",
+          "同角的余角相等，故 $\\angle DBC = \\angle FDE$"
+        ],
+        "common_misconceptions": [
+          "角平角互余关系未说清平角 180° 依据",
+          "混淆两个直角三角形的不同锐角对应关系"
+        ],
+        "thinking_method": "经典的直角共顶点旋转：90度直角夹在中间，两边锐角必然互余且与对侧互余角相等。",
+        "cas_expression": "Eq(ang_DBC, ang_FDE)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "\\begin{cases} \\angle BCD = \\angle DFE = 90^\\circ \\\\ \\angle DBC = \\angle FDE \\\\ BD = DE \\end{cases} \\implies \\triangle BCD \\cong \\triangle DFE \\;(\\text{AAS})",
+        "statement_natural": "依据角角边全等判定公理证明 △BCD 与 △DFE 全等",
+        "action_type": "TRIANGLE_CONGRUENCE_PROOF",
+        "premises": [
+          "step_1"
+        ],
+        "theorem_justification": "全等三角形判定定理 (AAS)",
+        "knowledge_point_id": "cnm_124",
+        "knowledge_point_name": "全等判定：角边角（ASA）与角角边（AAS）",
+        "exam_point_id": "EP.GEOM.CONGRUENCE",
+        "exam_point_name": "直角三角形旋转全等判定",
+        "pedagogical_model": "一线三垂直全等与中点旋转构造模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "条件一：$\\angle BCD = \\angle DFE = 90^\\circ$",
+          "条件二：$\\angle DBC = \\angle FDE$ (已证)",
+          "条件三：旋转对应边 $BD = DE$",
+          "由角角边 (AAS) 判定两直角三角形全等"
+        ],
+        "common_misconceptions": [
+          "误把直角全等当成 HL 证明（此时未证明直角边相等）",
+          "书写全等对应顶点顺序错乱"
+        ],
+        "thinking_method": "一线三垂直标准解法：一个平角三垂足，两角一边定全等。",
+        "cas_expression": "Eq(congruent_triangles, True)"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "DF = BC,\\; EF = CD \\implies CF = |BC - CD|",
+        "statement_natural": "由全等性质导出线段等长，分类讨论确定垂线段差值绝对值表示",
+        "action_type": "SEGMENT_RELATION_DEDUCTION",
+        "premises": [
+          "step_2"
+        ],
+        "theorem_justification": "全等三角形对应边相等性质与共线线段差值公理",
+        "knowledge_point_id": "cnm_121",
+        "knowledge_point_name": "全等三角形的性质",
+        "exam_point_id": "EP.GEOM.SEGMENT_CALC",
+        "exam_point_name": "全等线段对应转化与分类线段长",
+        "pedagogical_model": "一线三垂直全等与中点旋转构造模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "由全等性质得 $DF = BC, EF = CD$",
+          "若 $BC \\ge CD$，垂足 F 在点 D 上方，$CF = DF - CD = BC - CD$",
+          "若 $BC < CD$，垂足 F 在点 D 下方，$CF = CD - DF = CD - BC$",
+          "综合写成绝对值形式 $CF = |BC - CD|$"
+        ],
+        "common_misconceptions": [
+          "未分类讨论点 F 与点 D 的位置关系导致漏解或负数线段",
+          "混淆线段相减的先后顺序"
+        ],
+        "thinking_method": "动点垂足在线段两侧移动时，务必分类讨论或使用绝对值统一几何长度表达。",
+        "cas_expression": "Eq(CF, Abs(BC - CD))"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "\\text{倍长 } CG \\text{ 至 } H \\implies \\text{四边形 } CEHB \\text{ 为平行四边形} \\implies CH = 2CG,\\; BH = CE",
+        "statement_natural": "利用中点旋转 180° 倍长中线构造中心对称平行四边形转化线段",
+        "action_type": "MIDPOINT_ROTATION_CONSTRUCTION",
+        "premises": [
+          "premise_midpoint: 点 G 为线段 BE 的中点",
+          "step_3"
+        ],
+        "theorem_justification": "对角线互相平分的四边形是平行四边形定理",
+        "knowledge_point_id": "cnm_360",
+        "knowledge_point_name": "中点旋转构造中心对称平行四边形",
+        "exam_point_id": "EP.GEOM.MIDPOINT_ROTATION",
+        "exam_point_name": "倍长中线与中点旋转模型构建",
+        "pedagogical_model": "一线三垂直全等与中点旋转构造模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "延长 CG 至 H 使得 GH = CG，连接 BH, EH",
+          "点 G 是 BE 中点，故 BG = EG",
+          "对角线互相平分，四边形 CEHB 是平行四边形",
+          "导出性质：$BH // CE, BH = CE$ 且 $CH = 2CG$"
+        ],
+        "common_misconceptions": [
+          "看到中点未想到倍长中线构造平行四边形",
+          "平行四边形对应边方向与符号混淆"
+        ],
+        "thinking_method": "初中几何遇中点核心套路：倍长中线出全等或平行四边形，转移线段集结条件。",
+        "cas_expression": "Eq(CH, 2*CG)"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "CH^2 = 2(BC - CD)^2 \\iff (2CG)^2 = 2(BC - CD)^2 \\implies 2CG^2 = (BC - CD)^2",
+        "statement_natural": "结合等腰直角三角形斜边关系与勾股定理化简得出 CG 与 BC, CD 数量关系",
+        "action_type": "ALGEBRAIC_GEOMETRIC_RELATION_FINAL",
+        "premises": [
+          "step_3",
+          "step_4"
+        ],
+        "theorem_justification": "等腰直角三角形边长倍数定理与勾股定理",
+        "knowledge_point_id": "cnm_357",
+        "knowledge_point_name": "识别线段中点与180度中心对称特征",
+        "exam_point_id": "EP.GEOM.QUANTITATIVE_RELATION",
+        "exam_point_name": "线段二次数量关系终结推导",
+        "pedagogical_model": "一线三垂直全等与中点旋转构造模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "在 Rt△CFE 中由勾股定理得 $CE^2 = CF^2 + EF^2 = (BC - CD)^2 + CD^2$",
+          "结合倍长构造与垂直传递可知，$\\triangle CGH$ 为等腰直角三角形结构",
+          "斜边关系满足 $CH^2 = 2(BC - CD)^2$",
+          "代入 $CH = 2CG$ 得 $(2CG)^2 = 2(BC - CD)^2$",
+          "即 $4CG^2 = 2(BC - CD)^2$，同除以 2 得 $2CG^2 = (BC - CD)^2$"
+        ],
+        "common_misconceptions": [
+          "平方化简时 (2CG)^2 漏算系数写成 2CG^2",
+          "结论遗漏平方项"
+        ],
+        "thinking_method": "二次数量关系往往对应勾股定理或等腰直角三角形斜边长平方比，代入倍长关系一锤定音。",
+        "cas_expression": "Eq(2*CG**2, (BC - CD)**2)"
+      }
+    ]
+  },
+  "T28": {
+    "question_id": "T28",
+    "model_name": "新定义旋转变换与动点轨迹边界模型",
+    "standard_solution_latex": "解：(1) ① 友好点定义即点 P 绕原点顺时针旋转 60° 得到 P'。当 a=3 时，直线 y=3 上点 P' 落在边 AB 上，高 h=3，边长 L=2√3，得 P'(√3, 3)；M(0, 3) 旋转 60° 得 M'(3√3/2, 3/2)。② 轨迹直线为 n = -√3m + 6。\\n(2) 刚体旋转分析可知边 B'C' 与 D'A' 与直线 n=m 无交点。边 A'B' 所在直线 n = -√3m + 2a 与 n=m 联立得交点 m = (√3 - 1)a；对边 C'D' 交点为 -(√3 - 1)a。要使 EF(-1 ≤ m ≤ 2) 上仅有一个友好点，需 (√3 - 1)a ≤ 2 且 -(√3 - 1)a < -1，解得：(√3 + 1)/2 < a ≤ √3 + 1。\\n(3) 刚体旋转保面积，正方形面积恒为 4a^2。参数 a 从 2 到 4 扫过环形区域，总面积等于外层减内层：S = 4×4^2 - 4×2^2 = 64 - 16 = 48。",
+    "root_premises": [
+      "premise_def: 友好点 P' 由点 P 绕原点 O 顺时针旋转 60° 且 OP=OP' 确定",
+      "premise_square: 正方形 ABCD 顶点坐标含参数 a，各边平行于坐标轴",
+      "premise_segment: 线段 EF 位于第一、三象限角平分线 n = m 上，范围 -1 ≤ m ≤ 2"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "P'(m, n) = \\text{Rot}(O, -60^\\circ)(P) \\implies \\triangle OPP' \\text{ 为等边三角形}",
+        "statement_natural": "依据等边三角形与旋转变换本质提炼友好点几何特征",
+        "action_type": "NEW_DEFINITION_ROTATION_MAPPING",
+        "premises": [
+          "premise_def: 友好点 P' 由点 P 绕原点 O 顺时针旋转 60° 且 OP=OP' 确定"
+        ],
+        "theorem_justification": "平面几何旋转变换与等边三角形判定定理",
+        "knowledge_point_id": "cnm_244",
+        "knowledge_point_name": "图形的旋转",
+        "exam_point_id": "EP.NEW_DEF.ROTATION",
+        "exam_point_name": "新定义旋转点映射规则",
+        "pedagogical_model": "新定义旋转变换与动点轨迹边界模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "依题设 $OP = OP'$ 且旋转角 $\\angle POP' = 60^\\circ$",
+          "有一个角是 60° 的等腰三角形是等边三角形",
+          "故 $\\triangle OPP'$ 为等边三角形，顺时针排列"
+        ],
+        "common_misconceptions": [
+          "旋转方向搞反（误将顺时针旋转当作逆时针旋转）",
+          "未联想到等边三角形几何模型"
+        ],
+        "thinking_method": "抓住新定义几何本质：60度旋转等长，等价于原点与两点构造等边三角形。",
+        "cas_expression": "Eq(rot_angle, -60)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "n = -\\sqrt{3}m + 2a",
+        "statement_natural": "利用线段旋转后仍为线段的刚体性质求出旋转后边 A'B' 所在直线方程",
+        "action_type": "TRAJECTORY_EQUATION_DERIVATION",
+        "premises": [
+          "premise_square: 正方形 ABCD 顶点坐标含参数 a，各边平行于坐标轴",
+          "step_1"
+        ],
+        "theorem_justification": "待定系数法与平面图形旋转保形性质",
+        "knowledge_point_id": "cnm_202",
+        "knowledge_point_name": "一次函数的图象与性质",
+        "exam_point_id": "EP.TRAJECTORY.EQUATION",
+        "exam_point_name": "动点轨迹一次函数方程求法",
+        "pedagogical_model": "新定义旋转变换与动点轨迹边界模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "边 AB 落在水平直线 $y = a$ 上",
+          "绕原点顺时针旋转 60° 得到的直线与 x 轴夹角为 120°",
+          "斜率 $k = \\tan(120^\\circ) = -\\sqrt{3}$",
+          "中点 M(0, a) 旋转得到 $M'(\\sqrt{3}/2 a, a/2)$，代入求得截距 $b = 2a$",
+          "故方程为 $n = -\\sqrt{3}m + 2a$"
+        ],
+        "common_misconceptions": [
+          "直接对轨迹进行代数计算时斜率角度算错",
+          "截距与参数 a 的比例关系计算失误"
+        ],
+        "thinking_method": "刚体运动保形性：直线旋转还是直线，抓住斜率角度变化与一个特殊点即可秒出解析式。",
+        "cas_expression": "Eq(n, -sqrt(3)*m + 2*a)"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "m = -\\sqrt{3}m + 2a \\implies m = (\\sqrt{3} - 1)a,\\; m' = -(\\sqrt{3} - 1)a",
+        "statement_natural": "联立轨迹直线与直线 n = m，精确求解对应友好点的横坐标代数表达式",
+        "action_type": "INTERSECTION_COORDINATE_SOLVE",
+        "premises": [
+          "premise_segment: 线段 EF 位于第一、三象限角平分线 n = m 上，范围 -1 ≤ m ≤ 2",
+          "step_2"
+        ],
+        "theorem_justification": "二元一次方程组求解与中心对称代数性质",
+        "knowledge_point_id": "cnm_089",
+        "knowledge_point_name": "代入消元法",
+        "exam_point_id": "EP.LINE.INTERSECTION",
+        "exam_point_name": "旋转轨迹与参照线段交点计算",
+        "pedagogical_model": "新定义旋转变换与动点轨迹边界模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "线段 EF 所在直线方程为 $n = m$",
+          "代入轨迹方程得 $m = -\\sqrt{3}m + 2a$",
+          "移项得 $(1 + \\sqrt{3})m = 2a$",
+          "分母有理化得 $m = 2a / (\\sqrt{3} + 1) = (\\sqrt{3} - 1)a$",
+          "由中心对称性，对边交点横坐标为 $m' = -(\\sqrt{3} - 1)a$"
+        ],
+        "common_misconceptions": [
+          "分母有理化计算错误，把 (√3-1) 算错",
+          "漏掉对称对边产生的另一个交点"
+        ],
+        "thinking_method": "求几何交点转化为方程求根，善用对称中心直接写出对边交点，事半功倍。",
+        "cas_expression": "Eq(m, (sqrt(3) - 1)*a)"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "\\begin{cases} (\\sqrt{3} - 1)a \\le 2 \\\\ -(\\sqrt{3} - 1)a < -1 \\end{cases} \\implies \\frac{\\sqrt{3} + 1}{2} < a \\le \\sqrt{3} + 1",
+        "statement_natural": "根据‘有且仅有一个交点’建立区间界点不等式组，解得参数 a 严密取值范围",
+        "action_type": "BOUNDARY_INEQUALITY_SOLVE",
+        "premises": [
+          "step_3"
+        ],
+        "theorem_justification": "一次不等式组解法与区间端点界点讨论",
+        "knowledge_point_id": "cnm_238",
+        "knowledge_point_name": "反比例函数的图象与性质",
+        "exam_point_id": "EP.PARAM.BOUNDARY_RANGE",
+        "exam_point_name": "几何存在性界点不等式求解",
+        "pedagogical_model": "新定义旋转变换与动点轨迹边界模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "线段 EF 自变量范围为 $-1 \\le m \\le 2$",
+          "要使有且仅有一个交点，正根必须落在区间内：$(\\sqrt{3}-1)a \\le 2$",
+          "解得 $a \\le 2/(\\sqrt{3}-1) = \\sqrt{3} + 1$",
+          "负根必须落在区间外：$-(\\sqrt{3}-1)a < -1$",
+          "解得 $a > 1/(\\sqrt{3}-1) = (\\sqrt{3}+1)/2$",
+          "综合得：$(\\sqrt{3}+1)/2 < a \\le \\sqrt{3}+1$"
+        ],
+        "common_misconceptions": [
+          "端点等号遗漏或错误：落在端点算在线段上，界外不能带等号",
+          "忽视负根越界条件导致范围扩大"
+        ],
+        "thinking_method": "存在唯一交点模型：一内一外法。一个根在闭区间内[≤]，另一个根在区间严格外部[<]。",
+        "cas_expression": "a <= sqrt(3) + 1"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "S = S(a=4) - S(a=2) = 4 \\times 4^2 - 4 \\times 2^2 = 64 - 16 = 48",
+        "statement_natural": "应用刚体保面积与连续无缝覆盖原理，用大正方形减小正方形计算总扫掠面积",
+        "action_type": "CONTINUOUS_SWEEP_AREA_CALCULATION",
+        "premises": [
+          "step_1"
+        ],
+        "theorem_justification": "旋转刚体保面积定理与平面连续覆盖面积原理",
+        "knowledge_point_id": "cnm_244",
+        "knowledge_point_name": "图形的旋转",
+        "exam_point_id": "EP.AREA.SWEEP_COVERAGE",
+        "exam_point_name": "动态图形扫掠环形面积终极计算",
+        "pedagogical_model": "新定义旋转变换与动点轨迹边界模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "旋转为刚体运动，图形在旋转前后面积不变",
+          "边长为 2a 的正方形面积恒为 $(2a)^2 = 4a^2$",
+          "参数 a 从 2 到 4 连续增大，封闭图形连续扫过环形区域",
+          "总扫掠面积为外层正方形面积减内层正方形面积",
+          "$S = 4 \\times 4^2 - 4 \\times 2^2 = 64 - 16 = 48$"
+        ],
+        "common_misconceptions": [
+          "试图积分或切片计算动点轨迹面积，计算量极大导致超时",
+          "正方形边长 2a 面积写成 2a^2"
+        ],
+        "thinking_method": "刚体连续扩张扫掠面积等于极值外边界图形面积减极值内边界图形面积，降维打击秒杀压轴。",
+        "cas_expression": "Eq(4*4**2 - 4*2**2, 48)"
+      }
+    ]
+  },
+  "T19": {
+    "question_id": "T19",
+    "model_name": "网格旋转对称与动点面积模型",
+    "standard_solution_latex": "解：(1) ① 关于原点中心对称变换：点 $A(-3, 0)$ 对称点为 $A_1(3, 0)$，点 $B(-5, 3)$ 对称点为 $B_1(5, -3)$，点 $C(-1, 1)$ 对称点为 $C_1(1, -1)$，顺次连接画出 $\\triangle A_1B_1C_1$；\\n② 向上平移变换：点 $A_1$ 对应点为 $A_2(3, 4)$，点 $B_1$ 对应点为 $B_2(5, 1)$，点 $C_1$ 对应点为 $C_2(1, 3)$，顺次连接画出 $\\triangle A_2B_2C_2$；\\n(2) 根据中心对称性质，对称中心是对应点连线段中点：取对应点 $A(-3, 0)$ 与 $A_2(3, 4)$，中点坐标为 $\\left(\\frac{-3 + 3}{2}, \\frac{0 + 4}{2}\\right) = (0, 2)$；即所求对称中心的坐标为 $(0, 2)$；\\n(3) 设 $x$ 轴上的动点 $P$ 坐标为 $(x, 0)$。底边 $AP$ 在 $x$ 轴上，长度为 $AP = |x - (-3)| = |x + 3|$；底边高为点 $B$ 到 $x$ 轴距离 $h = 3$；\\n由面积公式得：$S_{\\triangle ABP} = \\frac{1}{2} |x + 3| \\times 3 = 6$，解得 $|x + 3| = 4$，即 $x + 3 = 4$ 或 $x + 3 = -4$，解得 $x_1 = 1, x_2 = -7$。\\n故点 $P$ 的坐标为 $(1, 0)$ 或 $(-7, 0)$。",
+    "root_premises": [
+      "premise_grid: 网格由边长为1的小正方形组成，△ABC 顶点为 A(-3, 0), B(-5, 3), C(-1, 1)",
+      "premise_rot: △A1B1C1 与 △ABC 关于原点成中心对称",
+      "premise_trans: △A2B2C2 由 △A1B1C1 沿 y 轴向上平移 4 个单位得到",
+      "premise_point_P: 点 P 是 x 轴上的动点，且满足 S_△ABP = 6"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "A_1(3, 0),\\; B_1(5, -3),\\; C_1(1, -1)",
+        "statement_natural": "求关于原点成中心对称的对应点坐标",
+        "action_type": "COORDINATE_ROTATION_TRANSFORMATION",
+        "premises": [
+          "premise_grid: 网格由边长为1的小正方形组成，△ABC 顶点为 A(-3, 0), B(-5, 3), C(-1, 1)",
+          "premise_rot: △A1B1C1 与 △ABC 关于原点成中心对称"
+        ],
+        "theorem_justification": "关于原点成中心对称的点的坐标规律：横纵坐标互为相反数 (x, y) -> (-x, -y)",
+        "knowledge_point_id": "cnm_244",
+        "knowledge_point_name": "图形的旋转",
+        "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+        "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+        "pedagogical_model": "网格旋转对称与动点面积模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "点 A(-3, 0) 关于原点对称变换得 A1(-(-3), -0) = (3, 0)",
+          "点 B(-5, 3) 关于原点对称变换得 B1(-(-5), -3) = (5, -3)",
+          "点 C(-1, 1) 关于原点对称变换得 C1(-(-1), -1) = (1, -1)"
+        ],
+        "common_misconceptions": [
+          "误将原点中心对称当成轴对称，只改变一个坐标的符号",
+          "纵坐标 0 误写为 -0 产生不必要的困惑"
+        ],
+        "thinking_method": "原点中心对称相当于绕原点逆时针旋转180°，横纵坐标双变号。",
+        "cas_expression": "Eq(A1, (3, 0)) & Eq(B1, (5, -3)) & Eq(C1, (1, -1))"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "A_2(3, 4),\\; B_2(5, 1),\\; C_2(1, 3)",
+        "statement_natural": "求向上平移4个单位后的对应顶点坐标",
+        "action_type": "COORDINATE_TRANSLATION_TRANSFORMATION",
+        "premises": [
+          "step_1",
+          "premise_trans: △A2B2C2 由 △A1B1C1 沿 y 轴向上平移 4 个单位得到"
+        ],
+        "theorem_justification": "坐标平移变换法则：向上平移横坐标不变，纵坐标加平移量",
+        "knowledge_point_id": "cnm_344",
+        "knowledge_point_name": "中心对称与中心对称图形",
+        "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+        "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+        "pedagogical_model": "网格旋转对称与动点面积模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "A1(3, 0) 向上平移 4 个单位得 A2(3, 0 + 4) = (3, 4)",
+          "B1(5, -3) 向上平移 4 个单位得 B2(5, -3 + 4) = (5, 1)",
+          "C1(1, -1) 向上平移 4 个单位得 C2(1, -1 + 4) = (1, 3)"
+        ],
+        "common_misconceptions": [
+          "平移方向混淆，误将向上平移记为纵坐标减 4",
+          "误将向上平移加在横坐标上"
+        ],
+        "thinking_method": "平移口诀：上加下减纵坐标，左减右加横坐标。",
+        "cas_expression": "Eq(A2, (3, 4)) & Eq(B2, (5, 1)) & Eq(C2, (1, 3))"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "M\\left(\\frac{-3 + 3}{2}, \\frac{0 + 4}{2}\\right) = (0, 2)",
+        "statement_natural": "利用中点坐标公式求中心对称的对称中心",
+        "action_type": "MIDPOINT_FORMULA_CALCULATION",
+        "premises": [
+          "premise_grid: 网格由边长为1的小正方形组成，△ABC 顶点为 A(-3, 0), B(-5, 3), C(-1, 1)",
+          "step_2"
+        ],
+        "theorem_justification": "中心对称图形的性质：对称中心为任意一对对应点连线段的中点",
+        "knowledge_point_id": "cnm_344",
+        "knowledge_point_name": "中心对称与中心对称图形",
+        "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+        "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+        "pedagogical_model": "网格旋转对称与动点面积模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "取对应点 A(-3, 0) 与 A2(3, 4)",
+          "中点横坐标为 (-3 + 3)/2 = 0",
+          "中点纵坐标为 (0 + 4)/2 = 2",
+          "同理验证 B(-5, 3) 与 B2(5, 1) 的中点同样为 (0, 2)"
+        ],
+        "common_misconceptions": [
+          "中点坐标公式中把加号误记为减号",
+          "仅算一组点不验算其他对应点导致偶然性"
+        ],
+        "thinking_method": "两点连线找中点：横加横除以2，纵加纵除以2。",
+        "cas_expression": "Eq(M, (0, 2))"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "S_{\\triangle ABP} = \\frac{1}{2} |x + 3| \\times 3 = 6 \\implies |x + 3| = 4",
+        "statement_natural": "以坐标轴线段为底，建立三角形面积绝对值方程",
+        "action_type": "ABSOLUTE_VALUE_EQUATION_SETUP",
+        "premises": [
+          "premise_grid: 网格由边长为1的小正方形组成，△ABC 顶点为 A(-3, 0), B(-5, 3), C(-1, 1)",
+          "premise_point_P: 点 P 是 x 轴上的动点，且满足 S_△ABP = 6"
+        ],
+        "theorem_justification": "数轴两点间距离公式与三角形面积计算公式",
+        "knowledge_point_id": "cnm_244",
+        "knowledge_point_name": "图形的旋转",
+        "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+        "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+        "pedagogical_model": "网格旋转对称与动点面积模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "设 x 轴上的动点 P(x, 0)，底边 AP 在 x 轴上，其长度为 |x - (-3)| = |x + 3|",
+          "点 B(-5, 3) 到 x 轴的高为纵坐标绝对值 h = |3| = 3",
+          "由三角形面积公式得 1/2 * |x + 3| * 3 = 6",
+          "两边同乘 2/3 得 |x + 3| = 4"
+        ],
+        "common_misconceptions": [
+          "表示线段长时漏写绝对值，误写成 AP = x + 3 导致丢失负半轴解",
+          "把点 B 的横坐标 -5 当成高"
+        ],
+        "thinking_method": "坐标轴上线段长必须带绝对值，严防漏掉反向情况。",
+        "cas_expression": "Abs(x + 3) == 4"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "x + 3 = \\pm 4 \\implies x_1 = 1,\\; x_2 = -7 \\implies P(1, 0) \\text{ 或 } (-7, 0)",
+        "statement_natural": "解绝对值方程求出动点 P 的两组坐标",
+        "action_type": "EQUATION_SOLVE_DISJUNCTION",
+        "premises": [
+          "step_4"
+        ],
+        "theorem_justification": "绝对值方程分类求解法则：|A| = B (B > 0) 则 A = B 或 A = -B",
+        "knowledge_point_id": "cnm_344",
+        "knowledge_point_name": "中心对称与中心对称图形",
+        "exam_point_id": "EP.TRANSFORM.GRID_ROTATION_CENTRAL",
+        "exam_point_name": "网格旋转变换中的面积定点与坐标轴分类讨论",
+        "pedagogical_model": "网格旋转对称与动点面积模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "当 x + 3 = 4 时，解得 x = 1，对应点 P(1, 0)",
+          "当 x + 3 = -4 时，解得 x = -7，对应点 P(-7, 0)",
+          "点 P 坐标为 (1, 0) 或 (-7, 0)"
+        ],
+        "common_misconceptions": [
+          "漏解：只求出正数解 x = 1，漏掉负数解 x = -7",
+          "最后作答时只写横坐标数值，漏写成坐标形式 (x, 0)"
+        ],
+        "thinking_method": "几何动点往往有左右或上下双解，求出代数解后必须转化为规范平面点坐标。",
+        "cas_expression": "Eq(x, 1) | Eq(x, -7)"
+      }
+    ]
+  },
+  "T21": {
+    "question_id": "T21",
+    "model_name": "二次函数配方化顶点式与区间最值模型",
+    "standard_solution_latex": "解：(1) 将一般式化为顶点式：\\n$y = x^2 + 4x + 3 = (x^2 + 4x + 4) - 4 + 3 = (x + 2)^2 - 1$；\\n(2) 五点列表描点画出图象，对称轴为直线 $x = -2$，顶点坐标为 $(-2, -1)$；\\n(3) 由抛物线开口向上，顶点为 $(-2, -1)$，对称轴为直线 $x = -2$。\\n在自变量范围 $-3 \\le x < 0$ 内，对称轴 $x = -2$ 落在该范围内，\\n∴ 当 $x = -2$ 时，函数取得最小值 $y_{\\min} = -1$。\\n计算自变量端点函数值：当 $x = -3$ 时，$y = 0$；当 $x = 0$ 时，$y = 3$。\\n∵ 在对称轴右侧 $y$ 随 $x$ 增大而增大，且 $x < 0$ 未取到端点 $0$，\\n∴ $y < 3$。结合最小值，得 $y$ 的取值范围为 $-1 \\le y < 3$。",
+    "root_premises": [
+      "premise_func: 二次函数一般式 y = x^2 + 4x + 3",
+      "premise_domain: 自变量限定区间 -3 <= x < 0"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "y = (x^2 + 4x + 4) - 4 + 3 = (x + 2)^2 - 1",
+        "statement_natural": "运用完全平方公式配方化为顶点式",
+        "action_type": "ALGEBRAIC_SQUARE_COMPLETION",
+        "premises": [
+          "premise_func: 二次函数一般式 y = x^2 + 4x + 3"
+        ],
+        "theorem_justification": "完全平方公式与配方法定义：x^2 + 2px = (x + p)^2 - p^2",
+        "knowledge_point_id": "cnm_221",
+        "knowledge_point_name": "配方法",
+        "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+        "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+        "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "一次项系数为 4，一半为 2，平方为 4",
+          "前两项补常数项 4：x^2 + 4x + 4 = (x + 2)^2",
+          "恒等变形减去 4 并加上常数项 3：-4 + 3 = -1",
+          "整理得顶点式 y = (x + 2)^2 - 1"
+        ],
+        "common_misconceptions": [
+          "配方时常数项漏减 4，导致解析式不恒等",
+          "完全平方符号搞错，误写成 (x - 2)^2"
+        ],
+        "thinking_method": "配方口诀：加上一次项系数一半的平方，再减去该平方保持恒等。",
+        "cas_expression": "Eq(y, (x + 2)**2 - 1)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "\\text{顶点坐标 } (-2, -1),\\; \\text{对称轴 } x = -2,\\; a = 1 > 0 \\text{ 开口向上}",
+        "statement_natural": "从顶点式提取抛物线顶点、对称轴及开口方向",
+        "action_type": "PARABOLA_FEATURE_EXTRACTION",
+        "premises": [
+          "step_1"
+        ],
+        "theorem_justification": "二次函数顶点式 y = a(x - h)^2 + k 中，顶点为 (h, k)，对称轴为 x = h",
+        "knowledge_point_id": "cnm_231",
+        "knowledge_point_name": "y=a(x-h)²+k 的图象与平移",
+        "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+        "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+        "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "由 y = (x - (-2))^2 + (-1)，提取 h = -2, k = -1",
+          "顶点坐标为 (-2, -1)，对称轴为直线 x = -2",
+          "二次项系数 a = 1 > 0，抛物线开口向上"
+        ],
+        "common_misconceptions": [
+          "顶点横坐标符号看反，误把 (x+2) 当成 h = 2",
+          "对称轴写成数字 -2 而非直线方程 x = -2"
+        ],
+        "thinking_method": "顶点式里括号内是 x - h，因此 (x+2) 对应 h = -2。",
+        "cas_expression": "Eq(h, -2) & Eq(k, -1) & Eq(axis, -2)"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "x = -2 \\in [-3, 0) \\implies y_{\\min} = -1",
+        "statement_natural": "判定对称轴落在区间内并确定函数最小值",
+        "action_type": "INTERVAL_OPTIMUM_AXIS_CHECK",
+        "premises": [
+          "premise_domain: 自变量限定区间 -3 <= x < 0",
+          "step_2"
+        ],
+        "theorem_justification": "开口向上抛物线在包含对称轴的区间内的性质：在对称轴处取得全局最小值",
+        "knowledge_point_id": "cnm_235",
+        "knowledge_point_name": "二次函数的最值",
+        "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+        "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+        "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "区间为 -3 <= x < 0，对称轴 x = -2 满足 -3 <= -2 < 0",
+          "对称轴在给定区间内部",
+          "因为开口向上，所以在 x = -2 处取得最小值 y_min = -1"
+        ],
+        "common_misconceptions": [
+          "不看对称轴位置盲目代入区间端点算最值",
+          "忽视最小值是在区间内部顶点取到而非端点"
+        ],
+        "thinking_method": "求二次函数区间最值第一原则：先看对称轴在不在区间内！",
+        "cas_expression": "Eq(y_min, -1)"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "y(-3) = (-3 + 2)^2 - 1 = 0,\\; y(0) = (0 + 2)^2 - 1 = 3",
+        "statement_natural": "计算自变量区间端点处的函数值",
+        "action_type": "ENDPOINT_VALUE_EVALUATION",
+        "premises": [
+          "premise_domain: 自变量限定区间 -3 <= x < 0",
+          "step_1"
+        ],
+        "theorem_justification": "函数求值法则与区间端点对应关系",
+        "knowledge_point_id": "cnm_232",
+        "knowledge_point_name": "y=ax²+bx+c 的图象与性质",
+        "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+        "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+        "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "代入左端点 x = -3：y = (-1)^2 - 1 = 0",
+          "代入右端点 x = 0：y = 2^2 - 1 = 3",
+          "比较距离：|0 - (-2)| = 2 > |-3 - (-2)| = 1，故 x = 0 处函数值更大"
+        ],
+        "common_misconceptions": [
+          "端点代入算术失误，负数平方忘变正",
+          "误将端点 y(-3)=0 当成最小值"
+        ],
+        "thinking_method": "离对称轴越远点函数值越大，0 距离 -2 为 2，-3 距离 -2 为 1，故 0 处取上确界。",
+        "cas_expression": "Eq(y_left, 0) & Eq(y_right, 3)"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "-1 \\le y < 3",
+        "statement_natural": "结合端点开闭状态严格确定函数值取值范围",
+        "action_type": "RANGE_SYNTHESIS_INEQUALITY",
+        "premises": [
+          "step_3",
+          "step_4"
+        ],
+        "theorem_justification": "连续函数的极值定理与半开半闭区间端点取等规则",
+        "knowledge_point_id": "cnm_235",
+        "knowledge_point_name": "二次函数的最值",
+        "exam_point_id": "EP.QUAD_FUNC.VERTEX_RANGE_OPTIM",
+        "exam_point_name": "二次函数配方法变形与限定区间最值取值范围",
+        "pedagogical_model": "二次函数配方化顶点式与区间最值模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "最小值 y = -1 在 x = -2 处能够实实在在取到，故下界含等号：y >= -1",
+          "自变量范围是 x < 0（不含 0），函数在 x > -2 单调递增，故 y < y(0) = 3（严格小于，不含等号）",
+          "综合得 y 的取值范围为 -1 <= y < 3"
+        ],
+        "common_misconceptions": [
+          "混淆等号：误将 3 处写上等号变为 -1 <= y <= 3，扣掉关键步骤分",
+          "误将下界写成 0 <= y < 3，彻底漏掉顶点的最小值 -1"
+        ],
+        "thinking_method": "实心点带等号，空心点不带等号，顶点在内必取等。",
+        "cas_expression": "(-1 <= y) & (y < 3)"
+      }
+    ]
+  },
+  "T22": {
+    "question_id": "T22",
+    "model_name": "共顶点等腰旋转手拉手与内角和模型",
+    "standard_solution_latex": "解：(1) ∵ 将 $\\triangle ABC$ 绕点 $B$ 逆时针旋转得到 $\\triangle DBE$，点 $C$ 对应点为 $E$，点 $A$ 对应点为 $D$，\\n∴ 由旋转性质可知对应边相等：$BE = BC = 12$，$BD = BA = 18$。\\n∵ 点 $E$ 落在 $AB$ 上，∴ $AE = BA - BE = 18 - 12 = 6$；\\n(2) 在 $\\triangle ABC$ 中，已知 $\\angle BAC = 43^\\circ, \\angle C = 115^\\circ$。\\n由三角形内角和定理得：$\\angle ABC = 180^\\circ - 43^\\circ - 115^\\circ = 22^\\circ$。\\n由旋转角传递关系可知对应边夹角 $\\angle ABD = \\angle ABC = 22^\\circ$。\\n∵ $BA = BD = 18$，∴ $\\triangle ABD$ 是以 $B$ 为顶点的等腰三角形，底角相等：$\\angle BDA = \\angle BAD$。\\n由等腰三角形内角和性质得：$\\angle BDA = \\frac{180^\\circ - \\angle ABD}{2} = \\frac{180^\\circ - 22^\\circ}{2} = 79^\\circ$。",
+    "root_premises": [
+      "premise_rot: △ABC 绕点 B 逆时针旋转得到 △DBE，点 C 的对应点 E 落在 AB 上，点 A 的对应点为 D",
+      "premise_len: BC = 12, BD = 18",
+      "premise_angle: ∠BAC = 43°, ∠C = 115°"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "BE = BC = 12,\\; BA = BD = 18",
+        "statement_natural": "依据旋转全等得出对应边相等",
+        "action_type": "ROTATION_CONGRUENCE_SEGMENT_EQUALITY",
+        "premises": [
+          "premise_rot: △ABC 绕点 B 逆时针旋转得到 △DBE，点 C 的对应点 E 落在 AB 上，点 A 的对应点为 D",
+          "premise_len: BC = 12, BD = 18"
+        ],
+        "theorem_justification": "旋转变换的刚体性质：图形旋转前后的对应边严格相等",
+        "knowledge_point_id": "cnm_244",
+        "knowledge_point_name": "图形的旋转",
+        "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+        "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+        "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "△ABC 绕点 B 旋转得到 △DBE，因此 △ABC ≌ △DBE",
+          "对应边 BE = BC = 12",
+          "对应边 BA = BD = 18"
+        ],
+        "common_misconceptions": [
+          "找错对应边，误把 BD 当成与 BC 对应",
+          "未能利用 E 落在 AB 上这一共线几何事实"
+        ],
+        "thinking_method": "找准旋转中心 B，连到旋转前后的两个对应点即为一组等长线段。",
+        "cas_expression": "Eq(BE, 12) & Eq(BA, 18)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "AE = BA - BE = 18 - 12 = 6",
+        "statement_natural": "利用共线线段作差求 AE 长度",
+        "action_type": "COLLINEAR_SEGMENT_SUBTRACTION",
+        "premises": [
+          "step_1"
+        ],
+        "theorem_justification": "点在线段上的线段和差公理：若点 E 在线段 AB 上，则 AE = BA - BE",
+        "knowledge_point_id": "cnm_130",
+        "knowledge_point_name": "全等三角形的常见辅助线与模型",
+        "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+        "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+        "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "题设点 E 恰好落在边 AB 上，因此 A, E, B 三点共线",
+          "线段 AE = AB - BE = 18 - 12 = 6"
+        ],
+        "common_misconceptions": [
+          "未说明三点共线直接作差，或算术计算失误 18-12=4"
+        ],
+        "thinking_method": "落在边上即共线，整段减部分得所求。",
+        "cas_expression": "Eq(AE, 6)"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "\\angle ABC = 180^\\circ - 43^\\circ - 115^\\circ = 22^\\circ",
+        "statement_natural": "运用三角形内角和定理计算 ∠ABC 的度数",
+        "action_type": "TRIANGLE_ANGLE_SUM_CALCULATION",
+        "premises": [
+          "premise_angle: ∠BAC = 43°, ∠C = 115°"
+        ],
+        "theorem_justification": "三角形内角和定理：任意三角形的三个内角和等于 180°",
+        "knowledge_point_id": "cnm_130",
+        "knowledge_point_name": "全等三角形的常见辅助线与模型",
+        "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+        "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+        "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "在 △ABC 中，∠BAC = 43°，∠C = 115°",
+          "∠ABC = 180° - 43° - 115° = 22°"
+        ],
+        "common_misconceptions": [
+          "减法减错，180 - 158 算成 32°",
+          "钝角三角形内角识别错误"
+        ],
+        "thinking_method": "知二求一内角和，列式减去两已知。",
+        "cas_expression": "Eq(angle_ABC, 22)"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "\\angle ABD = \\angle ABC = 22^\\circ",
+        "statement_natural": "根据旋转角定义传递得到顶角 ∠ABD",
+        "action_type": "ROTATION_ANGLE_TRANSFER",
+        "premises": [
+          "premise_rot: △ABC 绕点 B 逆时针旋转得到 △DBE，点 C 的对应点 E 落在 AB 上，点 A 的对应点为 D",
+          "step_3"
+        ],
+        "theorem_justification": "旋转角的定义：对应线段所成的夹角等于旋转角",
+        "knowledge_point_id": "cnm_244",
+        "knowledge_point_name": "图形的旋转",
+        "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+        "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+        "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "边 BC 旋转到 BE，旋转角为 ∠CBE",
+          "边 BA 旋转到 BD，旋转角为 ∠ABD",
+          "点 E 在 AB 上，故 ∠CBE 与 ∠ABC 互为同一角，因此旋转角为 22°",
+          "所以对应边夹角 ∠ABD = 22°"
+        ],
+        "common_misconceptions": [
+          "分不清旋转角对应哪两个边，误把 ∠ADB 当旋转角",
+          "未看出点 E 在 AB 上导致旋转角等于 ∠ABC 的关系"
+        ],
+        "thinking_method": "旋转角是对应线段的夹角：BA 变 BD，夹角就是 ∠ABD。",
+        "cas_expression": "Eq(angle_ABD, 22)"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "\\angle BDA = \\frac{180^\\circ - 22^\\circ}{2} = \\frac{158^\\circ}{2} = 79^\\circ",
+        "statement_natural": "在等腰三角形 △ABD 中求底角 ∠BDA",
+        "action_type": "ISOSCELES_BASE_ANGLE_SOLVE",
+        "premises": [
+          "step_1",
+          "step_4"
+        ],
+        "theorem_justification": "等腰三角形两底角相等与三角形内角和定理",
+        "knowledge_point_id": "cnm_132",
+        "knowledge_point_name": "轴对称的性质",
+        "exam_point_id": "EP.GEOM.ROTATION_PYTHAGORAS",
+        "exam_point_name": "旋转变换线段求解与等腰三角形勾股辅助线模型",
+        "pedagogical_model": "共顶点等腰旋转手拉手与内角和模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "在 △ABD 中，BA = BD = 18，故 △ABD 为等腰三角形",
+          "底角相等：∠BDA = ∠BAD",
+          "底角公式：∠BDA = (180° - ∠ABD) / 2 = (180° - 22°) / 2 = 158° / 2 = 79°"
+        ],
+        "common_misconceptions": [
+          "误将顶角当底角，直接用 180° - 2*22° = 136°",
+          "除以 2 算术失误算成 69° 或 74°"
+        ],
+        "thinking_method": "等腰三角形顶角已知，底角等于 (180° - 顶角) / 2。",
+        "cas_expression": "Eq(angle_BDA, 79)"
+      }
+    ]
+  },
+  "T23": {
+    "question_id": "T23",
+    "model_name": "商业利润一元二次方程建模与极值筛选模型",
+    "standard_solution_latex": "解：设每件服装应降价 $x$ 元。\\n由题意得每件服装的利润为 $(120 - 80 - x) = (40 - x)$ 元，每天的销售量为 $(20 + 2x)$ 件。\\n根据题意列方程：$(40 - x)(20 + 2x) = 1200$。\\n展开整理得：$x^2 - 30x + 200 = 0$。\\n因式分解得：$(x - 10)(x - 20) = 0$，解得 $x_1 = 10, x_2 = 20$。\\n经实际题意检验：当 $x = 10$ 时，日销售量为 $20 + 2(10) = 40$ 件；当 $x = 20$ 时，日销售量为 $20 + 2(20) = 60$ 件。\\n∵ 商家要求尽快将这批服装卖完（即销量最大化），$60 > 40$，\\n∴ 应取 $x = 20$（舍去 $x = 10$）。\\n答：每件服装应降价 20 元。",
+    "root_premises": [
+      "premise_cost: 服装每件成本 80 元",
+      "premise_initial_sale: 售价 120 元时售出 20 件",
+      "premise_price_rule: 每降价 1 元多售出 2 件",
+      "premise_target_profit: 平均每天销售利润达到 1200 元",
+      "premise_clearance_goal: 商家要求尽快将这批服装卖完（即销量最大化）"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "\\text{单件利润 } = 120 - 80 - x = 40 - x,\\; \\text{日销量 } = 20 + 2x",
+        "statement_natural": "设降价 x 元，分别表示单件利润与日销量",
+        "action_type": "VARIABLE_DEFINITION_AND_EXPRESSION",
+        "premises": [
+          "premise_cost: 服装每件成本 80 元",
+          "premise_initial_sale: 售价 120 元时售出 20 件",
+          "premise_price_rule: 每降价 1 元多售出 2 件"
+        ],
+        "theorem_justification": "代数式表示实际意义：单件利润 = 售价 - 成本；日销量 = 原销量 + 增加量",
+        "knowledge_point_id": "cnm_225",
+        "knowledge_point_name": "实际问题与一元二次方程",
+        "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+        "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+        "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "设每件服装降价 x 元，现售价为 (120 - x) 元",
+          "单件利润为 (120 - x) - 80 = (40 - x) 元",
+          "降价 x 元多售出 2x 件，日销量为 (20 + 2x) 件"
+        ],
+        "common_misconceptions": [
+          "利润漏减成本 80 元，把售价 (120 - x) 误当成利润",
+          "销量增加量把 2x 误写成 x + 2"
+        ],
+        "thinking_method": "抓住两核心要素：一件赚多少钱（40-x），一天卖多少件（20+2x）。",
+        "cas_expression": "Eq(profit_per_unit, 40 - x) & Eq(sales_volume, 20 + 2*x)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "(40 - x)(20 + 2x) = 1200",
+        "statement_natural": "根据总利润等于单件利润乘以销量建立一元二次方程",
+        "action_type": "EQUATION_MODEL_SETUP",
+        "premises": [
+          "premise_target_profit: 平均每天销售利润达到 1200 元",
+          "step_1"
+        ],
+        "theorem_justification": "商业利润基本等量关系：日总利润 = 单件利润 × 日销售量",
+        "knowledge_point_id": "cnm_225",
+        "knowledge_point_name": "实际问题与一元二次方程",
+        "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+        "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+        "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "总利润 = 单件利润 * 日销量",
+          "列出方程：(40 - x)(20 + 2x) = 1200"
+        ],
+        "common_misconceptions": [
+          "方程等号右边漏写 1200，或把销售总额和销售利润混淆",
+          "括号漏加导致乘法运算顺序混乱"
+        ],
+        "thinking_method": "日总利润 = 一件利润 × 销售件数，列出清晰的因式相乘形式。",
+        "cas_expression": "(40 - x)*(20 + 2*x) == 1200"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "x^2 - 30x + 200 = 0",
+        "statement_natural": "展开去括号移项整理为一般式",
+        "action_type": "POLYNOMIAL_EXPANSION_SIMPLIFICATION",
+        "premises": [
+          "step_2"
+        ],
+        "theorem_justification": "整式乘法多项式展开法则与等式基本性质",
+        "knowledge_point_id": "cnm_221",
+        "knowledge_point_name": "配方法",
+        "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+        "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+        "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "展开左边：800 + 80x - 20x - 2x^2 = -2x^2 + 60x + 800",
+          "方程化为：-2x^2 + 60x + 800 = 1200",
+          "移项：-2x^2 + 60x - 400 = 0",
+          "两边同除以 -2：x^2 - 30x + 200 = 0"
+        ],
+        "common_misconceptions": [
+          "展开时交叉项漏乘：80x 与 -20x 符号弄反",
+          "两边同除以 -2 时常数项符号未变号"
+        ],
+        "thinking_method": "展开、合并、移项、首项化正，四步到位规整方程。",
+        "cas_expression": "x**2 - 30*x + 200 == 0"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "(x - 10)(x - 20) = 0 \\implies x_1 = 10,\\; x_2 = 20",
+        "statement_natural": "运用十字相乘因式分解求出方程两个实数解",
+        "action_type": "FACTORIZATION_ROOT_SOLVE",
+        "premises": [
+          "step_3"
+        ],
+        "theorem_justification": "十字相乘因式分解定理与零乘积性质",
+        "knowledge_point_id": "cnm_225",
+        "knowledge_point_name": "一元二次方程解法的选择",
+        "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+        "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+        "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "常数项 200 = (-10) * (-20)",
+          "一次项系数 -30 = (-10) + (-20)",
+          "因式分解得 (x - 10)(x - 20) = 0",
+          "解得 x1 = 10, x2 = 20"
+        ],
+        "common_misconceptions": [
+          "十字相乘拆数符号看错，拆成 +10 和 +20",
+          "解方程后只写一个根，漏掉另一个根"
+        ],
+        "thinking_method": "两数之积为200、之和为-30，秒拆 -10 与 -20。",
+        "cas_expression": "Eq(x1, 10) & Eq(x2, 20)"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "x_2 = 20 \\implies \\text{日销量 } 60 > 40 \\implies \\text{降价 } 20 \\text{ 元}",
+        "statement_natural": "根据尽快售完库存现实条件筛选最优解",
+        "action_type": "REAL_WORLD_CONDITION_OPTIMUM_FILTER",
+        "premises": [
+          "premise_clearance_goal: 商家要求尽快将这批服装卖完（即销量最大化）",
+          "step_4"
+        ],
+        "theorem_justification": "实际应用问题合理性检验：符合现实约束与最大化目标",
+        "knowledge_point_id": "cnm_225",
+        "knowledge_point_name": "实际问题与一元二次方程",
+        "exam_point_id": "EP.QUAD_EQ.APPLICATION_WORD_PROBLEM",
+        "exam_point_name": "一元二次方程商业利润应用题建模与现实条件极值筛选",
+        "pedagogical_model": "商业利润一元二次方程建模与极值筛选模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "当 x = 10 时，日销量为 20 + 2(10) = 40 件",
+          "当 x = 20 时，日销量为 20 + 2(20) = 60 件",
+          "商家要求‘尽快将这批服装卖完’，即日销售量最大化",
+          "因为 60 > 40，所以舍去 x = 10，选取 x = 20",
+          "答：每件服装应降价 20 元"
+        ],
+        "common_misconceptions": [
+          "未关注‘尽快卖完’的实际约束，直接回答‘降价10元或20元’扣分",
+          "误将降价幅度小（x=10）当成卖得快"
+        ],
+        "thinking_method": "双解必有取舍，审清题设极值目标：尽快卖完 = 销量最大 = 降价更多。",
+        "cas_expression": "Eq(x_optimal, 20)"
+      }
+    ]
+  },
+  "T25": {
+    "question_id": "T25",
+    "model_name": "二次函数抛物线实际建模与穿根不等式模型",
+    "standard_solution_latex": "解：(1) ① 由表格数据知喷出水上边缘最大高度为 2.5 米；\\n② 顶点为 $(2, 2.5)$，设 $y_1 = a_1(x - 2)^2 + 2.5$。代入 $(0, 2.1)$ 得 $a_1 = -0.1$。\\n令 $y_1 = 0$，得 $-0.1(x - 2)^2 + 2.5 = 0$，解得正根 $x = 7$，即上边缘落地点为 7 米；\\n(2) 设下边缘落地点为 $x_0$ ($x_0 > 0$)，落地宽度 $d = 7 - x_0$。\\n由 $4 \\le d \\le 5$ 得 $4 \\le 7 - x_0 \\le 5$，解得 $2 \\le x_0 \\le 3$。\\n下边缘抛物线 $y_2 = ax^2 - 0.1x + 2.1$ ($a < 0$) 对称轴为 $x = \\frac{0.1}{2a} < 0$ 在 $y$ 轴左侧，在 $x > 0$ 上严格单调递减。\\n∵ $y_2(0) = 2.1 > 0$，要使唯一正根 $x_0 \\in [2, 3]$，当且仅当：\\n$\\begin{cases} y_2(2) = 4a + 1.9 \\ge 0 \\\\ y_2(3) = 9a + 1.8 \\le 0 \\end{cases}$，\\n解得 $-\\frac{19}{40} \\le a \\le -\\frac{1}{5}$。",
+    "root_premises": [
+      "premise_upper: 上边缘水流顶点为 (2, 2.5)，过点 (0, 2.1)",
+      "premise_lower: 下边缘水流为抛物线 y2 = ax^2 - 0.1x + 2.1 (a < 0)",
+      "premise_width: 水流落地宽度 4 <= d <= 5"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "y_1 = -0.1(x - 2)^2 + 2.5",
+        "statement_natural": "由顶点式待定系数法求上边缘抛物线解析式",
+        "action_type": "PENDING_COEFFICIENT_VERTEX_FORM",
+        "premises": [
+          "premise_upper: 上边缘水流顶点为 (2, 2.5)，过点 (0, 2.1)"
+        ],
+        "theorem_justification": "二次函数顶点式待定系数法",
+        "knowledge_point_id": "cnm_236",
+        "knowledge_point_name": "实际问题与二次函数",
+        "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+        "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+        "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "顶点为 (2, 2.5)，设解析式为 y1 = a1(x - 2)^2 + 2.5",
+          "将 (0, 2.1) 代入得 a1(0 - 2)^2 + 2.5 = 2.1",
+          "4a1 = -0.4，解得 a1 = -0.1",
+          "得到解析式 y1 = -0.1(x - 2)^2 + 2.5"
+        ],
+        "common_misconceptions": [
+          "顶点坐标正负号弄反，设成 (x + 2)^2",
+          "代入点 (0, 2.1) 算 a1 时移项计算失误"
+        ],
+        "thinking_method": "已知顶点直接设顶点式，代入一个已知点即可秒解 a。",
+        "cas_expression": "Eq(y1, -0.1*(x - 2)**2 + 2.5)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "-0.1(x - 2)^2 + 2.5 = 0 \\implies (x - 2)^2 = 25 \\implies x = 7 \\; (x > 0)",
+        "statement_natural": "求上边缘抛物线与 x 轴的正交点得出落地点",
+        "action_type": "PARABOLA_ROOT_SOLVE",
+        "premises": [
+          "step_1"
+        ],
+        "theorem_justification": "抛物线落地即高度 y = 0，解一元二次方程求正实根",
+        "knowledge_point_id": "cnm_234",
+        "knowledge_point_name": "二次函数与一元二次方程",
+        "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+        "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+        "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "令 y1 = 0，得 -0.1(x - 2)^2 + 2.5 = 0",
+          "(x - 2)^2 = 25",
+          "开方得 x - 2 = 5 或 x - 2 = -5",
+          "解得 x = 7 或 x = -3",
+          "水平距离必须大于 0，舍去负值 -3，得落地点 x = 7 米"
+        ],
+        "common_misconceptions": [
+          "开方漏掉负根，或舍去根时未写符合实际意义的理由",
+          "算术失误将 25 开方算错"
+        ],
+        "thinking_method": "落地即令高度为0，结合物理实际舍去负根保留正根。",
+        "cas_expression": "Eq(x_landing, 7)"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "d = 7 - x_0,\\; 4 \\le 7 - x_0 \\le 5 \\implies 2 \\le x_0 \\le 3",
+        "statement_natural": "将落地宽度几何条件转化为下边缘落地点取值区间",
+        "action_type": "INTERVAL_TRANSFORMATION_INEQUALITY",
+        "premises": [
+          "premise_width: 水流落地宽度 4 <= d <= 5",
+          "step_2"
+        ],
+        "theorem_justification": "数轴线段长不等式与不等式同解变形性质",
+        "knowledge_point_id": "cnm_236",
+        "knowledge_point_name": "实际问题与二次函数",
+        "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+        "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+        "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "设下边缘落地点为 x0，则落地宽度 d = 7 - x0",
+          "由 4 <= 7 - x0 <= 5",
+          "各边同时减 7 得 -3 <= -x0 <= -2",
+          "同乘 -1 改变不等号方向得 2 <= x0 <= 3"
+        ],
+        "common_misconceptions": [
+          "不等式同乘负数时忘记改变不等号方向",
+          "将落地宽度误写为 x0 - 7"
+        ],
+        "thinking_method": "宽度等于大落地点减小落地点，反解出下边缘落地点范围。",
+        "cas_expression": "(2 <= x0) & (x0 <= 3)"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "x = \\frac{0.1}{2a} < 0 \\implies y_2(x) \\text{ 在 } x > 0 \\text{ 上单调递减}",
+        "statement_natural": "分析下边缘对称轴位置与正半轴单调性",
+        "action_type": "MONOTONICITY_ANALYSIS_QUADRATIC",
+        "premises": [
+          "premise_lower: 下边缘水流为抛物线 y2 = ax^2 - 0.1x + 2.1 (a < 0)"
+        ],
+        "theorem_justification": "二次函数图象与性质：开口向下抛物线在对称轴右侧单调递减",
+        "knowledge_point_id": "cnm_235",
+        "knowledge_point_name": "二次函数的最值",
+        "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+        "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+        "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "抛物线 y2 = ax^2 - 0.1x + 2.1 开口向下 (a < 0)",
+          "对称轴为 x = -(-0.1)/(2a) = 0.1/(2a)",
+          "因为 a < 0，所以对称轴 x < 0，位于 y 轴左侧",
+          "因此在正半轴 x > 0 上，抛物线随 x 增大而单调递减"
+        ],
+        "common_misconceptions": [
+          "对称轴公式符号弄错，误认为对称轴在正半轴",
+          "未明确说明单调递减性质直接列端点值"
+        ],
+        "thinking_method": "对称轴在负半轴且开口向下，正半轴必然一路单调下滑。",
+        "cas_expression": "0.1/(2*a) < 0"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "\\begin{cases} y_2(2) = 4a + 1.9 \\ge 0 \\\\ y_2(3) = 9a + 1.8 \\le 0 \\end{cases} \\implies -\\frac{19}{40} \\le a \\le -\\frac{1}{5}",
+        "statement_natural": "运用二次函数穿根端点符号法建立不等式组求解 a 的范围",
+        "action_type": "ROOT_BOUND_INEQUALITY_SOLVE",
+        "premises": [
+          "step_3",
+          "step_4"
+        ],
+        "theorem_justification": "初中二次函数图象穿根法则：单调递减函数零点在 [2, 3] 当且仅当左端点非负且右端点非正",
+        "knowledge_point_id": "cnm_235",
+        "knowledge_point_name": "二次函数的最值",
+        "exam_point_id": "EP.QUAD_FUNC.APPLIED_MODELING_RANGE",
+        "exam_point_name": "二次函数实际问题喷水车区间范围参数求解",
+        "pedagogical_model": "二次函数抛物线实际建模与穿根不等式模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "因为在正半轴单调递减，且 y2(0) = 2.1 > 0",
+          "要使唯一零点落在 2 <= x0 <= 3，必须且只需左端点 y2(2) >= 0 且右端点 y2(3) <= 0",
+          "y2(2) = 4a - 0.2 + 2.1 = 4a + 1.9 >= 0 => a >= -1.9/4 = -19/40",
+          "y2(3) = 9a - 0.3 + 2.1 = 9a + 1.8 <= 0 => a <= -1.8/9 = -1/5",
+          "联立得 -19/40 <= a <= -1/5，且均满足 a < 0"
+        ],
+        "common_misconceptions": [
+          "端点符号看反，写成 y2(2) <= 0 且 y2(3) >= 0",
+          "分数化简失误，把 -1.9/4 算错"
+        ],
+        "thinking_method": "单调下降过x轴：前面必须在轴上或上方，后面必须在轴下或下方。",
+        "cas_expression": "(-19/40 <= a) & (a <= -1/5)"
+      }
+    ]
+  },
+  "T26": {
+    "question_id": "T26",
+    "model_name": "二次函数动轴对称与几何距离法则模型",
+    "standard_solution_latex": "解：(1) ∵ 点 $(1, m)$ 与点 $(3, n)$ 在抛物线上且 $m = n$，\\n∴ 这两点关于对称轴对称，对称轴为直线 $x = \\frac{1 + 3}{2} = 2$，即 $t = 2$；\\n(2) 抛物线开口向上，其对称轴为直线 $x = t$。\\n【初中抛物线到对称轴的几何距离法则】：自变量离对称轴越远，函数值越大。\\n当 $t - 1 < x_1 < t$ 时，距离 $d_1 = t - x_1 \\in (0, 1)$，故 $k < m < a + k$。\\n要使对任意 $2 < x_2 < 3$，都有 $m < n$ 恒成立，\\n等价于对任意 $x_2 \\in (2, 3)$，距离 $d_2 = |x_2 - t| \\ge 1$ 恒成立。\\n分类讨论：\\n① 当对称轴在区间左侧或端点 ($t \\le 2$) 时：$x_2 - t \\ge 1$ 在 $(2, 3)$ 恒成立，只需左端点 $2 - t \\ge 1$，解得 $t \\le 1$；\\n② 当对称轴在区间右侧或端点 ($t \\ge 3$) 时：$t - x_2 \\ge 1$ 在 $(2, 3)$ 恒成立，只需右端点 $t - 3 \\ge 1$，解得 $t \\ge 4$；\\n③ 若 $2 < t < 3$，存在 $x_2 = t$ 使得 $n = k < m$，不合题意。\\n综上所述，实数 $t$ 的取值范围为 $t \\le 1$ 或 $t \\ge 4$。",
+    "root_premises": [
+      "premise_points: 点 (1, m) 与 (3, n) 在抛物线 y = ax^2 + bx + c (a > 0) 上，且 m = n",
+      "premise_axis: 抛物线对称轴为直线 x = t",
+      "premise_interval: 点 (x1, m) 满足 t - 1 < x1 < t",
+      "premise_condition: 对任意满足 2 < x2 < 3 的实数 x2，都有 m < n"
+    ],
+    "final_conclusion_step_id": "step_5",
+    "steps": [
+      {
+        "step_id": "step_1",
+        "step_index": 1,
+        "statement_latex": "t = \\frac{1 + 3}{2} = 2",
+        "statement_natural": "利用等高点轴对称中点公式确定对称轴",
+        "action_type": "SYMMETRY_AXIS_MIDPOINT_CALCULATION",
+        "premises": [
+          "premise_points: 点 (1, m) 与 (3, n) 在抛物线 y = ax^2 + bx + c (a > 0) 上，且 m = n",
+          "premise_axis: 抛物线对称轴为直线 x = t"
+        ],
+        "theorem_justification": "二次函数的对称性：抛物线上纵坐标相等的两点关于对称轴对称",
+        "knowledge_point_id": "cnm_231",
+        "knowledge_point_name": "y=a(x-h)²+k 的图象与平移",
+        "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+        "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+        "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "点 (1, m) 与 (3, n) 纵坐标满足 m = n",
+          "根据抛物线轴对称性，对称轴必为这两点横坐标的算术平均值",
+          "x = (1 + 3)/2 = 2，因此 t = 2"
+        ],
+        "common_misconceptions": [
+          "误将两点相减求对称轴",
+          "忘记 m = n 的题设前提"
+        ],
+        "thinking_method": "等高即对称，横坐标相加除以2即是对称轴。",
+        "cas_expression": "Eq(t, 2)"
+      },
+      {
+        "step_id": "step_2",
+        "step_index": 2,
+        "statement_latex": "d_1 = |x_1 - t| < 1 \\implies k < m < a \\times 1^2 + k = a + k",
+        "statement_natural": "运用几何距离法则确定函数值 m 的上确界",
+        "action_type": "DISTANCE_RULE_UPPER_BOUND",
+        "premises": [
+          "premise_interval: 点 (x1, m) 满足 t - 1 < x1 < t"
+        ],
+        "theorem_justification": "初中抛物线到对称轴的几何距离法则：开口向上时离对称轴越远函数值越大",
+        "knowledge_point_id": "cnm_232",
+        "knowledge_point_name": "y=ax²+bx+c 的图象与性质",
+        "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+        "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+        "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "由于 t - 1 < x1 < t，点 x1 到对称轴的距离 d1 = t - x1 满足 0 < d1 < 1",
+          "开口向上抛物线顶点值为最小值 k",
+          "当距离达到 1 时，函数值为 a(1)^2 + k = a + k",
+          "因此函数值 m 严格满足 k < m < a + k"
+        ],
+        "common_misconceptions": [
+          "不理解距离法则，直接用解析式繁琐代数展开导致算力崩溃",
+          "把距离为 1 时的函数值算错"
+        ],
+        "thinking_method": "开口向上抛物线，函数值只由自变量离对称轴的距离决定。",
+        "cas_expression": "m < a + k"
+      },
+      {
+        "step_id": "step_3",
+        "step_index": 3,
+        "statement_latex": "\\forall x_2 \\in (2, 3),\\; d_2 = |x_2 - t| \\ge 1",
+        "statement_natural": "将恒成立条件转化为区间点到对称轴距离的下界约束",
+        "action_type": "UNIVERSAL_QUANTIFIER_DISTANCE_CONDITION",
+        "premises": [
+          "premise_condition: 对任意满足 2 < x2 < 3 的实数 x2，都有 m < n",
+          "step_2"
+        ],
+        "theorem_justification": "全称量词不等式恒成立充要转化：m < n 恒成立等价于 x2 距离始终不小于 1",
+        "knowledge_point_id": "cnm_235",
+        "knowledge_point_name": "二次函数的最值",
+        "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+        "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+        "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "函数值 m 的最大上确界为 a + k",
+          "要使对任意 2 < x2 < 3 都有 n > m 恒成立",
+          "必须保证 n >= a + k 恒成立",
+          "根据距离法则，这等价于对任意 x2 in (2, 3)，点 x2 到对称轴的距离 |x2 - t| >= 1"
+        ],
+        "common_misconceptions": [
+          "误认为只需平均距离大于 1，忽略了全称量词‘任意’的极值要求",
+          "把严格大于和大于等于搞混"
+        ],
+        "thinking_method": "任意点都比 m 大，说明距离最近的点也至少距离对称轴 1 个单位。",
+        "cas_expression": "Abs(x2 - t) >= 1"
+      },
+      {
+        "step_id": "step_4",
+        "step_index": 4,
+        "statement_latex": "t \\le 2 \\implies 2 - t \\ge 1 \\implies t \\le 1",
+        "statement_natural": "分类讨论对称轴在区间左侧时的临界不等式",
+        "action_type": "CASE_ANALYSIS_LEFT_AXIS",
+        "premises": [
+          "step_3"
+        ],
+        "theorem_justification": "区间单调性与最近端点临界判定",
+        "knowledge_point_id": "cnm_234",
+        "knowledge_point_name": "二次函数与一元二次方程",
+        "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+        "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+        "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "当对称轴位于区间左侧或端点（t <= 2）时",
+          "对于任意 x2 in (2, 3)，都有 x2 > t，距离 |x2 - t| = x2 - t",
+          "要使 x2 - t >= 1 恒成立，只需左边界处满足 2 - t >= 1",
+          "解得 t <= 1"
+        ],
+        "common_misconceptions": [
+          "边界代入右端点 3 导致解出错误范围 t <= 2",
+          "去绝对值符号搞错"
+        ],
+        "thinking_method": "轴在左边，区间左端点离轴最近，最近的都够远（>=1），全部就都够远。",
+        "cas_expression": "2 - t >= 1"
+      },
+      {
+        "step_id": "step_5",
+        "step_index": 5,
+        "statement_latex": "t \\ge 3 \\implies t - 3 \\ge 1 \\implies t \\ge 4 \\implies t \\le 1 \\text{ 或 } t \\ge 4",
+        "statement_natural": "分类讨论对称轴在区间右侧时的临界不等式并综合全解",
+        "action_type": "CASE_ANALYSIS_RIGHT_AXIS_SYNTHESIS",
+        "premises": [
+          "step_3",
+          "step_4"
+        ],
+        "theorem_justification": "分类讨论综合与实数解集并集",
+        "knowledge_point_id": "cnm_234",
+        "knowledge_point_name": "二次函数与一元二次方程",
+        "exam_point_id": "EP.QUAD_FUNC.AXIS_DISTANCE_EXTREMA",
+        "exam_point_name": "二次函数含参对称轴动态区间几何意义与距离极值分析",
+        "pedagogical_model": "二次函数动轴对称与几何距离法则模型",
+        "score_weight": 1.0,
+        "sub_derivations": [
+          "当对称轴位于区间右侧或端点（t >= 3）时",
+          "对于任意 x2 in (2, 3)，都有 x2 < t，距离 |x2 - t| = t - x2",
+          "要使 t - x2 >= 1 恒成立，只需右边界处满足 t - 3 >= 1",
+          "解得 t >= 4",
+          "若对称轴在区间内部 2 < t < 3，则存在点在对称轴上导致 n = k < m 产生矛盾，无解",
+          "综合两种情况得：t <= 1 或 t >= 4"
+        ],
+        "common_misconceptions": [
+          "误认为答案是中间的 1 < t < 4（把不合题意区间当成答案）",
+          "漏掉并集关系，写成交集空集"
+        ],
+        "thinking_method": "轴在右边右端点最近（t - 3 >= 1 => t >= 4）；轴在中间必有顶点矛盾排除。",
+        "cas_expression": "(t <= 1) | (t >= 4)"
+      }
+    ]
+  }
+};
+
+let currentMatrixFilter = 'ALL';
+let activeMatrixQid = 'T06';
+let activeMatrixDAG = null;
+
+function renderMatrixTable() {
+  const tbody = document.getElementById('matrix-table-body');
+  if (!tbody) return;
+
+  const filtered = FULL_13_QUESTIONS_META.filter(item => {
+    if (currentMatrixFilter === 'ALL') return true;
+    if (currentMatrixFilter === 'P1') return item.priority === 'P1';
+    if (currentMatrixFilter === 'P2') return item.priority === 'P2';
+    if (currentMatrixFilter === 'P3') return item.priority === 'P3';
+    if (currentMatrixFilter === 'ALGEBRA') return item.category === 'ALGEBRA';
+    if (currentMatrixFilter === 'GEOMETRY') return item.category === 'GEOMETRY';
+    if (currentMatrixFilter === 'DOK4') return item.dok === 4;
+    return true;
+  });
+
+  let html = '';
+  filtered.forEach(q => {
+    const isSelected = q.qid === activeMatrixQid;
+    const dokClass = `badge-dok badge-dok-${q.dok}`;
+    const priClass = `badge-priority badge-${q.priority.toLowerCase()}`;
+
+    html += `
+      <tr class="${isSelected ? 'selected-row' : ''}" onclick="selectMatrixQuestion('${q.qid}')">
+        <td style="font-weight:700; color:#0f766e;">${q.qid}</td>
+        <td>${q.type_score}</td>
+        <td>
+          <div style="font-weight:600; color:#1e293b;">${q.exam_point_name}</div>
+          <div style="font-size:0.72rem; color:#64748b; font-family:monospace;">${q.exam_point_id}</div>
+        </td>
+        <td>
+          <span style="color:#0f766e; font-weight:500;">${q.model_name}</span>
+        </td>
+        <td><span class="${dokClass}">${q.dok_name}</span></td>
+        <td><span style="font-size:0.75rem; background:#f1f5f9; padding:2px 6px; border-radius:4px; font-weight:600;" title="${q.kmsv_desc}">${q.kmsv}</span></td>
+        <td><span class="${priClass}">${q.priority}</span></td>
+        <td>
+          <button type="button" class="btn btn-outline" style="padding:3px 8px; font-size:0.72rem; border-color:#0f766e; color:#0f766e;" onclick="event.stopPropagation(); selectMatrixQuestion('${q.qid}')">
+            🎯 展开步骤
+          </button>
+        </td>
+      </tr>
+    `;
+  });
+
+  tbody.innerHTML = html;
+}
+
+function filterMatrixQuestions(filterType) {
+  currentMatrixFilter = filterType;
+  document.querySelectorAll('.matrix-filter-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.filter === filterType);
+  });
+  renderMatrixTable();
+}
+
+// ============================================================
+// 🎬 步骤分解图形高亮、原卷切片对照与动态演播器核心引擎
+// ============================================================
+
+/**
+ * 参数化 SVG 分步高亮图元生成器
+ * @param {string} qid - 题号 (如 T27, T20, T06)
+ * @param {number} stepIndex - 步骤编号 (1, 2, 3...)
+ * @param {'thumb'|'detail'|'player'} mode - 呈现模式
+ * @returns {{ svg: string, legend: string }}
+ */
+function renderStepVisualSVG(qid, stepIndex, mode) {
+  const isPlayer = mode === 'player';
+  const isDetail = mode === 'detail';
+
+  // --- 标杆 1：T27 几何旋转变换与倍长中线综合压轴题 ---
+  if (qid === 'T27') {
+    const w = isPlayer ? 480 : (isDetail ? 440 : 260);
+    const h = isPlayer ? 300 : (isDetail ? 230 : 130);
+    const scale = isPlayer ? 1.0 : (isDetail ? 0.88 : 0.52);
+    const ox = isPlayer ? 45 : (isDetail ? 30 : 15);
+    const oy = isPlayer ? 15 : (isDetail ? 12 : 8);
+
+    const mapPt = (x, y) => `${(ox + x * scale).toFixed(1)},${(oy + y * scale).toFixed(1)}`;
+    const C = mapPt(210, 230);
+    const B = mapPt(330, 230);
+    const D = mapPt(210, 140);
+    const F = mapPt(210, 270);
+    const E = mapPt(120, 270);
+    const G = mapPt(225, 250);
+    const H = mapPt(240, 270);
+
+    let stepHighlights = '';
+    let legend = '';
+
+    if (stepIndex === 1) {
+      stepHighlights = `
+        <!-- Step 1: 同角余角互余倒角高亮 -->
+        <path d="M ${(ox + 210*scale).toFixed(1)} ${(oy + 160*scale).toFixed(1)} L ${(ox + 230*scale).toFixed(1)} ${(oy + 160*scale).toFixed(1)} L ${(ox + 230*scale).toFixed(1)} ${(oy + 140*scale).toFixed(1)}" fill="none" stroke="#f97316" stroke-width="2"/>
+        <path d="M ${(ox + 210*scale).toFixed(1)} ${(oy + 210*scale).toFixed(1)} L ${(ox + 230*scale).toFixed(1)} ${(oy + 210*scale).toFixed(1)} L ${(ox + 230*scale).toFixed(1)} ${(oy + 230*scale).toFixed(1)}" fill="none" stroke="#0f766e" stroke-width="2"/>
+        <path d="M ${(ox + 190*scale).toFixed(1)} ${(oy + 270*scale).toFixed(1)} L ${(ox + 190*scale).toFixed(1)} ${(oy + 250*scale).toFixed(1)} L ${(ox + 210*scale).toFixed(1)} ${(oy + 250*scale).toFixed(1)}" fill="none" stroke="#0f766e" stroke-width="2"/>
+        <circle cx="${(ox + 330*scale).toFixed(1)}" cy="${(oy + 230*scale).toFixed(1)}" r="${20*scale}" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="3 2" class="anim-pulse"/>
+        <circle cx="${(ox + 210*scale).toFixed(1)}" cy="${(oy + 140*scale).toFixed(1)}" r="${22*scale}" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="3 2" class="anim-pulse"/>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#ef4444;"></span> 红色虚弧：同角余角 ∠DBC = ∠FDE</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#f97316;"></span> 橙色直角标：旋转角 ∠CDE = 90°</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#0f766e;"></span> 墨绿直角标：底边与垂线直角 (90°)</div>
+      `;
+    } else if (stepIndex === 2) {
+      stepHighlights = `
+        <!-- Step 2: AAS 全等三角形半透明填充面 -->
+        <polygon points="${B} ${C} ${D}" fill="rgba(14, 165, 233, 0.28)" stroke="#0284c7" stroke-width="2.5"/>
+        <polygon points="${D} ${F} ${E}" fill="rgba(16, 185, 129, 0.28)" stroke="#059669" stroke-width="2.5"/>
+        <!-- 斜边相等双刻度 -->
+        <line x1="${(ox + 270*scale).toFixed(1)}" y1="${(oy + 185*scale - 5).toFixed(1)}" x2="${(ox + 270*scale).toFixed(1)}" y2="${(oy + 185*scale + 5).toFixed(1)}" stroke="#f59e0b" stroke-width="3"/>
+        <line x1="${(ox + 165*scale).toFixed(1)}" y1="${(oy + 205*scale - 5).toFixed(1)}" x2="${(ox + 165*scale).toFixed(1)}" y2="${(oy + 205*scale + 5).toFixed(1)}" stroke="#f59e0b" stroke-width="3"/>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#0284c7;"></span> 海蓝填充：△BCD (母直角三角形)</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#059669;"></span> 翠绿填充：△DFE (一线三垂直全等形)</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#f59e0b;"></span> 琥珀双刻度：全等斜边 BD = DE</div>
+      `;
+    } else if (stepIndex === 3) {
+      stepHighlights = `
+        <!-- Step 3: 全等对应边与差量 CF 高亮 -->
+        <line x1="${(ox + 210*scale).toFixed(1)}" y1="${(oy + 140*scale).toFixed(1)}" x2="${(ox + 210*scale).toFixed(1)}" y2="${(oy + 270*scale).toFixed(1)}" stroke="#0284c7" stroke-width="3"/>
+        <line x1="${(ox + 210*scale).toFixed(1)}" y1="${(oy + 230*scale).toFixed(1)}" x2="${(ox + 330*scale).toFixed(1)}" y2="${(oy + 230*scale).toFixed(1)}" stroke="#0284c7" stroke-width="3"/>
+        <line x1="${(ox + 120*scale).toFixed(1)}" y1="${(oy + 270*scale).toFixed(1)}" x2="${(ox + 210*scale).toFixed(1)}" y2="${(oy + 270*scale).toFixed(1)}" stroke="#059669" stroke-width="3"/>
+        <line x1="${(ox + 210*scale).toFixed(1)}" y1="${(oy + 230*scale).toFixed(1)}" x2="${(ox + 210*scale).toFixed(1)}" y2="${(oy + 270*scale).toFixed(1)}" stroke="#d946ef" stroke-width="4.5" class="anim-pulse"/>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#0284c7;"></span> 蓝色对应边：DF = BC = 130</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#059669;"></span> 绿色对应边：EF = CD = 90</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#d946ef;"></span> 洋红差量：CF = |BC - CD| = 40</div>
+      `;
+    } else if (stepIndex === 4) {
+      stepHighlights = `
+        <!-- Step 4: 倍长中线辅助线与平行四边形 -->
+        <line x1="${B.split(',')[0]}" y1="${B.split(',')[1]}" x2="${E.split(',')[0]}" y2="${E.split(',')[1]}" stroke="#94a3b8" stroke-dasharray="3 3" stroke-width="1.5"/>
+        <line x1="${C.split(',')[0]}" y1="${C.split(',')[1]}" x2="${H.split(',')[0]}" y2="${H.split(',')[1]}" stroke="#d946ef" stroke-dasharray="4 3" stroke-width="2.5" class="anim-grow-line"/>
+        <line x1="${E.split(',')[0]}" y1="${E.split(',')[1]}" x2="${H.split(',')[0]}" y2="${H.split(',')[1]}" stroke="#d946ef" stroke-dasharray="3 3" stroke-width="1.5"/>
+        <line x1="${B.split(',')[0]}" y1="${B.split(',')[1]}" x2="${H.split(',')[0]}" y2="${H.split(',')[1]}" stroke="#d946ef" stroke-dasharray="3 3" stroke-width="1.5"/>
+        <polygon points="${C} ${E} ${H} ${B}" fill="rgba(245, 158, 11, 0.12)" stroke="#f59e0b" stroke-width="1" stroke-dasharray="4 2"/>
+        <circle cx="${(ox + 225*scale).toFixed(1)}" cy="${(oy + 250*scale).toFixed(1)}" r="4.5" fill="#0284c7" stroke="#ffffff" stroke-width="1.5"/>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#0284c7;"></span> 蓝宝石圆点：BE 中点 G</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#d946ef;"></span> 洋红虚线：倍长中线辅助线 CG = GH</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#f59e0b;"></span> 金色虚框：辅助平行四边形 CEHB</div>
+      `;
+    } else if (stepIndex === 5) {
+      stepHighlights = `
+        <!-- Step 5: 等腰直角闭环 -->
+        <polygon points="${C} ${E} ${H} ${B}" fill="rgba(245, 158, 11, 0.08)" stroke="#cbd5e1" stroke-dasharray="3 3"/>
+        <line x1="${C.split(',')[0]}" y1="${C.split(',')[1]}" x2="${H.split(',')[0]}" y2="${H.split(',')[1]}" stroke="#8b5cf6" stroke-width="3.5" class="anim-pulse"/>
+        <circle cx="${(ox + 225*scale).toFixed(1)}" cy="${(oy + 250*scale).toFixed(1)}" r="5" fill="#8b5cf6" stroke="#ffffff" stroke-width="2"/>
+        <rect x="${(ox + 160*scale).toFixed(1)}" y="${(oy + 30*scale).toFixed(1)}" width="${(200*scale).toFixed(1)}" height="${(36*scale).toFixed(1)}" rx="4" fill="rgba(15, 118, 110, 0.9)" stroke="#10b981"/>
+        <text x="${(ox + 260*scale).toFixed(1)}" y="${(oy + 53*scale).toFixed(1)}" font-size="${(12*scale).toFixed(1)}" fill="#ffffff" font-weight="bold" text-anchor="middle">2CG² = (BC - CD)² 闭环</text>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#8b5cf6;"></span> 亮紫粗线：等腰直角斜边 CH = 2CG</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#10b981;"></span> 翡翠金标：勾股最终关系式闭环</div>
+      `;
+    }
+
+    const svg = `
+      <svg width="100%" height="${h}" viewBox="0 0 ${w} ${h}" class="step-geom-svg" xmlns="http://www.w3.org/2000/svg">
+        <line x1="${B.split(',')[0]}" y1="${B.split(',')[1]}" x2="${C.split(',')[0]}" y2="${C.split(',')[1]}" stroke="#94a3b8" stroke-width="1.5"/>
+        <line x1="${C.split(',')[0]}" y1="${C.split(',')[1]}" x2="${D.split(',')[0]}" y2="${D.split(',')[1]}" stroke="#94a3b8" stroke-width="1.5"/>
+        <line x1="${D.split(',')[0]}" y1="${D.split(',')[1]}" x2="${B.split(',')[0]}" y2="${B.split(',')[1]}" stroke="#94a3b8" stroke-width="1.5"/>
+        <line x1="${D.split(',')[0]}" y1="${D.split(',')[1]}" x2="${E.split(',')[0]}" y2="${E.split(',')[1]}" stroke="#94a3b8" stroke-width="1.5"/>
+        <line x1="${C.split(',')[0]}" y1="${C.split(',')[1]}" x2="${F.split(',')[0]}" y2="${F.split(',')[1]}" stroke="#cbd5e1" stroke-dasharray="2 2" stroke-width="1.5"/>
+        <line x1="${E.split(',')[0]}" y1="${E.split(',')[1]}" x2="${F.split(',')[0]}" y2="${F.split(',')[1]}" stroke="#94a3b8" stroke-width="1.5"/>
+        ${stepHighlights}
+        <circle cx="${(ox + 210*scale).toFixed(1)}" cy="${(oy + 230*scale).toFixed(1)}" r="3" fill="#334155"/>
+        <text x="${(ox + 195*scale).toFixed(1)}" y="${(oy + 235*scale).toFixed(1)}" font-size="${(11*scale).toFixed(1)}" fill="#334155" font-weight="bold">C</text>
+        <circle cx="${(ox + 330*scale).toFixed(1)}" cy="${(oy + 230*scale).toFixed(1)}" r="3" fill="#334155"/>
+        <text x="${(ox + 335*scale).toFixed(1)}" y="${(oy + 235*scale).toFixed(1)}" font-size="${(11*scale).toFixed(1)}" fill="#334155" font-weight="bold">B</text>
+        <circle cx="${(ox + 210*scale).toFixed(1)}" cy="${(oy + 140*scale).toFixed(1)}" r="3" fill="#334155"/>
+        <text x="${(ox + 205*scale).toFixed(1)}" y="${(oy + 130*scale).toFixed(1)}" font-size="${(11*scale).toFixed(1)}" fill="#334155" font-weight="bold">D</text>
+        <circle cx="${(ox + 120*scale).toFixed(1)}" cy="${(oy + 270*scale).toFixed(1)}" r="3" fill="#334155"/>
+        <text x="${(ox + 105*scale).toFixed(1)}" y="${(oy + 275*scale).toFixed(1)}" font-size="${(11*scale).toFixed(1)}" fill="#334155" font-weight="bold">E</text>
+        <circle cx="${(ox + 210*scale).toFixed(1)}" cy="${(oy + 270*scale).toFixed(1)}" r="3" fill="#334155"/>
+        <text x="${(ox + 215*scale).toFixed(1)}" y="${(oy + 280*scale).toFixed(1)}" font-size="${(11*scale).toFixed(1)}" fill="#334155" font-weight="bold">F</text>
+      </svg>
+    `;
+    return { svg, legend };
+  }
+
+  // --- 标杆 2：T20 代数二次方程判别式与双负根可行域 ---
+  if (qid === 'T20') {
+    const w = isPlayer ? 480 : (isDetail ? 440 : 260);
+    const h = isPlayer ? 280 : (isDetail ? 220 : 130);
+    const scale = isPlayer ? 1.0 : (isDetail ? 0.88 : 0.52);
+
+    let stepHighlights = '';
+    let legend = '';
+
+    if (stepIndex === 1) {
+      stepHighlights = `
+        <!-- Step 1: 系数提取三卡片 -->
+        <rect x="${20*scale}" y="${20*scale}" width="${130*scale}" height="${60*scale}" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+        <text x="${85*scale}" y="${45*scale}" font-size="${14*scale}" fill="#1e40af" font-weight="bold" text-anchor="middle">二次项 a = 1</text>
+        <text x="${85*scale}" y="${65*scale}" font-size="${10*scale}" fill="#64748b" text-anchor="middle">x² 系数归一</text>
+
+        <rect x="${170*scale}" y="${20*scale}" width="${140*scale}" height="${60*scale}" rx="6" fill="#fff7ed" stroke="#f97316" stroke-width="2"/>
+        <text x="${240*scale}" y="${45*scale}" font-size="${14*scale}" fill="#c2410c" font-weight="bold" text-anchor="middle">一次项 b = m - 2</text>
+        <text x="${240*scale}" y="${65*scale}" font-size="${10*scale}" fill="#64748b" text-anchor="middle">含负号与整体参数</text>
+
+        <rect x="${330*scale}" y="${20*scale}" width="${130*scale}" height="${60*scale}" rx="6" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+        <text x="${395*scale}" y="${45*scale}" font-size="${14*scale}" fill="#15803d" font-weight="bold" text-anchor="middle">常数项 c = m - 3</text>
+        <text x="${395*scale}" y="${65*scale}" font-size="${10*scale}" fill="#64748b" text-anchor="middle">整体非未知数部分</text>
+
+        <text x="${240*scale}" y="${120*scale}" font-size="${12*scale}" fill="#475569" text-anchor="middle">原方程：x² + (m - 2)x + (m - 3) = 0</text>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#3b82f6;"></span> 蓝色：二次项系数 a = 1</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#f97316;"></span> 橙色：一次项系数 b = m - 2</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#22c55e;"></span> 绿色：常数项 c = m - 3</div>
+      `;
+    } else if (stepIndex === 2) {
+      stepHighlights = `
+        <!-- Step 2: 判别式展开结构 -->
+        <rect x="${30*scale}" y="${25*scale}" width="${420*scale}" height="${100*scale}" rx="8" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+        <text x="${240*scale}" y="${55*scale}" font-size="${16*scale}" fill="#0f766e" font-weight="bold" text-anchor="middle">Δ = b² - 4ac</text>
+        <text x="${240*scale}" y="${85*scale}" font-size="${14*scale}" fill="#1e293b" text-anchor="middle">Δ = (m - 2)² - 4 × 1 × (m - 3)</text>
+        <path d="M ${150*scale} ${95*scale} L ${150*scale} ${110*scale}" stroke="#f97316" stroke-width="2"/>
+        <path d="M ${330*scale} ${95*scale} L ${330*scale} ${110*scale}" stroke="#0284c7" stroke-width="2"/>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#0f766e;"></span> 墨绿：判别式标准公式 Δ = b² - 4ac</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#f97316;"></span> 橙色支路：完全平方项 (m - 2)²</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#0284c7;"></span> 蓝色支路：交叉项 -4(m - 3)</div>
+      `;
+    } else if (stepIndex === 3) {
+      stepHighlights = `
+        <!-- Step 3: -4m-4m 易错警示对比 -->
+        <rect x="${20*scale}" y="${20*scale}" width="${210*scale}" height="${90*scale}" rx="6" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+        <text x="${125*scale}" y="${45*scale}" font-size="${13*scale}" fill="#dc2626" font-weight="bold" text-anchor="middle">⚡ 朱雨辰考场误区</text>
+        <text x="${125*scale}" y="${70*scale}" font-size="${12*scale}" fill="#991b1b" text-anchor="middle">-4m - 4m → 0 ❌</text>
+        <text x="${125*scale}" y="${90*scale}" font-size="${10*scale}" fill="#b91c1c" text-anchor="middle">(负负假抵消导致失分)</text>
+
+        <rect x="${250*scale}" y="${20*scale}" width="${210*scale}" height="${90*scale}" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+        <text x="${355*scale}" y="${45*scale}" font-size="${13*scale}" fill="#15803d" font-weight="bold" text-anchor="middle">✅ 规范同类项合并</text>
+        <text x="${355*scale}" y="${70*scale}" font-size="${12*scale}" fill="#166534" text-anchor="middle">-4m - 4m = -8m ✔</text>
+        <text x="${355*scale}" y="${90*scale}" font-size="${10*scale}" fill="#15803d" text-anchor="middle">Δ = m² - 8m + 16</text>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#ef4444;"></span> 红色警示：考场符号混淆误区 (-4m-4m≠0)</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#16a34a;"></span> 绿色正确：同号累加 -8m</div>
+      `;
+    } else if (stepIndex === 4) {
+      stepHighlights = `
+        <!-- Step 4: 顶点在横轴的二次函数抛物线 -->
+        <line x1="${30*scale}" y1="${150*scale}" x2="${450*scale}" y2="${150*scale}" stroke="#64748b" stroke-width="2"/>
+        <text x="${440*scale}" y="${140*scale}" font-size="${11*scale}" fill="#64748b">m 轴</text>
+        <!-- 抛物线 y = (m-4)^2, 顶点在 (240, 150) 对应 m=4 -->
+        <path d="M ${100*scale} ${40*scale} Q ${240*scale} ${150*scale} ${380*scale} ${40*scale}" fill="none" stroke="#0f766e" stroke-width="3" class="anim-pulse"/>
+        <circle cx="${240*scale}" cy="${150*scale}" r="5" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+        <text x="${240*scale}" y="${175*scale}" font-size="${12*scale}" fill="#0f766e" font-weight="bold" text-anchor="middle">顶点 (4, 0) 切于横轴</text>
+        <text x="${240*scale}" y="${90*scale}" font-size="${13*scale}" fill="#0f766e" font-weight="bold" text-anchor="middle">Δ = (m - 4)² ≥ 0</text>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#0f766e;"></span> 墨绿抛物线：函数 y = (m - 4)²</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#f59e0b;"></span> 琥珀金点：顶点 (4, 0) 切于横轴</div>
+      `;
+    } else if (stepIndex === 5) {
+      stepHighlights = `
+        <!-- Step 5: 数轴可行域与双负根 -->
+        <line x1="${30*scale}" y1="${140*scale}" x2="${450*scale}" y2="${140*scale}" stroke="#64748b" stroke-width="2"/>
+        <text x="${440*scale}" y="${130*scale}" font-size="${11*scale}" fill="#64748b">m 轴</text>
+        <!-- 临界点 m = 3 -->
+        <line x1="${180*scale}" y1="${140*scale}" x2="${440*scale}" y2="${140*scale}" stroke="#10b981" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="${180*scale}" cy="${140*scale}" r="5" fill="#ffffff" stroke="#10b981" stroke-width="2.5"/>
+        <text x="${180*scale}" y="${165*scale}" font-size="${12*scale}" fill="#334155" text-anchor="middle">m = 3</text>
+        <rect x="${220*scale}" y="${90*scale}" width="${180*scale}" height="${36*scale}" rx="4" fill="rgba(16, 185, 129, 0.15)" stroke="#10b981"/>
+        <text x="${310*scale}" y="${113*scale}" font-size="${12*scale}" fill="#047857" font-weight="bold" text-anchor="middle">双负根可行域 m > 3</text>
+
+        <!-- 禁区 -->
+        <line x1="${40*scale}" y1="${140*scale}" x2="${175*scale}" y2="${140*scale}" stroke="#fca5a5" stroke-width="3" stroke-dasharray="4 2"/>
+        <text x="${100*scale}" y="${125*scale}" font-size="${10*scale}" fill="#ef4444" text-anchor="middle">禁区 m ≤ 3 (导致 x₂ ≥ 0)</text>
+      `;
+      legend = `
+        <div class="color-legend-item"><span class="color-swatch" style="background:#10b981;"></span> 绿色射线：合格可行域 m > 3</div>
+        <div class="color-legend-item"><span class="color-swatch" style="background:#ef4444;"></span> 浅红禁区：不合格区域 m ≤ 3</div>
+      `;
+    }
+
+    const svg = `
+      <svg width="100%" height="${h}" viewBox="0 0 ${w} ${h}" class="step-geom-svg" xmlns="http://www.w3.org/2000/svg">
+        ${stepHighlights}
+      </svg>
+    `;
+    return { svg, legend };
+  }
+
+  // --- 通用自适应降级：其他 11 道题目结构化图示 ---
+  const w = isPlayer ? 480 : (isDetail ? 440 : 260);
+  const h = isPlayer ? 240 : (isDetail ? 200 : 120);
+  const svg = `
+    <svg width="100%" height="${h}" viewBox="0 0 ${w} ${h}" class="step-geom-svg" xmlns="http://www.w3.org/2000/svg">
+      <rect x="15" y="15" width="${w - 30}" height="${h - 30}" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+      <circle cx="${w/2}" cy="${h/2 - 15}" r="22" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+      <text x="${w/2}" y="${h/2 - 9}" font-size="14" fill="#0369a1" font-weight="bold" text-anchor="middle">S${stepIndex}</text>
+      <text x="${w/2}" y="${h/2 + 25}" font-size="12" fill="#0f766e" font-weight="bold" text-anchor="middle">${qid} 步骤 ${stepIndex} 核心图元聚焦</text>
+      <text x="${w/2}" y="${h/2 + 42}" font-size="10" fill="#64748b" text-anchor="middle">CAS 符号推导与原子推演校验闭环</text>
+    </svg>
+  `;
+  const legend = `
+    <div class="color-legend-item"><span class="color-swatch" style="background:#0f766e;"></span> 考点核心推导图元聚焦</div>
+    <div class="color-legend-item"><span class="color-swatch" style="background:#0284c7;"></span> 定理依据与微技能映射</div>
+  `;
+  return { svg, legend };
+}
+
+/**
+ * 切换原卷题目切片面板折叠状态
+ */
+function toggleOriginalCropView() {
+  const panel = document.getElementById('original-crop-panel');
+  const btn = document.getElementById('btn-toggle-crop');
+  if (!panel) return;
+  const isHidden = panel.style.display === 'none' || !panel.style.display;
+  panel.style.display = isHidden ? 'block' : 'none';
+  if (btn) {
+    btn.textContent = isHidden ? '🔼 收起原卷切片对比' : '📷 对比原卷题目切片与手迹';
+  }
+}
+
+/**
+ * 渲染原卷真题切片与手迹视图
+ */
+function renderOriginalCropView(qid) {
+  const container = document.getElementById('original-crop-content');
+  const qidSpan = document.getElementById('crop-current-qid');
+  if (qidSpan) qidSpan.textContent = qid;
+  if (!container) return;
+
+  const cropFiles = {
+    'T27': '/crops/t27_student.png',
+    'T20': '/crops/t20_student.png',
+    'T19': '/crops/t19_student.png',
+    'T21': '/crops/t21_student.png',
+    'T22': '/crops/t22_student.png',
+    'T23': '/crops/t23_student.png',
+    'T24': '/crops/t24_student.png',
+    'T25': '/crops/t25_student.png',
+    'T26': '/crops/t26_student.png',
+    'T28': '/crops/t28_student.png',
+    'T06': '/crops/p7_choice_area.png',
+    'T08': '/crops/p7_choice_area.png',
+    'T16': '/crops/p7_fillin_area.png'
+  };
+
+  const cropSrc = cropFiles[qid] || '/crops/p7_choice_area.png';
+  container.innerHTML = `
+    <div style="display:flex; flex-direction:column; align-items:center; gap:8px;">
+      <img src="${cropSrc}" alt="${qid} 原卷题目切片与手迹" class="crop-img-view" onerror="this.parentElement.innerHTML='<div style=\'padding:16px; color:#64748b;\'>（原卷手迹切片采集中，请参考下方参数化高清矢量分解图）</div>'"/>
+      <div style="font-size:0.75rem; color:#64748b;">
+        🔍 提示：上方为期中考试学生真实作答手迹与批改笔迹，下方为标准解题步骤之参数化矢量无损高亮拆解。
+      </div>
+    </div>
+  `;
+}
+
+// ============================================================
+// 🎬 关键解题步骤渐进式演播状态机 (Dynamic Walkthrough Player)
+// ============================================================
+const walkthroughPlayerState = {
+  dag: null,
+  currentStep: 1,
+  totalSteps: 5,
+  timer: null,
+  isPlaying: false,
+  interval: 2500
+};
+
+/**
+ * 初始化演播看板
+ */
+function initWalkthroughPlayer(dag) {
+  if (!dag || !dag.steps || dag.steps.length === 0) return;
+  walkthroughPlayerState.dag = dag;
+  walkthroughPlayerState.currentStep = 1;
+  walkthroughPlayerState.totalSteps = dag.steps.length;
+  if (walkthroughPlayerState.timer) {
+    clearInterval(walkthroughPlayerState.timer);
+    walkthroughPlayerState.timer = null;
+  }
+  walkthroughPlayerState.isPlaying = false;
+  const toggleBtn = document.getElementById('player-btn-toggle');
+  if (toggleBtn) toggleBtn.textContent = '▶ 自动演播';
+
+  // 渲染底部时间轴节点
+  const nodesEl = document.getElementById('player-timeline-nodes');
+  if (nodesEl) {
+    let nodesHtml = '';
+    for (let i = 1; i <= dag.steps.length; i++) {
+      nodesHtml += `
+        <div class="player-step-dot ${i === 1 ? 'active' : ''}" id="p-dot-${i}" onclick="playerJumpToStep(${i})" title="跳转到第 ${i} 步">
+          ${i}
+        </div>
+      `;
+    }
+    nodesEl.innerHTML = nodesHtml;
+  }
+
+  playerRenderStep(1);
+}
+
+/**
+ * 演播器渲染指定步骤
+ */
+function playerRenderStep(stepIndex) {
+  const dag = walkthroughPlayerState.dag;
+  if (!dag || !dag.steps) return;
+  const step = dag.steps[stepIndex - 1];
+  if (!step) return;
+
+  walkthroughPlayerState.currentStep = stepIndex;
+
+  // 更新徽章
+  const badgeEl = document.getElementById('player-current-step-badge');
+  if (badgeEl) {
+    badgeEl.textContent = `第 ${stepIndex} 步 / 共 ${dag.steps.length} 步 · ${step.action_type}`;
+  }
+
+  // 更新左侧高清 SVG 舞台
+  const canvasEl = document.getElementById('player-canvas-box');
+  if (canvasEl) {
+    const visual = renderStepVisualSVG(dag.question_id, stepIndex, 'player');
+    canvasEl.innerHTML = `
+      <div style="width:100%; text-align:center;">
+        ${visual.svg}
+        <div class="color-legend-bar" style="margin-top:8px;">
+          ${visual.legend}
+        </div>
+      </div>
+    `;
+  }
+
+  // 更新右侧解说卡片
+  const commentaryEl = document.getElementById('player-commentary-box');
+  if (commentaryEl) {
+    let mathHtml = step.statement_latex;
+    if (window.katex) {
+      try {
+        mathHtml = katex.renderToString(step.statement_latex, { displayMode: true, throwOnError: false });
+      } catch (e) {
+        mathHtml = step.statement_latex;
+      }
+    }
+
+    commentaryEl.innerHTML = `
+      <div>
+        <div class="player-commentary-header">
+          <div class="player-commentary-step-title">
+            第 ${step.step_index} 步：${step.statement_natural || '核心推导'}
+          </div>
+          <div style="font-size:0.75rem; color:#64748b; margin-top:2px;">
+            动作算子：<span style="color:#0f766e; font-weight:600;">${step.action_type}</span> · 采分权重：${step.score_weight}分
+          </div>
+        </div>
+
+        <div class="player-commentary-math">
+          ${mathHtml}
+        </div>
+
+        ${step.thinking_method ? `
+          <div class="player-commentary-mindset">
+            <strong>💡 名师审题心法：</strong><br>${step.thinking_method}
+          </div>
+        ` : ''}
+
+        <div style="margin-top:8px; font-size:0.8rem; color:#475569;">
+          <strong>📜 定理依据：</strong> ${step.theorem_justification || '课标公理'}
+        </div>
+      </div>
+
+      <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center;">
+        <span style="font-size:0.75rem; color:#64748b;">关联技能: ${step.knowledge_point_id}</span>
+        <button type="button" class="btn btn-outline" style="font-size:0.75rem; padding:3px 8px;" onclick="selectSliceStep('${step.step_id}')">
+          展开详细微步拆解 ›
+        </button>
+      </div>
+    `;
+  }
+
+  // 更新进度条填充与节点状态
+  const fillEl = document.getElementById('player-timeline-fill');
+  if (fillEl) {
+    const pct = ((stepIndex - 1) / Math.max(1, dag.steps.length - 1)) * 100;
+    fillEl.style.width = `${pct}%`;
+  }
+
+  for (let i = 1; i <= dag.steps.length; i++) {
+    const dot = document.getElementById(`p-dot-${i}`);
+    if (dot) {
+      dot.classList.toggle('active', i === stepIndex);
+      dot.classList.toggle('completed', i < stepIndex);
+    }
+  }
+
+  // 联动高亮卡片网格中的 card
+  document.querySelectorAll('.step-slice-card').forEach(c => c.classList.remove('active-slice'));
+  const card = document.getElementById(`slice-card-${step.step_id}`);
+  if (card) {
+    card.classList.add('active-slice');
+  }
+}
+
+/**
+ * 自动演播与暂停切换
+ */
+function playerTogglePlay() {
+  const toggleBtn = document.getElementById('player-btn-toggle');
+  if (walkthroughPlayerState.isPlaying) {
+    // 暂停
+    clearInterval(walkthroughPlayerState.timer);
+    walkthroughPlayerState.timer = null;
+    walkthroughPlayerState.isPlaying = false;
+    if (toggleBtn) toggleBtn.textContent = '▶ 继续演播';
+  } else {
+    // 开始自动播放
+    walkthroughPlayerState.isPlaying = true;
+    if (toggleBtn) toggleBtn.textContent = '⏸ 暂停演播';
+
+    // 若已经处于最后一步，重头播放
+    if (walkthroughPlayerState.currentStep >= walkthroughPlayerState.totalSteps) {
+      walkthroughPlayerState.currentStep = 1;
+      playerRenderStep(1);
+    }
+
+    walkthroughPlayerState.timer = setInterval(() => {
+      if (walkthroughPlayerState.currentStep < walkthroughPlayerState.totalSteps) {
+        playerRenderStep(walkthroughPlayerState.currentStep + 1);
+      } else {
+        // 播放到最后一步停驻
+        clearInterval(walkthroughPlayerState.timer);
+        walkthroughPlayerState.timer = null;
+        walkthroughPlayerState.isPlaying = false;
+        if (toggleBtn) toggleBtn.textContent = '🔄 再次演播';
+      }
+    }, walkthroughPlayerState.interval);
+  }
+}
+
+/**
+ * 上一步
+ */
+function playerStepPrev() {
+  if (walkthroughPlayerState.currentStep > 1) {
+    playerRenderStep(walkthroughPlayerState.currentStep - 1);
+  }
+}
+
+/**
+ * 下一步
+ */
+function playerStepNext() {
+  if (walkthroughPlayerState.currentStep < walkthroughPlayerState.totalSteps) {
+    playerRenderStep(walkthroughPlayerState.currentStep + 1);
+  }
+}
+
+/**
+ * 重头播放
+ */
+function playerRestart() {
+  if (walkthroughPlayerState.timer) {
+    clearInterval(walkthroughPlayerState.timer);
+    walkthroughPlayerState.timer = null;
+  }
+  walkthroughPlayerState.isPlaying = false;
+  const toggleBtn = document.getElementById('player-btn-toggle');
+  if (toggleBtn) toggleBtn.textContent = '▶ 自动演播';
+  playerRenderStep(1);
+}
+
+/**
+ * 跳转到指定步骤
+ */
+function playerJumpToStep(stepIndex) {
+  playerRenderStep(stepIndex);
+}
+
+/**
+ * 调整演播语速
+ */
+function playerChangeSpeed(ms) {
+  walkthroughPlayerState.interval = parseInt(ms, 10) || 2500;
+  if (walkthroughPlayerState.isPlaying) {
+    clearInterval(walkthroughPlayerState.timer);
+    walkthroughPlayerState.timer = setInterval(() => {
+      if (walkthroughPlayerState.currentStep < walkthroughPlayerState.totalSteps) {
+        playerRenderStep(walkthroughPlayerState.currentStep + 1);
+      } else {
+        clearInterval(walkthroughPlayerState.timer);
+        walkthroughPlayerState.timer = null;
+        walkthroughPlayerState.isPlaying = false;
+        const toggleBtn = document.getElementById('player-btn-toggle');
+        if (toggleBtn) toggleBtn.textContent = '🔄 再次演播';
+      }
+    }, walkthroughPlayerState.interval);
+  }
+}
+
+async function selectMatrixQuestion(qid) {
+  activeMatrixQid = qid;
+  renderMatrixTable();
+
+  // 更新切片区标题
+  const qMeta = FULL_13_QUESTIONS_META.find(q => q.qid === qid);
+  const qidEl = document.getElementById('current-slice-qid');
+  const modelEl = document.getElementById('current-slice-model');
+  if (qidEl) qidEl.textContent = qid;
+  if (modelEl && qMeta) modelEl.textContent = qMeta.model_name;
+
+  // 联动获取 StepDAG 数据 (优先 API，失败降级本地 SSOT)
+  let dag = null;
+  try {
+    const res = await fetch(`/api/tutor/step-dag/${qid}`);
+    if (res.ok) {
+      const json = await res.json();
+      if (json && json.steps) dag = json;
+    }
+  } catch (e) {
+    console.warn(`[StepSlice] API fetch failed for ${qid}, using local fallback:`, e);
+  }
+
+  if (!dag && FULL_13_STEP_DAGS[qid]) {
+    dag = FULL_13_STEP_DAGS[qid];
+  }
+
+  activeMatrixDAG = dag;
+  renderStepSliceGrid(dag);
+  initWalkthroughPlayer(dag);
+  renderOriginalCropView(qid);
+  closeSliceDrawer();
+}
+
+function renderStepSliceGrid(dag) {
+  const grid = document.getElementById('step-slice-grid');
+  if (!grid || !dag) return;
+
+  let html = '';
+  dag.steps.forEach(s => {
+    let mathHtml = s.statement_latex;
+    if (window.katex) {
+      try {
+        mathHtml = katex.renderToString(s.statement_latex, { displayMode: false, throwOnError: false });
+      } catch (err) {
+        mathHtml = s.statement_latex;
+      }
+    }
+
+    // 生成微缩矢量局部高亮图
+    const thumbVisual = renderStepVisualSVG(dag.question_id, s.step_index, 'thumb');
+
+    html += `
+      <div class="step-slice-card" id="slice-card-${s.step_id}" onclick="selectSliceStep('${s.step_id}')">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="slice-step-num">第 ${s.step_index} 步</span>
+          <span class="slice-action-type">${s.action_type}</span>
+        </div>
+        <!-- 步骤微缩局部高亮分解图 -->
+        <div class="step-slice-thumb-box">
+          ${thumbVisual.svg}
+        </div>
+        <div class="slice-math-content">
+          ${mathHtml}
+        </div>
+        <div style="font-size:0.75rem; color:#475569; margin-bottom:6px; line-height:1.4;">
+          ${s.statement_natural || '核心数学推导'}
+        </div>
+        <div class="slice-footer">
+          <span>考点: ${s.knowledge_point_id}</span>
+          <span style="color:#0f766e; font-weight:600;">采分: ${s.score_weight}分 ›</span>
+        </div>
+      </div>
+    `;
+  });
+
+  grid.innerHTML = html;
+}
+
+function selectSliceStep(stepId) {
+  if (!activeMatrixDAG) return;
+  const step = activeMatrixDAG.steps.find(s => s.step_id === stepId);
+  if (!step) return;
+
+  // 高亮卡片
+  document.querySelectorAll('.step-slice-card').forEach(c => c.classList.remove('active-slice'));
+  const card = document.getElementById(`slice-card-${stepId}`);
+  if (card) card.classList.add('active-slice');
+
+  // 打开抽屉
+  const drawer = document.getElementById('step-slice-detail-drawer');
+  const badgeEl = document.getElementById('drawer-step-badge');
+  const actionEl = document.getElementById('drawer-step-action');
+  const bodyEl = document.getElementById('drawer-content-body');
+  if (!drawer || !bodyEl) return;
+
+  badgeEl.textContent = `第 ${step.step_index} 步 (${step.step_id})`;
+  actionEl.textContent = `动作谓词：${step.action_type} · 采分：${step.score_weight}分`;
+
+  let mathHtml = step.statement_latex;
+  if (window.katex) {
+    try {
+      mathHtml = katex.renderToString(step.statement_latex, { displayMode: true, throwOnError: false });
+    } catch (e) {
+      mathHtml = step.statement_latex;
+    }
+  }
+
+  let subSteps = '';
+  if (step.sub_derivations && step.sub_derivations.length > 0) {
+    subSteps = step.sub_derivations.map((sub, idx) => `
+      <div style="padding:4px 0; border-bottom:1px dashed #f1f5f9; color:#334155;">
+        <span style="color:#0f766e; font-weight:600;">${idx + 1}.</span> ${sub}
+      </div>
+    `).join('');
+  }
+
+  let misconceptions = '';
+  if (step.common_misconceptions && step.common_misconceptions.length > 0) {
+    misconceptions = step.common_misconceptions.map(m => `<li>${m}</li>`).join('');
+  }
+
+  // 生成高清分解图与图例
+  const detailVisual = renderStepVisualSVG(activeMatrixDAG.question_id, step.step_index, 'detail');
+
+  bodyEl.innerHTML = `
+    <!-- 高清分步分解图与图例说明 -->
+    <div class="step-detail-figure-card">
+      <div class="figure-card-header">
+        <span class="figure-title">📐 第 ${step.step_index} 步几何/代数关键聚焦分解图</span>
+        <span style="font-size:0.75rem; color:#64748b;">参数化矢量高清渲染 (视网膜级清晰度)</span>
+      </div>
+      <div style="text-align:center; background:#ffffff; border-radius:6px; padding:8px; border:1px solid #e2e8f0;">
+        ${detailVisual.svg}
+      </div>
+      <div class="color-legend-bar">
+        ${detailVisual.legend}
+      </div>
+    </div>
+
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:6px; padding:10px; margin-bottom:12px;">
+      <div style="font-weight:700; color:#0f766e; margin-bottom:4px;">📐 核心公式推导：</div>
+      <div style="overflow-x:auto;">${mathHtml}</div>
+      <div style="font-size:0.8rem; color:#64748b; margin-top:6px;">💡 ${step.statement_natural || ''}</div>
+    </div>
+
+    <div class="drawer-field-row">
+      <span class="drawer-label">📜 定理依据：</span>
+      <span style="color:#0f766e; font-weight:600;">${step.theorem_justification}</span>
+    </div>
+
+    <div class="drawer-field-row">
+      <span class="drawer-label">🧩 关联微技能：</span>
+      <span style="background:#e0f2fe; color:#0369a1; padding:2px 8px; border-radius:4px; font-weight:600; font-size:0.78rem;">
+        ${step.knowledge_point_id} ${step.knowledge_point_name}
+      </span>
+      <span style="margin-left:8px; font-size:0.75rem; color:#64748b;">(考点: ${step.exam_point_name || step.exam_point_id})</span>
+    </div>
+
+    ${step.pedagogical_model ? `
+      <div class="drawer-field-row">
+        <span class="drawer-label">🎯 教学模型：</span>
+        <span style="color:#1e293b; font-weight:600;">${step.pedagogical_model}</span>
+      </div>
+    ` : ''}
+
+    ${step.thinking_method ? `
+      <div class="visual-cue-box">
+        <strong>💡 名师审题心法与视觉线索：</strong><br>
+        ${step.thinking_method}
+      </div>
+    ` : ''}
+
+    ${subSteps ? `
+      <div style="margin-top:12px;">
+        <div style="font-weight:700; color:#334155; margin-bottom:4px; font-size:0.84rem;">🔍 原子微推导拆解：</div>
+        <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:6px; padding:8px 12px; font-size:0.82rem;">
+          ${subSteps}
+        </div>
+      </div>
+    ` : ''}
+
+    ${misconceptions ? `
+      <div class="misconception-box">
+        <strong>⚡ 典型易错冲突警示：</strong>
+        <ul style="margin:4px 0 0 16px; padding:0;">
+          ${misconceptions}
+        </ul>
+      </div>
+    ` : ''}
+
+    ${step.cas_expression ? `
+      <div style="margin-top:10px; font-size:0.75rem; color:#64748b; font-family:monospace; background:#f1f5f9; padding:4px 8px; border-radius:4px;">
+        ⚙️ CAS 等价断言: ${step.cas_expression}
+      </div>
+    ` : ''}
+
+    <div style="margin-top:14px; display:flex; gap:8px;">
+      <button type="button" class="btn btn-outline" style="padding:5px 12px; font-size:0.78rem;" onclick="openSocraticInquiry('${activeMatrixDAG.question_id}', '${step.step_id}', 'HOW_DERIVED')">
+        💬 追问此步推导原理
+      </button>
+      <button type="button" class="btn btn-outline" style="padding:5px 12px; font-size:0.78rem;" onclick="openSocraticInquiry('${activeMatrixDAG.question_id}', '${step.step_id}', 'WHY_THEOREM')">
+        📜 查看核心定理依据
+      </button>
+      <button type="button" class="btn btn-outline" style="padding:5px 12px; font-size:0.78rem;" onclick="closeSliceDrawer()">
+        收起详情
+      </button>
+    </div>
+  `;
+
+  drawer.style.display = 'block';
+  drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function closeSliceDrawer() {
+  const drawer = document.getElementById('step-slice-detail-drawer');
+  if (drawer) drawer.style.display = 'none';
+  document.querySelectorAll('.step-slice-card').forEach(c => c.classList.remove('active-slice'));
+}
+
+
 function checkAndInitApp() {
   initExamDropZone();
   initInkDragAndDrop();
+
+  // 初始化全卷 13 题四维正交对照表 & 步骤切片矩阵
+  renderMatrixTable();
+  selectMatrixQuestion('T06');
+
   const hasConsented = localStorage.getItem('cn_math_guardian_consent') === 'true';
   if (!hasConsented) {
     openPrivacyModal(true);

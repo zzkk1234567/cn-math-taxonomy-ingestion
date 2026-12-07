@@ -1,0 +1,29 @@
+# 北京中考数学真题解析卷 DOCX 接入配置模板
+batch_id: "beijing_zhongkao_docx_sample"
+wp: "WP1c"
+title: "北京市中考数学真题解析卷（配置驱动接入模板）"
+source_format: "docx"
+layout_mode: "two_part"        # 自动兼容“前题干块+后解答块”与“题解混排”两种卷面
+extractor: "beijing_zhongkao_real"
+source_type: "beijing_zhongkao_docx"
+figure_dir_prefix: "figures/beijing_real"
+output_rel: "data/slice_additions/beijing_zhongkao_docx_sample.json"
+
+source_root: "2.北京中考数学（2008-2024）"
+files:
+  - "2024年北京市中考数学真题（解析卷）.docx"
+
+# 可选题号过滤（留空或省略表示全卷收录）
+target_qnums: [7, 8, 15, 16, 22, 23, 24, 25, 26, 27, 28]
+
+dedup:
+  enabled: true
+  near_dup_threshold: 0.90
+  min_cjk_len: 16
+
+defaults:
+  model_id: null
+  difficulty: "advanced"
+  variation_type: "integrated"
+  label_source: "curated"
+  chapter: "中考真题"

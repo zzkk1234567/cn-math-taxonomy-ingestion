@@ -49,6 +49,7 @@ ROOT = mig.ROOT
 DATA = mig.DATA
 OUT_REL = "data/slice_labels/wp6b_relabel_skills.json"
 OUT_PATH = os.path.join(ROOT, *OUT_REL.split("/"))
+IDF_BASELINE_PATH = os.path.join(DATA, "skill_idf_baseline.json")
 LEX_MD = os.path.join(ROOT, "reports", "slice_quality", "wp6b_skill_lexicon.md")
 SAMPLE_MD = os.path.join(ROOT, "reports", "slice_quality", "wp6b_review_sample.md")
 KEEP_EXTRACTORS = {"targeted_step", "micro_algebra"}      # 人工精选技能，不改，用作召回检验
@@ -349,6 +350,8 @@ def main(argv=None):
     g = ap.add_mutually_exclusive_group()
     g.add_argument("--check", action="store_true")
     g.add_argument("--write", action="store_true")
+    g.add_argument("--freeze-idf", action="store_true", help="将当前活跃池 IDF 冻结写入 data/skill_idf_baseline.json")
+    ap.add_argument("--recompute-idf", action="store_true", help="忽略冻结基线，基于当前活跃池重新计算 IDF")
     args = ap.parse_args(argv)
 
     with open(os.path.join(DATA, "topics.json"), encoding="utf-8") as f:
@@ -363,8 +366,13 @@ def main(argv=None):
 
     items, _ = mig.build_state(upto="wp6b_relabel_skills")
     active = [x for x in items if x["status"] in ("usable", "verified")]
-    targets = [x for x in items if x["status"] != "retired"
-               and x["provenance"]["extractor"] not in KEEP_EXTRACTORS | SKIP_EXTRACTORS]
+    targets = [
+        x for x in items
+        if x["status"] != "retired"
+        and x["provenance"]["extractor"] not in KEEP_EXTRACTORS | SKIP_EXTRACTORS
+        and (x.get("labels") or {}).get("label_source") != "human_confirmed"
+        and not (x.get("labels") or {}).get("locked")
+    ]
 
     # 逐题命中
     def text_parts(x):
@@ -389,7 +397,33 @@ def main(argv=None):
         cache[x["id"]] = row
     N = len(active)
     df = Counter(k for x in active for k in cache[x["id"]])
-    idf = {k: math.log((N + 1) / (df[k] + 1)) + 0.2 for k in lex}
+    if args.freeze_idf:
+        idf_calc = {k: round(math.log((N + 1) / (df[k] + 1)) + 0.2, 8) for k in sorted(lex)}
+        baseline_doc = {
+            "version": "1.0.0",
+            "generated_by": "scripts/wp6b_relabel_skills.py --freeze-idf",
+            "active_corpus_size": N,
+            "df": {k: int(df.get(k, 0)) for k in sorted(lex)},
+            "idf": idf_calc,
+        }
+        tmp_idf = IDF_BASELINE_PATH + ".tmp"
+        with open(tmp_idf, "w", encoding="utf-8", newline="\n") as fh:
+            json.dump(baseline_doc, fh, ensure_ascii=False, indent=1)
+            fh.write("\n")
+        os.replace(tmp_idf, IDF_BASELINE_PATH)
+        print("[WP6b] 已冻结 IDF 基线（N=%d，词条 %d）→ %s" % (N, len(idf_calc), IDF_BASELINE_PATH))
+        return 0
+
+    if os.path.exists(IDF_BASELINE_PATH) and not args.recompute_idf:
+        with open(IDF_BASELINE_PATH, encoding="utf-8") as fh:
+            bdoc = json.load(fh)
+        base_N = int(bdoc.get("active_corpus_size") or N)
+        base_idf = bdoc.get("idf") or {}
+        default_idf = math.log((base_N + 1) / 1.0) + 0.2
+        idf = {k: float(base_idf.get(k, default_idf)) for k in lex}
+        print("[WP6b] 使用冻结 IDF 基线（baseline N=%d，当前活跃 N=%d）" % (base_N, N))
+    else:
+        idf = {k: math.log((N + 1) / (df[k] + 1)) + 0.2 for k in lex}
 
     def choose(x):
         row = cache[x["id"]]

@@ -35,9 +35,11 @@ TOPICS_PATH = os.path.join(DATA_DIR, "topics.json")
 try:
     from engine.diagnostic_engine import DiagnosticEngine, HybridDiagnosticEngine
     from engine.exam_profile import ExamProfileConfig
+    from engine.slice_repository import load_active_slices
 except ImportError:
     from diagnostic_engine import DiagnosticEngine, HybridDiagnosticEngine
     from exam_profile import ExamProfileConfig
+    from slice_repository import load_active_slices
 
 
 def load_json(path: str) -> Any:
@@ -56,30 +58,17 @@ class AdaptivePackExporter:
         self.profile = ExamProfileConfig(profile)
         self.models_data = load_json(MODELS_PATH) or {}
         self.topics_data = load_json(TOPICS_PATH) or []
-        self.sliced_data = load_json(SLICED_QS_PATH) or {}
-        # 过滤 retired/draft/placeholder 并规范化常用字段
-        if "items" in self.sliced_data:
-            valid_items = []
-            for it in self.sliced_data["items"]:
-                if it.get("status") in ("retired", "draft"):
-                    continue
-                if it.get("content_quality") == "placeholder":
-                    continue
-                clean_it = dict(it)
-                if "content" not in clean_it and "prompt" in clean_it:
-                    clean_it["content"] = clean_it["prompt"]
-                if "explanation" not in clean_it and "solution" in clean_it:
-                    clean_it["explanation"] = clean_it["solution"]
-                if "answer" not in clean_it:
-                    clean_it["answer"] = clean_it.get("answer_final") or clean_it.get("answer_raw")
-                if "type" not in clean_it and "answer_type" in clean_it:
-                    clean_it["type"] = clean_it["answer_type"]
-                valid_items.append(clean_it)
-            self.sliced_data["items"] = valid_items
+        self.sliced_data = {
+            "items": load_active_slices(DATA_DIR, only_gradable=False, exclude_blocking=True)
+        }
 
         # 建立快速查找表
         self.topics_by_id = {t["id"]: t for t in self.topics_data}
-        self.models_by_id = {m["model_id"]: m for m in self.models_data.get("models", [])}
+        self.models_by_id = {
+            (m.get("model_id") or m.get("id")): m
+            for m in self.models_data.get("models", [])
+            if m.get("model_id") or m.get("id")
+        }
 
     def get_skill_name(self, skill_id: str) -> str:
         if skill_id in self.topics_by_id:
@@ -667,8 +656,9 @@ class AdaptivePackExporter:
         html_body = re.sub(r"^## (.*?)$", r"<h2>\1</h2>", html_body, flags=re.MULTILINE)
         html_body = re.sub(r"^### (.*?)$", r"<h3>\1</h3>", html_body, flags=re.MULTILINE)
         html_body = re.sub(r"^#### (.*?)$", r"<h4>\1</h4>", html_body, flags=re.MULTILINE)
-        html_body = re.sub(r"^> (.*?)$", r"<blockquote>\1</blockquote>", html_body, flags=re.MULTILINE)
+        html_body = re.sub(r"^&gt;\s*(.*?)$", r"<blockquote>\1</blockquote>", html_body, flags=re.MULTILINE)
         html_body = re.sub(r"\*\*(.*?)\*\*", r"<strong>\1</strong>", html_body)
+        html_body = re.sub(r"(?<!\*)\*(?!\*)([^*\n]+?)(?<!\*)\*(?!\*)", r"<em>\1</em>", html_body)
         html_body = re.sub(r"`(.*?)`", r"<code>\1</code>", html_body)
         html_body = re.sub(r"```text\n(.*?)```", r"<pre><code>\1</code></pre>", html_body, flags=re.DOTALL)
         html_body = re.sub(r"---", r"<hr/>", html_body)
@@ -680,80 +670,255 @@ class AdaptivePackExporter:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<script>
+(function () {{
+  var m = document.querySelector('meta[name="color-scheme"]');
+  if (!m) return;
+  try {{
+    var s = localStorage.getItem('mal-color-scheme');
+    m.content = (s === 'light' || s === 'dark') ? s : 'light dark';
+  }} catch (e) {{ m.content = 'light dark'; }}
+}})();
+</script>
 <title>{title}</title>
 <style>
+  :root {{
+    --mal-bg: #F7F8F6;
+    --mal-surface: #FFFFFF;
+    --mal-surface-soft: #EFF3EE;
+    --mal-ink: #111827;
+    --mal-muted: #4B5563;
+    --mal-border: #DCE4DE;
+    --mal-accent: #1B4D3E;
+    --mal-accent-ink: #FFFFFF;
+    --mal-accent-wash: #EAF2EE;
+    --mal-dot: #D7E1D9;
+    --mal-font-sans: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", system-ui, sans-serif;
+    --mal-font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+    color-scheme: light dark;
+    accent-color: var(--mal-accent);
+  }}
+  @media (prefers-color-scheme: dark) {{
+    :root {{
+      --mal-bg: #0B0E14; --mal-surface: #141923; --mal-surface-soft: #1C2432;
+      --mal-ink: #F3F4F6; --mal-muted: #94A3B8; --mal-border: rgba(255,255,255,0.10);
+      --mal-accent: #10B981; --mal-accent-ink: #06281E; --mal-accent-wash: rgba(16,185,129,0.14);
+      --mal-dot: rgba(255,255,255,0.05);
+    }}
+  }}
+  :root:has(> head > meta[name="color-scheme"][content="dark"]) {{
+    color-scheme: dark;
+    --mal-bg: #0B0E14; --mal-surface: #141923; --mal-surface-soft: #1C2432;
+    --mal-ink: #F3F4F6; --mal-muted: #94A3B8; --mal-border: rgba(255,255,255,0.10);
+    --mal-accent: #10B981; --mal-accent-ink: #06281E; --mal-accent-wash: rgba(16,185,129,0.14);
+    --mal-dot: rgba(255,255,255,0.05);
+  }}
+  :root:has(> head > meta[name="color-scheme"][content="light"]) {{
+    color-scheme: light;
+    --mal-bg: #F7F8F6; --mal-surface: #FFFFFF; --mal-surface-soft: #EFF3EE;
+    --mal-ink: #111827; --mal-muted: #4B5563; --mal-border: #DCE4DE;
+    --mal-accent: #1B4D3E; --mal-accent-ink: #FFFFFF; --mal-accent-wash: #EAF2EE;
+    --mal-dot: #D7E1D9;
+  }}
+  * {{ box-sizing: border-box; }}
   body {{
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-family: var(--mal-font-sans);
     line-height: 1.68;
-    color: #24292e;
-    background-color: #f6f8fa;
+    color: var(--mal-ink);
+    background-color: var(--mal-bg);
+    background-image:
+      radial-gradient(var(--mal-dot) 0.85px, transparent 0.85px),
+      radial-gradient(var(--mal-dot) 0.85px, var(--mal-bg) 0.85px);
+    background-size: 24px 24px;
+    background-position: 0 0, 12px 12px;
     margin: 0;
-    padding: 24px;
   }}
+  .mal-pack-bar {{
+    position: sticky; top: 0; z-index: 90;
+    background: var(--mal-surface); border-bottom: 1px solid var(--mal-border);
+    padding: 8px clamp(14px, 3vw, 28px);
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }}
+  .mal-pack-brand {{
+    display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13.5px;
+    color: var(--mal-ink); text-decoration: none;
+  }}
+  .mal-pack-mark {{
+    width: 28px; height: 28px; border-radius: 7px; background: var(--mal-accent); color: var(--mal-accent-ink);
+    display: inline-flex; align-items: center; justify-content: center; font-size: 13px;
+  }}
+  .mal-pack-nav {{
+    display: flex; align-items: center; gap: 5px; flex-wrap: wrap;
+    background: var(--mal-surface-soft); padding: 4px; border-radius: 9px; border: 1px solid var(--mal-border);
+  }}
+  .mal-pack-nav a {{
+    padding: 5px 11px; border-radius: 6px; font-size: 12px; font-weight: 600;
+    color: var(--mal-muted); text-decoration: none;
+  }}
+  .mal-pack-nav a:hover {{ background: var(--mal-surface); color: var(--mal-ink); }}
+  .mal-pack-nav a[aria-current="page"] {{ background: var(--mal-accent); color: var(--mal-accent-ink); }}
+  .mal-pack-actions {{ display: flex; gap: 8px; align-items: center; }}
+  .mal-pack-btn {{
+    padding: 6px 12px; border-radius: 7px; border: 1px solid var(--mal-border);
+    background: var(--mal-surface); color: var(--mal-ink); font-size: 12px; font-weight: 600; cursor: pointer;
+  }}
+  .mal-pack-btn:hover {{ border-color: var(--mal-accent); background: var(--mal-accent-wash); }}
+  dialog.mal-dialog {{
+    max-width: 440px; width: calc(100vw - 32px); border: 1px solid var(--mal-border);
+    border-radius: 14px; background: var(--mal-surface); color: var(--mal-ink);
+    padding: 22px 24px; font-family: var(--mal-font-sans);
+  }}
+  dialog.mal-dialog::backdrop {{ background: rgba(11, 14, 20, 0.56); }}
+  .mal-dialog h3 {{ margin: 0 0 8px; font-size: 16px; color: var(--mal-ink); }}
+  .mal-dialog p {{ margin: 0 0 12px; font-size: 13.5px; color: var(--mal-muted); line-height: 1.6; }}
+  .mal-dialog > code {{
+    display: block; padding: 10px 12px; border-radius: 8px; background: var(--mal-surface-soft);
+    border: 1px solid var(--mal-border); font-family: var(--mal-font-mono); font-size: 12px;
+    color: var(--mal-ink); margin-bottom: 14px; overflow-x: auto;
+  }}
+  .mal-dialog-actions {{ display: flex; justify-content: flex-end; gap: 8px; }}
+  .mal-dialog-primary {{ background: var(--mal-accent); color: var(--mal-accent-ink); border-color: var(--mal-accent); text-decoration: none; }}
   .container {{
-    max-width: 900px;
-    margin: 0 auto;
-    background: #ffffff;
-    padding: 40px;
-    border-radius: 8px;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    max-width: 960px;
+    margin: 22px auto 48px;
+    background: var(--mal-surface);
+    padding: clamp(22px, 4vw, 42px);
+    border-radius: 12px;
+    border: 1px solid var(--mal-border);
   }}
-  h1 {{ font-size: 24px; border-bottom: 2px solid #0366d6; padding-bottom: 10px; color: #1f2328; }}
-  h2 {{ font-size: 20px; border-bottom: 1px solid #d0d7de; padding-bottom: 8px; margin-top: 28px; color: #1f2328; }}
-  h3 {{ font-size: 17px; margin-top: 20px; color: #0969da; }}
-  h4 {{ font-size: 15px; margin-top: 16px; color: #24292f; }}
+  h1 {{ font-size: 23px; border-bottom: 2px solid var(--mal-accent); padding-bottom: 10px; color: var(--mal-ink); }}
+  h2 {{ font-size: 18px; border-bottom: 1px solid var(--mal-border); padding-bottom: 8px; margin-top: 28px; color: var(--mal-ink); }}
+  h3 {{ font-size: 16px; margin-top: 20px; color: var(--mal-accent); }}
+  h4 {{ font-size: 14.5px; margin-top: 16px; color: var(--mal-ink); }}
   blockquote {{
-    border-left: 4px solid #0969da;
-    background: #f0f7ff;
+    border-left: 3px solid var(--mal-accent);
+    background: var(--mal-accent-wash);
     padding: 10px 16px;
     margin: 12px 0;
-    border-radius: 0 4px 4px 0;
-    color: #4b5563;
+    border-radius: 0 8px 8px 0;
+    color: var(--mal-ink);
   }}
   code {{
-    background: #eff1f3;
+    background: var(--mal-surface-soft);
     padding: 2px 6px;
     border-radius: 4px;
-    font-family: Consolas, monospace;
-    font-size: 0.92em;
-    color: #b31d28;
+    font-family: var(--mal-font-mono);
+    font-size: 0.9em;
+    color: var(--mal-accent);
   }}
   pre {{
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
+    background: var(--mal-surface-soft);
+    border: 1px solid var(--mal-border);
     padding: 14px;
-    border-radius: 6px;
+    border-radius: 8px;
     overflow-x: auto;
-    font-family: Consolas, monospace;
+    font-family: var(--mal-font-mono);
     font-size: 13px;
   }}
-  table {{
-    width: 100%;
-    border-collapse: collapse;
-    margin: 16px 0;
-  }}
-  th, td {{
-    border: 1px solid #d0d7de;
-    padding: 8px 12px;
-    text-align: left;
-    font-size: 14px;
-  }}
-  th {{
-    background-color: #f6f8fa;
-    font-weight: 600;
-  }}
-  tr:nth-child(even) {{ background-color: #fafbfc; }}
-  hr {{ border: none; border-top: 1px solid #e1e4e8; margin: 24px 0; }}
+  table {{ width: 100%; border-collapse: collapse; margin: 16px 0; }}
+  th, td {{ border: 1px solid var(--mal-border); padding: 8px 12px; text-align: left; font-size: 13.5px; }}
+  th {{ background-color: var(--mal-surface-soft); font-weight: 600; }}
+  tr:nth-child(even) {{ background-color: var(--mal-surface-soft); }}
+  hr {{ border: none; border-top: 1px solid var(--mal-border); margin: 24px 0; }}
   @media print {{
-    body {{ background: white; padding: 0; }}
-    .container {{ box-shadow: none; padding: 0; }}
+    @page {{ size: A4 portrait; margin: 12mm; }}
+    :root, :root:has(> head > meta[name="color-scheme"][content="dark"]) {{
+      color-scheme: light !important;
+      --mal-bg: #FFFFFF !important; --mal-surface: #FFFFFF !important;
+      --mal-surface-soft: #F8FAFC !important; --mal-ink: #000000 !important;
+      --mal-border: #CBD5E1 !important; --mal-accent: #1B4D3E !important;
+    }}
+    body {{ background: #FFFFFF !important; background-image: none !important; }}
+    .mal-pack-bar, dialog.mal-dialog {{ display: none !important; }}
+    .container {{ border: none !important; margin: 0 !important; padding: 0 !important; max-width: 100% !important; }}
   }}
 </style>
 </head>
 <body>
+<header class="mal-pack-bar">
+  <a class="mal-pack-brand" href="../index.html">
+    <span class="mal-pack-mark">数</span>
+    <span>Math Academic Lab · 视图 03 靶向套卷</span>
+  </a>
+  <nav class="mal-pack-nav" aria-label="自适应训练三件套切换">
+    <a href="../index.html">00 总控台</a>
+    <a href="./01_student_practice.html">01 学生实战卷</a>
+    <a href="./02_teacher_guide.html">02 教师导学版</a>
+    <a href="./03_student_dashboard.html">03 认知追踪看板</a>
+    <a href="http://127.0.0.1:8000/diagnose/adaptive.html" data-mal-adaptive-link="true">04 在线测评</a>
+  </nav>
+  <div class="mal-pack-actions">
+    <button type="button" class="mal-pack-btn" onclick="window.print()">打印 A4</button>
+    <button type="button" class="mal-pack-btn" id="malPackThemeBtn">主题</button>
+  </div>
+</header>
+<dialog class="mal-dialog" id="malAdaptiveDialog" aria-labelledby="malAdaptiveDialogTitle">
+  <h3 id="malAdaptiveDialogTitle">连接本地自适应测评服务</h3>
+  <p>「04 在线测评」依赖本地 FastAPI 诊断引擎（端口 <code>8000</code>）。检测到服务尚未启动或处于离线打开模式，请先启动本地测评服务后重试：</p>
+  <code>启动自适应测评.bat  或  python run_server.py</code>
+  <div class="mal-dialog-actions">
+    <button type="button" class="mal-pack-btn" id="malAdaptiveCancel">留在本页</button>
+    <a class="mal-pack-btn mal-dialog-primary" href="http://127.0.0.1:8000/diagnose/adaptive.html" target="_blank" rel="noopener">仍直接打开 127.0.0.1:8000</a>
+  </div>
+</dialog>
 <div class="container">
 {html_body}
 </div>
+<script>
+(function () {{
+  var KEY = 'mal-color-scheme';
+  var meta = document.querySelector('meta[name="color-scheme"]');
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function sys() {{ return mq && mq.matches ? 'dark' : 'light'; }}
+  function stored() {{ try {{ var v = localStorage.getItem(KEY); return (v === 'light' || v === 'dark') ? v : null; }} catch (e) {{ return null; }} }}
+  function sync() {{
+    var s = stored();
+    if (meta) meta.content = s || 'light dark';
+    var btn = document.getElementById('malPackThemeBtn');
+    if (btn) btn.textContent = ((s || sys()) === 'dark') ? '日间' : '夜间';
+  }}
+  var btn = document.getElementById('malPackThemeBtn');
+  if (btn) btn.addEventListener('click', function () {{
+    var target = (stored() || sys()) === 'dark' ? 'light' : 'dark';
+    try {{ if (target === sys()) localStorage.removeItem(KEY); else localStorage.setItem(KEY, target); }} catch (e) {{ if (meta) meta.content = target; }}
+    sync();
+  }});
+  window.addEventListener('storage', function (e) {{ if (e.key === KEY) sync(); }});
+  document.querySelectorAll('.mal-pack-nav a').forEach(function (a) {{
+    var href = a.getAttribute('href') || '';
+    var file = href.replace(/^\\.\\//, '');
+    if (file && !file.startsWith('..') && !file.startsWith('http') && location.pathname.endsWith('/' + file)) {{
+      a.setAttribute('aria-current', 'page');
+    }}
+  }});
+  var dlg = document.getElementById('malAdaptiveDialog');
+  var cancelBtn = document.getElementById('malAdaptiveCancel');
+  if (cancelBtn && dlg) cancelBtn.addEventListener('click', function () {{ dlg.close(); }});
+  document.querySelectorAll('[data-mal-adaptive-link="true"]').forEach(function (link) {{
+    link.addEventListener('click', function (ev) {{
+      if (location.origin === 'http://127.0.0.1:8000' || location.origin === 'http://localhost:8000') return;
+      ev.preventDefault();
+      var targetUrl = link.getAttribute('href');
+      var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () {{ ctrl.abort(); }}, 1100) : null;
+      fetch('http://127.0.0.1:8000/api/health', {{ mode: 'cors', signal: ctrl ? ctrl.signal : undefined }})
+        .then(function (r) {{
+          if (timer) clearTimeout(timer);
+          if (r.ok) window.location.href = targetUrl;
+          else if (dlg && dlg.showModal) dlg.showModal();
+          else window.open(targetUrl, '_blank', 'noopener');
+        }})
+        .catch(function () {{
+          if (timer) clearTimeout(timer);
+          if (dlg && dlg.showModal) dlg.showModal();
+          else window.open(targetUrl, '_blank', 'noopener');
+        }});
+    }});
+  }});
+  sync();
+}})();
+</script>
 </body>
 </html>
 """

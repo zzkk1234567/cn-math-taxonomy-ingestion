@@ -8,6 +8,7 @@ test_server_routes.py
 """
 import os
 import sys
+import json
 import pytest
 from fastapi.testclient import TestClient
 
@@ -199,6 +200,81 @@ def test_ink_separate_api_real_figure_path(client):
         assert data["success"] is True
         assert data["clean_image"].startswith("data:image/png;base64,")
         assert "image_size" in data["stats"]
+
+
+def test_socratic_drawer_geometric_guidance_ui_contract(client):
+    """
+    测试苏格拉底追问抽屉（Socratic Drawer）前端接入几何辅助线推荐卡片与高亮徽章的 UI 契约：
+    1. 页面包含高亮彩色徽章样式 (socratic-model-badge, badge-three-perpendiculars, badge-double-median)；
+    2. 页面包含几何辅助线动态指南卡片四大结构化模块 (geom-action-box, geom-motive-box, geom-steps-box, geom-tip-banner)；
+    3. 页面包含核心组件函数 (renderSocraticModelBadge, renderGeometricGuidanceCard, getGeometricModelMeta)；
+    4. 追问接口在标准与流式（SSE）下返回的几何模型载荷与前端契约字段完全匹配。
+    """
+    resp = client.get("/diagnose/adaptive.html")
+    assert resp.status_code == 200
+    html = resp.text
+
+    # 1. 验证徽章样式与卡片结构 class
+    assert "socratic-model-badge" in html
+    assert "badge-three-perpendiculars" in html
+    assert "badge-double-median" in html
+    assert "geom-guidance-card" in html
+    assert "geom-action-box" in html
+    assert "geom-motive-box" in html
+    assert "geom-steps-box" in html
+    assert "geom-tip-banner" in html
+
+    # 2. 验证前端 JS 契约组件函数
+    assert "renderSocraticModelBadge" in html
+    assert "renderGeometricGuidanceCard" in html
+    assert "getGeometricModelMeta" in html
+    assert "text/event-stream" in html
+
+    # 3. 验证端到端接口返回契约（T27 一线三垂直与倍长中线）
+    # 3a. 标准 JSON
+    res_t27_perp = client.post("/api/tutor/step-inquire", json={
+        "question_id": "T27",
+        "step_id": "step_1",
+        "inquiry_type": "HOW_DERIVED"
+    })
+    assert res_t27_perp.status_code == 200
+    data_perp = res_t27_perp.json()
+    assert data_perp["success"] is True
+    rec_perp = data_perp.get("geometric_model_recommendation")
+    assert rec_perp is not None
+    assert rec_perp["model_type"] == "three_perpendiculars"
+    assert "auxiliary_line_action" in rec_perp
+    assert "transformation_motive" in rec_perp
+    assert "construction_steps" in rec_perp
+    assert "pedagogical_tip" in rec_perp
+
+    # 3b. SSE 流式首包验证
+    res_stream = client.post("/api/tutor/step-inquire?stream=true", json={
+        "question_id": "T27",
+        "step_id": "step_4",
+        "inquiry_type": "HOW_DERIVED"
+    })
+    assert res_stream.status_code == 200
+    assert "text/event-stream" in res_stream.headers.get("content-type", "")
+
+    # 解析 SSE 首包的 meta 事件
+    lines = res_stream.text.split("\n")
+    meta_event = None
+    for line in lines:
+        if line.startswith("data:"):
+            payload = json.loads(line[5:].strip())
+            if payload.get("type") == "meta":
+                meta_event = payload
+                break
+
+    assert meta_event is not None
+    rec_med = meta_event.get("geometric_model_recommendation")
+    assert rec_med is not None
+    assert rec_med["model_type"] == "double_length_median"
+    assert "倍长中线" in rec_med["model_name"]
+    assert "auxiliary_line_action" in rec_med
+    assert "transformation_motive" in rec_med
+
 
 
 

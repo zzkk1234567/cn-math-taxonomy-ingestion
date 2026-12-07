@@ -1,0 +1,32 @@
+# 北京名校期中详解版 PDF 接入配置模板（支持多页跨页题干与多页跨页详解完整裁剪）
+batch_id: "beijing_midterm_pdf_sample"
+wp: "WP1c"
+title: "北京名校期中详解版 PDF（多页解析无截断模板）"
+source_format: "pdf"
+layout_mode: "anchored_pdf"
+extractor: "beijing_midterm_real"
+source_type: "beijing_midterm_pdf"
+figure_dir_prefix: "figures/beijing_real/midterm_unified"
+output_rel: "data/slice_additions/beijing_midterm_pdf_sample.json"
+
+source_root: "2024-2025年初三上学期期中试卷-数学-182张"
+files: []                      # 通过 CLI --input 或在此填写相对路径/glob
+
+target_qnums: [26, 27, 28]
+pdf_options:
+  zoom: 2.0
+  scan_last_pages: 12          # 0 表示扫描全卷
+  margin_x: 24.0
+  full_multipage_solution: true
+
+dedup:
+  enabled: true
+  near_dup_threshold: 0.90
+  min_cjk_len: 16
+
+defaults:
+  model_id: null
+  difficulty: "advanced"
+  variation_type: "integrated"
+  label_source: "curated"
+  chapter: "九年级上/期中压轴"

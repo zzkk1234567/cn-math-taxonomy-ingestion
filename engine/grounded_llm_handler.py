@@ -77,8 +77,21 @@ class GroundedPromptBuilder:
     def build_system_prompt(cls, dag: StepDAG, step: StepNode, cas_context: Optional[Dict[str, Any]] = None) -> str:
         """构建严格受控的特级名师苏格拉底系统提示词"""
         cas_info = ""
+        geom_info = ""
         if cas_context:
-            cas_info = f"\n【CAS 符号引擎硬核事实】：\n{json.dumps(cas_context, ensure_ascii=False, indent=2)}"
+            cas_copy = dict(cas_context)
+            geom_rec = cas_copy.pop("geometric_model_recommendation", None)
+            if cas_copy:
+                cas_info = f"\n【CAS 符号引擎硬核事实】：\n{json.dumps(cas_copy, ensure_ascii=False, indent=2)}"
+            if geom_rec:
+                geom_info = (
+                    f"\n【几何辅助线启发与模型推荐事实 (机器确定性核验)】：\n"
+                    f"- 识别模型：{geom_rec['model_name']}\n"
+                    f"- 辅助线作法指导：{geom_rec['auxiliary_line_action']}\n"
+                    f"- 全等转化动机：{geom_rec['transformation_motive']}\n"
+                    f"- 规范作法证明链：{' '.join(geom_rec['construction_steps'])}\n"
+                    f"- 名师口诀：{geom_rec['pedagogical_tip']}"
+                )
 
         prompt = f"""你是一名精通中国初中数学中考课标的特级教师苏格拉底助教。
 系统已经通过计算机代数系统 (CAS) 与因果图谱为你提供了【经过机器核验的唯一确定性事实】。
@@ -96,7 +109,7 @@ class GroundedPromptBuilder:
 - 参考采分值：{step.score_weight} 分
 - 原子微推导演算链：{step.sub_derivations}
 - 考场常见思维陷阱：{step.common_misconceptions}
-- 解题心法指引：{step.thinking_method}{cas_info}
+- 解题心法指引：{step.thinking_method}{cas_info}{geom_info}
 
 【严格教学指令】：
 1. 【课标红线】：严禁提及以下初中超纲词汇：{', '.join(FORBIDDEN_SYLLABUS_WORDS[:8])} 等；
@@ -195,6 +208,22 @@ class LLMProviderAdapter:
                 "想一想：如果题目的二次项系数含有参数未知数，在运用该公式之前必须补充什么限制？"
             )
         elif "HOW_THINK" in user_prompt:
+            if "识别模型：倍长中线" in system_prompt or "倍长中线与中心对称" in system_prompt or "倍长中线" in user_prompt:
+                return (
+                    "【名师解题心法点拨】：\n"
+                    "初中几何遇中点核心套路：‘倍长中线出全等或平行四边形’！\n"
+                    "辅助线作法指导：将中线延长一倍构造中心对称平行四边形，转移线段集结条件 (SAS 全等判定)。\n\n"
+                    "💡【名师启发设问】：\n"
+                    "试着把中线延长一倍连接端点，观察分散在图形两侧的线段是否集结到了同一个三角形中？"
+                )
+            elif "一线三垂直" in system_prompt or "一线三垂直" in user_prompt or "T27" in user_prompt:
+                return (
+                    "【名师解题心法点拨】：\n"
+                    "审题时紧扣几何题眼特征！遇到 90° 直角共顶点旋转时，第一秒联想‘一线三垂直’模型！\n"
+                    "辅助线作法指导：过直角两翼端点向公共基准线引垂线构造双直角三角形，利用‘同角的余角相等’推导 AAS 全等，将分散线段置换集中。\n\n"
+                    "💡【名师启发设问】：\n"
+                    "请拿起笔在草稿纸上分别向基线引垂线，你能否一眼看出哪两个直角三角形完全全等？"
+                )
             return (
                 "【名师解题心法点拨】：\n"
                 "审题时关注题眼关键词。正是因为前置积累了充分的已知条件，在此刻顺理成章推进变形，"
@@ -243,6 +272,21 @@ class GroundedLLMInquiryHandler(BaseInquiryHandler):
             }
             cas_context["counter_example"] = counter_ex
 
+        # 几何模型特征感知与辅助线推荐策略注入 (Grounding 事实底座)
+        geom_rec = None
+        try:
+            from engine.step_inquiry_engine import GeometricModelStrategyAdapter
+        except ImportError:
+            try:
+                from step_inquiry_engine import GeometricModelStrategyAdapter
+            except ImportError:
+                GeometricModelStrategyAdapter = None
+
+        if GeometricModelStrategyAdapter:
+            geom_rec = GeometricModelStrategyAdapter.recommend(dag, step, req)
+            if geom_rec:
+                cas_context["geometric_model_recommendation"] = geom_rec
+
         # 1. 组装 Grounding Layer System & User Prompts
         sys_prompt = GroundedPromptBuilder.build_system_prompt(dag, step, cas_context=cas_context)
         usr_prompt = GroundedPromptBuilder.build_user_prompt(step, req)
@@ -270,6 +314,7 @@ class GroundedLLMInquiryHandler(BaseInquiryHandler):
             exam_point={"id": step.exam_point_id, "name": step.exam_point_name},
             theorem_justification=step.theorem_justification,
             counter_example=counter_ex,
+            geometric_model_recommendation=geom_rec,
             handler_mode="grounded_llm",
             grounding_status="grounded_cas",
             syllabus_passed=syllabus_clean
@@ -295,6 +340,7 @@ class GroundedLLMInquiryHandler(BaseInquiryHandler):
             "theorem_justification": resp.theorem_justification,
             "sub_derivations": resp.sub_derivations,
             "counter_example": resp.counter_example,
+            "geometric_model_recommendation": resp.geometric_model_recommendation,
             "handler_mode": resp.handler_mode,
             "syllabus_passed": resp.syllabus_passed
         }

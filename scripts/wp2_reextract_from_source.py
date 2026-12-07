@@ -205,13 +205,23 @@ class DocRenderer:
         h = None
         try:
             from PIL import Image
-            im = Image.open(io.BytesIO(blob))
             if ct in ("image/x-wmf", "image/x-emf"):
                 try:
-                    im.load(dpi=192)
-                except TypeError:
-                    im.load()
-            h = im.size[1]
+                    import wmf_converter
+                    conv = wmf_converter.convert_wmf_to_png(blob)
+                    if conv.get("png_bytes"):
+                        im = Image.open(io.BytesIO(conv["png_bytes"]))
+                        h = im.size[1]
+                except Exception:
+                    pass
+            if h is None:
+                im = Image.open(io.BytesIO(blob))
+                if ct in ("image/x-wmf", "image/x-emf"):
+                    try:
+                        im.load(dpi=192)
+                    except TypeError:
+                        im.load()
+                h = im.size[1]
         except Exception:
             pass
         self.heights[rel] = h
@@ -663,15 +673,25 @@ def export_images(need, used):
         raw = blob
         dst = os.path.join(DATA, *rel.split("/"))
         if ct in ("image/x-wmf", "image/x-emf"):
-            from PIL import Image
-            im = Image.open(io.BytesIO(blob))
+            converted = None
             try:
-                im.load(dpi=192)
-            except TypeError:
-                im.load()
-            buf = io.BytesIO()
-            im.save(buf, "PNG")
-            blob = buf.getvalue()
+                import wmf_converter
+                conv = wmf_converter.convert_wmf_to_png(blob)
+                converted = conv.get("png_bytes")
+            except Exception:
+                converted = None
+            if converted:
+                blob = converted
+            else:
+                from PIL import Image
+                im = Image.open(io.BytesIO(blob))
+                try:
+                    im.load(dpi=192)
+                except TypeError:
+                    im.load()
+                buf = io.BytesIO()
+                im.save(buf, "PNG")
+                blob = buf.getvalue()
         if os.path.exists(dst):
             with open(dst, "rb") as fh:
                 cur = fh.read()

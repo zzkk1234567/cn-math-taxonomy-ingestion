@@ -1,0 +1,29 @@
+# 人教版分章节教辅教师版 DOCX 接入配置模板
+batch_id: "renjiao_tixing_sample"
+wp: "WP1"
+title: "人教版分章节教辅教师版解析卷（配置驱动接入模板）"
+source_format: "docx"
+layout_mode: "tixing"          # tixing (【题型N】→【例/变式】或纯编号) | numbered | two_part
+extractor: "renjiao_tixing_docx"
+source_type: "renjiao_teacher_docx"
+figure_dir_prefix: "figures/renjiao"
+output_rel: "data/slice_additions/renjiao_tixing_sample.json"
+
+# 源文件路径（支持相对 WORKSPACE_ROOT 的文件列表或 glob）
+source_root: "初中母题（人教版+通用版）/初中数学母题（人教版.分年级）"
+files:
+  - "5.九年级上册/第一套/24.6 切线的判定和性质【九大题型】（人教版）（教师版）.docx"
+
+# 质量与去重参数
+dedup:
+  enabled: true
+  near_dup_threshold: 0.90
+  min_cjk_len: 12
+
+# 标签默认值（新批次默认留空 skills，由冻结 IDF 的 wp6b 统一打标）
+defaults:
+  model_id: null
+  difficulty: "standard"
+  variation_type: "procedural"
+  label_source: "curated"
+  chapter: "九年级上册"

@@ -128,6 +128,8 @@ def _semantic_errors(doc, legacy_doc, legacy_sha):
             errs.append("%s: 占位答案却处于 %s" % (qid, st))
         if st == "verified" and (iss & blocking):
             errs.append("%s: verified 条目仍带阻断问题 %s" % (qid, sorted(iss & blocking)))
+        if st == "verified" and (x.get("verify") or {}).get("method") == "extract_checked":
+            errs.append("%s: extract_checked 仅代表格式自检，不得标记为 status=verified" % qid)
         if x.get("gradable") and x.get("answer_type") == "choice":
             keys = {o["key"] for o in (x.get("options") or [])}
             if x.get("answer_final") not in keys:
@@ -168,6 +170,15 @@ def _semantic_errors(doc, legacy_doc, legacy_sha):
             errs.append("模型标签 %s 不是规范 id（%d 条）" % (mid, n))
     except (OSError, KeyError, ValueError) as e:
         warns.append("无法读取 models.json 校验模型标签：%s" % e)
+
+    # 分值字段一致性：exam_score 与 exam_score_source 必须同时为空或同时非空；有值时须为正整数
+    for x in items:
+        prov = x.get("provenance") or {}
+        es, ess = prov.get("exam_score"), prov.get("exam_score_source")
+        if (es is None) != (ess is None):
+            errs.append("%s: exam_score 与 exam_score_source 不一致（%r / %r）" % (x["id"], es, ess))
+        elif es is not None and (not isinstance(es, int) or isinstance(es, bool) or es <= 0):
+            errs.append("%s: exam_score=%r 不是正整数" % (x["id"], es))
 
     # 技能标签：必须全部是 topics.json 中存在的知识点
     try:
@@ -267,7 +278,9 @@ def build_stats(doc):
         "answer_type": dict(Counter(x["answer_type"] for x in items)),
         "answer_final_filled": sum(1 for x in items if x.get("answer_final")),
         "gradable": sum(1 for x in items if x.get("gradable")),
+        "extract_checked": sum(1 for x in items if (x.get("verify") or {}).get("method") == "extract_checked"),
         "verified": sum(1 for x in items if x["status"] == "verified"),
+        "exam_score_filled": sum(1 for x in items if (x.get("provenance") or {}).get("exam_score") is not None),
         "label_source": dict(Counter(x["labels"]["label_source"] for x in items)),
         "model_id_null": sum(1 for x in items if x["labels"]["model_id"] is None),
         "model_id_top": Counter(x["labels"]["model_id"] for x in items).most_common(10),
@@ -292,7 +305,8 @@ def build_stats(doc):
         "活跃池上标/乱码嫌疑": [sup_garb_active, "0", "0"],
         "活跃池“如图”缺图": [s["by_issue_active"].get("needs_figure", 0), "0（排除出练习池）", "补图 ≥50%"],
         "活跃池冗余重复题": [active_redundant, "0", "0"],
-        "verified 条目": [s["verified"], "可判分题的 ≥30%", "可判分题的 ≥80%"],
+        "格式自检（extract_checked）": [s["extract_checked"], "—", "—"],
+        "verified 条目（真实盲解/CAS/人工）": [s["verified"], "可判分题的 ≥30%", "可判分题的 ≥80%"],
         "model_id 抽检准确率（100 条）": ["未抽检", "≥85%", "≥90%"],
     }
     return s

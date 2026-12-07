@@ -52,8 +52,12 @@ class TestStepDAGTopologyAndContract:
     """StepDAG 拓扑无环与数据契约测试"""
 
     def test_dags_presence_and_topology(self, inquiry_engine):
-        """验证 T06, T08, T16, T20, T24, T27, T28 存在且因果拓扑严格无环"""
-        required_qids = ["T06", "T08", "T16", "T20", "T24", "T27", "T28"]
+        """验证全卷 13 道错题 (T06~T28) 100% 存在且因果拓扑严格无环"""
+        required_qids = [
+            "T06", "T08", "T16", "T19", "T20", "T21", 
+            "T22", "T23", "T24", "T25", "T26", "T27", "T28"
+        ]
+        assert len(inquiry_engine.dags) >= 13, f"StepDAG 数量不足 13 道: {len(inquiry_engine.dags)}"
         for qid in required_qids:
             dag = inquiry_engine.get_dag(qid)
             assert dag is not None, f"题目 {qid} 缺失 StepDAG"
@@ -256,3 +260,120 @@ class TestFastAPIStepInquiryRoutes:
         data = resp.json()
         assert data["success"] is False
         assert "不存在步骤编号" in data["explanation"]
+
+
+# -----------------------------------------------------------------------------
+# 4. 几何辅助线推荐策略 (GeometricModelReasoner 动力总成) 专项测试
+# -----------------------------------------------------------------------------
+class TestGeometricModelAuxiliaryLineRecommendation:
+    """几何辅助线感知、CAS 驱动推演与双轨载荷富集测试"""
+
+    def test_t27_step1_three_perpendiculars_how_think_rule(self, inquiry_engine):
+        """测试追问 T27 step_1 (一线三垂直与直角旋转) 的 HOW_THINK"""
+        req = StepInquiryRequest(
+            question_id="T27",
+            step_id="step_1",
+            inquiry_type=InquiryType.HOW_THINK,
+            user_message="遇到这种90度旋转怎么能想到做辅助线？"
+        )
+        resp = inquiry_engine.inquire(req)
+        assert resp.success is True
+        assert resp.geometric_model_recommendation is not None
+        rec = resp.geometric_model_recommendation
+        assert rec["model_type"] == "three_perpendiculars"
+        assert rec["rule_identifier"] == "OneLineThreePerpendicularsRule"
+        assert "一线三垂直" in rec["model_name"]
+        assert rec["congruence_criterion"] == "角角边 (AAS)"
+        assert "垂线" in rec["auxiliary_line_action"]
+        assert "AAS" in rec["transformation_motive"]
+        assert len(rec["construction_steps"]) >= 3
+        assert rec["cas_deduction"]["is_verified"] is True
+        # 验证说明正文中渲染了辅助线推荐块
+        assert "【几何辅助线启发与模型推荐】" in resp.explanation
+        assert "一线三垂直/K字型全等相似模型" in resp.explanation
+        assert "同角的余角相等" in resp.explanation
+
+    def test_t27_step4_double_length_median_how_think_rule(self, inquiry_engine):
+        """测试追问 T27 step_4 (倍长中线与中点旋转) 的 HOW_THINK"""
+        req = StepInquiryRequest(
+            question_id="T27",
+            step_id="step_4",
+            inquiry_type=InquiryType.HOW_THINK,
+            user_message="看到中点为什么能想到倍长？"
+        )
+        resp = inquiry_engine.inquire(req)
+        assert resp.success is True
+        assert resp.geometric_model_recommendation is not None
+        rec = resp.geometric_model_recommendation
+        assert rec["model_type"] == "double_length_median"
+        assert rec["rule_identifier"] == "DoubleLengthMedianRule"
+        assert "倍长中线" in rec["model_name"]
+        assert rec["congruence_criterion"] == "边角边 (SAS)"
+        assert "倍长" in rec["auxiliary_line_action"]
+        assert "SAS" in rec["transformation_motive"]
+        assert len(rec["construction_steps"]) >= 3
+        assert rec["cas_deduction"]["is_verified"] is True
+        # 验证正文结构化包含口诀与推演
+        assert "【几何辅助线启发与模型推荐】" in resp.explanation
+        assert "倍长中线与中心对称模型" in resp.explanation
+        assert "平行四边形" in resp.explanation
+        assert "遇中线，倍长看" in resp.explanation
+
+    def test_t27_grounded_llm_mode_dual_track(self, inquiry_engine):
+        """测试大模型模式 (grounded_llm) 下双轨协同：注入事实底座与生成点拨"""
+        # 测试一线三垂直步骤
+        req_perp = StepInquiryRequest(
+            question_id="T27",
+            step_id="step_1",
+            inquiry_type=InquiryType.HOW_THINK,
+            handler_mode="grounded_llm"
+        )
+        resp_perp = inquiry_engine.inquire(req_perp)
+        assert resp_perp.success is True
+        assert resp_perp.handler_mode == "grounded_llm"
+        assert resp_perp.geometric_model_recommendation is not None
+        assert resp_perp.geometric_model_recommendation["model_type"] == "three_perpendiculars"
+        assert "一线三垂直" in resp_perp.explanation
+
+        # 测试倍长中线步骤
+        req_med = StepInquiryRequest(
+            question_id="T27",
+            step_id="step_4",
+            inquiry_type=InquiryType.HOW_THINK,
+            handler_mode="grounded_llm"
+        )
+        resp_med = inquiry_engine.inquire(req_med)
+        assert resp_med.success is True
+        assert resp_med.handler_mode == "grounded_llm"
+        assert resp_med.geometric_model_recommendation is not None
+        assert resp_med.geometric_model_recommendation["model_type"] == "double_length_median"
+        assert "倍长中线" in resp_med.explanation
+
+    def test_t27_how_derived_intent_geometric_enrichment(self, inquiry_engine):
+        """测试推导展开 (HOW_DERIVED) 同样富集几何辅助线指导"""
+        req = StepInquiryRequest(
+            question_id="T27",
+            step_id="step_2",
+            inquiry_type=InquiryType.HOW_DERIVED
+        )
+        resp = inquiry_engine.inquire(req)
+        assert resp.success is True
+        assert resp.geometric_model_recommendation is not None
+        assert "【几何辅助线启发与模型推荐】" in resp.explanation
+
+    def test_fastapi_t27_geometric_recommendation_endpoint(self, api_client):
+        """测试 Web API 路由返回中带完整几何辅助线推荐载荷"""
+        payload = {
+            "question_id": "T27",
+            "step_id": "step_4",
+            "inquiry_type": "HOW_THINK",
+            "user_message": "中点模型怎么想到的？"
+        }
+        resp = api_client.post("/api/tutor/step-inquire", json=payload)
+        assert resp.status_code == 200
+        data = resp.json()
+        assert data["success"] is True
+        assert "geometric_model_recommendation" in data
+        assert data["geometric_model_recommendation"]["model_type"] == "double_length_median"
+        assert "遇中线，倍长看" in data["geometric_model_recommendation"]["pedagogical_tip"]
+

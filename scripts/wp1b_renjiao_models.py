@@ -245,7 +245,7 @@ def build_item(rel, code, sec_n, sec_name, model, lines, k, end):
     item = {
         "id": qid, "status": "usable", "issues": [], "title": "%s · %s" % (sec_name, sub_title),
         "prompt": stem, "options": options, "answer_type": answer_type, "answer_final": answer_final,
-        "answer_raw": ans_raw, "gradable": False, "solution": sol, "figures": figs, "solution_figures": [],
+        "answer_raw": ans_raw, "gradable": bool(options and answer_final), "solution": sol, "figures": figs, "solution_figures": [],
         "needs_figure": False, "difficulty": "standard", "variation_type": "procedural",
         "hints": {"H0": "", "H1": "", "H2": "", "H3": "", "H4": ""},
         "labels": {"model_id": model, "skills": [], "label_source": "curated"},

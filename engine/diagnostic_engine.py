@@ -698,7 +698,8 @@ class DiagnosticEngine:
                 skills_to_mount = set()
                 if qid_tid:
                     skills_to_mount.add(qid_tid)
-                for sk in q.get("skills", []):
+                raw_skills = q.get("skills") or (q.get("labels") or {}).get("skills") or []
+                for sk in raw_skills:
                     skills_to_mount.add(sk)
 
                 for stid in skills_to_mount:
@@ -731,7 +732,17 @@ class DiagnosticEngine:
         self.scheduler = TrioTrackScheduler(self)
 
     @classmethod
-    def from_data_dir(cls, data_dir: str, legacy_ancestor_inference: bool = False) -> "DiagnosticEngine":
+    def from_data_dir(
+        cls,
+        data_dir: str,
+        legacy_ancestor_inference: bool = False,
+        slice_only_gradable: bool = True,
+    ) -> "DiagnosticEngine":
+        try:
+            from engine.slice_repository import load_active_slices
+        except ImportError:
+            from slice_repository import load_active_slices
+
         topics_file = os.path.join(data_dir, "topics.json")
         deps_file = os.path.join(data_dir, "dependencies.json")
         qs_file = os.path.join(data_dir, "questions.json")
@@ -745,41 +756,29 @@ class DiagnosticEngine:
         if os.path.exists(qs_file):
             with open(qs_file, "r", encoding="utf-8") as f:
                 questions = json.load(f)
-        
-        # 自动加载中考切片母题库（动态优先加载 v3，向下兼容降级，严格过滤 retired/draft）
-        v3_file = os.path.join(data_dir, "sliced_questions_v3.json")
-        legacy_file = os.path.join(data_dir, "sliced_mother_questions.json")
-        sliced_file = v3_file if os.path.exists(v3_file) else legacy_file
-        if os.path.exists(sliced_file):
-            with open(sliced_file, "r", encoding="utf-8") as f:
-                s_data = json.load(f)
-                sliced_items = s_data.get("items", [])
-                valid_items = []
-                for it in sliced_items:
-                    if it.get("status") in ("retired", "draft"):
-                        continue
-                    if it.get("content_quality") == "placeholder":
-                        continue
-                    clean_it = dict(it)
-                    if "content" not in clean_it and "prompt" in clean_it:
-                        clean_it["content"] = clean_it["prompt"]
-                    if "explanation" not in clean_it and "solution" in clean_it:
-                        clean_it["explanation"] = clean_it["solution"]
-                    if "answer" not in clean_it:
-                        clean_it["answer"] = clean_it.get("answer_final") or clean_it.get("answer_raw")
-                    if "type" not in clean_it and "answer_type" in clean_it:
-                        clean_it["type"] = clean_it["answer_type"]
-                    valid_items.append(clean_it)
-                if questions is None:
-                    questions = []
-                questions.extend(valid_items)
+
+        # 通过唯一适配器加载干净活跃切片：在线测评池默认仅挂载可机判题 (slice_only_gradable=True)
+        all_active_slices = load_active_slices(
+            data_dir, only_gradable=False, exclude_blocking=True
+        )
+        bank_slices = (
+            [it for it in all_active_slices if it.get("gradable") and it.get("answer_final")]
+            if slice_only_gradable
+            else list(all_active_slices)
+        )
+        if bank_slices:
+            if questions is None:
+                questions = []
+            questions.extend(bank_slices)
 
         models = None
         if os.path.exists(models_file):
             with open(models_file, "r", encoding="utf-8") as f:
                 m_doc = json.load(f)
                 models = m_doc.get("models")
-        return cls(topics, deps, questions, legacy_ancestor_inference=legacy_ancestor_inference, models=models)
+        inst = cls(topics, deps, questions, legacy_ancestor_inference=legacy_ancestor_inference, models=models)
+        inst.all_active_slices = all_active_slices
+        return inst
 
     def is_testable(self, topic_id: str) -> bool:
         t = self.by_id.get(topic_id)

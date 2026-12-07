@@ -37,11 +37,15 @@ DECISIONS_DIR = os.path.join(DATA, "slice_decisions")
 PATCHES_DIR = os.path.join(DATA, "slice_patches")
 ADDITIONS_DIR = os.path.join(DATA, "slice_additions")
 LABELS_DIR = os.path.join(DATA, "slice_labels")
+EXAM_SCORES_DIR = os.path.join(DATA, "slice_exam_scores")
+ANSWER_EXTRACTION_DIR = os.path.join(DATA, "slice_answer_extraction")
+VERIFY_DIR = os.path.join(DATA, "slice_verify")
+HINTS_DIR = os.path.join(DATA, "slice_hints")
 CANONICAL_PATH = os.path.join(DATA, "mappings", "model_canonical.json")
 MODELS_PATH = os.path.join(DATA, "models.json")
 WORKSPACE_ROOT = os.path.dirname(ROOT)  # 子模块上一级（根仓库 .gitignore 已排除 backups/）
 BACKUP_DIR = os.path.join(WORKSPACE_ROOT, "backups", "slices")
-SCHEMA_VERSION = "3.0.0"
+SCHEMA_VERSION = "3.1.0"
 
 # ---- 问题标记 -------------------------------------------------------------
 ISSUE_LIST = [
@@ -213,6 +217,8 @@ def convert_item(it):
             "mother_index": as_int(it.get("mother_index")),
             "sub_index": as_int(it.get("sub_index")),
             "sub_title": as_str(it.get("sub_title")),
+            "exam_score": None,
+            "exam_score_source": None,
         },
         "dedup": {"stem_hash": stem_hash(prompt), "group_size": 1, "canonical_id": None},
         "verify": {"method": None, "result": None, "at": None, "note": None},
@@ -362,6 +368,216 @@ def load_topic_ids():
     return {x["id"] for x in tl}
 
 
+def apply_exam_scores(items, exclude=(), upto=None):
+    """重放 data/slice_exam_scores/*.json（按文件名排序）的真题分值标注。
+
+    分值不改动题干/答案/标签，只写 provenance.exam_score / exam_score_source。
+    安全约束：每条绑定 requires_prompt_sha16_before（题干当前哈希前16位）；
+    题干已被后续补丁改动而不一致 \u2192 迁移失败，而不是静默套用过期的分值对应关系。
+    """
+    if not os.path.isdir(EXAM_SCORES_DIR):
+        return []
+    by_id = {x["id"]: x for x in items}
+    applied = []
+    for name in sorted(os.listdir(EXAM_SCORES_DIR)):
+        if not name.endswith(".json"):
+            continue
+        rel = "data/slice_exam_scores/" + name
+        if rel in exclude or (upto and name >= upto):
+            continue
+        with open(os.path.join(EXAM_SCORES_DIR, name), encoding="utf-8") as f:
+            sf = json.load(f)
+        n = 0
+        for e in sf["scores"]:
+            x = by_id.get(e["id"])
+            if x is None:
+                raise SystemExit("[分值失败] %s：条目 %s 不存在" % (rel, e["id"]))
+            cur = hashlib.sha256((x["prompt"] or "").encode("utf-8")).hexdigest()[:16]
+            want = e.get("requires_prompt_sha16_before")
+            if cur != want:
+                raise SystemExit("[分值失败] %s：%s 的题干已变化（%s ≠ %s），分值对应关系失效，请重新核验"
+                                 % (rel, e["id"], cur, want))
+            score = e["set"]["exam_score"]
+            if not isinstance(score, int) or isinstance(score, bool) or score <= 0:
+                raise SystemExit("[分值失败] %s：%s 的分值 %r 非正整数" % (rel, e["id"], score))
+            x["provenance"]["exam_score"] = score
+            x["provenance"]["exam_score_source"] = e["set"]["exam_score_source"]
+            x["patches"].append({"wp": sf["wp"], "fields": ["exam_score"], "file": rel})
+            n += 1
+        applied.append((rel, n))
+    return applied
+
+
+VERIFY_RANK = {
+    None: 0,
+    "extract_checked": 1,
+    "second_pass": 2,
+    "blind_verified": 2,
+    "sympy": 3,
+    "cas_verified": 3,
+    "manual": 4,
+}
+
+
+def apply_hints(items, exclude=(), upto=None):
+    """重放 data/slice_hints/*.json（按文件名排序）的题目专属 H0–H4 微提示补丁。
+
+    安全约束：每条绑定 requires_prompt_sha16_before；H0–H4 必须齐全且非空。
+    """
+    if not os.path.isdir(HINTS_DIR):
+        return []
+    by_id = {x["id"]: x for x in items}
+    applied = []
+    for name in sorted(os.listdir(HINTS_DIR)):
+        if not name.endswith(".json"):
+            continue
+        rel = "data/slice_hints/" + name
+        if rel in exclude or (upto and name >= upto):
+            continue
+        with open(os.path.join(HINTS_DIR, name), encoding="utf-8") as f:
+            hf = json.load(f)
+        n = 0
+        for e in hf["hints"]:
+            x = by_id.get(e["id"])
+            if x is None:
+                raise SystemExit("[提示失败] %s：条目 %s 不存在" % (rel, e["id"]))
+            cur = hashlib.sha256((x["prompt"] or "").encode("utf-8")).hexdigest()[:16]
+            want = e.get("requires_prompt_sha16_before")
+            if cur != want:
+                raise SystemExit("[提示失败] %s：%s 的题干已变化（%s ≠ %s），提示前提失效，请重新生成"
+                                 % (rel, e["id"], cur, want))
+            h = e["set"]["hints"]
+            for hk in ("H0", "H1", "H2", "H3", "H4"):
+                if not isinstance(h.get(hk), str) or not h[hk].strip():
+                    raise SystemExit("[提示失败] %s：%s 缺少非空 %s" % (rel, e["id"], hk))
+            x["hints"] = {hk: h[hk].strip() for hk in ("H0", "H1", "H2", "H3", "H4")}
+            x["patches"].append({"wp": hf["wp"], "fields": ["hints"], "file": rel})
+            n += 1
+        applied.append((rel, n))
+    return applied
+
+
+def apply_verify(items, exclude=(), upto=None):
+    """重放 data/slice_verify/*.json（按文件名排序）的盲解/符号核验结果。
+
+    支持多轮核验单调升级（VERIFY_RANK：extract_checked < blind_verified < cas_verified < manual）：
+    - 仅允许对 usable / verified 条目执行（拒绝 retired / draft）；
+    - 严格校验 requires_content_sha16_before；
+    - 仅当新核验等级严格高于当前等级时覆盖（不降级）；
+    - 仅真实盲解 / CAS 求解 / 人工复核 agree 才推进为 verified。
+    """
+    if not os.path.isdir(VERIFY_DIR):
+        return []
+    by_id = {x["id"]: x for x in items}
+    applied = []
+    for name in sorted(os.listdir(VERIFY_DIR)):
+        if not name.endswith(".json"):
+            continue
+        rel = "data/slice_verify/" + name
+        if rel in exclude or (upto and name >= upto):
+            continue
+        with open(os.path.join(VERIFY_DIR, name), encoding="utf-8") as f:
+            vf = json.load(f)
+        n = 0
+        for e in vf["verifications"]:
+            x = by_id.get(e["id"])
+            if x is None:
+                raise SystemExit("[核验失败] %s：条目 %s 不存在" % (rel, e["id"]))
+            basis = (x["prompt"] or "") + "\x00" + (x["solution"] or "") + "\x00" + (x["answer_final"] or "")
+            have = hashlib.sha256(basis.encode("utf-8")).hexdigest()[:16]
+            want = e.get("requires_content_sha16_before")
+            if have != want:
+                raise SystemExit("[核验失败] %s：%s 的题干/解答/答案已变化（%s ≠ %s），核验结论前提失效，请重新核验"
+                                 % (rel, e["id"], have, want))
+            if x["status"] not in ("usable", "verified"):
+                raise SystemExit("[核验失败] %s：%s 当前状态是 %s，无法施加核验"
+                                 % (rel, e["id"], x["status"]))
+            s = e["set"]
+            valid_methods = (
+                "extract_checked",
+                "blind_verified",
+                "cas_verified",
+                "second_pass",
+                "sympy",
+                "manual",
+            )
+            true_verify_methods = (
+                "blind_verified",
+                "cas_verified",
+                "second_pass",
+                "sympy",
+                "manual",
+            )
+            new_method = s["verify"]["method"]
+            if new_method not in valid_methods:
+                raise SystemExit("[核验失败] %s：%s 的核验方法 %r 不在枚举内" % (rel, e["id"], new_method))
+            if s["verify"]["result"] not in ("agree", "disagree", "adjudicated"):
+                raise SystemExit("[核验失败] %s：%s 的核验结论 %r 不在枚举内" % (rel, e["id"], s["verify"]["result"]))
+            cur_method = (x.get("verify") or {}).get("method")
+            if VERIFY_RANK.get(new_method, 0) <= VERIFY_RANK.get(cur_method, 0) and cur_method is not None:
+                continue
+            x["verify"] = dict(s["verify"])
+            # 仅真实盲解 / CAS 求解 / 人工复核通过才推进至 verified；extract_checked 保持 usable
+            if s["verify"]["result"] == "agree" and new_method in true_verify_methods:
+                x["status"] = "verified"
+            x["patches"].append({"wp": vf["wp"], "fields": ["verify"], "file": rel})
+            n += 1
+        applied.append((rel, n))
+    return applied
+
+
+def apply_answer_extraction(items, exclude=(), upto=None):
+    """重放 data/slice_answer_extraction/*.json（按文件名排序）的答案提取结果（WP4）。
+
+    只设置 answer_type / options / answer_final / gradable 四个字段，不改题干/解答/标签。
+    安全约束：每条绑定 requires_prompt_sha16_before（题干当前哈希前16位，与 apply_exam_scores 口径一致，
+    对旧库来源和新增(additions)来源的条目统一生效），题干已被后续改动而不一致 → 迁移失败，而不是
+    静默套用过期的提取结果。
+    """
+    if not os.path.isdir(ANSWER_EXTRACTION_DIR):
+        return []
+    by_id = {x["id"]: x for x in items}
+    applied = []
+    for name in sorted(os.listdir(ANSWER_EXTRACTION_DIR)):
+        if not name.endswith(".json"):
+            continue
+        rel = "data/slice_answer_extraction/" + name
+        if rel in exclude or (upto and name >= upto):
+            continue
+        with open(os.path.join(ANSWER_EXTRACTION_DIR, name), encoding="utf-8") as f:
+            af = json.load(f)
+        n = 0
+        for e in af["answers"]:
+            x = by_id.get(e["id"])
+            if x is None:
+                raise SystemExit("[答案提取失败] %s：条目 %s 不存在" % (rel, e["id"]))
+            have = hashlib.sha256((x["prompt"] or "").encode("utf-8")).hexdigest()[:16]
+            want = e.get("requires_prompt_sha16_before")
+            if have != want:
+                raise SystemExit("[答案提取失败] %s：%s 旧库题干已变化（%s ≠ %s），提取结果前提失效，请重新生成"
+                                 % (rel, e["id"], have, want))
+            s = e["set"]
+            if s["answer_type"] not in ("choice", "numeric", "expression", "fill", "proof", "open", "unknown"):
+                raise SystemExit("[答案提取失败] %s：%s 的 answer_type %r 不在枚举内" % (rel, e["id"], s["answer_type"]))
+            if s["answer_type"] == "choice":
+                if not s.get("options") or len(s["options"]) < 2:
+                    raise SystemExit("[答案提取失败] %s：%s 是选择题但 options 不足2个" % (rel, e["id"]))
+                keys = {o["key"] for o in s["options"]}
+                if s["answer_final"] not in keys:
+                    raise SystemExit("[答案提取失败] %s：%s 的 answer_final %r 不在 options %s 中"
+                                     % (rel, e["id"], s["answer_final"], sorted(keys)))
+            if not s.get("answer_final"):
+                raise SystemExit("[答案提取失败] %s：%s 的 answer_final 为空" % (rel, e["id"]))
+            x["answer_type"] = s["answer_type"]
+            x["options"] = s.get("options")
+            x["answer_final"] = s["answer_final"]
+            x["gradable"] = bool(s.get("gradable"))
+            x["patches"].append({"wp": af["wp"], "fields": ["answer_extraction"], "file": rel})
+            n += 1
+        applied.append((rel, n))
+    return applied
+
+
 def canonicalize_models(items):
     """标签层模型合并：别名 → 规范 id（不改 models.json，下游引擎照常读取）。"""
     ids, aliases = model_registry()
@@ -407,6 +623,8 @@ def apply_additions(items, exclude=(), upto=None):
             x = json.loads(json.dumps(it, ensure_ascii=False))
             x["issues"], x["decisions"], x["patches"] = [], [], []
             x["dedup"] = {"stem_hash": stem_hash(x["prompt"]), "group_size": 1, "canonical_id": None}
+            x["provenance"].setdefault("exam_score", None)
+            x["provenance"].setdefault("exam_score_source", None)
             items.append(x)
             seen.add(x["id"])
             n += 1
@@ -594,10 +812,14 @@ def build_state(exclude=(), upto=None):
     items = [convert_item(it) for it in old_items]
     apply_additions(items, exclude, upto)
     apply_patches(items, old_items, exclude)
+    apply_answer_extraction(items, exclude, upto)
+    apply_exam_scores(items, exclude, upto)
     canonicalize_models(items)   # 先归并别名，标签文件的 requires_model_before 以归并后的标签为准
     apply_labels(items, exclude, upto)
+    apply_hints(items, exclude, upto)
     annotate_issues(items, old_items)
     apply_decisions(items, old_items, exclude)
+    apply_verify(items, exclude, upto)
     refresh_dedup(items)
     return items, old_items
 
@@ -667,16 +889,28 @@ def migrate(do_backup=False, dry_run=False):
     patched = apply_patches(items, old_items)
     for rel, n in patched:
         print("[补丁] %s：%d 条" % (rel, n))
+    extracted = apply_answer_extraction(items)
+    for rel, n in extracted:
+        print("[答案提取] %s：%d 条" % (rel, n))
+    scored = apply_exam_scores(items)
+    for rel, n in scored:
+        print("[分值] %s：%d 条" % (rel, n))
     n_can = canonicalize_models(items)
     if n_can:
         print("[标签] 模型别名归并：%d 条" % n_can)
     labeled = apply_labels(items)
     for rel, n in labeled:
         print("[标签] %s：%d 条" % (rel, n))
+    hinted = apply_hints(items)
+    for rel, n in hinted:
+        print("[提示] %s：%d 条" % (rel, n))
     annotate_issues(items, old_items)
     applied = apply_decisions(items, old_items)
     for rel, n in applied:
         print("[决策] %s：%d 条" % (rel, n))
+    verified = apply_verify(items)
+    for rel, n in verified:
+        print("[核验] %s：%d 条" % (rel, n))
     refresh_dedup(items)
     aliases = build_aliases(items)
 
@@ -710,9 +944,13 @@ def migrate(do_backup=False, dry_run=False):
         },
         "additions_applied": [{"file": rel, "count": n} for rel, n in added],
         "patches_applied": [{"file": rel, "count": n} for rel, n in patched],
+        "answer_extraction_applied": [{"file": rel, "count": n} for rel, n in extracted],
+        "exam_scores_applied": [{"file": rel, "count": n} for rel, n in scored],
         "labels_applied": [{"file": rel, "count": n} for rel, n in labeled] + (
             [{"file": "data/mappings/model_canonical.json", "count": n_can}] if n_can else []),
+        "hints_applied": [{"file": rel, "count": n} for rel, n in hinted],
         "decisions_applied": [{"file": rel, "count": n} for rel, n in applied],
+        "verifications_applied": [{"file": rel, "count": n} for rel, n in verified],
         "blocking_issues": sorted(BLOCKING_ISSUES),
         "counts": build_counts(items),
         "items": items,

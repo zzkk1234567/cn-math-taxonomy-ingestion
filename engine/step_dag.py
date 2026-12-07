@@ -169,6 +169,7 @@ class StepInquiryResponse(BaseModel):
     theorem_justification: str
     cas_verification: Optional[Dict[str, Any]] = None
     counter_example: Optional[Dict[str, Any]] = None
+    geometric_model_recommendation: Optional[Dict[str, Any]] = Field(default=None, description="几何特征模型与辅助线推荐策略载荷")
     handler_mode: Optional[str] = Field(default="rule", description="实际执行的处理后端")
     grounding_status: Optional[str] = Field(default="grounded_cas", description="事实底座绑定状态")
     syllabus_passed: bool = Field(default=True, description="初中课标超纲审查通过与否")
