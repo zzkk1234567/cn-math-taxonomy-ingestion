@@ -16,3 +16,6 @@ chain.sh
 output/
 temp_report.txt
 tags.txt
+# 临时盲测分块缓存与一次性本地调试脚本
+data/_slice_second_pass/
+inspect_dags.py
