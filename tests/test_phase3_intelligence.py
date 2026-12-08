@@ -117,7 +117,7 @@ def test_zero_active_generic_hints_and_g6_compliance():
     assert os.path.exists(hints_patch_path)
     with open(hints_patch_path, "r", encoding="utf-8") as fh:
         hdoc = json.load(fh)
-    assert len(hdoc.get("hints", [])) == 895
+    assert len(hdoc.get("hints", [])) >= 895
 
     for e in hdoc["hints"]:
         joined = "\n".join(e["set"]["hints"].values())

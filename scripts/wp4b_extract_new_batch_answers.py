@@ -45,11 +45,11 @@ OPT_PATTERN = re.compile(
     r"[\s\n\r]+D[．.、\s]\s*(?P<D>.+?)(?=(?:\n\s*!\[|\n\s*【|\Z))",
     re.S,
 )
-RE_GUXUAN = re.compile(r"故选[:：]?\s*([A-D])\b")
-RE_DAAN_CHOICE = re.compile(r"(?:【答案】|答案为[:：]?|正确答案(?:是|为)?[:：]?|答案[:：])\s*([A-D])\b")
+RE_GUXUAN = re.compile(r"故选[:：]?\s*([A-D])(?![A-Za-z])")
+RE_DAAN_CHOICE = re.compile(r"(?:【\s*答案\s*】|答案为[:：]?|正确答案(?:是|为)?[:：]?|答案[:：])\s*([A-D])(?![A-Za-z])")
 RE_PURE_NUM = re.compile(r"^[+-]?(?:\d+(?:\.\d+)?|\d+/\d+)$")
 RE_NUMERIC_DAAN = re.compile(
-    r"(?:故答案为[:：]?|【答案】|答案为[:：]?)\s*\$?\s*([+-]?(?:\d+(?:\.\d+)?|\d+/\d+))\s*\$?\s*(?:[。．，,\n\r\s]|$)"
+    r"(?:故答案为[:：]?|【\s*答案\s*】|答案为[:：]?)\s*\$?\s*([+-]?(?:\d+(?:\.\d+)?|\d+/\d+))\s*\$?\s*(?:[。．，,\n\r\s]|$)"
 )
 MULTI_PART_RE = re.compile(r"[（(]\s*2\s*[）)]|证明|说明理由")
 

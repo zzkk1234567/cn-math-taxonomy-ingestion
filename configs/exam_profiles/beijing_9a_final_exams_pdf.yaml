@@ -1,0 +1,33 @@
+# 2023–2026 学年北京各区及名校初三上学期期末数学试卷（详解版 PDF）统一接入配置
+batch_id: "wp1g_beijing_9a_final_exams"
+wp: "WP1g"
+title: "2023-2026学年北京各区及名校初三上学期期末数学真题（详解版）"
+source_format: "pdf"
+layout_mode: "anchored_pdf"
+extractor: "beijing_9a_final_pdf"
+source_type: "beijing_final_pdf"
+figure_dir_prefix: "figures/beijing_9a_final/exams"
+output_rel: "data/slice_additions/wp1g_beijing_9a_final_exams.json"
+
+source_root: "九上期末数学/初三上期末试卷教师版"
+files:
+  - "*.pdf"
+
+pdf_options:
+  zoom: 1.6
+  scan_last_pages: 0
+  margin_x: 20.0
+  full_multipage_solution: true
+  allow_reset_qnums: false
+
+dedup:
+  enabled: true
+  near_dup_threshold: 0.90
+  min_cjk_len: 16
+
+defaults:
+  model_id: null
+  difficulty: "standard"
+  variation_type: "integrated"
+  label_source: "unlabeled"
+  chapter: "九年级上/期末真题"

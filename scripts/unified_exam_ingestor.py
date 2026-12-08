@@ -42,7 +42,10 @@ ROOT = mig.ROOT
 DATA = mig.DATA
 WORKSPACE_ROOT = mig.WORKSPACE_ROOT
 
-SOL_SPLIT_RE = re.compile(r"^\s*(【答案】|【解析】|【详解】|【分析】|【解答】|【试题解析】|解[:：]|证明[:：])")
+SOL_SPLIT_RE = re.compile(r"^\s*(【\s*(?:答案|解析|详解|分析|解答|试题解析)\s*】|解[:：]|证明[:：])")
+LECTURE_SECTION_STOP_RE = re.compile(
+    r"^\s*(?:知识点睛|思维导图|课程总结|课后总结|出门测|课前测|巩固练习|知识梳理|方法总结|课堂小结|模块[一二三四五六七八九十\d]+|[一二三四五六七八九十]+、)"
+)
 SOLVE_HEADER_RE = re.compile(r"^[一二三四五]\s*[．.、]\s*(解答题|选择题|填空题)")
 OPT_INLINE_RE = re.compile(
     r"(?:^|[\s\n（(])A\s*[．.、]\s*(?P<A>.+?)"
@@ -51,11 +54,15 @@ OPT_INLINE_RE = re.compile(
     r"[\s\n]+D\s*[．.、]\s*(?P<D>.+?)(?=(?:\n\s*!\[|\Z))",
     re.S,
 )
-RE_GUXUAN = re.compile(r"故选[:：]?\s*([A-D])\b")
-RE_DAAN_LETTER = re.compile(r"(?:【答案】|答案为[:：]?|正确答案(?:是|为)?[:：]?|答案[:：])\s*([A-D])\b")
-RE_NUMERIC_ANS = re.compile(
-    r"(?:【答案】|故答案为[:：]?|答案为[:：]?)\s*\$?\s*([+-]?(?:\d+(?:\.\d+)?|\d+/\d+))\s*\$?\s*(?:[。．，,\n\r\s]|$)"
+RE_GUXUAN = re.compile(r"故选[:：]?\s*([A-D])(?![A-Za-z])")
+RE_DAAN_LETTER = re.compile(
+    r"(?:【\s*答案\s*】|答案为[:：]?|正确答案(?:是|为)?[:：]?|答案[:：])\s*([A-D])(?![A-Za-z])"
 )
+RE_NUMERIC_ANS = re.compile(
+    r"(?:【\s*答案\s*】|故答案为[:：]?|答案为[:：]?)\s*\$?\s*([+-]?(?:\d+(?:\.\d+)?|\d+/\d+))\s*\$?\s*(?:[。．，,\n\r\s]|$)"
+)
+CTRL_CHAR_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\u200b\ufeff]")
+HEADER_FOOTER_RE = re.compile(r"^(?:第\s*\d+\s*页\s*/?\s*共\s*\d+\s*页|第\s*\d+\s*页|\d{1,3})$")
 
 
 def sha16(text: str) -> str:
@@ -84,6 +91,16 @@ class ExamProfile:
     pdf_options: Dict[str, Any] = field(default_factory=dict)
     dedup: Dict[str, Any] = field(default_factory=lambda: {"enabled": True, "near_dup_threshold": 0.90, "min_cjk_len": 12})
     defaults: Dict[str, Any] = field(default_factory=dict)
+    source_aliases: Dict[str, str] = field(default_factory=dict)
+
+    def resolve_display_name(self, fname: str) -> str:
+        if fname in self.source_aliases:
+            return self.source_aliases[fname]
+        import fnmatch
+        for pat, alias in self.source_aliases.items():
+            if any(ch in pat for ch in "*?[") and fnmatch.fnmatch(fname, pat):
+                return alias
+        return fname
 
     @classmethod
     def from_yaml(cls, path: str) -> "ExamProfile":
@@ -109,6 +126,7 @@ class ExamProfile:
             pdf_options=dict(raw.get("pdf_options") or {}),
             dedup=dict(raw.get("dedup") or {"enabled": True, "near_dup_threshold": 0.90, "min_cjk_len": 12}),
             defaults=dict(raw.get("defaults") or {}),
+            source_aliases={str(k): str(v) for k, v in (raw.get("source_aliases") or {}).items()},
         )
 
     def resolve_input_files(self, override_files: Optional[List[str]] = None) -> List[str]:
@@ -128,14 +146,21 @@ class ExamProfile:
         return resolved
 
 
-def _extract_structured_answer(prompt: str, solution: str, answer_raw: Optional[str], blanks: Optional[List[str]] = None):
+def _extract_structured_answer(
+    prompt: str,
+    solution: str,
+    answer_raw: Optional[str],
+    blanks: Optional[List[str]] = None,
+    has_visual_stem: bool = False,
+):
     """统一从题干/解答/填空挖空中抽取 (options, answer_type, answer_final, gradable)。"""
     options = None
     answer_type = "unknown"
     answer_final = None
     gradable = False
 
-    m_opt = OPT_INLINE_RE.search(mig.clean_text(prompt))
+    p_clean = mig.clean_text(prompt)
+    m_opt = OPT_INLINE_RE.search(p_clean)
     if m_opt:
         opts = [{"key": k, "text": m_opt.group(k).strip()} for k in ("A", "B", "C", "D")]
         if all(o["text"] for o in opts):
@@ -143,7 +168,7 @@ def _extract_structured_answer(prompt: str, solution: str, answer_raw: Optional[
             answer_type = "choice"
             m_sol = RE_GUXUAN.search(solution) or RE_DAAN_LETTER.search(solution)
             m_raw = RE_DAAN_LETTER.search(answer_raw or "") or (
-                re.match(r"^\s*([A-D])\b", answer_raw or "") if answer_raw else None
+                re.match(r"^\s*([A-D])(?![A-Za-z])", answer_raw or "") if answer_raw else None
             )
             c_sol = m_sol.group(1) if m_sol else None
             c_raw = m_raw.group(1) if m_raw else None
@@ -155,6 +180,21 @@ def _extract_structured_answer(prompt: str, solution: str, answer_raw: Optional[
                 gradable = True
             return options, answer_type, answer_final, gradable
 
+    # PDF 矢量公式选择题兜底：题干含高清截图且含 A/B/C/D 选项标记但选项文本在文字层为空
+    if has_visual_stem and all(re.search(rf"(?:^|[\s\n（(]){k}\s*[．.、]", p_clean) for k in ("A", "B", "C", "D")):
+        m_sol = RE_GUXUAN.search(solution) or RE_DAAN_LETTER.search(solution)
+        m_raw = RE_DAAN_LETTER.search(answer_raw or "") or (
+            re.match(r"^\s*([A-D])(?![A-Za-z])", answer_raw or "") if answer_raw else None
+        )
+        c_sol = m_sol.group(1) if m_sol else None
+        c_raw = m_raw.group(1) if m_raw else None
+        if c_sol and c_raw and c_sol != c_raw:
+            return None, "answer_conflict", None, False
+        cand = c_sol or c_raw
+        if cand in ("A", "B", "C", "D"):
+            opts = [{"key": k, "text": f"见原题图选项 {k}"} for k in ("A", "B", "C", "D")]
+            return opts, "choice", cand, True
+
     # 单空填空答案（DocRenderer 挖空）优先检查纯数值
     if blanks and len(blanks) == 1:
         bval = blanks[0].strip().strip("$").strip()
@@ -163,9 +203,13 @@ def _extract_structured_answer(prompt: str, solution: str, answer_raw: Optional[
         if bval and len(bval) <= 30:
             return None, "fill", bval, False
 
-    m_num = RE_NUMERIC_ANS.search(answer_raw or "") or RE_NUMERIC_ANS.search(solution)
-    if m_num and not re.search(r"[（(]\s*2\s*[）)]|证明", mig.clean_text(prompt)):
-        return None, "numeric", m_num.group(1).strip(), True
+    if not re.search(r"[（(]\s*2\s*[）)]|证明", p_clean):
+        if answer_raw and re.match(r"^\s*\$?\s*([+-]?(?:\d+(?:\.\d+)?|\d+/\d+))\s*\$?\s*$", answer_raw):
+            val = re.match(r"^\s*\$?\s*([+-]?(?:\d+(?:\.\d+)?|\d+/\d+))\s*\$?\s*$", answer_raw).group(1)
+            return None, "numeric", val, True
+        m_num = RE_NUMERIC_ANS.search(answer_raw or "") or RE_NUMERIC_ANS.search(solution)
+        if m_num:
+            return None, "numeric", m_num.group(1).strip(), True
 
     return options, answer_type, answer_final, gradable
 
@@ -415,10 +459,50 @@ class DocxExamAdapter:
 
 
 class PdfExamAdapter:
-    """统一 PDF 详解卷解析适配器：支持多页跨页题干与多页跨页详解完整无截断裁剪。"""
+    """统一 PDF 详解卷解析适配器：支持多页跨页题干与详解无截断裁剪、多节题号重置及两段式卷面。"""
 
     def __init__(self, profile: ExamProfile):
         self.profile = profile
+
+    @staticmethod
+    def _clean_pdf_text(text: str) -> str:
+        return CTRL_CHAR_RE.sub("", text or "").strip()
+
+    @staticmethod
+    def _is_header_footer(b, page_h: float, txt: str) -> bool:
+        if (b[1] < 28.0 or b[3] > page_h - 28.0) and HEADER_FOOTER_RE.match(txt.strip()):
+            return True
+        if re.match(r"^第\s*\d+\s*页\s*/?\s*共\s*\d+\s*页$", txt.strip()):
+            return True
+        return False
+
+    @staticmethod
+    def _extract_ans_raw(sol_raw: str) -> Optional[str]:
+        m = re.search(r"【\s*答案\s*】\s*([^\n]+)", sol_raw)
+        if m and m.group(1).strip():
+            return m.group(1).strip()
+        m2 = re.search(r"【\s*答案\s*】\s*\n+\s*([^\n]+)", sol_raw)
+        if m2:
+            cand = m2.group(1).strip()
+            if cand and not cand.startswith("【"):
+                return cand
+        return None
+
+    @staticmethod
+    def _is_empty_solution(
+        sol_raw: str,
+        *,
+        allow_visual_short: bool = False,
+        has_sol_figs: bool = False,
+    ) -> bool:
+        if re.search(r"【\s*解析\s*】\s*无解析", sol_raw):
+            return True
+        if allow_visual_short and has_sol_figs and re.search(
+            r"【\s*(?:答案|解析|详解|解答|分析|试题解析)\s*】", sol_raw
+        ):
+            return False
+        stripped = re.sub(r"【\s*[^】]{1,8}\s*】|\s+", "", sol_raw)
+        return len(stripped) < 12
 
     @staticmethod
     def _crop_region(doc, page_idx: int, y0: float, y1: float, out_abs: str, zoom: float = 2.0, margin_x: float = 24.0) -> bool:
@@ -436,39 +520,321 @@ class PdfExamAdapter:
         pix.save(out_abs)
         return True
 
-    def extract_file(self, path: str, *, write_figs: bool = False, fig_base_abs: Optional[str] = None) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    def _build_pdf_item(
+        self,
+        *,
+        display_name: str,
+        code: str,
+        qn: int,
+        seq_idx: Optional[int],
+        stem_raw: str,
+        sol_raw: str,
+        stem_figs: List[str],
+        sol_figs: List[str],
+        crop_jobs: List[Tuple[str, int, float, float, str, float, float]],
+        collect_crops: bool,
+    ) -> Tuple[Optional[Dict[str, Any]], Optional[Dict[str, Any]]]:
+        base_title = os.path.splitext(display_name)[0]
+        allow_visual_short = bool((self.profile.pdf_options or {}).get("allow_visual_short_solution", False))
+        if self._is_empty_solution(
+            sol_raw,
+            allow_visual_short=allow_visual_short,
+            has_sol_figs=bool(sol_figs),
+        ):
+            return None, {"source_file": display_name, "qnum": qn, "reason": "empty_solution"}
+        min_sol_len = 4 if (allow_visual_short and bool(sol_figs)) else 12
+        if len(stem_raw) < 8 or len(sol_raw) < min_sol_len:
+            return None, {"source_file": display_name, "qnum": qn, "reason": "too_short"}
+
+        stem_md = "\n".join(f"![原题高清切片]({f})" for f in stem_figs)
+        sol_md = "\n".join(f"![详解高清切片]({f})" for f in sol_figs)
+        prompt = (stem_md + "\n\n" if stem_md else "") + re.sub(r"\n{2,}", "\n", stem_raw)
+        solution = (sol_md + "\n\n" if sol_md else "") + re.sub(r"\n{2,}", "\n", sol_raw)
+
+        ans_raw = self._extract_ans_raw(sol_raw)
+        options, answer_type, answer_final, gradable = _extract_structured_answer(
+            stem_raw, sol_raw, ans_raw, has_visual_stem=bool(stem_figs)
+        )
+        if answer_type == "answer_conflict":
+            return None, {"source_file": display_name, "qnum": qn, "reason": "answer_conflict"}
+
+        if seq_idx is not None:
+            tag = f"s{seq_idx:03d}"
+            sub_title = f"第{seq_idx}题（原编号{qn}）"
+            m_idx = seq_idx
+        else:
+            tag = f"q{qn:02d}"
+            sub_title = f"第{qn}题"
+            m_idx = qn
+
+        qid = re.sub(r"[^A-Za-z0-9_]", "_", f"sliced_{self.profile.batch_id}_{code}_{tag}")
+        rec = _build_v3_record(
+            qid=qid,
+            title=f"{base_title} {sub_title}",
+            prompt=prompt,
+            solution=solution,
+            answer_raw=ans_raw,
+            options=options,
+            answer_type=answer_type,
+            answer_final=answer_final,
+            gradable=gradable,
+            figures=stem_figs,
+            solution_figures=sol_figs,
+            profile=self.profile,
+            source_file=display_name,
+            source_name=f"{base_title}{sub_title}",
+            mother_source=base_title,
+            topic_number=tag,
+            topic_name=base_title,
+            mother_index=m_idx,
+            sub_title=sub_title,
+        )
+        if collect_crops:
+            rec["_crop_jobs"] = crop_jobs
+        return rec, None
+
+    def _extract_two_part_file(
+        self,
+        doc,
+        path: str,
+        display_name: str,
+        code: str,
+        *,
+        write_figs: bool,
+        collect_crops: bool,
+        out_root_abs: str,
+        zoom: float,
+        margin_x: float,
+        target_set: Optional[set],
+    ) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+        q_line_re = re.compile(r"^\s*(\d{1,2})\s*[．.、](?!\d)")
+        split_page = None
+        for pi in range(1, len(doc)):
+            txt = doc[pi].get_text("text") or ""
+            if re.search(r"(?m)^\s*参考答案", txt):
+                split_page = pi
+                break
+        if split_page is None:
+            return [], [{"source_file": display_name, "qnum": 0, "reason": "no_two_part_split"}]
+
+        # 1. 前半部分 [0, split_page)：提取题干锚点
+        stem_anchors = []
+        seen_stem = set()
+        for pi in range(0, split_page):
+            page = doc[pi]
+            blocks = sorted(page.get_text("blocks"), key=lambda b: (round(b[1], 1), round(b[0], 1)))
+            for b in blocks:
+                txt = self._clean_pdf_text(b[4])
+                if not txt or self._is_header_footer(b, page.rect.height, txt):
+                    continue
+                m = q_line_re.match(txt.splitlines()[0].strip())
+                if m and b[0] < page.rect.width * 0.25:
+                    qn = int(m.group(1))
+                    if 1 <= qn <= 35 and qn not in seen_stem:
+                        if not stem_anchors or qn > stem_anchors[-1][2]:
+                            seen_stem.add(qn)
+                            stem_anchors.append((pi, b[1], qn))
+
+        stem_map = {}
+        for idx, (pi, y0, qn) in enumerate(stem_anchors):
+            if idx + 1 < len(stem_anchors):
+                next_pi, next_y0, _ = stem_anchors[idx + 1]
+            else:
+                next_pi = split_page - 1
+                next_y0 = doc[next_pi].rect.height - 28.0
+            chunks = []
+            for p_i in range(pi, next_pi + 1):
+                page = doc[p_i]
+                blocks = sorted(page.get_text("blocks"), key=lambda b: (round(b[1], 1), round(b[0], 1)))
+                for b in blocks:
+                    if p_i == pi and b[1] < y0 - 4.0:
+                        continue
+                    if p_i == next_pi and b[1] >= next_y0 - 4.0:
+                        break
+                    txt = self._clean_pdf_text(b[4])
+                    if txt and not self._is_header_footer(b, page.rect.height, txt):
+                        chunks.append(txt)
+            stem_raw = re.sub(r"^\s*\d{1,2}\s*[．.、]\s*", "", "\n".join(chunks)).strip()
+            stem_map[qn] = (pi, y0, next_pi, next_y0, stem_raw)
+
+        # 2. 后半部分 [split_page, len(doc))：跳过汇总表格，提取逐题详解锚点
+        sol_anchors = []
+        seen_sol = set()
+        for pi in range(split_page, len(doc)):
+            page = doc[pi]
+            blocks = sorted(page.get_text("blocks"), key=lambda b: (round(b[1], 1), round(b[0], 1)))
+            for b in blocks:
+                txt = self._clean_pdf_text(b[4])
+                if not txt or self._is_header_footer(b, page.rect.height, txt):
+                    continue
+                first = txt.splitlines()[0].strip()
+                m = q_line_re.match(first)
+                if m and b[0] < page.rect.width * 0.22:
+                    qn = int(m.group(1))
+                    if qn in stem_map and qn not in seen_sol:
+                        if not sol_anchors or qn > sol_anchors[-1][2]:
+                            seen_sol.add(qn)
+                            sol_anchors.append((pi, b[1], qn))
+
+        sol_map = {}
+        for idx, (pi, y0, qn) in enumerate(sol_anchors):
+            if idx + 1 < len(sol_anchors):
+                next_pi, next_y0, _ = sol_anchors[idx + 1]
+            else:
+                next_pi = len(doc) - 1
+                next_y0 = doc[next_pi].rect.height - 28.0
+            chunks = []
+            for p_i in range(pi, next_pi + 1):
+                page = doc[p_i]
+                blocks = sorted(page.get_text("blocks"), key=lambda b: (round(b[1], 1), round(b[0], 1)))
+                for b in blocks:
+                    if p_i == pi and b[1] < y0 - 4.0:
+                        continue
+                    if p_i == next_pi and b[1] >= next_y0 - 4.0:
+                        break
+                    txt = self._clean_pdf_text(b[4])
+                    if txt and not self._is_header_footer(b, page.rect.height, txt):
+                        chunks.append(txt)
+            sol_raw = "\n".join(chunks).strip()
+            # 对两段式首行形如 "5．C" 补充标准【答案】标记便于结构化抽取
+            m_head_ans = re.match(r"^\s*\d{1,2}\s*[．.、]\s*([A-D]|[+-]?(?:\d+(?:\.\d+)?|\d+/\d+))\b", sol_raw)
+            if m_head_ans and not re.search(r"【\s*答案\s*】", sol_raw):
+                sol_raw = f"【答案】{m_head_ans.group(1)}\n" + sol_raw
+            sol_map[qn] = (pi, y0, next_pi, next_y0, sol_raw)
+
+        items, manual = [], []
+        for qn in sorted(stem_map):
+            if target_set and qn not in target_set:
+                continue
+            if qn not in sol_map:
+                manual.append({"source_file": display_name, "qnum": qn, "reason": "no_solution"})
+                continue
+            sp_i, sy0, s_npi, s_ny0, stem_raw = stem_map[qn]
+            ap_i, ay0, a_npi, a_ny0, sol_raw = sol_map[qn]
+
+            stem_figs, sol_figs, crop_jobs = [], [], []
+            for p_i in range(sp_i, s_npi + 1):
+                cy0 = sy0 if p_i == sp_i else 28.0
+                cy1 = s_ny0 if p_i == s_npi else doc[p_i].rect.height - 28.0
+                if cy1 - cy0 < 24.0:
+                    continue
+                suffix = "" if p_i == sp_i else f"_p{p_i - sp_i + 1}"
+                rel = f"{self.profile.figure_dir_prefix}/{code}_q{qn:02d}_stem{suffix}.png"
+                abs_p = os.path.join(out_root_abs, *rel.split("/"))
+                if write_figs:
+                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                        stem_figs.append(rel)
+                else:
+                    stem_figs.append(rel)
+                    if collect_crops:
+                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x))
+
+            for p_i in range(ap_i, a_npi + 1):
+                cy0 = ay0 if p_i == ap_i else 28.0
+                cy1 = a_ny0 if p_i == a_npi else doc[p_i].rect.height - 28.0
+                if cy1 - cy0 < 24.0:
+                    continue
+                suffix = "" if p_i == ap_i else f"_p{p_i - ap_i + 1}"
+                rel = f"{self.profile.figure_dir_prefix}/{code}_q{qn:02d}_sol{suffix}.png"
+                abs_p = os.path.join(out_root_abs, *rel.split("/"))
+                if write_figs:
+                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                        sol_figs.append(rel)
+                else:
+                    sol_figs.append(rel)
+                    if collect_crops:
+                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x))
+
+            rec, man = self._build_pdf_item(
+                display_name=display_name,
+                code=code,
+                qn=qn,
+                seq_idx=None,
+                stem_raw=stem_raw,
+                sol_raw=sol_raw,
+                stem_figs=stem_figs,
+                sol_figs=sol_figs,
+                crop_jobs=crop_jobs,
+                collect_crops=collect_crops,
+            )
+            if rec:
+                items.append(rec)
+            elif man:
+                manual.append(man)
+        return items, manual
+
+    def extract_file(
+        self,
+        path: str,
+        *,
+        write_figs: bool = False,
+        fig_base_abs: Optional[str] = None,
+        collect_crops: bool = False,
+    ) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
         import fitz
 
         fname = os.path.basename(path)
-        code = sha16(fname)[:8]
+        display_name = self.profile.resolve_display_name(fname)
+        code = sha16(display_name)[:8]
         opts = self.profile.pdf_options or {}
         zoom = float(opts.get("zoom", 2.0))
         margin_x = float(opts.get("margin_x", 24.0))
         scan_last = int(opts.get("scan_last_pages", 0))
+        allow_reset = bool(opts.get("allow_reset_qnums", False))
+        max_qnum = int(opts.get("max_qnum", 35))
+        stop_section_headers = bool(opts.get("stop_section_headers", False))
+        allow_visual_short = bool(opts.get("allow_visual_short_solution", False))
         target_set = set(self.profile.target_qnums) if self.profile.target_qnums else None
         out_root_abs = fig_base_abs or DATA
 
         doc = fitz.open(path)
+        if self.profile.layout_mode == "two_part_pdf":
+            items, manual = self._extract_two_part_file(
+                doc,
+                path,
+                display_name,
+                code,
+                write_figs=write_figs,
+                collect_crops=collect_crops,
+                out_root_abs=out_root_abs,
+                zoom=zoom,
+                margin_x=margin_x,
+                target_set=target_set,
+            )
+            doc.close()
+            return items, manual
+
         start_page = max(0, len(doc) - scan_last) if scan_last > 0 else 0
-        q_line_re = re.compile(r"^\s*(\d{1,2})\s*[．.、](?!\d)")
+        q_line_re = re.compile(r"^\s*(\d{1,3})\s*[．.、](?!\d)")
+        x_limit_ratio = 0.22 if allow_reset else 0.45
 
         anchors = []
         seen_qn = set()
+        seen_sol_since_last = True
         for pi in range(start_page, len(doc)):
             page = doc[pi]
             if len(page.get_text().strip()) < 10:
                 continue
             blocks = sorted(page.get_text("blocks"), key=lambda b: (round(b[1], 1), round(b[0], 1)))
             for b in blocks:
-                txt = (b[4] or "").strip()
-                if not txt:
+                txt = self._clean_pdf_text(b[4])
+                if not txt or self._is_header_footer(b, page.rect.height, txt):
                     continue
+                if SOL_SPLIT_RE.search(txt):
+                    seen_sol_since_last = True
                 m = q_line_re.match(txt.splitlines()[0].strip())
-                if m and b[0] < page.rect.width * 0.45:
+                if m and b[0] < page.rect.width * x_limit_ratio:
                     qn = int(m.group(1))
-                    if qn not in seen_qn:
-                        seen_qn.add(qn)
-                        anchors.append((pi, b[1], qn))
+                    if not (1 <= qn <= max_qnum):
+                        continue
+                    if allow_reset:
+                        if seen_sol_since_last:
+                            anchors.append((pi, max(24.0, b[1] - 4.0), qn))
+                            seen_sol_since_last = False
+                    else:
+                        if qn not in seen_qn:
+                            seen_qn.add(qn)
+                            anchors.append((pi, max(24.0, b[1] - 4.0), qn))
 
         items, manual = [], []
         for idx, (pi, y0, qn) in enumerate(anchors):
@@ -481,8 +847,12 @@ class PdfExamAdapter:
                 next_y0 = doc[next_pi].rect.height - 20.0
 
             ans_pi, ans_y0 = None, None
+            sol_end_pi, sol_end_y0 = next_pi, next_y0
             page_texts = []
+            stopped_by_section = False
             for p_i in range(pi, next_pi + 1):
+                if stopped_by_section:
+                    break
                 page = doc[p_i]
                 blocks = sorted(page.get_text("blocks"), key=lambda b: (round(b[1], 1), round(b[0], 1)))
                 for b in blocks:
@@ -491,86 +861,94 @@ class PdfExamAdapter:
                         continue
                     if p_i == next_pi and by0 >= next_y0 - 4.0:
                         break
-                    btxt = (b[4] or "").strip()
-                    if not btxt:
+                    btxt = self._clean_pdf_text(b[4])
+                    if not btxt or self._is_header_footer(b, page.rect.height, btxt):
                         continue
-                    page_texts.append((p_i, by0, b[3], btxt))
                     if ans_pi is None and SOL_SPLIT_RE.search(btxt):
                         ans_pi, ans_y0 = p_i, by0
+                    elif (
+                        stop_section_headers
+                        and ans_pi is not None
+                        and ((p_i > ans_pi) or (p_i == ans_pi and by0 > ans_y0 + 8.0))
+                        and b[0] < page.rect.width * 0.45
+                        and LECTURE_SECTION_STOP_RE.match(btxt.splitlines()[0].strip())
+                    ):
+                        sol_end_pi, sol_end_y0 = p_i, max(24.0, by0 - 4.0)
+                        stopped_by_section = True
+                        break
+                    page_texts.append((p_i, by0, b[3], btxt))
 
             if ans_pi is None:
-                manual.append({"source_file": fname, "qnum": qn, "reason": "no_solution"})
+                manual.append({"source_file": display_name, "qnum": qn, "reason": "no_solution"})
                 continue
 
-            stem_chunks = [t for p_i, by0, _, t in page_texts if (p_i < ans_pi) or (p_i == ans_pi and by0 < ans_y0)]
+            stem_chunks = [
+                t for p_i, by0, _, t in page_texts
+                if ((p_i < ans_pi) or (p_i == ans_pi and by0 < ans_y0)) and not SOL_SPLIT_RE.search(t)
+            ]
             sol_chunks = [t for p_i, by0, _, t in page_texts if (p_i > ans_pi) or (p_i == ans_pi and by0 >= ans_y0)]
-            stem_raw = re.sub(r"^\s*\d{1,2}\s*[．.、]\s*", "", "\n".join(stem_chunks)).strip()
+            stem_raw = re.sub(r"^\s*\d{1,3}\s*[．.、]\s*", "", "\n".join(stem_chunks)).strip()
             sol_raw = "\n".join(sol_chunks).strip()
-            if len(stem_raw) < 10 or len(sol_raw) < 15:
-                manual.append({"source_file": fname, "qnum": qn, "reason": "too_short"})
+            min_sol_len = 4 if allow_visual_short else 12
+            if len(stem_raw) < 8 or len(sol_raw) < min_sol_len:
+                manual.append({"source_file": display_name, "qnum": qn, "reason": "too_short"})
                 continue
+
+            seq_idx = (idx + 1) if allow_reset else None
+            tag = f"s{seq_idx:03d}" if seq_idx is not None else f"q{qn:02d}"
 
             # 多页题干裁剪
-            stem_figs = []
+            stem_figs, crop_jobs = [], []
             for p_i in range(pi, ans_pi + 1):
                 cy0 = y0 if p_i == pi else 24.0
                 cy1 = ans_y0 if p_i == ans_pi else doc[p_i].rect.height - 24.0
                 if cy1 - cy0 < 24.0:
                     continue
                 suffix = "" if p_i == pi else f"_p{p_i - pi + 1}"
-                rel = f"{self.profile.figure_dir_prefix}/{code}_q{qn:02d}_stem{suffix}.png"
+                rel = f"{self.profile.figure_dir_prefix}/{code}_{tag}_stem{suffix}.png"
                 abs_p = os.path.join(out_root_abs, *rel.split("/"))
-                if not write_figs or self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                if write_figs:
+                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                        stem_figs.append(rel)
+                else:
                     stem_figs.append(rel)
+                    if collect_crops:
+                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x))
 
-            # 多页详解完整裁剪（遍历 ans_pi..next_pi 每一页，彻底消除跨页截断）
+            # 多页详解完整裁剪（遍历 ans_pi..sol_end_pi 每一页，彻底消除跨页截断并尊重讲义板块停止边界）
             sol_figs = []
-            for p_i in range(ans_pi, next_pi + 1):
+            for p_i in range(ans_pi, sol_end_pi + 1):
                 cy0 = ans_y0 if p_i == ans_pi else 24.0
-                cy1 = next_y0 if p_i == next_pi else doc[p_i].rect.height - 24.0
+                cy1 = sol_end_y0 if p_i == sol_end_pi else doc[p_i].rect.height - 24.0
                 if cy1 - cy0 < 24.0:
                     continue
                 suffix = "" if p_i == ans_pi else f"_p{p_i - ans_pi + 1}"
-                rel = f"{self.profile.figure_dir_prefix}/{code}_q{qn:02d}_sol{suffix}.png"
+                rel = f"{self.profile.figure_dir_prefix}/{code}_{tag}_sol{suffix}.png"
                 abs_p = os.path.join(out_root_abs, *rel.split("/"))
-                if not write_figs or self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                if write_figs:
+                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                        sol_figs.append(rel)
+                else:
                     sol_figs.append(rel)
+                    if collect_crops:
+                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x))
 
-            stem_md = "\n".join(f"![原题高清切片]({f})" for f in stem_figs)
-            sol_md = "\n".join(f"![详解高清切片]({f})" for f in sol_figs)
-            prompt = (stem_md + "\n\n" if stem_md else "") + re.sub(r"\n{2,}", "\n", stem_raw)
-            solution = (sol_md + "\n\n" if sol_md else "") + re.sub(r"\n{2,}", "\n", sol_raw)
-
-            ans_m = re.search(r"【答案】\s*([^\n]+)", sol_raw)
-            ans_raw = ans_m.group(1).strip() if ans_m else None
-            options, answer_type, answer_final, gradable = _extract_structured_answer(stem_raw, sol_raw, ans_raw)
-            if answer_type == "answer_conflict":
-                manual.append({"source_file": fname, "qnum": qn, "reason": "answer_conflict"})
-                continue
-
-            qid = re.sub(r"[^A-Za-z0-9_]", "_", f"sliced_{self.profile.batch_id}_{code}_q{qn:02d}")
-            rec = _build_v3_record(
-                qid=qid,
-                title=f"{os.path.splitext(fname)[0]} 第{qn}题",
-                prompt=prompt,
-                solution=solution,
-                answer_raw=ans_raw,
-                options=options,
-                answer_type=answer_type,
-                answer_final=answer_final,
-                gradable=gradable,
-                figures=stem_figs,
-                solution_figures=sol_figs,
-                profile=self.profile,
-                source_file=fname,
-                source_name=f"{os.path.splitext(fname)[0]}第{qn}题",
-                mother_source=os.path.splitext(fname)[0],
-                topic_number=f"q{qn:02d}",
-                topic_name=os.path.splitext(fname)[0],
-                mother_index=qn,
-                sub_title=f"第{qn}题",
+            rec, man = self._build_pdf_item(
+                display_name=display_name,
+                code=code,
+                qn=qn,
+                seq_idx=seq_idx,
+                stem_raw=stem_raw,
+                sol_raw=sol_raw,
+                stem_figs=stem_figs,
+                sol_figs=sol_figs,
+                crop_jobs=crop_jobs,
+                collect_crops=collect_crops,
             )
-            items.append(rec)
+            if rec:
+                items.append(rec)
+            elif man:
+                manual.append(man)
         doc.close()
         return items, manual
 
@@ -586,21 +964,36 @@ class QualityAndDedupGate:
         self.min_cjk_len = int(dedup_cfg.get("min_cjk_len", 12))
 
         if existing_items is None:
-            existing_items, _ = mig.build_state()
+            try:
+                existing_items, _ = mig.build_state()
+            except SystemExit:
+                existing_items, _ = mig.build_state(
+                    exclude=(
+                        profile.output_rel,
+                        "data/slice_labels/wp6b_relabel_skills.json",
+                        "data/slice_hints/wp9_targeted_hints.json",
+                    )
+                )
+            existing_items = [
+                x for x in existing_items
+                if (x.get("legacy") or {}).get("added_by") != profile.output_rel
+            ]
         self.existing_ids = {x["id"] for x in existing_items}
         self.active_hashes = {x["dedup"]["stem_hash"] for x in existing_items if x["status"] != "retired"}
-        self.active_cjk = [
-            (cjk_key(x.get("prompt") or ""), x["id"])
-            for x in existing_items
-            if x["status"] != "retired" and len(cjk_key(x.get("prompt") or "")) >= self.min_cjk_len
-        ]
+        self.active_cjk = []
+        for x in existing_items:
+            if x["status"] != "retired":
+                ck = cjk_key(x.get("prompt") or "")
+                if len(ck) >= self.min_cjk_len:
+                    self.active_cjk.append((ck, x["id"], set(ck[i : i + 2] for i in range(len(ck) - 1))))
 
     def filter(self, candidates: List[Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
         kept: List[Dict[str, Any]] = []
         rejected: List[Dict[str, Any]] = []
         seen_ids = set(self.existing_ids)
         seen_hashes = set(self.active_hashes)
-        batch_cjk: List[Tuple[str, str]] = []
+        batch_cjk: List[Tuple[str, str, set]] = []
+        pool_cjk: List[Tuple[str, str, set]] = list(self.active_cjk)
 
         for it in candidates:
             qid = it["id"]
@@ -631,16 +1024,21 @@ class QualityAndDedupGate:
                     continue
                 ck = cjk_key(it["prompt"])
                 if len(ck) >= self.min_cjk_len:
+                    ck_len = len(ck)
+                    ck_bg = set(ck[i : i + 2] for i in range(ck_len - 1))
+                    min_bg = max(1, int(len(ck_bg) * 0.65))
                     hit = None
-                    for kb, xid in self.active_cjk + batch_cjk:
-                        if abs(len(kb) - len(ck)) > 0.6 * len(ck):
+                    for kb, xid, kb_bg in pool_cjk:
+                        if abs(len(kb) - ck_len) > 0.25 * max(ck_len, len(kb)):
+                            continue
+                        if len(ck_bg & kb_bg) < min_bg:
                             continue
                         sm = difflib.SequenceMatcher(None, ck, kb, autojunk=False)
                         if sm.quick_ratio() >= self.threshold and sm.ratio() >= self.threshold:
                             hit = (xid, round(sm.ratio(), 3))
                             break
                     if hit:
-                        is_in_batch = any(xid == hit[0] for _, xid in batch_cjk)
+                        is_in_batch = any(xid == hit[0] for _, xid, _ in batch_cjk)
                         rejected.append(
                             {
                                 "id": qid,
@@ -650,7 +1048,9 @@ class QualityAndDedupGate:
                             }
                         )
                         continue
-                    batch_cjk.append((ck, qid))
+                    entry = (ck, qid, ck_bg)
+                    batch_cjk.append(entry)
+                    pool_cjk.append(entry)
                 seen_ids.add(qid)
                 seen_hashes.add(sh)
 
@@ -711,8 +1111,9 @@ class UnifiedExamIngestor:
         sources_sha: Dict[str, str] = {}
 
         for fpath in files:
+            display_name = self.profile.resolve_display_name(os.path.basename(fpath))
             with open(fpath, "rb") as fh:
-                sources_sha[os.path.basename(fpath)] = hashlib.sha256(fh.read()).hexdigest()
+                sources_sha[display_name] = hashlib.sha256(fh.read()).hexdigest()
             if self.profile.source_format == "docx":
                 adapter = DocxExamAdapter(self.profile)
                 its, mans, imgs = adapter.extract_file(fpath)
@@ -721,7 +1122,7 @@ class UnifiedExamIngestor:
                 used_images.update(imgs)
             elif self.profile.source_format == "pdf":
                 adapter = PdfExamAdapter(self.profile)
-                its, mans = adapter.extract_file(fpath, write_figs=write)
+                its, mans = adapter.extract_file(fpath, write_figs=False, collect_crops=write)
                 candidates.extend(its)
                 manual.extend(mans)
             else:
@@ -730,6 +1131,24 @@ class UnifiedExamIngestor:
         gate = QualityAndDedupGate(self.profile, existing_items=self.existing_items)
         kept, gate_rejected = gate.filter(candidates)
         manual.extend(gate_rejected)
+
+        # 仅对通过去重与质量门禁的 kept 题目渲染 PDF 高清切片（杜绝孤儿图片）
+        if write and self.profile.source_format == "pdf":
+            import fitz
+
+            jobs_by_pdf: Dict[str, List[Tuple[int, float, float, str, float, float]]] = {}
+            for rec in kept:
+                for job in rec.pop("_crop_jobs", []):
+                    pdf_p, p_i, cy0, cy1, abs_p, zoom, margin_x = job
+                    jobs_by_pdf.setdefault(pdf_p, []).append((p_i, cy0, cy1, abs_p, zoom, margin_x))
+            for pdf_p, jobs in jobs_by_pdf.items():
+                doc = fitz.open(pdf_p)
+                for p_i, cy0, cy1, abs_p, zoom, margin_x in jobs:
+                    PdfExamAdapter._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x)
+                doc.close()
+        else:
+            for rec in kept:
+                rec.pop("_crop_jobs", None)
 
         emitter = ReplayBundleEmitter(self.profile)
         bundle = emitter.build_bundle(kept, manual, sources_sha)

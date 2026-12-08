@@ -60,11 +60,13 @@ def load_v3_items():
     return items
 
 
-def cmd_prepare(chunk: int, text_only: bool, prefix: str) -> int:
+def cmd_prepare(chunk: int, text_only: bool, prefix: str, id_prefix: str = "") -> int:
     os.makedirs(OUT_DIR, exist_ok=True)
     items = load_v3_items()
     candidates = []
     for x in sorted(items, key=lambda y: y["id"]):
+        if id_prefix and not x["id"].startswith(id_prefix):
+            continue
         if x["status"] != "usable":
             continue
         if not x.get("gradable") or not x.get("answer_final"):
@@ -97,7 +99,7 @@ def cmd_prepare(chunk: int, text_only: bool, prefix: str) -> int:
     return 0
 
 
-def cmd_compare(prefix: str, emit_patch: bool) -> int:
+def cmd_compare(prefix: str, emit_patch: bool, out_path: str = "") -> int:
     items = load_v3_items()
     by_id = {x["id"]: x for x in items}
     pat = re.compile(rf"^ans_{re.escape(prefix)}_\d+\.json$" if prefix else r"^ans_\d+\.json$")
@@ -178,7 +180,8 @@ def cmd_compare(prefix: str, emit_patch: bool) -> int:
     )
 
     if emit_patch:
-        os.makedirs(os.path.dirname(BLIND_PATCH_PATH), exist_ok=True)
+        target_patch = out_path or BLIND_PATCH_PATH
+        os.makedirs(os.path.dirname(target_patch), exist_ok=True)
         doc = {
             "wp": "WP8c",
             "title": "切片题库独立无答案盲解核验补丁 (second_pass 协议)",
@@ -190,12 +193,12 @@ def cmd_compare(prefix: str, emit_patch: bool) -> int:
             },
             "verifications": agreed,
         }
-        tmp = BLIND_PATCH_PATH + ".tmp"
+        tmp = target_patch + ".tmp"
         with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
             json.dump(doc, fh, ensure_ascii=False, indent=1)
             fh.write("\n")
-        os.replace(tmp, BLIND_PATCH_PATH)
-        print(f"[写入] {BLIND_PATCH_PATH}")
+        os.replace(tmp, target_patch)
+        print(f"[写入] {target_patch}")
     return 0
 
 
@@ -207,15 +210,17 @@ def main(argv=None) -> int:
     p_prep.add_argument("--chunk", type=int, default=30)
     p_prep.add_argument("--text-only", action="store_true")
     p_prep.add_argument("--prefix", default="s1")
+    p_prep.add_argument("--id-prefix", default="", help="可选：仅筛选指定 id 前缀的切片")
 
     p_cmp = sub.add_parser("compare", help="对比独立盲解答案与库内答案，输出 mismatches 与核验补丁")
     p_cmp.add_argument("--prefix", default="s1")
     p_cmp.add_argument("--emit-patch", action="store_true")
+    p_cmp.add_argument("--out", default="", help="可选：指定核验补丁输出路径（避免覆盖已有补丁）")
 
     args = ap.parse_args(argv)
     if args.cmd == "prepare":
-        return cmd_prepare(args.chunk, args.text_only, args.prefix)
-    return cmd_compare(args.prefix, args.emit_patch)
+        return cmd_prepare(args.chunk, args.text_only, args.prefix, id_prefix=args.id_prefix)
+    return cmd_compare(args.prefix, args.emit_patch, out_path=args.out)
 
 
 if __name__ == "__main__":

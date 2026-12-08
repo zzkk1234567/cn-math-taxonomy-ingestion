@@ -183,3 +183,126 @@ def test_quality_dedup_gate_and_emitter_pass_slice_schema(tmp_path):
         schema = json.load(fh)
     errs, _ = validate_slices._schema_errors(bundle["items"], schema)
     assert errs == [], f"Emitter 产出未通过 slice.schema.json 校验: {errs}"
+
+
+def test_pdf_adapter_spaced_tags_reset_qnums_and_alias_sanitization(tmp_path):
+    """验证空格【 答案 】标签、多节重置题号 allow_reset_qnums 及 source_aliases 脱敏。"""
+    import fitz
+
+    pdf_path = tmp_path / "private_student_session1.pdf"
+    doc = fitz.open()
+    p1 = doc.new_page(width=595, height=842)
+    p1.insert_text((45, 80), "1. 已知抛物线顶点在原点，求其对称轴对应的选项。\nA. x=0  B. x=1  C. x=2  D. x=3", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 160), "【 答案 】\nA", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 200), "【 解析 】\n由抛物线对称性可知顶点在原点时对称轴为 y 轴，故选 A。", fontname="china-s", fontsize=11)
+    p1.insert_text((45, 300), "1. 第二小节重置题号：已知圆的半径为 5，求其直径的长度。", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 380), "【答案】10", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 420), "【解析】直径等于半径的两倍，即 2×5=10，故答案为 10。", fontname="china-s", fontsize=11)
+    doc.save(str(pdf_path))
+    doc.close()
+
+    profile = uei.ExamProfile(
+        batch_id="test_reset_alias",
+        wp="WP1h",
+        title="重置题号与脱敏测试",
+        source_format="pdf",
+        layout_mode="anchored_pdf",
+        extractor="test_special_pdf",
+        source_type="beijing_special_pdf",
+        figure_dir_prefix="figures/test_reset",
+        output_rel="data/slice_additions/test_reset.json",
+        pdf_options={"zoom": 1.2, "scan_last_pages": 0, "allow_reset_qnums": True},
+        source_aliases={"*student_session1.pdf": "北京初三数学短期专项训练（第1讲）.pdf"},
+    )
+    adapter = uei.PdfExamAdapter(profile)
+    items, manual = adapter.extract_file(str(pdf_path), write_figs=True, fig_base_abs=str(tmp_path))
+    assert len(items) == 2, f"应提取出 2 道重置题号题目，实际 {len(items)}，manual={manual}"
+    assert items[0]["answer_type"] == "choice" and items[0]["answer_final"] == "A" and items[0]["gradable"] is True
+    assert items[1]["answer_type"] == "numeric" and items[1]["answer_final"] == "10" and items[1]["gradable"] is True
+    for it in items:
+        assert "private_student" not in json.dumps(it, ensure_ascii=False)
+        assert it["provenance"]["source_file"] == "北京初三数学短期专项训练（第1讲）.pdf"
+
+
+def test_pdf_adapter_two_part_layout_pairs_stem_and_solution(tmp_path):
+    """验证两段式 PDF（前卷全题干 + 后卷参考答案与详解）按题号精准配对裁剪。"""
+    import fitz
+
+    pdf_path = tmp_path / "twopart_exam.pdf"
+    doc = fitz.open()
+    p1 = doc.new_page(width=595, height=842)
+    p1.insert_text((45, 80), "1. 下列图形中既是轴对称图形又是中心对称图形的是（  ）\nA. 正三角形  B. 平行四边形  C. 正方形  D. 等腰梯形", fontname="china-s", fontsize=11)
+    p1.insert_text((45, 220), "2. 已知一元二次方程的一个根为 2，求常数项的值。", fontname="china-s", fontsize=11)
+    p2 = doc.new_page(width=595, height=842)
+    p2.insert_text((45, 70), "参考答案", fontname="china-s", fontsize=13)
+    p2.insert_text((45, 130), "1. C\n【详解】正方形既是轴对称图形又是中心对称图形，故选：C。", fontname="china-s", fontsize=11)
+    p2.insert_text((45, 260), "2. 4\n【详解】代入方程求得常数项为 4，故答案为 4。", fontname="china-s", fontsize=11)
+    doc.save(str(pdf_path))
+    doc.close()
+
+    profile = uei.ExamProfile(
+        batch_id="test_twopart",
+        wp="WP1i",
+        title="两段式测试",
+        source_format="pdf",
+        layout_mode="two_part_pdf",
+        extractor="test_twopart_pdf",
+        source_type="beijing_midterm_pdf",
+        figure_dir_prefix="figures/test_twopart",
+        output_rel="data/slice_additions/test_twopart.json",
+        pdf_options={"zoom": 1.2, "scan_last_pages": 0},
+    )
+    adapter = uei.PdfExamAdapter(profile)
+    items, manual = adapter.extract_file(str(pdf_path), write_figs=True, fig_base_abs=str(tmp_path))
+    assert len(items) == 2, f"两段式应配对 2 题，实际 {len(items)}，manual={manual}"
+    assert items[0]["answer_type"] == "choice" and items[0]["answer_final"] == "C" and items[0]["gradable"] is True
+    assert items[1]["answer_type"] == "numeric" and items[1]["answer_final"] == "4" and items[1]["gradable"] is True
+    assert len(items[0]["figures"]) >= 1 and len(items[0]["solution_figures"]) >= 1
+
+
+def test_pdf_adapter_max_qnum_section_stop_and_visual_short_solution(tmp_path):
+    """验证 max_qnum>35、stop_section_headers 截断讲义正文、allow_visual_short_solution 放宽纯图短解析。"""
+    import fitz
+
+    pdf_path = tmp_path / "lecture_special.pdf"
+    doc = fitz.open()
+    p1 = doc.new_page(width=595, height=842)
+    p1.insert_text((45, 70), "36. 已知圆的半径为 6，求该圆的周长（保留 pi 的系数形式）。", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 140), "【答案】12", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 180), "【解析】由圆周长公式直接计算得到结果为 12。", fontname="china-s", fontsize=11)
+    p1.insert_text((45, 280), "知识点睛", fontname="china-s", fontsize=13)
+    p1.insert_text((45, 315), "思维导图：本章核心定理与切线性质汇总内容不应进入第36题解析。", fontname="china-s", fontsize=11)
+    p1.insert_text((45, 420), "52. 如图，已知切线长定理应用，求线段长度的值。", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 490), "【答案】\n【解析】", fontname="china-s", fontsize=11)
+    p1.insert_text((45, 620), "53. 另一道缺少解析的测试题干内容展示。", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 690), "【答案】3\n【解析】无解析", fontname="china-s", fontsize=11)
+    doc.save(str(pdf_path))
+    doc.close()
+
+    profile = uei.ExamProfile(
+        batch_id="test_lecture_opts",
+        wp="WP1h",
+        title="讲义增强特性测试",
+        source_format="pdf",
+        layout_mode="anchored_pdf",
+        extractor="test_special_pdf",
+        source_type="beijing_special_pdf",
+        figure_dir_prefix="figures/test_lecture",
+        output_rel="data/slice_additions/test_lecture.json",
+        pdf_options={
+            "zoom": 1.2,
+            "scan_last_pages": 0,
+            "allow_reset_qnums": True,
+            "max_qnum": 120,
+            "stop_section_headers": True,
+            "allow_visual_short_solution": True,
+        },
+    )
+    adapter = uei.PdfExamAdapter(profile)
+    items, manual = adapter.extract_file(str(pdf_path), write_figs=True, fig_base_abs=str(tmp_path))
+    assert len(items) == 2, f"应提取 36 与 52 两题，实际 {len(items)}，manual={manual}"
+    assert "思维导图" not in items[0]["solution"] and "知识点睛" not in items[0]["solution"]
+    assert items[0]["provenance"]["sub_title"] == "第1题（原编号36）"
+    assert items[1]["provenance"]["sub_title"] == "第2题（原编号52）"
+    assert len(items[1]["solution_figures"]) >= 1
+    assert any(m["qnum"] == 53 and m["reason"] == "empty_solution" for m in manual)

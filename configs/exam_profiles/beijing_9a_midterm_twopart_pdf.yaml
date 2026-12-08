@@ -1,0 +1,32 @@
+# 两段式（前卷全题干 + 后卷参考答案与详解）北京初三上期中真题 PDF 接入配置
+batch_id: "wp1i_beijing_9a_midterm_twopart"
+wp: "WP1i"
+title: "2026北京陈经纶中学初三上期中数学试卷（两段式详解版）"
+source_format: "pdf"
+layout_mode: "two_part_pdf"
+extractor: "beijing_9a_midterm_twopart_pdf"
+source_type: "beijing_midterm_pdf"
+figure_dir_prefix: "figures/beijing_9a_final/midterm_twopart"
+output_rel: "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json"
+
+source_root: "九上期末数学/期中试卷合集周周练"
+files:
+  - "2026北京陈经纶中学初三（上）期中数学.pdf"
+
+pdf_options:
+  zoom: 1.6
+  scan_last_pages: 0
+  margin_x: 20.0
+  full_multipage_solution: true
+
+dedup:
+  enabled: true
+  near_dup_threshold: 0.90
+  min_cjk_len: 16
+
+defaults:
+  model_id: null
+  difficulty: "standard"
+  variation_type: "integrated"
+  label_source: "unlabeled"
+  chapter: "九年级上/期中真题"

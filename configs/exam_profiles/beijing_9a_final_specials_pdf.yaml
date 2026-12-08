@@ -1,0 +1,46 @@
+# 九上期末教师版专题复习资料、圆的位置关系专题、M85分手册与脱敏1v1专项资料统一接入配置
+batch_id: "wp1h_beijing_9a_final_specials"
+wp: "WP1h"
+title: "九上期末数学教师版专题讲义与高频压轴手册（含脱敏专项训练）"
+source_format: "pdf"
+layout_mode: "anchored_pdf"
+extractor: "beijing_9a_special_pdf"
+source_type: "beijing_special_pdf"
+figure_dir_prefix: "figures/beijing_9a_final/specials"
+output_rel: "data/slice_additions/wp1h_beijing_9a_final_specials.json"
+
+source_root: "九上期末数学"
+files:
+  - "26期末复习之几何压轴(教师版).pdf"
+  - "一对一/第14讲——圆的有关位置关系(教师版).pdf"
+  - "一对一/*短期班第1次1v1托管专属资料-1(教师版).pdf"
+  - "一对一/*短期班第2次1v1托管专属资料-1(教师版).pdf"
+  - "一对一/*短期班第3次1v1托管专属资料-1(教师版).pdf"
+  - "初三M85分手册（教师版）.pdf"
+
+source_aliases:
+  "*短期班第1次1v1托管专属资料-1(教师版).pdf": "北京初三数学短期1v1专项训练（第1讲）.pdf"
+  "*短期班第2次1v1托管专属资料-1(教师版).pdf": "北京初三数学短期1v1专项训练（第2讲）.pdf"
+  "*短期班第3次1v1托管专属资料-1(教师版).pdf": "北京初三数学短期1v1专项训练（第3讲）.pdf"
+
+pdf_options:
+  zoom: 1.6
+  scan_last_pages: 0
+  margin_x: 20.0
+  full_multipage_solution: true
+  allow_reset_qnums: true
+  max_qnum: 120
+  stop_section_headers: true
+  allow_visual_short_solution: true
+
+dedup:
+  enabled: true
+  near_dup_threshold: 0.90
+  min_cjk_len: 16
+
+defaults:
+  model_id: null
+  difficulty: "advanced"
+  variation_type: "integrated"
+  label_source: "unlabeled"
+  chapter: "九年级上/期末专题"

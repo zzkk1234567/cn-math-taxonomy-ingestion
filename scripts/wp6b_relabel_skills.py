@@ -489,9 +489,9 @@ def main(argv=None):
                        "set": {"skills": new, "skill_source": src},
                        "evidence": {"scores": sc, "model_kp": mks}})
 
-    # 统计/报表口径：最终活跃池。本文件之后还有退役、去重决策；退役判定不依赖技能标签，
-    # 因此用完整流水线（排除本文件）取最终状态即可，不受本文件影响
-    final_items, _ = mig.build_state(exclude=(OUT_REL,))
+    # 统计/报表口径：最终活跃池。本文件之后还有退役、去重决策；退役判定不依赖技能标签与提示补丁，
+    # 排除本文件与 wp9 提示补丁取最终状态，避免重跑 slice_additions 时与旧提示哈希形成重建死锁
+    final_items, _ = mig.build_state(exclude=(OUT_REL, "data/slice_hints/wp9_targeted_hints.json"))
     final_active = {x["id"] for x in final_items if x["status"] in ("usable", "verified")}
     gold = [x for x in active if x["id"] in final_active and x["provenance"]["extractor"] in KEEP_EXTRACTORS and x["labels"]["skills"]]
 
