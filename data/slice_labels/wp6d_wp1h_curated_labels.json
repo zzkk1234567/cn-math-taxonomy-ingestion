@@ -1,0 +1,158 @@
+{
+ "wp": "WP6d",
+ "title": "WP1h 一对一专项讲义人工审图补标（缺失 skills 补全 + 高频经典几何模型 model_id）",
+ "generated_by": "curated_visual_review",
+ "summary": {
+  "total_entries": 13,
+  "skills_filled": 7,
+  "models_filled": 7
+ },
+ "labels": [
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s012",
+   "requires_skills_before": [],
+   "set": {
+    "skills": ["cnm_245", "cnm_250"],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：摩天轮绕圆心O顺时针匀速转动求位置与距地面高度（旋转的性质 + 圆的有关概念）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s032",
+   "requires_skills_before": [],
+   "set": {
+    "skills": ["cnm_253", "cnm_137"],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：A,B,C在圆O上，已知圆周角∠ACB=40°求等腰△OAB底角∠OBA（圆周角定理 + 等腰三角形的性质）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s036",
+   "requires_skills_before": [],
+   "set": {
+    "skills": ["cnm_251", "cnm_174"],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：C为弦AB中点，OC延长交劣弧AB于D，AB=4,CD=1求△BOD面积（垂径定理 + 勾股定理）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s024",
+   "requires_skills_before": [],
+   "set": {
+    "skills": ["cnm_257"],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：扇形OAB中∠AOB=90°,OA=2求弓形阴影面积（扇形面积）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s008",
+   "requires_skills_before": [],
+   "set": {
+    "skills": ["cnm_262", "cnm_253"],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：PA,PB切圆O于A,B，Q在优弧AB，已知∠P=40°求圆周角∠Q（切线的性质 + 圆周角定理）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s011",
+   "requires_skills_before": [],
+   "set": {
+    "skills": ["cnm_262", "cnm_253"],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：PA,PB为圆O切线，已知圆周角∠ACB=70°求∠P（切线的性质 + 圆周角定理）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s025",
+   "requires_skills_before": [],
+   "requires_model_before": null,
+   "set": {
+    "skills": ["cnm_263", "cnm_255"],
+    "skill_source": "curated",
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：EB,EC为切线叠加圆内接四边形ABCD对角互补求∠A（切线长定理 + 圆内接四边形 + 对角互补模型）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_62cc7d68_s001",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_three_equal_angles",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：等腰直角△ABC中BD绕D逆时针旋90°得DE，作EF⊥AC构造经典K字/三垂直全等"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_62cc7d68_s004",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_melon_bean",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：正方形边上主动点P通过等边△OPP'带动从动点P'轨迹（经典瓜豆原理新定义综合）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s001",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：圆内接四边形ABCD对角互补模型基础题"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s034",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：圆内接四边形ABCD叠加平行线求外角∠CBE（对角互补模型）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s017",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：等腰△ABC以腰AB为直径的圆交底边BC于中点D，连OD构造中位线证切线（中点四大模型）"
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s049",
+   "requires_model_before": null,
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：圆内接四边形对角线互相垂直，作直径构造中位线证OF=1/2 CD（中点四大模型）"
+   }
+  }
+ ]
+}

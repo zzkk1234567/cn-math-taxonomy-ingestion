@@ -1,0 +1,1659 @@
+{
+ "wp": "WP1i",
+ "title": "2026北京陈经纶中学初三上期中数学试卷（两段式详解版）",
+ "generated_by": "scripts/unified_exam_ingestor.py",
+ "profile_batch_id": "wp1i_beijing_9a_midterm_twopart",
+ "sources": {
+  "2026北京陈经纶中学初三（上）期中数学.pdf": "8a65a8dd53c4978f19b8c1553b067a671f19f95d77dc4b23416b97b992594b43"
+ },
+ "summary": {
+  "items": 22,
+  "gradable": 7,
+  "manual_review": 4,
+  "manual_by_reason": {
+   "no_solution": 1,
+   "too_short": 1,
+   "near_duplicate_existing": 2
+  }
+ },
+ "manual_review": [
+  {
+   "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+   "qnum": 13,
+   "reason": "no_solution"
+  },
+  {
+   "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+   "qnum": 17,
+   "reason": "too_short"
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q01",
+   "reason": "near_duplicate_existing",
+   "existing_id": "sliced_10yr_p31_q24_single",
+   "similarity": 0.957
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q14",
+   "reason": "near_duplicate_existing",
+   "existing_id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q03",
+   "similarity": 0.947
+  }
+ ],
+ "items": [
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q02",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第2题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q02_stem.png)\n\n抛物线\n向左平移1 个单位，再向下平移2 个单位，所得到的抛物线是（     ）\nA．\n \nB．\n \nC．\n \nD．",
+   "options": [
+    {
+     "key": "A",
+     "text": "见原题图选项 A"
+    },
+    {
+     "key": "B",
+     "text": "见原题图选项 B"
+    },
+    {
+     "key": "C",
+     "text": "见原题图选项 C"
+    },
+    {
+     "key": "D",
+     "text": "见原题图选项 D"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "B",
+   "answer_raw": "B",
+   "gradable": true,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q02_sol.png)\n\n【答案】B\n2．B\n【详解】解：抛物线\n向左平移1 个单位，得\n，再向下平移2 个单位，得\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q02_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q02_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第2题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q02",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 2,
+    "sub_index": 1,
+    "sub_title": "第2题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "226d50760f946531",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "20cf732901d0dd66"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q03",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第3题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q03_stem.png)\n\n用配方法解一元二次方程\n，下列变形正确的是（     ）\nA．\n \nB．\nC．\n \nD．",
+   "options": [
+    {
+     "key": "A",
+     "text": "见原题图选项 A"
+    },
+    {
+     "key": "B",
+     "text": "见原题图选项 B"
+    },
+    {
+     "key": "C",
+     "text": "见原题图选项 C"
+    },
+    {
+     "key": "D",
+     "text": "见原题图选项 D"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "A",
+   "answer_raw": "A",
+   "gradable": true,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q03_sol.png)\n\n【答案】A\n3．A\n【分析】按照配方法的步骤，先移项，再在方程两边加上一次项系数一半的平方，完成配方后即可判断正\n确选项．\n【详解】解：\n移项得，\n，\n配方得，\n，即\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q03_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q03_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第3题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q03",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 3,
+    "sub_index": 1,
+    "sub_title": "第3题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "0c4e286b0daf835b",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "8720068007a4c2e8"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q04",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第4题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q04_stem.png)\n\n已知反比例函数\n，下列结论中，不正确\n．．．的是（   ）\nA．图象必经过点\nB．图象在第一、三象限内\nC．在图象的每个象限内，\n随\n的增大而增大\nD．若\n，则0＜",
+   "options": [
+    {
+     "key": "A",
+     "text": "图象必经过点"
+    },
+    {
+     "key": "B",
+     "text": "图象在第一、三象限内"
+    },
+    {
+     "key": "C",
+     "text": "在图象的每个象限内，\n随\n的增大而增大"
+    },
+    {
+     "key": "D",
+     "text": "若\n，则0＜"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "C",
+   "answer_raw": "C",
+   "gradable": true,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q04_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q04_sol_p2.png)\n\n【答案】C\n4．C\n【分析】本题考查的是反比例函数的性质，熟知反比例函数的图象与系数的关系是解题的关键．根据反比\n例函数的性质对选项进行逐一分析即可．\n【详解】解：A、\n，\n∴图象必经过点\n，正确，不符合题意；\nB、\n，\n∴图象在第一、三象限内，正确，不符合题意；\nC、\n，\n∴图象在第一、三象限内，在每一象限内y 随x 的增大而减小，原说法错误，符合题意；\nD、∵当\n时，\n，\n，正确，不符合题意，\n故选：C．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q04_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q04_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q04_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第4题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q04",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 4,
+    "sub_index": 1,
+    "sub_title": "第4题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "e6e7226b2b64e0ef",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "23eecbe22b30c7b4"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q05",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第5题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q05_stem.png)\n\n关于抛物线\n，下列说法正确的是（     ）\nA．开口向上 \nB．对称轴是直线\n，则\nC．最大值为\n \nD．\n时，\n随\n增大而增大",
+   "options": [
+    {
+     "key": "A",
+     "text": "开口向上"
+    },
+    {
+     "key": "B",
+     "text": "对称轴是直线\n，则"
+    },
+    {
+     "key": "C",
+     "text": "最大值为"
+    },
+    {
+     "key": "D",
+     "text": "时，\n随\n增大而增大"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "C",
+   "answer_raw": "C",
+   "gradable": true,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q05_sol.png)\n\n【答案】C\n5．C\n【详解】解：对于A，由题知二次项系数为\n，开口向下，故A 错误；\n对于B，对称轴为直线\n，故B 错误；\n对于C，二次函数开口向下，最大值为\n，故C 正确；\n对于D，\n时，\n随\n增大而减小，故D 错误．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q05_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q05_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第5题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q05",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 5,
+    "sub_index": 1,
+    "sub_title": "第5题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "3f871dc5e84b09b5",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "833c472a6b3e89ae"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q06",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第6题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q06_stem.png)\n![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q06_stem_p2.png)\n\n如图，将\n绕点C 顺时针旋转\n得\n，若\n，则下列说法不一定正确的是（     ）\nA．\n \nB．\n \nC．\n  \nD．\n与\n的夹角是",
+   "options": [
+    {
+     "key": "A",
+     "text": "见原题图选项 A"
+    },
+    {
+     "key": "B",
+     "text": "见原题图选项 B"
+    },
+    {
+     "key": "C",
+     "text": "见原题图选项 C"
+    },
+    {
+     "key": "D",
+     "text": "见原题图选项 D"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "A",
+   "answer_raw": "A",
+   "gradable": true,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q06_sol.png)\n\n【答案】A\n6．A\n【分析】由旋转的性质得出\n，\n，\n，\n与\n的夹角是\n．再由直角三\n角形两个锐角互余得出\n，进而可得出\n，即可得出答案．\n【详解】解：由旋转的性质可知：\n，\n，\n，\n与\n的夹角是\n．\n∵\n，\n∴\n，\n∴\n，\n∴\n，\n故选项B，C，D 正确，\n∵\n，\n的大小未知，\n∴\n不一定等于\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q06_stem.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q06_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q06_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第6题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q06",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 6,
+    "sub_index": 1,
+    "sub_title": "第6题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "8fa5f5694986b3de",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "eb5aa8639c27c6da"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q07",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第7题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q07_stem.png)\n\n定义符号\n的含义为：当\n时，\n；当\n时，\n．如：\n，\n．则\n的最大值是（     ）\nA．\n \nB．\n \nC．1 \nD．2",
+   "options": [
+    {
+     "key": "A",
+     "text": "见原题图选项 A"
+    },
+    {
+     "key": "B",
+     "text": "见原题图选项 B"
+    },
+    {
+     "key": "C",
+     "text": "见原题图选项 C"
+    },
+    {
+     "key": "D",
+     "text": "见原题图选项 D"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "A",
+   "answer_raw": "A",
+   "gradable": true,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q07_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q07_sol_p2.png)\n\n【答案】A\n7．A\n【分析】\n的含义就是取二者中的较小值，画出函数图象草图，利用函数图象的性质可得结论．\n【详解】解：在同一坐标系\n中，画出二次函数\n与正比例函数\n的图象，如图所示，\n设它们交于点\n，令\n，即\n，解得：\n或\n，\n，\n观察图象可知：\n①当\n时，\n，函数值随\n的增大而增大，其最大值为\n；\n②当\n时，\n，函数值随\n的增大而减小，其最大值小于\n；\n③当\n时，\n，函数值随\n的增大而减小，最大值为\n．\n综上所述，\n的最大值是\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q07_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q07_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q07_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第7题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q07",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 7,
+    "sub_index": 1,
+    "sub_title": "第7题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "0a537dd675864249",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "78ac78403b705c48"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q08",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第8题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q08_stem.png)\n\n设函数\n(a，h，k 是实数，\n)，当\n时，\n，当\n时，\n（    ）\nA．若\n，则\n \nB．若\n，则\nC．若\n，则\n \nD．若\n，则\n二、填空题：本大题共 8 个小题，每小题 3 分，共 24 分．",
+   "options": [
+    {
+     "key": "A",
+     "text": "若\n，则"
+    },
+    {
+     "key": "B",
+     "text": "若\n，则"
+    },
+    {
+     "key": "C",
+     "text": "若\n，则"
+    },
+    {
+     "key": "D",
+     "text": "若\n，则\n二、填空题：本大题共 8 个小题，每小题 3 分，共 24 分．"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "C",
+   "answer_raw": "C",
+   "gradable": true,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q08_sol.png)\n\n【答案】C\n8．C\n【分析】\n本题考查了待定系数法、二次函数的性质等知识，熟练掌握待定系数法是解题的关键．当\n时，\n；当\n时，\n代入函数解析式整理得\n，将\n的值分别代入即可得出结果．\n【详解】\n解：当\n时，\n；当\n时，\n；代入函数式得：\n，\n，\n整理得：\n若\n，则\n，故A 错误；\n若\n，则\n，故B 错误；\n若\n，则\n，故C 正确；\n若\n，则\n，故D 错误；\n故选：C．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q08_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q08_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第8题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q08",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 8,
+    "sub_index": 1,
+    "sub_title": "第8题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "673ab41451704ccd",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "836e6165cdfc1889"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q09",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第9题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q09_stem.png)\n\n点\n关于原点的对称点\n的坐标是______．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q09_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q09_sol_p2.png)\n\n9．\n【分析】根据关于原点对称的点的横坐标互为相反数，纵坐标互为相反数，可得答案．\n【详解】解：\n关于原点的对称点\n的坐标为\n，\n故答案为：\n．\n【点睛】本题考查了关于原点对称的点的坐标，利用了关于原点对称的点的横坐标互为相反数，纵坐标互\n为相反数．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q09_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q09_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q09_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第9题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q09",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 9,
+    "sub_index": 1,
+    "sub_title": "第9题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "40a7028a6f49e614",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "e620ee31981ed11d"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q10",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第10题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q10_stem.png)\n\n若\n，\n是一元二次方程\n的两个根，则\n______  ．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q10_sol.png)\n\n10．\n【详解】解：\n，\n是一元二次方程\n的两个根，\n，\n，\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q10_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q10_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第10题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q10",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 10,
+    "sub_index": 1,
+    "sub_title": "第10题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "185f56d4de205d57",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "c8cfee58b7af4e9b"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q11",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第11题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q11_stem.png)\n\n已知抛物线\n经过点\n，\n，则\n________\n．（填“\n”“\n”或“\n”）",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q11_sol.png)\n\n11．\n<\n【分析】由抛物线顶点式确定开口方向与对称轴，比较两点到对称轴的水平距离，结合开口向下的函数值\n变化规律判断大小\n【详解】解：由抛物线解析式\n，可知其对称轴为直线\n，抛物线开口向下，\n∴抛物线上的点到对称轴的水平距离越远，对应的函数值越小，\n点\n到直线\n的距离为\n，\n点\n到直线\n的距离为\n，\n∵\n，即点\n到对称轴的距离大于点\n到对称轴的距离，\n∴\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q11_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q11_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第11题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q11",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 11,
+    "sub_index": 1,
+    "sub_title": "第11题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "bcdc8f76fef6f372",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "7a61078624183b4b"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q12",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第12题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q12_stem.png)\n\n如图是二次函数\n的部分图象，由图象可知方程\n的解是______．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q12_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q12_sol_p2.png)\n\n12．\n，\n【分析】根据抛物线的对称轴的定义、抛物线的图象来求该抛物线与x 轴的两交点的横坐标，即可求得对\n应方程的根．\n【详解】解：由图象可知二次函数\n的对称轴\n，\n∵与x 轴的一个交点横坐标是，\n∴设与x 轴的另外一个交点横坐标是\n，\n∴对称轴\n，\n解得：\n，\n∴方程\n的解是：\n，\n．\n13．3\n【分析】连接\n，由反比例函数\n的几何意义可得\n，由题意可得\n，即可得出\n．\n【详解】解：如图，连接\n，\n∵点A 在函数\n的图象上，过点A 作\n轴于点H，\n∴\n，\n∵点P 是x 轴上一点，\n∴\n，\n∴\n，\n∴\n的面积为．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q12_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q12_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q12_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第12题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q12",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 12,
+    "sub_index": 1,
+    "sub_title": "第12题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "9f2da220e2c535ac",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "58a06e9458ba1cc0"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q15",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第15题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q15_stem.png)\n\n已知二次函数\n经过点\n，则\n_________．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q15_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q15_sol_p2.png)\n\n15．\n【分析】二次函数上纵坐标相等的两个点关于对称轴对称，先求出对称轴，再结合二次函数对称轴公式计\n算\n的值．\n【详解】解：∵ 二次函数\n经过\n和\n，两点纵坐标相等，\n∴ 两点关于二次函数的对称轴对称，可得二次函数对称轴为直线\n．\n∵ 对于二次函数\n，对称轴公式为\n，本题中\n，\n，\n∴ 本题中对称轴为\n，\n∴ \n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q15_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q15_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q15_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第15题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q15",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 15,
+    "sub_index": 1,
+    "sub_title": "第15题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "014e5367bab5c72b",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "0cf390dc4667186a"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q16",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第16题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q16_stem.png)\n![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q16_stem_p2.png)\n\n二次函数\n的图像如图所示．下列结论：①\n；②\n为任意实数，则\n；③若\n两点均在函数图像上，且\n，则\n；④\n；⑤\n．其中正确结论有______．\n三．解答题：共 52 分，第 17 题 4 分，18-23 题每题 5 分，第24-26 题每题6 分．解答应写出文字说\n明、演算步骤或证明过程．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q16_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q16_sol_p2.png)\n\n16．①②⑤\n【分析】本题考查了二次函数的图像和性质，根据二次函数的图像和对称轴可得\n，\n，\n，即可判定①；根据二次函数的性质可判定②和③；由函数图像可知，当\n时\n，即得\n，即可判定④；由\n时\n，得\n，由\n时\n，得\n，即得\n到\n，即可判定⑤，综上即可求解，熟练掌握知识点是解题的关键．\n【详解】解：∵抛物线开口向下，与\n轴相交于正半轴上，\n∴\n，\n，\n又∵抛物线的对称轴为直线\n，\n∴\n，\n∴\n，\n∴\n，故①正确；\n∵抛物线的对称轴为直线\n，开口向下，\n∴当\n时，函数取最大值为\n，\n∴\n为任意实数，有\n，\n即\n，故②正确；\n∵抛物线的对称轴为直线\n，开口向下，\n∴当\n时，\n的值随着\n的增大而增大，\n∵\n两点均在函数图像上，且\n，\n∴\n，故③错误；\n由函数图像可知，当\n时\n，\n即\n，\n∵\n，\n∴\n，\n∴\n，故④错误；\n∵抛物线的对称轴为直线\n，且\n时\n，\n∴\n时\n，\n∴\n，\n∴\n，\n又∵\n时\n，\n∴\n∴\n，\n∴\n，\n∴\n，故⑤正确；\n综上，正确结论有①②⑤，\n故答案为：①②⑤．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q16_stem.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q16_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q16_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q16_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第16题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q16",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 16,
+    "sub_index": 1,
+    "sub_title": "第16题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "bb6ce63b5fb01ff9",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "309c5b1949976fc8"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q18",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第18题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q18_stem.png)\n\n已知关于x 的一元二次方程\n(1)求证：该方程总有两个实数根；\n(2)若该方程的一个根为m，求m 的值．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q18_sol.png)\n\n18．(1)证明：\n∵\n，\n∴方程总有两个实数根；\n(2)2\n【分析】（1）利用一元二次方程根的判别式解答即可；\n（2）把\n代入方程，即可求解．\n【详解】（1）略\n（2）解：把\n代入方程得：\n解得：\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q18_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q18_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第18题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q18",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 18,
+    "sub_index": 1,
+    "sub_title": "第18题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "3ac7561203f5963c",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "25c0a46d90f04769"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q19",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第19题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q19_stem.png)\n\n在画二次函数\n（c 为常数）的图象时，列表如下．\nx \n… \n \n \n \n0 \n1 \n…\ny \n… \n0 \n \nm \n \n0 \n…\n(1)c 的值为_______，表中的\n=_______；\n(2)在如图所示的平面直角坐标系中，用描点法画出这个二次函数的大致图象，并根据图象写出当\n时，y 的取值范围．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q19_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q19_sol_p2.png)\n\n19．(1)\n；\n(2)\n；\n【分析】（1）把\n代入解析式求出c 的值，则可得到二次函数的解析式，再求出\n时的函数\n值即可得到m 的值；\n（2）先画出函数图象，再根据函数图象即可得到y 的取值范围．\n【详解】（1）解：把\n代入解析式得\n，\n解得\n，\n∴二次函数的解析式为\n，\n当\n时，\n，即\n；\n（2）解：函数图象见答案，\n由函数图象可知，当\n时，y 的取值范围\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q19_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q19_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q19_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第19题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q19",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 19,
+    "sub_index": 1,
+    "sub_title": "第19题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "f8aa93f7498eaf5d",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "081a9549de60ff9e"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q20",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第20题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q20_stem.png)\n![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q20_stem_p2.png)\n\n如图，\n的顶点坐标分别为\n，\n，\n，将\n绕点\n逆时针旋转\n得到\n，点\n，\n的对应点分别是\n，\n．\n(1)请在图中画出\n；\n(2)点\n，\n之间的距离是________．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q20_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q20_sol_p2.png)\n\n20．(1)如图，\n(2)\n【分析】（1）根据旋转的性质得出点\n的对应点\n，再顺次连接，可得\n；\n（2）根据两点间距离公式求解即可．\n【详解】（1）略\n（2）解：由旋转得\n，\n，\n∴\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q20_stem.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q20_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q20_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q20_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第20题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q20",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 20,
+    "sub_index": 1,
+    "sub_title": "第20题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "9f3fc502c54ea36e",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "631c7f30e5e480fa"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q21",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第21题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q21_stem.png)\n\n如图，一次函数\n的图象与反比例函数\n的图象交于\n，\n两点，且\n．\n(1)分别求出\n和\n的数值；\n(2)求点\n的坐标；\n(3)直接写出\n时，\n的取值范围．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q21_sol.png)\n\n21．(1)\n，\n(2)\n(3)\n或\n【分析】（1）直接将A 点坐标代入到两个函数解析式中，即可求解；\n（2）因为A，B 两点是两个函数交点，故联立两个函数解析式，解方程组即可求解；\n（3）当\n或\n时，两个函数值相同，故根据图象，当一次函数值大于或等于反比例函数值时，直接写\n出取值范围即可，注意要分\n和\n两类来看．\n【详解】（1）解：因为A 点是一次函数与反比例函数交点，分别代入到两个函数解析式中得，\n，\n，\n∴\n,\n；\n（2）解：由（1）得：一次函数表示式为\n，反比例函数表达式为\n，\n联立\n，\n整理得，\n，\n∴\n或\n，\n当\n时，\n，\n因为A，B 两点是一次函数与反比例函数交点，\n∴点B 的坐标为\n；\n（3）解：∵A，B 两点是一次函数与反比例函数交点，\n故根据图象，如图1，当\n或\n时，\n，即x 的取值范围为：\n或\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q21_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q21_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第21题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q21",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 21,
+    "sub_index": 1,
+    "sub_title": "第21题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "35d6a9c38bc72090",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "377b09f71717fe3d"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q22",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第22题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q22_stem.png)\n![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q22_stem_p2.png)\n\n某草莓采摘园计划通过互联网销售草莓，需设计一款底面积为\n的有盖子的长方体快递包装盒，\n所用的材料为长\n，宽\n的长方形硬纸板．制作方法如下：在每一张纸板的四个角上分别剪去两\n个相同的正方形和两个相同的长方形（如方案图所示）．然后折叠成一个有盖纸盒（盒盖与盒底大小形状\n相同）\n为了优化设计，草莓采摘园的老板借助\n提出了一种改进方案（称为方案\n），方案\n也需要在四个角上分\n别剪去两个相同的正方形和两个相同的长方形．\n对方案\n的优点给出了如下评价：\n1．节省材料，成本更\n低：两种方案体积相\n同，底面积相同，但\n方案\n表面积更小，\n用料更省，长期生产\n可降低包装成本．\n2．结构更稳固：方案\n底面更接近正方\n形，重心更稳，抗压\n性更好，运输时不易\n变形、挤压，能更好\n保护物品．\n接下来请你帮助老板解决以下问题：\n(1)设方案中剪去的正方形的边长为\n，求\n的值及包装盒的表面积；\n(2)在备用图中画出方案\n．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q22_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q22_sol_p2.png)\n\n22．(1)\n；表面积为\n(2)如图，\n【分析】（1）根据方案1 的裁剪方式，求出盒底的长和宽，根据盒底的面积列方程，求解方程即可；\n（2）转变思路，根据“在纸板宽的一侧裁剪两个正方形”的思路构图即可作答\n【详解】（1）解：根据方案1 的裁剪方式，盒底的长为\n，盒底的宽为\n，\n根据题意得：\n整理方程得：\n，\n解得\n，\n（不合题意，舍去）\n∴\n；\n∴纸盒的长为\n，宽为\n高为\n，\n∴纸盒的表面积\n（2）解：图略，\n理由：设小正方形的边长为\n，则包装盒的长度为：\n，包装盒的宽度为\n，高度：\n，\n使用的纸板面积为：\n；\n综合比较：方案2 使用的纸板面积更少，即减少纸张浪费；相比于方案1 的纸盒，方案2 的纸盒在高度相\n等的同时，底部的长宽比例更接近，图形更接近于正方形；相比于方案1 的“长条形”纸盒，方案2 的纸盒\n则更加方正．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q22_stem.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q22_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q22_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q22_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第22题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q22",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 22,
+    "sub_index": 1,
+    "sub_title": "第22题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "ea04701957327850",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "08c0c96c7d2392a8"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q23",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第23题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q23_stem.png)\n\n在投掷铅球时，球以一定的速度斜向上抛出，不计空气阻力，在空中划过的运动路线可以看作是抛物\n线的一部分．如图，建立平面直角坐标系，铅球从出手到落地的过程中，它的竖直高度\n（单位：\n）与\n水平距离\n（单位：\n）近似满足二次函数关系，记出手点与落地点的水平距离为投掷距离．小亮投掷铅\n球时，记录部分数据如下表．\n1 \n2 \n4 \n6 \n7 \n…\n3 \n \n \n…\n(1)写出抛物线的顶点坐标；\n(2)求\n与\n的函数表达式；\n(3)当铅球的投掷距离超过\n时，得分为满分．请通过计算说明小亮在此次投掷中是否得满分．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q23_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q23_sol_p2.png)\n\n23．(1)\n(2)\n(3)小亮在此次投掷中没有得满分\n【分析】（1）根据二次函数的对称性结合表格判断即可；\n（2）依据题意，通过待定系数法计算可以得解；\n（3）依据题意，将\n代入\n，求出\n的值与满分标准比较，进而判断得出答案．\n【详解】（1）解：观察表格数据：当\n和\n时，\n值都为\n，\n根据二次函数的对称性，抛物线的对称轴为这两个点横坐标的中点：\n，\n再结合表格中\n时对应的\n，因此抛物线的顶点坐标为\n；\n（2）解：由题意得，抛物线顶点为\n，\n可设抛物线的解析式为\n，\n根据表格中的数据，将\n代入\n，得\n，\n解得\n，\n，\n即\n与\n的函数表达式为\n；\n（3）解：由（1）可得\n与\n的函数表达式为\n，\n将\n代入\n，\n，\n则\n，\n解得\n（不合题意，舍去），\n当铅球的投掷距离超过\n时，得分为满分，而\n，\n小亮在此次投掷中没有得满分．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q23_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q23_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q23_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第23题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q23",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 23,
+    "sub_index": 1,
+    "sub_title": "第23题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "08bae3b1df19b429",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "e2b708b1c12908fd"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q24",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第24题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q24_stem.png)\n![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q24_stem_p2.png)\n\n已知二次函数\n．\n(1)此二次函数图象的对称轴为直线____________；\n(2)设此二次函数在\n的范围内的最大值为\n，最小值为\n，且\n，求实数\n的取值范围．\n(3)若关于\n的方程\n，在\n范围内有实数根，直接写出实数\n的取值范围．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q24_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q24_sol_p2.png)\n\n24．(1)\n(2)\n或\n(3)\n【分析】（1）直接利用好对称轴公式进行计算即可；\n（2）分两种情况进行讨论求解即可；\n（3）利用因式分解法求出方程的两个根，根据题意，列出不等式进行求解即可.\n【详解】（1）解：二次函数的对称轴为直线\n；\n（2）解：∵二次函数\n，\n∴当\n时，\n；当\n时，\n，\n①当\n时，抛物线的开口向上，在\n的范围内\n随着\n的增大而增大，\n则\n，\n∴\n，\n∴\n；\n②当\n时，抛物线的开口向下，在\n的范围内\n随着\n的增大而减小，\n则\n，\n∴\n，\n∴\n∴\n；\n综上：\n或\n；\n（3）解：∵\n，\n∴\n，\n∴\n，\n∴\n，\n，\n∵关于\n的方程\n，在\n范围内有实数根，\n∴\n，\n解得\n.",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q24_stem.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q24_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q24_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q24_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第24题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q24",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 24,
+    "sub_index": 1,
+    "sub_title": "第24题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "dbd8d3af33fa203d",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "0bc63222fbc3f98d"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q25",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第25题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q25_stem.png)\n\n在\n中，\n，\n ，P 是平面内的一点（不与点A 重合），连接\n ，以A 为中\n心顺时针旋转线段\n ，得到线段\n ．\n(1)如图1，点P 在边\n上，连接\n ，若\n，补全图形并直接写出此时线段\n 的旋转角\n度（小于\n）（用含\n 的式子表示）；\n(2)如图2，点P 在\n外，将线段\n 作（1）中同样的旋转，得到线段\n ，将射线\n 绕点B 逆时\n针旋转后交\n 的延长线于点N，且\n ，判断线段\n 与\n 的数量关系，并证\n明．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q25_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q25_sol_p2.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q25_sol_p3.png)\n\n25．(1)\n；\n(2)解：\n，证明如下：\n如图所示，延长\n到点G，使得\n，连接\n，\n∵\n，\n∴\n，\n又∵\n，\n∴\n，\n∴\n，\n∴\n；\n由（1）和旋转的性质可得\n，\n∴\n，\n∴\n，\n∴\n，\n∴\n，\n∴\n；\n∵\n，\n∴\n，\n∴\n；\n如图所示，延长\n到点H，使得\n ，连接\n ，\n∴\n ，\n又∵\n，\n∴\n，\n∴\n，\n∴\n ，\n∴\n，\n∵\n，\n∴\n，\n∴\n，\n又∵\n，\n，\n∴\n，\n∴\n．\n【分析】（1）根据题意补全图形，由平行线的性质得到\n 的度数，由旋转的性质得到\n ，则\n可得到\n 的度数，再求出\n 的度数即可得到答案；\n（2）延长\n到点G，使得\n ，连接\n ，证明\n，得到\n，则\n ；由（1）和旋转的性质可得\n，证明\n，得到\n ；求出\n，则\n；延长\n到点H，使得\n ，连接\n ，证明\n，得到\n ，则可证明\n ，再证明\n，即可得到\n ．\n【详解】（1）解：补全图形见答案；\n∵\n，\n∴\n ，\n由旋转的性质可得\n ，\n∴\n ，\n∴\n，\n∴线段\n 的旋转角度为\n ；\n（2）略",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q25_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q25_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q25_sol_p2.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q25_sol_p3.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第25题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q25",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 25,
+    "sub_index": 1,
+    "sub_title": "第25题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "1d7cc8ab4314e64c",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "2ccf25d8351c40a6"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q26",
+   "status": "usable",
+   "issues": [],
+   "title": "2026北京陈经纶中学初三（上）期中数学 第26题",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_stem.png)\n![原题高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_stem_p2.png)\n\n在平面直角坐标系\n中，已知正方形\n，其中\n，\n，\n，\n，\n，\n为该正方形外两点，\n．给出如下定义：记线段\n的中点为\n，平移线段\n得到线段\n，使点\n，\n分别落在正方形\n的相邻两边上，或线段\n与正方形的边重合\n（\n，\n，\n分别为点\n，\n，\n的对应点），线段\n长度的最小值称为线段\n到正方形\n的\n“平移距离”．\n(1)如上图，平移线段\n，得到正方形\n内两条长度为的线段\n，\n，则这两条线段的位置\n关系是________；若\n，\n分别为\n，\n的中点，在点\n，\n中，连接点\n与点________的线段的\n长度等于线段\n到正方形\n的“平移距离”；\n(2)如图，已知点\n，若\n，\n都在直线\n上，记线段\n到正方形\n的“平移距离”为\n，画出\n最小时，\n的位置，并直接写出\n的最小值；\n(3)若线段\n的中点\n的坐标为\n，记线段\n到正方形\n的“平移距离”为\n，直接写出\n的最\n小值．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": null,
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_sol.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_sol_p2.png)\n![详解高清切片](figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_sol_p3.png)\n\n26．(1)\n，\n(2)\n(3)\n【分析】（1）根据线段\n到正方形\n的“平移距离”的定义解决问题即可．\n（2）如图2，当M，N 分别在\n，\n上时，\n存在最小值，最小值等于点\n到\n的距离．\n（3）当\n与\n重合时，\n的中点为K，此时线段\n到正方形\n的“平移距离”为\n的值最小．\n【详解】（1）解：由题图可得，\n，\n，\n∴\n，\n而\n，\n∴连接点P 与点\n的线段的长度是等于线段\n到正方形\n的“平移距离”；\n（2）解：如图2，当M，N 分别在\n，\n上时，\n存在最小值，最小值等于点B 到\n的距离．\n∵\n，\n，\n，\n，\n∴\n，\n∵\n，\n∴四边形\n是正方形，\n，\n∵\n，\n∴\n，\n∴\n，\n∴\n，\n∵\n，\n∴\n，\n∵\n，\n∴\n，\n在\n中，在\n上取一点T，使得\n，则\n，\n∵\n，\n∴\n，\n∴\n，\n设\n，则\n，\n∵\n，\n∴\n，\n∴\n，\n∴点B 到直线\n的距离\n，\n∴\n的最小值为\n．\n（3）解：如图3，\n当\n与\n重合时，\n的中点为K，此时线段\n到正方形\n的“平移距离”为\n的值最小，\n∵ \n，\n，\n∴\n，\n∴\n所以，最小值\n的值为\n．",
+   "figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_stem.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_sol.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_sol_p2.png",
+    "figures/beijing_9a_final/midterm_twopart/2e4b44e2_q26_sol_p3.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "standard",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_midterm_twopart_pdf",
+    "source_file": "2026北京陈经纶中学初三（上）期中数学.pdf",
+    "source_name": "2026北京陈经纶中学初三（上）期中数学第26题",
+    "source_type": "beijing_midterm_pdf",
+    "mother_source": "2026北京陈经纶中学初三（上）期中数学",
+    "topic_number": "q26",
+    "topic_name": "2026北京陈经纶中学初三（上）期中数学",
+    "chapter": "九年级上/期中真题",
+    "page": null,
+    "mother_index": 26,
+    "sub_index": 1,
+    "sub_title": "第26题",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "27d21b637d30d9fb",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1i_beijing_9a_midterm_twopart.json",
+    "requires_content_sha16": "d46c591a67039721"
+   },
+   "decisions": [],
+   "patches": []
+  }
+ ]
+}

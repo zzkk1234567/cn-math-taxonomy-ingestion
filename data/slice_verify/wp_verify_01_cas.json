@@ -2,7 +2,7 @@
  "wp": "WP8b",
  "title": "SymPy CAS 纯题干独立符号求解验算补丁（严禁偷看解答）",
  "generated_by": "scripts/wp8b_cas_verify_slices.py",
- "generated_at": "2026-12-07T07:24:45",
+ "generated_at": "2026-12-07T20:26:09",
  "summary": {
   "cas_verified_count": 27,
   "by_solver_family": {
@@ -25,7 +25,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): ax^{2}+2x+1＝0 => a = 1 -> 唯一匹配选项 C"
     }
    }
@@ -37,7 +37,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): x^{2}﹣4x+c＝0 => c = 4 -> 唯一匹配选项 C"
     }
    }
@@ -49,7 +49,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): x^{2}+2x+k＝0 => k = 1"
     }
    }
@@ -61,7 +61,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_range(Interval(-oo, 1)): x^{2}+2x+m＝0 -> B"
     }
    }
@@ -73,7 +73,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): x^{2}+4x﹣m＝0 => m = -4 -> 唯一匹配选项 A"
     }
    }
@@ -85,7 +85,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): x^{2}﹣4x+2m＝0 => m = 2 -> 唯一匹配选项 C"
     }
    }
@@ -97,7 +97,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_range(Interval.open(-oo, 1)): x^{2}+2x+m＝0 -> A"
     }
    }
@@ -109,7 +109,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_nature(Δ=1): 2x^{2}﹣3x+1＝0 -> B"
     }
    }
@@ -121,7 +121,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_discriminant(Δ=0,A≠0): （a+1）x^{2}+（a+1）x+1＝0 => a = 3"
     }
    }
@@ -133,7 +133,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_nature(Δ=28): 3x^{2}﹣4x﹣1＝0 -> B"
     }
    }
@@ -145,7 +145,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | quadratic_range(Interval(-oo, 1)): x^{2}+2x+m＝0 -> B"
     }
    }
@@ -157,7 +157,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | polygon_each_interior(n=6, each=120°) -> C"
     }
    }
@@ -169,7 +169,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | polygon_exterior_sum(360°) -> C"
     }
    }
@@ -181,7 +181,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | polygon_exterior_sum(360°) -> B"
     }
    }
@@ -193,7 +193,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | polygon_interior_sum(n=6, sum=720°) -> C"
     }
    }
@@ -205,7 +205,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(239000000) -> B"
     }
    }
@@ -217,7 +217,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(262883000000) -> B"
     }
    }
@@ -229,7 +229,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(169200000000) -> C"
     }
    }
@@ -241,7 +241,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(36000) -> C"
     }
    }
@@ -253,7 +253,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | scientific_notation(439000) -> C"
     }
    }
@@ -265,7 +265,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): x^{2}﹣x＝3 => （x+1）（x﹣1）+x（x﹣2） = 5"
     }
    }
@@ -277,7 +277,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): a+5＝2b => a^{2}﹣4ab+4b^{2}﹣5 = 20 -> 唯一匹配选项 C"
     }
    }
@@ -289,7 +289,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): x﹣3＝2021 => （x﹣3）^{2}﹣2021（x﹣3）+1 = 1"
     }
    }
@@ -301,7 +301,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(solve): a^{2}＝b+2 => a^{2}﹣b^{2}﹣2b+2 = 3 -> 唯一匹配选项 D"
     }
    }
@@ -313,7 +313,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): a^{2}﹣2a＝1 => 3a^{2}﹣6a﹣4 = -1 -> 唯一匹配选项 A"
     }
    }
@@ -325,7 +325,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): 2x^{2}﹣3y﹣5＝0 => 6y﹣4x^{2}﹣6 = -16 -> 唯一匹配选项 D"
     }
    }
@@ -337,7 +337,7 @@
     "verify": {
      "method": "cas_verified",
      "result": "agree",
-     "at": "2026-12-07T07:24:45",
+     "at": "2026-12-07T20:26:09",
      "note": "SymPy CAS 纯题干独立求解一致 | conditional_eval(groebner): x^{2}﹣3x﹣12＝0 => ﹣3x^{2}+9x+5 = -31 -> 唯一匹配选项 B"
     }
    }

@@ -1,6 +1,6 @@
 # WP8b：SymPy CAS 纯题干独立求解验算报告
 
-- 生成时间：2026-12-07T07:24:45
+- 生成时间：2026-12-07T20:26:09
 - 独立求解一致（晋升 `cas_verified`）：**27** 道
 - 求解器分布：{'quadratic_discriminant': 6, 'quadratic_range': 3, 'quadratic_nature': 2, 'polygon_each_interior': 1, 'polygon_exterior_sum': 2, 'polygon_interior_sum': 1, 'scientific_notation': 5, 'conditional_eval': 7}
 - 独立求解与库内答案矛盾（未放行，已写入 `wp8b_cas_mismatches.json`）：**0** 道
