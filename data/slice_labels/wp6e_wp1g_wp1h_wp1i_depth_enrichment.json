@@ -1,0 +1,1006 @@
+{
+ "wp": "WP6e",
+ "title": "WP1g/WP1h/WP1i 全量空技能清零与高频几何压轴规范模型补标（零PII声明式精修）",
+ "generated_by": "curated_visual_and_structural_review",
+ "summary": {
+  "total_entries": 81,
+  "skills_filled": 29,
+  "models_filled": 58
+ },
+ "labels": [
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q05",
+   "set": {
+    "skills": [
+     "cnm_266",
+     "cnm_253"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "三星堆青铜太阳轮五等分圆求角度（正多边形与圆 + 圆周角定理）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q14",
+   "set": {
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "圆内接四边形对角互补直接应用"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q24",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "以直径构造直角配合三线合一/中点证切线"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q27",
+   "set": {
+    "skills": [
+     "cnm_137",
+     "cnm_187",
+     "cnm_328",
+     "cnm_363"
+    ],
+    "skill_source": "curated",
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：等腰直角△ABC中垂足D构定角定弦隐圆，结合中点求最值"
+   },
+   "requires_skills_before": [],
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "西城期末Q28双旋转变换轨迹圆新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q16",
+   "set": {
+    "skills": [
+     "cnm_254",
+     "cnm_137",
+     "cnm_328"
+    ],
+    "skill_source": "curated",
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "以动线段为直径作圆构造等腰直角三角形求最值"
+   },
+   "requires_skills_before": [],
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q17",
+   "set": {
+    "skills": [
+     "cnm_221",
+     "cnm_225"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：配方法/公式法解一元二次方程x^2+6x+6=0"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q18",
+   "set": {
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "尺规作图构造圆内接四边形对角互补"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q25",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "三帆期末Q25外接圆配边中点构造中位线与切线"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q27",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "三帆期末Q27等边三角形旋转手拉手压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "三帆期末Q28圆上旋转关联轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_492ce102_q27",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "丰台期末Q27正方形内双90°旋转构造手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_492ce102_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "丰台期末Q28圆弦伴随点菱形与隐圆轨迹新定义"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q24",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "半圆切线与平行线叠加中点构造全等与相似"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q27",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "朝阳期末Q27双旋转线段构造手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "朝阳期末Q28理想距离与单位圆轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q12",
+   "set": {
+    "skills": [
+     "cnm_253",
+     "cnm_114"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：圆内相交弦由外角与圆周角求圆心角∠BOC"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q16",
+   "set": {
+    "skills": [
+     "cnm_234",
+     "cnm_207"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "函数图象恒有公共点的含参不等式取值范围（二次函数与方程/不等式）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q22",
+   "set": {
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "探究对角互补四边形四点共圆逆命题"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q24",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "圆内接四边形垂足与中点/角平分线综合"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q27",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "双旋转线段配中点M构造倍长中线/中位线模型"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "朝阳期末Q28等直点新定义轨迹（定角定弦隐圆）"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q04",
+   "set": {
+    "skills": [
+     "cnm_255"
+    ],
+    "skill_source": "curated",
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "圆内接四边形对角互补求角度"
+   },
+   "requires_skills_before": [],
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "丰台期末Q28旋转关联点圆轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q08",
+   "set": {
+    "skills": [
+     "cnm_364",
+     "cnm_328",
+     "cnm_140"
+    ],
+    "skill_source": "curated",
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：定弦AB=2对∠ACB=90°构直径隐圆求BH最大值"
+   },
+   "requires_skills_before": [],
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q12",
+   "set": {
+    "skills": [
+     "cnm_256"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "笔记本电脑开合旋转形成圆弧求弧长（弧长公式）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q27",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "西城期末Q27等边三角形逆时针旋转构造手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "西城期末Q28圆与直线特征值轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_7a0e7354_q24",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "西城期末Q24直径配弦中点垂径与切线综合"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_7a0e7354_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "西城期末Q28定长中点弦关联点圆轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_8004f981_q27",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "北师大实验期末Q27共顶点等腰旋转手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_8004f981_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "北师大实验期末Q28单位圆关联点轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_a51b2a96_q03",
+   "set": {
+    "skills": [
+     "cnm_255"
+    ],
+    "skill_source": "curated",
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "圆内接四边形对角互补求角度"
+   },
+   "requires_skills_before": [],
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_a51b2a96_q16",
+   "set": {
+    "skills": [
+     "cnm_098",
+     "cnm_030"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "农作物新品种标号分组极差统筹推理"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_a51b2a96_q27",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "海淀期末Q27双中点配旋转构造中位线与全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_a51b2a96_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "海淀期末Q28多边双公共点隐圆轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_aa7889c6_q16",
+   "set": {
+    "skills": [
+     "cnm_098",
+     "cnm_030"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "科学节活动时段排程与统筹推理（不等式与逻辑应用）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_aa7889c6_q18",
+   "set": {
+    "skills": [
+     "cnm_037",
+     "cnm_029"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：已知m^2-2m-1=0整式化简整体代入求值"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_aa7889c6_q27",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "旋转几何压轴中点与倍长中线构造全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_aa7889c6_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "海淀期末Q28弦上旋转重合点圆轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_abe90d17_q13",
+   "set": {
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "圆内接四边形对角互补与圆周角综合求弦长"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_abe90d17_q25",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "外接圆切线综合叠加上边中点构造中位线/斜边中线"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_abe90d17_q27",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "东城期末Q27旋转与中线综合手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_abe90d17_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "东城期末Q28中点生成点圆轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b799e8ca_q25",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "等腰三角形+以腰为直径+边中点斜边中线证切线"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b799e8ca_q27",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "东城期末Q27等边三角形顺时针旋转构造手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b799e8ca_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "东城期末Q28弦中点对称关联点圆轨迹新定义"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "海淀期末Q28正方形与圆轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_c529a4fb_q09",
+   "set": {
+    "skills": [
+     "cnm_268"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "由比例性质代入求分式比值（成比例线段）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_c529a4fb_q24",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "石景山期末Q24直径延长等长构造中位线证切线"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_c529a4fb_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "石景山期末Q28定角弦生成点隐圆轨迹新定义压轴"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_ce025537_q16",
+   "set": {
+    "skills": [
+     "cnm_098",
+     "cnm_030"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "A/B生产线连续加工零件数量最值统筹推理"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_ce025537_q24",
+   "set": {
+    "model_id": "model_midpoint_four",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "直径切线配中点E用直角三角形斜边中线证切线"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_ce025537_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "文汇期末Q28等腰直角旋转关联点圆轨迹新定义"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q02",
+   "set": {
+    "skills": [
+     "cnm_276",
+     "cnm_174"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：Rt△ACB中AC=3BC求sinA（锐角三角函数定义 + 勾股定理）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q06",
+   "set": {
+    "skills": [
+     "cnm_274",
+     "cnm_272"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：《周髀算经》偃矩望高测树高（相似三角形的实际应用）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q08",
+   "set": {
+    "skills": [
+     "cnm_271",
+     "cnm_116"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：CD⊥AB添加相似/互余条件判定Rt△ABC"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q14",
+   "set": {
+    "skills": [
+     "cnm_253",
+     "cnm_255"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "圆上弦所对圆周角分优弧与劣弧两类讨论（圆周角定理 + 圆内接四边形）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q18",
+   "set": {
+    "skills": [
+     "cnm_271",
+     "cnm_272"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：角平分线与双直角证△ACD∽△ABC并求AC长"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q27",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "石景山期末Q27等边/等腰旋转构造手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "石景山期末Q28单位圆弦中垂线对称点轨迹新定义"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q03",
+   "set": {
+    "skills": [
+     "cnm_253"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "圆上三点由圆周角求圆心角/圆周角（圆周角定理）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q07",
+   "set": {
+    "skills": [
+     "cnm_187",
+     "cnm_254",
+     "cnm_255"
+    ],
+    "skill_source": "curated",
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：O为AB中点且∠ACB=∠ADB=90°，四点共圆与直角三角形斜边中线"
+   },
+   "requires_skills_before": [],
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_f4fb3117_q01",
+   "set": {
+    "skills": [
+     "cnm_268"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "比例式与等积式互化（成比例线段）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_f4fb3117_q05",
+   "set": {
+    "model_id": "model_opposite_supplementary",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "直径配圆内接四边形对角互补导角"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_f4fb3117_q28",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "石景山期末Q28圆弦定角生成点隐圆轨迹新定义"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s017",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "1v1第3讲第17题：正方形内旋转构造手拉手全等与扇形阴影"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_6092f238_s003",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "几何压轴第3题：等腰直角三角形旋转构造手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_6092f238_s005",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "几何压轴第5题：正方形延长线90°旋转构造手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_62cc7d68_s027",
+   "set": {
+    "model_id": "model_hand_in_hand",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "1v1第1讲第27题：连续旋转构造共顶点手拉手全等"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s001",
+   "set": {
+    "skills": [
+     "cnm_262",
+     "cnm_116"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "地球赤道回归线与切线太阳高度角（切线的性质 + 锐角互余）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s007",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "12讲圆与辅助圆第7题：动点定长配中点构造隐圆求最大值"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s008",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "12讲圆与辅助圆第8题：旋转垂足构造定角定弦隐圆求最小值"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s009",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "12讲圆与辅助圆第9题：圆上动点作垂线构造辅助圆求最值"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s010",
+   "set": {
+    "model_id": "model_hidden_apollonius_circle",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "12讲圆与辅助圆第10题：等边三角形双垂足四点共圆求最小值"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s003",
+   "set": {
+    "skills": [
+     "cnm_219"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "由系数关系直接判定一元二次方程的根"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s013",
+   "set": {
+    "skills": [
+     "cnm_219",
+     "cnm_225"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "单循环握手问题列一元二次方程"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s014",
+   "set": {
+    "skills": [
+     "cnm_219",
+     "cnm_225"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "双循环互赠标本问题列一元二次方程"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s043",
+   "set": {
+    "skills": [
+     "cnm_236",
+     "cnm_225"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：竖直上抛高度公式h=vt-1/2gt^2解一元二次方程实际问题"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s085",
+   "set": {
+    "model_id": "model_arrow_heart",
+    "label_source": "curated"
+   },
+   "evidence": {
+    "reason": "M85手册第85题：圆直径对称转化求动点折线和最小值"
+   },
+   "requires_model_before": null
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s097",
+   "set": {
+    "skills": [
+     "cnm_241",
+     "cnm_240"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "一次函数与反比例函数双曲线交点及平行线截距综合"
+   },
+   "requires_skills_before": []
+  }
+ ]
+}

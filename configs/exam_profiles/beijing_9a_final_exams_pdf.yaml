@@ -19,6 +19,8 @@ pdf_options:
   margin_x: 20.0
   full_multipage_solution: true
   allow_reset_qnums: false
+  stop_section_headers: true
+  allow_visual_short_solution: true
 
 dedup:
   enabled: true

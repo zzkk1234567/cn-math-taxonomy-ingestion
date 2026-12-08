@@ -489,9 +489,22 @@ def main(argv=None):
                        "set": {"skills": new, "skill_source": src},
                        "evidence": {"scores": sc, "model_kp": mks}})
 
-    # 统计/报表口径：最终活跃池。本文件之后还有退役、去重决策；退役判定不依赖技能标签与提示补丁，
-    # 排除本文件与 wp9 提示补丁取最终状态，避免重跑 slice_additions 时与旧提示哈希形成重建死锁
-    final_items, _ = mig.build_state(exclude=(OUT_REL, "data/slice_hints/wp9_targeted_hints.json"))
+    # 统计/报表口径：最终活跃池。本文件之后还有退役、去重决策；退役判定不依赖技能标签、提示与盲解补丁，
+    # 排除本文件及之后的所有下游标签/提示/盲解补丁取最终状态，避免重跑时触发下游前置校验死锁
+    excl_final = [OUT_REL, "data/slice_hints/wp9_targeted_hints.json"]
+    if os.path.isdir(mig.LABELS_DIR):
+        excl_final.extend(
+            "data/slice_labels/" + n
+            for n in os.listdir(mig.LABELS_DIR)
+            if n.endswith(".json") and n >= os.path.basename(OUT_REL)
+        )
+    if os.path.isdir(mig.VERIFY_DIR):
+        excl_final.extend(
+            "data/slice_verify/" + n
+            for n in os.listdir(mig.VERIFY_DIR)
+            if n.endswith(".json")
+        )
+    final_items, _ = mig.build_state(exclude=tuple(excl_final))
     final_active = {x["id"] for x in final_items if x["status"] in ("usable", "verified")}
     gold = [x for x in active if x["id"] in final_active and x["provenance"]["extractor"] in KEEP_EXTRACTORS and x["labels"]["skills"]]
 

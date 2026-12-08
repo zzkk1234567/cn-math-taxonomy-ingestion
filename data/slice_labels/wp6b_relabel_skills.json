@@ -10,20 +10,20 @@
   "solution_weight": 0.5
  },
  "summary": {
-  "labels": 3643,
-  "active": 2837,
-  "changed_active": 2783,
+  "labels": 3713,
+  "active": 2907,
+  "changed_active": 2838,
   "skill_source_active": {
-   "lexicon_rule": 2723,
-   "unlabeled": 91,
+   "lexicon_rule": 2778,
+   "unlabeled": 106,
    "kept_lookup": 23
   },
   "skills_per_item_active": {
-   "1": 1063,
-   "2": 971,
-   "3": 439,
-   "0": 91,
-   "4": 273
+   "1": 1092,
+   "2": 992,
+   "3": 443,
+   "0": 106,
+   "4": 274
   },
   "curated_recall": 0.365,
   "curated_items": 22
@@ -60760,6 +60760,24 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q02",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_131",
+     "cnm_248"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_131": 10.3,
+     "cnm_248": 10.3
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q03",
    "requires_skills_before": [],
    "set": {
@@ -60788,6 +60806,18 @@
     "scores": {
      "cnm_232": 4.23
     },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q05",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
     "model_kp": []
    }
   },
@@ -60859,6 +60889,22 @@
     "scores": {
      "cnm_249": 31.25,
      "cnm_006": 19.76
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q10",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_219"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_219": 7.03
     },
     "model_kp": []
    }
@@ -61120,6 +61166,22 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q28",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_244"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_244": 10.87
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q01",
    "requires_skills_before": [],
    "set": {
@@ -61149,6 +61211,24 @@
    "evidence": {
     "scores": {
      "cnm_232": 4.23
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q03",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_231",
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_231": 8.9,
+     "cnm_232": 6.76
     },
     "model_kp": []
    }
@@ -61351,6 +61431,18 @@
   },
   {
    "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q16",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q17",
    "requires_skills_before": [],
    "set": {
     "skills": [],
@@ -62108,6 +62200,22 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q12",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_232": 3.38
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q13",
    "requires_skills_before": [],
    "set": {
@@ -62368,6 +62476,112 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q01",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_249"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_249": 12.5
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q03",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_131",
+     "cnm_248",
+     "cnm_266",
+     "cnm_139"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_131": 10.3,
+     "cnm_248": 10.3,
+     "cnm_266": 10.12,
+     "cnm_139": 6.36
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q04",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_250"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_250": 3.77
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q05",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_285"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_285": 8.96
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q06",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_231",
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_231": 8.9,
+     "cnm_232": 6.76
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q07",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_244",
+     "cnm_191"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_244": 10.87,
+     "cnm_191": 5.95
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q08",
    "requires_skills_before": [],
    "set": {
@@ -62404,6 +62618,22 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q10",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_260"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_260": 8.9
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q11",
    "requires_skills_before": [],
    "set": {
@@ -62418,6 +62648,18 @@
      "cnm_231": 8.9,
      "cnm_232": 8.45
     },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q12",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
     "model_kp": []
    }
   },
@@ -62438,6 +62680,18 @@
      "cnm_297": 12.0,
      "cnm_285": 8.96
     },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q16",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
     "model_kp": []
    }
   },
@@ -63062,6 +63316,58 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q01",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_232": 3.38
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q02",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_131",
+     "cnm_248"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_131": 10.3,
+     "cnm_248": 10.3
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q03",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_009",
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_009": 8.87,
+     "cnm_232": 3.38
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q04",
    "requires_skills_before": [],
    "set": {
@@ -63075,6 +63381,180 @@
     "scores": {
      "cnm_231": 10.68,
      "cnm_232": 8.45
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q05",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_266"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_266": 20.24
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q06",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_227"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_227": 13.62
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q07",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_297",
+     "cnm_288"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_297": 23.99,
+     "cnm_288": 14.19
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q08",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q10",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_250"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_250": 7.53
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q11",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_235",
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_235": 18.0,
+     "cnm_232": 6.76
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q12",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q13",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_223"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_223": 6.73
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q14",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_250"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_250": 7.53
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q15",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_244"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_244": 5.44
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q16",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_234",
+     "cnm_219"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_234": 14.08,
+     "cnm_219": 7.03
     },
     "model_kp": []
    }
@@ -65010,24 +65490,6 @@
    }
   },
   {
-   "id": "sliced_wp1g_beijing_9a_final_exams_aa7889c6_q02",
-   "requires_skills_before": [],
-   "set": {
-    "skills": [
-     "cnm_231",
-     "cnm_232"
-    ],
-    "skill_source": "lexicon_rule"
-   },
-   "evidence": {
-    "scores": {
-     "cnm_231": 10.68,
-     "cnm_232": 8.45
-    },
-    "model_kp": []
-   }
-  },
-  {
    "id": "sliced_wp1g_beijing_9a_final_exams_aa7889c6_q03",
    "requires_skills_before": [],
    "set": {
@@ -65215,6 +65677,18 @@
   },
   {
    "id": "sliced_wp1g_beijing_9a_final_exams_aa7889c6_q16",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_aa7889c6_q18",
    "requires_skills_before": [],
    "set": {
     "skills": [],
@@ -65920,24 +66394,6 @@
    }
   },
   {
-   "id": "sliced_wp1g_beijing_9a_final_exams_b799e8ca_q02",
-   "requires_skills_before": [],
-   "set": {
-    "skills": [
-     "cnm_231",
-     "cnm_232"
-    ],
-    "skill_source": "lexicon_rule"
-   },
-   "evidence": {
-    "scores": {
-     "cnm_231": 10.68,
-     "cnm_232": 8.45
-    },
-    "model_kp": []
-   }
-  },
-  {
    "id": "sliced_wp1g_beijing_9a_final_exams_b799e8ca_q03",
    "requires_skills_before": [],
    "set": {
@@ -66039,24 +66495,6 @@
     "scores": {
      "cnm_234": 14.08,
      "cnm_232": 8.45
-    },
-    "model_kp": []
-   }
-  },
-  {
-   "id": "sliced_wp1g_beijing_9a_final_exams_b799e8ca_q09",
-   "requires_skills_before": [],
-   "set": {
-    "skills": [
-     "cnm_249",
-     "cnm_248"
-    ],
-    "skill_source": "lexicon_rule"
-   },
-   "evidence": {
-    "scores": {
-     "cnm_249": 31.25,
-     "cnm_248": 12.88
     },
     "model_kp": []
    }
@@ -66380,22 +66818,6 @@
    }
   },
   {
-   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q01",
-   "requires_skills_before": [],
-   "set": {
-    "skills": [
-     "cnm_232"
-    ],
-    "skill_source": "lexicon_rule"
-   },
-   "evidence": {
-    "scores": {
-     "cnm_232": 5.07
-    },
-    "model_kp": []
-   }
-  },
-  {
    "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q02",
    "requires_skills_before": [],
    "set": {
@@ -66514,6 +66936,132 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q09",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_231",
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_231": 8.9,
+     "cnm_232": 6.76
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q10",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_244",
+     "cnm_191",
+     "cnm_186"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_244": 6.8,
+     "cnm_191": 5.95,
+     "cnm_186": 5.28
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q11",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_029",
+     "cnm_219"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_029": 7.55,
+     "cnm_219": 7.03
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q12",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_235",
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_235": 18.0,
+     "cnm_232": 6.76
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q13",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_050"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_050": 9.46
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q14",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_250"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_250": 3.77
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q15",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_191",
+     "cnm_186",
+     "cnm_029"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_191": 11.9,
+     "cnm_186": 10.57,
+     "cnm_029": 7.55
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q16",
    "requires_skills_before": [],
    "set": {
@@ -66527,6 +67075,22 @@
     "scores": {
      "cnm_221": 21.69,
      "cnm_285": 8.96
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_b98aaf99_q18",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_029"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_029": 7.55
     },
     "model_kp": []
    }
@@ -67578,6 +68142,52 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q02",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q03",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_250"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_250": 3.77
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q04",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_231",
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_231": 8.9,
+     "cnm_232": 6.76
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q05",
    "requires_skills_before": [],
    "set": {
@@ -67594,6 +68204,46 @@
      "cnm_234": 8.45,
      "cnm_029": 7.55
     },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q06",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q07",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_232": 3.38
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q08",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
     "model_kp": []
    }
   },
@@ -67616,6 +68266,128 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q10",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_238",
+     "cnm_237"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_238": 9.56,
+     "cnm_237": 6.87
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q11",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_266"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_266": 10.12
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q12",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_260"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_260": 7.12
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q13",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_279"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_279": 19.75
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q14",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q15",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_191"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_191": 5.95
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q16",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_232": 6.76
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q18",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q19",
    "requires_skills_before": [],
    "set": {
@@ -67631,6 +68403,22 @@
      "cnm_221": 16.27,
      "cnm_197": 13.1,
      "cnm_232": 8.45
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q20",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_250"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_250": 7.53
     },
     "model_kp": []
    }
@@ -67688,6 +68476,22 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q24",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_250"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_250": 3.77
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q25",
    "requires_skills_before": [],
    "set": {
@@ -67740,6 +68544,134 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_dc94d897_q28",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_132",
+     "cnm_323"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_132": 8.69,
+     "cnm_323": 6.65
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q01",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_046",
+     "cnm_248"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_046": 10.5,
+     "cnm_248": 10.3
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q02",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_232": 3.38
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q03",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q04",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_284",
+     "cnm_050"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_284": 16.39,
+     "cnm_050": 9.46
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q05",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_223"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_223": 6.73
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q06",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_297",
+     "cnm_285"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_297": 23.99,
+     "cnm_285": 17.93
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q07",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q08",
    "requires_skills_before": [],
    "set": {
@@ -67755,6 +68687,60 @@
      "cnm_244": 10.87,
      "cnm_260": 8.9,
      "cnm_139": 7.94
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q09",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_252",
+     "cnm_256"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_252": 11.78,
+     "cnm_256": 8.3
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q11",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_234",
+     "cnm_219"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_234": 7.04,
+     "cnm_219": 7.03
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e4eaceec_q13",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_249",
+     "cnm_319"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_249": 12.5,
+     "cnm_319": 7.48
     },
     "model_kp": []
    }
@@ -68084,6 +69070,22 @@
    }
   },
   {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e84359e0_q06",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_227"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_227": 13.62
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1g_beijing_9a_final_exams_e84359e0_q07",
    "requires_skills_before": [],
    "set": {
@@ -68113,6 +69115,24 @@
     "scores": {
      "cnm_264": 14.99,
      "cnm_260": 7.12
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_e84359e0_q09",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_231",
+     "cnm_232"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_231": 8.9,
+     "cnm_232": 6.76
     },
     "model_kp": []
    }
@@ -70501,6 +71521,110 @@
    "evidence": {
     "scores": {
      "cnm_244": 10.87
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s001",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [],
+    "skill_source": "unlabeled"
+   },
+   "evidence": {
+    "scores": {},
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s006",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_327",
+     "cnm_328",
+     "cnm_191"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_327": 5.89,
+     "cnm_328": 3.92,
+     "cnm_191": 2.97
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s007",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_185",
+     "cnm_328"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_185": 2.15,
+     "cnm_328": 1.96
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s008",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_244",
+     "cnm_328"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_244": 6.8,
+     "cnm_328": 3.92
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s009",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_328"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_328": 19.59
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s010",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_194",
+     "cnm_253",
+     "cnm_139"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_194": 16.27,
+     "cnm_253": 12.2,
+     "cnm_139": 9.53
     },
     "model_kp": []
    }

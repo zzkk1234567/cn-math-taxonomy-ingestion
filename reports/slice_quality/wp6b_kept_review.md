@@ -1,4 +1,4 @@
-# WP6 第二阶段：词表未命中、保留查表技能的题（114 道）
+# WP6 第二阶段：词表未命中、保留查表技能的题（129 道）
 
 这些题的知识点词表一个都没命中（多为北京卷的方案设计/逻辑推理/读表题，或 OCR 文字残缺）。“当前技能”已去掉词表能检出却未检出的旧技能；为“（空）”的表示旧技能全部可疑又无替代（skill_source=unlabeled），诊断引擎不会用它们做知识点诊断，请人工指定。
 
@@ -97,24 +97,39 @@
 | 91 | `sliced_t12_ex7_single` | 092 方程组应用的常见类型、093 三元一次方程组 | 092 方程组应用的常见类型 | 1．（沂水县一模）若a^{2}＝b+2，b^{2}＝a+2，（a≠b）则a^{2}﹣b^{2}﹣2b+2的值为（　　）  |
 | 92 | `sliced_t12_ex8_single` | 092 方程组应用的常见类型、093 三元一次方程组 | 092 方程组应用的常见类型 | 2．（许昌二模）已知a^{2}﹣2a＝1，则3a^{2}﹣6a﹣4的值为（　　） A．﹣1 B．1 C．﹣2 D．2 |
 | 93 | `sliced_t14_ex7_sub3` | 229 二次函数的概念、235 二次函数的最值 | 229 二次函数的概念 | 3.（湖北荆州三模）某数学兴趣小组在探究函数y＝x^{2}﹣2\|x\|+3的图象和性质时，经历了以下探究过程：  【第(3 |
-| 94 | `sliced_wp1g_beijing_9a_final_exams_41ad07ec_q27` | （空） | （空） | [图]  在 中， ， ， 于点 ．点 在射线 上，连接 ，作 于点 ．连接 ，作 于点 ，作 交直线 于点 ，连接 ． |
-| 95 | `sliced_wp1g_beijing_9a_final_exams_43510b6c_q16` | （空） | （空） | [图]  2025~2026学年北京西城区北京市三帆中学初三上学期期末第16题2分 16. 已知在 中， ， ， ， 是 |
-| 96 | `sliced_wp1g_beijing_9a_final_exams_723136f7_q04` | （空） | （空） | [图]  如图，点A，B，C，D在 上，若 ，则 的度数为（       ） A. B. C. D. |
-| 97 | `sliced_wp1g_beijing_9a_final_exams_a51b2a96_q03` | （空） | （空） | [图] [图]  2025~2026学年北京海淀区初三上学期期末第3题2分 3. 如图，四边形 内接于 ，若 ，则 的大 |
-| 98 | `sliced_wp1g_beijing_9a_final_exams_a51b2a96_q16` | （空） | （空） | [图]  2025~2026学年北京海淀区初三上学期期末第16题2分 16. 某农业科技公司培育了 个农作物新品种，按其 |
-| 99 | `sliced_wp1g_beijing_9a_final_exams_aa7889c6_q16` | （空） | （空） | [图]  学校即将举办为期一天的“科学节”系列活动，“科普实验”“机器人体验”等精彩纷呈的主题活动将在不同时段 陆续展开 |
-| 100 | `sliced_wp1g_beijing_9a_final_exams_c529a4fb_q09` | （空） | （空） | [图]  若 ，则              . |
-| 101 | `sliced_wp1g_beijing_9a_final_exams_ce025537_q16` | （空） | （空） | [图]  甲、乙两人分别在 ， 两条生产线上加工零件，在 生产线，甲、乙均是每天最少可以加工个 零件． 当连续生产时，甲 |
-| 102 | `sliced_wp1g_beijing_9a_final_exams_f4fb3117_q01` | （空） | （空） | [图]  若 ，则下列比例式正确的是（       ） A. B. C. D. |
-| 103 | `sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s012` | （空） | （空） | [图] [图]  某游乐园的摩天轮(如图1)有均匀分布在圆形转轮边缘的若干个座舱，人们坐在座舱中可以俯瞰美景，图 2是摩 |
-| 104 | `sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s032` | （空） | （空） | [图]  如阁，A ，B ，C 是 上的三个点，若 ，则 的大小是    ． |
-| 105 | `sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s036` | （空） | （空） | [图] [图]  如图， 是 的一条弦，点是 的中点，连接 并延长交劣弧 于点 ，连接 ， ， 若 ， ，求 的面积． |
-| 106 | `sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s008` | （空） | （空） | [图]  如图， 分别切 于点A，B，Q是优弧 上一点，若 ，则 的度数是   ． ， |
-| 107 | `sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s011` | （空） | （空） | [图]  如图， ， 是 的切线，，是切点，点为 上一点，若 ，则 的度数为 （   ）． A. B. C. D. |
-| 108 | `sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s025` | （空） | （空） | [图]  如图： 、 是 的两条切线，、是切点，、 是 上两点，如果 ， ，则 的度数是   度． |
-| 109 | `sliced_wp1h_beijing_9a_final_specials_3e942768_s024` | （空） | （空） | [图]  如图，在扇形 中， ， ，则阴影部分的面积是   ． |
-| 110 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s003` | （空） | （空） | [图]  若方程 （ ）中，，，满足 和 ，则方程的根是（ ）． A. ， B. ， C. ， D. 无法确定 |
-| 111 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s013` | （空） | （空） | [图] [图]  参加一次活动的每个人都和其他人各握了一次手，所有人共握手 次，有多少人参加活动？设有人 参加活动，可列 |
-| 112 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s014` | （空） | （空） | [图]  生物兴趣小组的学生，将自己收集的标本向本组其他成员各赠送一件，全组共互赠了 件，如果全 组有名同学，则根据题意 |
-| 113 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s043` | （空） | （空） | [图]  对于向上抛的物体，在没有空气阻力的条件下，上升高度，初速度，抛出后所经历的时间，这三 个量之间有如下关系： （ |
-| 114 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s097` | （空） | （空） | [图]  在平面直角坐标系 中，直线 与双曲线 相交于点 和点 ． （1）求 的值及点 的坐标． （2）已知点 ，过点  |
+| 94 | `sliced_wp1g_beijing_9a_final_exams_41ad07ec_q05` | （空） | （空） | [图]  小云从正面观察三星堆青铜太阳轮（如图所示），发现它的正面图形可近似地看作是将圆五等分得到的图 中角的度数为（  |
+| 95 | `sliced_wp1g_beijing_9a_final_exams_41ad07ec_q27` | （空） | （空） | [图]  在 中， ， ， 于点 ．点 在射线 上，连接 ，作 于点 ．连接 ，作 于点 ，作 交直线 于点 ，连接 ． |
+| 96 | `sliced_wp1g_beijing_9a_final_exams_43510b6c_q16` | （空） | （空） | [图]  2025~2026学年北京西城区北京市三帆中学初三上学期期末第16题2分 16. 已知在 中， ， ， ， 是 |
+| 97 | `sliced_wp1g_beijing_9a_final_exams_43510b6c_q17` | （空） | （空） | [图]  2025~2026学年北京西城区北京市三帆中学初三上学期期末第17题5分 17. 计算： ． |
+| 98 | `sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q12` | （空） | （空） | [图]  如图，在 中，弦 相交于点 ，则 的度数为 ． D A E O B C |
+| 99 | `sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q16` | （空） | （空） | [图]  已知函数 （是常数， ）， （是常数， ），在 同一平面直角坐标系中，若无论为何值，函数 和 的图象总有公共点 |
+| 100 | `sliced_wp1g_beijing_9a_final_exams_723136f7_q04` | （空） | （空） | [图]  如图，点A，B，C，D在 上，若 ，则 的度数为（       ） A. B. C. D. |
+| 101 | `sliced_wp1g_beijing_9a_final_exams_79985d36_q08` | （空） | （空） | [图]  已知 ， ，作射线 ，使得 ，作 于点 ，则 长的 最大值是 A. B. C. D. |
+| 102 | `sliced_wp1g_beijing_9a_final_exams_79985d36_q12` | （空） | （空） | [图] [图]  如图，将笔记本电脑平放在桌子上，当电脑闭合时， 与 重合; 当电脑打开时，点 运动的过程形 成 ．如图 |
+| 103 | `sliced_wp1g_beijing_9a_final_exams_a51b2a96_q03` | （空） | （空） | [图] [图]  2025~2026学年北京海淀区初三上学期期末第3题2分 3. 如图，四边形 内接于 ，若 ，则 的大 |
+| 104 | `sliced_wp1g_beijing_9a_final_exams_a51b2a96_q16` | （空） | （空） | [图]  2025~2026学年北京海淀区初三上学期期末第16题2分 16. 某农业科技公司培育了 个农作物新品种，按其 |
+| 105 | `sliced_wp1g_beijing_9a_final_exams_aa7889c6_q16` | （空） | （空） | [图]  学校即将举办为期一天的“科学节”系列活动，“科普实验”“机器人体验”等精彩纷呈的主题活动将在不同时段 陆续展开 |
+| 106 | `sliced_wp1g_beijing_9a_final_exams_aa7889c6_q18` | （空） | （空） | [图]  已知 ，求 的值． |
+| 107 | `sliced_wp1g_beijing_9a_final_exams_c529a4fb_q09` | （空） | （空） | [图]  若 ，则              . |
+| 108 | `sliced_wp1g_beijing_9a_final_exams_ce025537_q16` | （空） | （空） | [图]  甲、乙两人分别在 ， 两条生产线上加工零件，在 生产线，甲、乙均是每天最少可以加工个 零件． 当连续生产时，甲 |
+| 109 | `sliced_wp1g_beijing_9a_final_exams_dc94d897_q02` | （空） | （空） | [图]  如图，在 中， ， ，则 为（       ） 2. B C A A. B. C. D. |
+| 110 | `sliced_wp1g_beijing_9a_final_exams_dc94d897_q06` | （空） | （空） | [图]  如图，“矩”在古代指两条边成直角的曲尺，它的两边长分别为，．中国古老的天文和数学著作《周髀算 6. 经》中简明 |
+| 111 | `sliced_wp1g_beijing_9a_final_exams_dc94d897_q08` | （空） | （空） | [图]  如图，在 中， 于点D，给出下面三个条件： ① ； ② ； ③ ． 添加上述条件中的一个，即可证明 是直角三角 |
+| 112 | `sliced_wp1g_beijing_9a_final_exams_dc94d897_q14` | （空） | （空） | [图]  如图，点 ， 在 上， ．若 为 上任一点（不与点 ， 重合），则 的 14. 大小为             |
+| 113 | `sliced_wp1g_beijing_9a_final_exams_dc94d897_q18` | （空） | （空） | [图]  如图，在四边形ABCD中，AC平分 ， ． (1)求证： ； (2)若 ， ，求AC的长． |
+| 114 | `sliced_wp1g_beijing_9a_final_exams_e4eaceec_q03` | （空） | （空） | [图]  如图，点A，B，C在 上， ，则 的度数为（       ） A. 108° B. 116° C. 126°  |
+| 115 | `sliced_wp1g_beijing_9a_final_exams_e4eaceec_q07` | （空） | （空） | [图]  如图，点 为线段 的中点， ，连接 ， ．则下面结论 一定成立的是（   ）． 不. D C A B O A. |
+| 116 | `sliced_wp1g_beijing_9a_final_exams_f4fb3117_q01` | （空） | （空） | [图]  若 ，则下列比例式正确的是（       ） A. B. C. D. |
+| 117 | `sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s012` | （空） | （空） | [图] [图]  某游乐园的摩天轮(如图1)有均匀分布在圆形转轮边缘的若干个座舱，人们坐在座舱中可以俯瞰美景，图 2是摩 |
+| 118 | `sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s032` | （空） | （空） | [图]  如阁，A ，B ，C 是 上的三个点，若 ，则 的大小是    ． |
+| 119 | `sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s036` | （空） | （空） | [图] [图]  如图， 是 的一条弦，点是 的中点，连接 并延长交劣弧 于点 ，连接 ， ， 若 ， ，求 的面积． |
+| 120 | `sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s008` | （空） | （空） | [图]  如图， 分别切 于点A，B，Q是优弧 上一点，若 ，则 的度数是   ． ， |
+| 121 | `sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s011` | （空） | （空） | [图]  如图， ， 是 的切线，，是切点，点为 上一点，若 ，则 的度数为 （   ）． A. B. C. D. |
+| 122 | `sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s025` | （空） | （空） | [图]  如图： 、 是 的两条切线，、是切点，、 是 上两点，如果 ， ，则 的度数是   度． |
+| 123 | `sliced_wp1h_beijing_9a_final_specials_3e942768_s024` | （空） | （空） | [图]  如图，在扇形 中， ， ，则阴影部分的面积是   ． |
+| 124 | `sliced_wp1h_beijing_9a_final_specials_668157c0_s001` | （空） | （空） | [图]  如图， 是地球的示意图，其中 表示赤道， ， 分别表示北回归线和南回归线， ．夏至日正午时，太阳光线 所在直线 |
+| 125 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s003` | （空） | （空） | [图]  若方程 （ ）中，，，满足 和 ，则方程的根是（ ）． A. ， B. ， C. ， D. 无法确定 |
+| 126 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s013` | （空） | （空） | [图] [图]  参加一次活动的每个人都和其他人各握了一次手，所有人共握手 次，有多少人参加活动？设有人 参加活动，可列 |
+| 127 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s014` | （空） | （空） | [图]  生物兴趣小组的学生，将自己收集的标本向本组其他成员各赠送一件，全组共互赠了 件，如果全 组有名同学，则根据题意 |
+| 128 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s043` | （空） | （空） | [图]  对于向上抛的物体，在没有空气阻力的条件下，上升高度，初速度，抛出后所经历的时间，这三 个量之间有如下关系： （ |
+| 129 | `sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s097` | （空） | （空） | [图]  在平面直角坐标系 中，直线 与双曲线 相交于点 和点 ． （1）求 的值及点 的坐标． （2）已知点 ，过点  |

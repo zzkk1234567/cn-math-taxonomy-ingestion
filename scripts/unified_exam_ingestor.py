@@ -967,13 +967,15 @@ class QualityAndDedupGate:
             try:
                 existing_items, _ = mig.build_state()
             except SystemExit:
-                existing_items, _ = mig.build_state(
-                    exclude=(
-                        profile.output_rel,
-                        "data/slice_labels/wp6b_relabel_skills.json",
-                        "data/slice_hints/wp9_targeted_hints.json",
-                    )
-                )
+                excl = [profile.output_rel]
+                for sub, prefix in (
+                    (mig.LABELS_DIR, "data/slice_labels/"),
+                    (mig.HINTS_DIR, "data/slice_hints/"),
+                    (mig.VERIFY_DIR, "data/slice_verify/"),
+                ):
+                    if os.path.isdir(sub):
+                        excl.extend(prefix + n for n in os.listdir(sub) if n.endswith(".json"))
+                existing_items, _ = mig.build_state(exclude=tuple(excl))
             existing_items = [
                 x for x in existing_items
                 if (x.get("legacy") or {}).get("added_by") != profile.output_rel

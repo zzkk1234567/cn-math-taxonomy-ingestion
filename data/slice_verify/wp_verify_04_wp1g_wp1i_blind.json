@@ -1,0 +1,744 @@
+{
+ "wp": "WP8c",
+ "title": "切片题库独立无答案盲解核验补丁 (second_pass 协议)",
+ "generated_by": "scripts/slice_second_pass.py compare --emit-patch",
+ "generated_at": "2026-12-08T05:52:00",
+ "summary": {
+  "blind_verified_count": 61,
+  "mismatches_count": 2
+ },
+ "verifications": [
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q01",
+   "requires_content_sha16_before": "471bbdf9bf0156c9",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 代入(0,2)得c=2"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q02",
+   "requires_content_sha16_before": "a62400097c60d73a",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 正八边形既是轴对称又是中心对称图形"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q03",
+   "requires_content_sha16_before": "541769264f4fbd62",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 2白3黑摸3球至少有1个黑球为必然事件"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q04",
+   "requires_content_sha16_before": "2bf3dcbe418df047",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: y=x^2-1在x>0时y随x增大而增大"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q06",
+   "requires_content_sha16_before": "4300f120fcb03eb5",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 两年连续下降率方程5.2(1-x)^2=3.6"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q07",
+   "requires_content_sha16_before": "1d913e9b076d3024",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 直径对直角得∠B=50°，等腰△EBC得∠BCD=∠BAD=65°"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q08",
+   "requires_content_sha16_before": "ad2fbaefee930902",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: a<0，对称轴<1得2a+b<0，x=2时y>0，由a-b+c=0化不等式得-1<x<0，故②③④正确"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q01",
+   "requires_content_sha16_before": "1bcc997820f1f460",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 四方格图标既是轴对称又是中心对称"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q02",
+   "requires_content_sha16_before": "33774d424a6ab7c4",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 顶点式对称轴为直线x=-3"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q04",
+   "requires_content_sha16_before": "b2c6e1e55c2b0eae",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 大量重复试验频率稳定值可估计概率"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q06",
+   "requires_content_sha16_before": "8aff71740dfa8f8b",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 等边△AOB面积(√3/4)R^2=4√3 => R=4"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_43510b6c_q07",
+   "requires_content_sha16_before": "c8d6526c9ccaa2e1",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 两次降价方程100(1-x)^2=81"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_492ce102_q02",
+   "requires_content_sha16_before": "25a3905196e96e54",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 圆内接矩形既是中心对称又是轴对称"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_492ce102_q04",
+   "requires_content_sha16_before": "79b4a97eba64ed5b",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 垂径定理AC=4，勾股得OC=3"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_492ce102_q08",
+   "requires_content_sha16_before": "28377745f8db730b",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 4个直角三角形面积2ab=d(a+b+c) => d=2ab/(a+b+c)"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q01",
+   "requires_content_sha16_before": "0cec93ade269d706",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 选项D旋转180°与自身重合为中心对称图形"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q02",
+   "requires_content_sha16_before": "d8168d355e12ced6",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 抽奖中特等奖为随机事件"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q03",
+   "requires_content_sha16_before": "c47ba93dc19e0802",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 向下平移1个单位得y=2x^2-1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q04",
+   "requires_content_sha16_before": "7372dc87455819dd",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: ∠D=180°-110°-40°=30°，同弧圆周角∠B=∠D=30°"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q05",
+   "requires_content_sha16_before": "8942efc90693563d",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: x^2+6x=-3 => (x+3)^2=6 => n=6"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q06",
+   "requires_content_sha16_before": "ce9969920eb9b312",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 两次均正面向上概率1/2×1/2=1/4"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q07",
+   "requires_content_sha16_before": "a627a289725b280e",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 以OA为直径作辅助圆，直径所对圆周角是直角"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q14",
+   "requires_content_sha16_before": "2b6a08945dfa22d8",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 4350） | 推导: 频率稳定在0.870，5000×0.87=4350"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q01",
+   "requires_content_sha16_before": "79b247035e58849d",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: (3,-4)关于原点对称点为(-3,4)"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q03",
+   "requires_content_sha16_before": "4b2612936345756f",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 圆与正六边形满足双对称，共2个"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q04",
+   "requires_content_sha16_before": "3b102b8b724605d7",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 垂径定理AC=4 => AB=8"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q05",
+   "requires_content_sha16_before": "5c169bb028aecb98",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 6张卡片摸到唯一目标卡片概率为1/6"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q07",
+   "requires_content_sha16_before": "d4c8de2f228beb2e",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 格点M到A/A'、B/B'、C/C'三组对应点均等距，为旋转中心"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q08",
+   "requires_content_sha16_before": "4a0d3fea4cf84f7a",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: l与R成正比（一次函数），S与R^2成正比（二次函数）"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q01",
+   "requires_content_sha16_before": "03ab92ab473f4a78",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 柿蒂纹既是轴对称又是中心对称图形"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q04",
+   "requires_content_sha16_before": "c17bd9fdd335fec3",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 圆内接四边形对角互补∠BCD=180°-45°=135°"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q05",
+   "requires_content_sha16_before": "b6cac9986e9e20ab",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: ①②为随机事件，③为必然事件"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q06",
+   "requires_content_sha16_before": "5390708fe0bdaf4b",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 以点D为旋转中心逆时针旋转90°可使两飞机完全重合"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q07",
+   "requires_content_sha16_before": "3e6238ca07570b06",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 对称轴x=1，由x2在(2,3)对称得x1在(-1,0)"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q12",
+   "requires_content_sha16_before": "da0021cb8c68c2ec",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 9） | 推导: m^2-4m=5 => 2(m^2-4m)-1=9"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_723136f7_q14",
+   "requires_content_sha16_before": "712655a26b86b453",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 1） | 推导: 3-4-5直角三角形内切圆半径(3+4-5)/2=1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q01",
+   "requires_content_sha16_before": "28d96099114f2a1e",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 顶点式对称轴为x=-2"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q02",
+   "requires_content_sha16_before": "3431dfc2f54a509b",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 靶心图标既是中心对称又是轴对称"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q03",
+   "requires_content_sha16_before": "821c3a3ff6ec499d",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 开口向上对称轴x=0，|-1|<|2|得y1<y2"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q05",
+   "requires_content_sha16_before": "d1d9e8fcaecaea09",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 D） | 推导: 正六边形面积6×(√3/4)×20^2=600√3"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q06",
+   "requires_content_sha16_before": "ac9bee5a0d34b26a",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 5月至7月两个月增长方程95.5(1+x)^2=99.1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q07",
+   "requires_content_sha16_before": "7bb0803a16bdabcf",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 频率稳定在1/3左右，2黑1红抽红桃概率为1/3"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_79985d36_q08",
+   "requires_content_sha16_before": "fb8622103dfa2e54",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 直径隐圆半径1，BH_max=OB·cos45°+r=√2/2+1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_7a0e7354_q01",
+   "requires_content_sha16_before": "3b5f910e7adf09fe",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 开口向上顶点(-3,-2)，最小值为-2"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_7a0e7354_q02",
+   "requires_content_sha16_before": "c7981df26f5978a9",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 双菱形什锦窗既轴对称又中心对称"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s003",
+   "requires_content_sha16_before": "7783fefacc8e83fa",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: a+b+c=0得x=1，a-b+c=0得x=-1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s006",
+   "requires_content_sha16_before": "26f9832f3210010c",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: x^2-2x=-2/3 => (x-1)^2=1/3 => m=1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s007",
+   "requires_content_sha16_before": "4b330840034c4c5a",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: Δ=k^2+8>0，有两个不相等实数根"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s008",
+   "requires_content_sha16_before": "ec22e5060f06940b",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: k≠1且Δ=8k-4>0 => k>1/2且k≠1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s011",
+   "requires_content_sha16_before": "73e8d18c7f444ac6",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 平移道路得剩余草坪(32-2x)(20-x)=570"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s014",
+   "requires_content_sha16_before": "49680d924bdcb718",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 双循环互赠x(x-1)=182"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s015",
+   "requires_content_sha16_before": "62cea43046bca588",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 发红包双循环x(x-1)=132"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s018",
+   "requires_content_sha16_before": "b2ba2f34e1933e3f",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 韦达定理(α+β)/(αβ)=3/(-3)=-1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s024",
+   "requires_content_sha16_before": "f32e30a0910cf7e5",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 对称轴x=(-1+3)/2=1"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s026",
+   "requires_content_sha16_before": "f1ae64ade5584c04",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 对称轴x=1开口向上，C与D对称且高于顶点E，故y1=y2>y3"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s027",
+   "requires_content_sha16_before": "45bf38556d8e5bc5",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 开口向下对称轴x=-2，距轴距离B<A<C得y3<y1<y2"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q02",
+   "requires_content_sha16_before": "a2e85b08a1719d82",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 B） | 推导: 左加右减上加下减得 y=3(x+1)^2-2"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q03",
+   "requires_content_sha16_before": "b66053b7f2c6b751",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: x^2-10x=3 => (x-5)^2=28"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q04",
+   "requires_content_sha16_before": "c151f51f1d91b3b4",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: k=2>0每象限内y随x增大而减小，故C错"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q05",
+   "requires_content_sha16_before": "f56df648b856b4df",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 C） | 推导: 开口向下顶点(-a,b)，最大值为b"
+    }
+   }
+  },
+  {
+   "id": "sliced_wp1i_beijing_9a_midterm_twopart_2e4b44e2_q07",
+   "requires_content_sha16_before": "6adae450afe84b06",
+   "set": {
+    "verify": {
+     "method": "blind_verified",
+     "result": "agree",
+     "at": "2026-12-08T05:52:00",
+     "note": "独立无答案盲解复核一致（答案 A） | 推导: 交点x=(1-√5)/2处取极大值(√5-1)/2"
+    }
+   }
+  }
+ ]
+}

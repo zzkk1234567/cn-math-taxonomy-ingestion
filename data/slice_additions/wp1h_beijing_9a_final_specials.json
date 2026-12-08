@@ -9,18 +9,19 @@
   "北京初三数学短期1v1专项训练（第1讲）.pdf": "ab20f346780f973cd8e471ecce6cdc267b5e7ae2dc2d0622ad45aed4fdb2f06f",
   "北京初三数学短期1v1专项训练（第2讲）.pdf": "c8ab7125532245ccc73d2eb9fe5f8a4de6720bafb2a337ba396b1b53277e6af5",
   "北京初三数学短期1v1专项训练（第3讲）.pdf": "7434d4f07eead7cde89a479b396f9733086c7c45a7d2e74fa66c64c8e0f83d8d",
-  "初三M85分手册（教师版）.pdf": "bc9b310de51a962d4cd1c1dbc97e3ba0482092d4666847fc826267056495d880"
+  "初三M85分手册（教师版）.pdf": "bc9b310de51a962d4cd1c1dbc97e3ba0482092d4666847fc826267056495d880",
+  "12.圆与辅助圆A+(教师版).pdf": "2c3a2e44350e614d3822247a4f5beaabe214607baf20701a4c9d39c982f24078"
  },
  "summary": {
-  "items": 175,
-  "gradable": 51,
-  "manual_review": 98,
+  "items": 181,
+  "gradable": 52,
+  "manual_review": 102,
   "manual_by_reason": {
    "empty_solution": 26,
    "answer_conflict": 2,
-   "near_duplicate_existing": 26,
+   "near_duplicate_existing": 29,
    "near_duplicate_in_batch": 2,
-   "duplicate_stem_hash": 42
+   "duplicate_stem_hash": 43
   }
  },
  "manual_review": [
@@ -459,7 +460,7 @@
   {
    "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s054",
    "reason": "near_duplicate_existing",
-   "existing_id": "sliced_wp1g_beijing_9a_final_exams_b799e8ca_q09",
+   "existing_id": "sliced_wp1g_beijing_9a_final_exams_5ec3eecc_q01",
    "similarity": 1.0
   },
   {
@@ -499,6 +500,28 @@
   {
    "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s084",
    "reason": "duplicate_stem_hash"
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s002",
+   "reason": "duplicate_stem_hash"
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s003",
+   "reason": "near_duplicate_existing",
+   "existing_id": "sliced_wp1g_beijing_9a_final_exams_4995d183_q22",
+   "similarity": 1.0
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s004",
+   "reason": "near_duplicate_existing",
+   "existing_id": "sliced_wp1g_beijing_9a_final_exams_a51b2a96_q21",
+   "similarity": 0.941
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s005",
+   "reason": "near_duplicate_existing",
+   "existing_id": "sliced_wp1g_beijing_9a_final_exams_abe90d17_q25",
+   "similarity": 1.0
   }
  ],
  "items": [
@@ -13138,6 +13161,433 @@
    "legacy": {
     "added_by": "data/slice_additions/wp1h_beijing_9a_final_specials.json",
     "requires_content_sha16": "7cab38a44e8c040d"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s001",
+   "status": "usable",
+   "issues": [],
+   "title": "12.圆与辅助圆A+(教师版) 第1题（原编号1）",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/specials/668157c0_s001_stem.png)\n\n如图，\n是地球的示意图，其中\n表示赤道，\n，\n分别表示北回归线和南回归线，\n．夏至日正午时，太阳光线\n所在直线经过地心，此时点处的太阳高度\n角\n（即平行于\n的光线\n与\n的切线\n所成的锐角）的大小为 \n ．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "【解析】如图，设",
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/specials/668157c0_s001_sol.png)\n![详解高清切片](figures/beijing_9a_final/specials/668157c0_s001_sol_p2.png)\n\n【答案】\n【解析】如图，设\n与\n交于点\n，\n，\n，\n在\n中，\n，\n，\n，\n，\n．\n故答案为：\n．",
+   "figures": [
+    "figures/beijing_9a_final/specials/668157c0_s001_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/specials/668157c0_s001_sol.png",
+    "figures/beijing_9a_final/specials/668157c0_s001_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_special_pdf",
+    "source_file": "12.圆与辅助圆A+(教师版).pdf",
+    "source_name": "12.圆与辅助圆A+(教师版)第1题（原编号1）",
+    "source_type": "beijing_special_pdf",
+    "mother_source": "12.圆与辅助圆A+(教师版)",
+    "topic_number": "s001",
+    "topic_name": "12.圆与辅助圆A+(教师版)",
+    "chapter": "九年级上/期末专题",
+    "page": null,
+    "mother_index": 1,
+    "sub_index": 1,
+    "sub_title": "第1题（原编号1）",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "0c264589c6674b54",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1h_beijing_9a_final_specials.json",
+    "requires_content_sha16": "fa74af8e49e2c345"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s006",
+   "status": "usable",
+   "issues": [],
+   "title": "12.圆与辅助圆A+(教师版) 第6题（原编号6）",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/specials/668157c0_s006_stem.png)\n![原题高清切片](figures/beijing_9a_final/specials/668157c0_s006_stem_p2.png)\n\n如图，\n是\n的直径，点在\n上，为\n延长线上一点，\n．\n（1）求证：\n是\n的切线．\n（2）过点作\n于\n，延长\n交\n于点\n，若\n，\n，求\n的面积．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "( 1 )",
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/specials/668157c0_s006_sol.png)\n![详解高清切片](figures/beijing_9a_final/specials/668157c0_s006_sol_p2.png)\n![详解高清切片](figures/beijing_9a_final/specials/668157c0_s006_sol_p3.png)\n\n【答案】( 1 )\n证明见解析\n( 2 )\n【解析】( 1 )\n如图，连接\n，\n∵\n是\n的直径，\n∴\n，\n∴\n，\n∵\n，\n∴\n，\n∴\n，\n∵\n，\n∴\n，即\n，\n∴\n，\n∵\n是\n的半径，\n∴\n是\n的切线．\n( 2 )\n如图，连接\n，\n，\n∵\n，\n是\n的直径，\n∴\n，\n∴\n，\n∵\n，\n∴\n，\n∴\n，\n∴\n为等边三角形，\n∴\n，\n∴\n，\n∴\n，\n在\n中，\n，\n∴\n，\n∵\n，\n，\n∴\n，\n，\n，\n在\n中，\n，\n∴\n，\n∴\n．\n考点检测二\n考点定位\n考点\n考频\n错误率\n定长辅助圆与中位线\n15%\n61.3%\n定直角辅助圆\n17%\n62.5%\n考点点拨\n例1：如图，在平面直角坐标系中，\n的一条直角边\n在轴上，点\n的坐标为\n，\n中，\n，\n，\n，连接\n，点\n是\n中点，连接\n．将\n以点\n为旋转中心按顺时针方向旋转，在旋转过程中，线段\n的最小值是                    .\ny\nA\nB\nO\nx\nD\nM\nC\n例2：如图，正方形边长为，点\n是正方形\n内一点，满足\n，连接\n．给出下面四\n个结论：\n①\n；②\n；③\n的度数最大值为\n；④当\n时，\n．上述结论中，所有正确结论的序号为                       ．\n选择题（每题4分，共4分）",
+   "figures": [
+    "figures/beijing_9a_final/specials/668157c0_s006_stem.png",
+    "figures/beijing_9a_final/specials/668157c0_s006_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/specials/668157c0_s006_sol.png",
+    "figures/beijing_9a_final/specials/668157c0_s006_sol_p2.png",
+    "figures/beijing_9a_final/specials/668157c0_s006_sol_p3.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_special_pdf",
+    "source_file": "12.圆与辅助圆A+(教师版).pdf",
+    "source_name": "12.圆与辅助圆A+(教师版)第6题（原编号6）",
+    "source_type": "beijing_special_pdf",
+    "mother_source": "12.圆与辅助圆A+(教师版)",
+    "topic_number": "s006",
+    "topic_name": "12.圆与辅助圆A+(教师版)",
+    "chapter": "九年级上/期末专题",
+    "page": null,
+    "mother_index": 6,
+    "sub_index": 1,
+    "sub_title": "第6题（原编号6）",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "ecd85fabd49021ac",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1h_beijing_9a_final_specials.json",
+    "requires_content_sha16": "c1f91b7a7bc724b2"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s007",
+   "status": "usable",
+   "issues": [],
+   "title": "12.圆与辅助圆A+(教师版) 第7题（原编号7）",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/specials/668157c0_s007_stem.png)\n\n如图，点，的坐标分别为\n，\n，点为坐标平面内一点，\n，点\n为线段\n的\n中点，连接\n，则线段\n的最大值为（       ）\ny\nB\nC\nM\nA\nO\nx\nA.\nB.\nC.\nD.",
+   "options": [
+    {
+     "key": "A",
+     "text": "见原题图选项 A"
+    },
+    {
+     "key": "B",
+     "text": "见原题图选项 B"
+    },
+    {
+     "key": "C",
+     "text": "见原题图选项 C"
+    },
+    {
+     "key": "D",
+     "text": "见原题图选项 D"
+    }
+   ],
+   "answer_type": "choice",
+   "answer_final": "D",
+   "answer_raw": "D",
+   "gradable": true,
+   "solution": "![详解高清切片](figures/beijing_9a_final/specials/668157c0_s007_sol.png)\n\n【答案】D\n【解析】\n点C 为坐标平面内一点，BC =1，\n在圆B\n上，且半径为，取\n，连接CD ，\n，\n是\n，\n的中位线，\n，当OM 最大时，即CD 最大，而D ，B ，C 三点共线时，当C 在\nDB 的延长线上时，OM 最大，\ncirc\n，angle$$ BOD=90{}^\n，\nsqrt{2}\nsqrt{2}+1\nfrac{1}{2}CD=\nfrac{1}{2}\n，\n，\nOM\nfrac{1}{2}\nD$$．\n，即\n的最大值为\n，因此正确答案为：\n解答题（每题12分，共24分）",
+   "figures": [
+    "figures/beijing_9a_final/specials/668157c0_s007_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/specials/668157c0_s007_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_special_pdf",
+    "source_file": "12.圆与辅助圆A+(教师版).pdf",
+    "source_name": "12.圆与辅助圆A+(教师版)第7题（原编号7）",
+    "source_type": "beijing_special_pdf",
+    "mother_source": "12.圆与辅助圆A+(教师版)",
+    "topic_number": "s007",
+    "topic_name": "12.圆与辅助圆A+(教师版)",
+    "chapter": "九年级上/期末专题",
+    "page": null,
+    "mother_index": 7,
+    "sub_index": 1,
+    "sub_title": "第7题（原编号7）",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "96fee6c4370dd8d1",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1h_beijing_9a_final_specials.json",
+    "requires_content_sha16": "29fabfa7d1474745"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s008",
+   "status": "usable",
+   "issues": [],
+   "title": "12.圆与辅助圆A+(教师版) 第8题（原编号8）",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/specials/668157c0_s008_stem.png)\n![原题高清切片](figures/beijing_9a_final/specials/668157c0_s008_stem_p2.png)\n\n如图，在\n中，\n，\n，线段\n绕点在平面内旋转，过点作\n的垂线，交射线\n于点．若\n，则\n的最小值为 \n ．\nC\nE\nD\nA\nB",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "【解析】解：",
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/specials/668157c0_s008_sol.png)\n\n【答案】\n【解析】解：\n，\n，\n点是在以\n为直径的圆上运动，\n，且\n是绕点旋转，\n点\n是在以为圆心，以为半径的圆上运动，\n如图，当\n与圆相切于点\n，且\n在\n外部时，\n最大，\n最小，\n，\n，\n，\n，\n，\n此时\n，即\n的最小值为\n，\n故答案为：\n．",
+   "figures": [
+    "figures/beijing_9a_final/specials/668157c0_s008_stem.png",
+    "figures/beijing_9a_final/specials/668157c0_s008_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/specials/668157c0_s008_sol.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_special_pdf",
+    "source_file": "12.圆与辅助圆A+(教师版).pdf",
+    "source_name": "12.圆与辅助圆A+(教师版)第8题（原编号8）",
+    "source_type": "beijing_special_pdf",
+    "mother_source": "12.圆与辅助圆A+(教师版)",
+    "topic_number": "s008",
+    "topic_name": "12.圆与辅助圆A+(教师版)",
+    "chapter": "九年级上/期末专题",
+    "page": null,
+    "mother_index": 8,
+    "sub_index": 1,
+    "sub_title": "第8题（原编号8）",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "f993dc745d61cf8a",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1h_beijing_9a_final_specials.json",
+    "requires_content_sha16": "063435d28cb46ab8"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s009",
+   "status": "usable",
+   "issues": [],
+   "title": "12.圆与辅助圆A+(教师版) 第9题（原编号9）",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/specials/668157c0_s009_stem.png)\n![原题高清切片](figures/beijing_9a_final/specials/668157c0_s009_stem_p2.png)\n\n如图，以\n为圆心，半径为的圆与轴交于、两点，与轴交于，\n两点，点为\n上一\n动点，\n于，当点在\n上运动过程中，线段\n的长度的最小值为 \n ．",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "【解析】解：作",
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/specials/668157c0_s009_sol.png)\n![详解高清切片](figures/beijing_9a_final/specials/668157c0_s009_sol_p2.png)\n\n【答案】\n【解析】解：作\n于\n，连接\n．\n，\n，\n在\n中，\n，\n，\n，\n，\n，\n，\n，\n，\n，\n，\n，\n，\n，\n点在以\n为直径的\n上，当点在\n的延长线上时，\n的长最小，最小值\n．\n因此正确答案为\n．\n附加题（每题20分，共1题）",
+   "figures": [
+    "figures/beijing_9a_final/specials/668157c0_s009_stem.png",
+    "figures/beijing_9a_final/specials/668157c0_s009_stem_p2.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/specials/668157c0_s009_sol.png",
+    "figures/beijing_9a_final/specials/668157c0_s009_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_special_pdf",
+    "source_file": "12.圆与辅助圆A+(教师版).pdf",
+    "source_name": "12.圆与辅助圆A+(教师版)第9题（原编号9）",
+    "source_type": "beijing_special_pdf",
+    "mother_source": "12.圆与辅助圆A+(教师版)",
+    "topic_number": "s009",
+    "topic_name": "12.圆与辅助圆A+(教师版)",
+    "chapter": "九年级上/期末专题",
+    "page": null,
+    "mother_index": 9,
+    "sub_index": 1,
+    "sub_title": "第9题（原编号9）",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "df1421b91e379d09",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1h_beijing_9a_final_specials.json",
+    "requires_content_sha16": "7f6e308e548477a2"
+   },
+   "decisions": [],
+   "patches": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s010",
+   "status": "usable",
+   "issues": [],
+   "title": "12.圆与辅助圆A+(教师版) 第10题（原编号10）",
+   "prompt": "![原题高清切片](figures/beijing_9a_final/specials/668157c0_s010_stem.png)\n\n如图，等边\n的边长为\n为\n上的动点，\n于点\n，\n于点，连接\n，则\n，\n的长的最小值为 \n ．\nA\nE\nD\nC\nB\nF",
+   "options": null,
+   "answer_type": "unknown",
+   "answer_final": null,
+   "answer_raw": "【解析】【分析】本题考查圆周角定理，锐角三角函数的定义，和等边三角形的性质等，解题的关键",
+   "gradable": false,
+   "solution": "![详解高清切片](figures/beijing_9a_final/specials/668157c0_s010_sol.png)\n![详解高清切片](figures/beijing_9a_final/specials/668157c0_s010_sol_p2.png)\n\n【答案】\n【解析】【分析】本题考查圆周角定理，锐角三角函数的定义，和等边三角形的性质等，解题的关键\n是在等边三角形上作出过\n的圆，过\n作\n，根据圆的性质可知\n为\n的直径，再作直径\n，连接\n，则有由锐角三角函数的定义可得\n，最后由\n时，\n最小，求出\n即可得出\n的最小\n值．\n【详解】如图，过\n作\n，\n，\n为\n的直径，\n作直径\n与\n交于点，连接\n，\n，\n为等边三角形，\n，\n，\n在\n中，\n，\n时，\n最小，\n且\n，\n，\n，\n故\n有最小值\n．",
+   "figures": [
+    "figures/beijing_9a_final/specials/668157c0_s010_stem.png"
+   ],
+   "solution_figures": [
+    "figures/beijing_9a_final/specials/668157c0_s010_sol.png",
+    "figures/beijing_9a_final/specials/668157c0_s010_sol_p2.png"
+   ],
+   "needs_figure": false,
+   "difficulty": "advanced",
+   "variation_type": "integrated",
+   "hints": {
+    "H0": "",
+    "H1": "",
+    "H2": "",
+    "H3": "",
+    "H4": ""
+   },
+   "labels": {
+    "model_id": null,
+    "skills": [],
+    "label_source": "unlabeled"
+   },
+   "provenance": {
+    "extractor": "beijing_9a_special_pdf",
+    "source_file": "12.圆与辅助圆A+(教师版).pdf",
+    "source_name": "12.圆与辅助圆A+(教师版)第10题（原编号10）",
+    "source_type": "beijing_special_pdf",
+    "mother_source": "12.圆与辅助圆A+(教师版)",
+    "topic_number": "s010",
+    "topic_name": "12.圆与辅助圆A+(教师版)",
+    "chapter": "九年级上/期末专题",
+    "page": null,
+    "mother_index": 10,
+    "sub_index": 1,
+    "sub_title": "第10题（原编号10）",
+    "exam_score": null,
+    "exam_score_source": null
+   },
+   "dedup": {
+    "stem_hash": "3ff0e9ec21d5a8fe",
+    "group_size": 1,
+    "canonical_id": null
+   },
+   "verify": {
+    "method": null,
+    "result": null,
+    "at": null,
+    "note": null
+   },
+   "legacy": {
+    "added_by": "data/slice_additions/wp1h_beijing_9a_final_specials.json",
+    "requires_content_sha16": "f1dc3ab4ae2d45ed"
    },
    "decisions": [],
    "patches": []
