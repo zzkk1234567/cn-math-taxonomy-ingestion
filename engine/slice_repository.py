@@ -19,6 +19,12 @@ from typing import Any, Dict, List, Optional
 V3_FILENAME = "sliced_questions_v3.json"
 LEGACY_FILENAME = "sliced_mother_questions.json"
 EXCLUDED_STATUSES = frozenset({"retired", "draft"})
+CLOSED_BOOK_BLOCKING_ISSUES = frozenset({
+    "annotated_stem_figure",
+    "solution_in_prompt",
+    "answer_in_blank_suspect",
+})
+TRUE_VERIFY_METHODS = frozenset({"second_pass", "blind_verified", "sympy", "cas_verified", "manual"})
 
 
 def resolve_slice_data_path(data_dir: str, fallback_legacy: bool = True) -> Optional[str]:
@@ -77,6 +83,21 @@ def normalize_slice_item(item: Dict[str, Any]) -> Dict[str, Any]:
     out["gradable"] = bool(item.get("gradable", False))
     out["verify_method"] = verify.get("method") if verify else None
 
+    status = item.get("status") or "usable"
+    item_issues = set(item.get("issues") or [])
+    out["allow_practice"] = (
+        status not in EXCLUDED_STATUSES
+        and item.get("content_quality") != "placeholder"
+    )
+    out["answer_verified"] = (
+        status == "verified"
+        and out["verify_method"] in TRUE_VERIFY_METHODS
+    )
+    out["allow_closed_book"] = (
+        out["allow_practice"]
+        and not bool(item_issues & CLOSED_BOOK_BLOCKING_ISSUES)
+    )
+
     if isinstance(item.get("options"), list) and "choices" not in out:
         out["choices"] = item["options"]
 
@@ -87,6 +108,8 @@ def load_active_slices(
     data_dir: str,
     *,
     only_gradable: bool = False,
+    only_closed_book: bool = False,
+    only_verified: bool = False,
     exclude_blocking: bool = True,
     fallback_legacy: bool = True,
 ) -> List[Dict[str, Any]]:
@@ -95,6 +118,8 @@ def load_active_slices(
 
     参数：
     - only_gradable: True 时仅返回 gradable=True 且 answer_final 非空的可自动判分题
+    - only_closed_book: True 时仅返回 allow_closed_book=True（无题干剧透/批注）的题
+    - only_verified: True 时仅返回 answer_verified=True（真实盲解/CAS/人工核验）的题
     - exclude_blocking: True 时排除带有 blocking_issues 标记的条目
     - fallback_legacy: v3 不存在时是否降级读取旧版 sliced_mother_questions.json
     """
@@ -123,6 +148,11 @@ def load_active_slices(
         if only_gradable:
             if not it.get("gradable") or not it.get("answer_final"):
                 continue
-        result.append(normalize_slice_item(it))
+        norm = normalize_slice_item(it)
+        if only_closed_book and not norm["allow_closed_book"]:
+            continue
+        if only_verified and not norm["answer_verified"]:
+            continue
+        result.append(norm)
 
     return result

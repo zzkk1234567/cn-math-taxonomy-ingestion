@@ -44,7 +44,13 @@ WORKSPACE_ROOT = mig.WORKSPACE_ROOT
 
 SOL_SPLIT_RE = re.compile(r"^\s*(【\s*(?:答案|解析|详解|分析|解答|试题解析)\s*】|解[:：]|证明[:：])")
 LECTURE_SECTION_STOP_RE = re.compile(
-    r"^\s*(?:知识点睛|思维导图|课程总结|课后总结|出门测|课前测|巩固练习|知识梳理|方法总结|课堂小结|模块[一二三四五六七八九十\d]+|[一二三四五六七八九十]+、)"
+    r"^\s*(?:"
+    r"知识点睛|思维导图|课程总结|课后总结|出门测|课前测|巩固练习|知识梳理|方法总结|课堂小结"
+    r"|考点检测[一二三四五六七八九十\d]*|考点定位|考点点拨|例题精讲|错题原题"
+    r"|题型\s*[一二三四五六七八九十\d]+|模块\s*[一二三四五六七八九十\d]+"
+    r"|例\s*\d+\s*[:：]|(?:选择题|填空题|解答题)\s*[（(]"
+    r"|[一二三四五六七八九十]+、"
+    r")"
 )
 SOLVE_HEADER_RE = re.compile(r"^[一二三四五]\s*[．.、]\s*(解答题|选择题|填空题)")
 OPT_INLINE_RE = re.compile(
@@ -235,6 +241,8 @@ def _build_v3_record(
     topic_name: Optional[str],
     mother_index: Optional[int],
     sub_title: Optional[str],
+    page: Optional[int] = None,
+    crop_bounds: Optional[List[Dict[str, Any]]] = None,
     extra_legacy: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     defaults = profile.defaults or {}
@@ -279,12 +287,13 @@ def _build_v3_record(
             "topic_number": topic_number,
             "topic_name": topic_name,
             "chapter": defaults.get("chapter"),
-            "page": None,
+            "page": page,
             "mother_index": mother_index,
             "sub_index": 1,
             "sub_title": sub_title,
             "exam_score": None,
             "exam_score_source": None,
+            **({"crop_bounds": crop_bounds} if crop_bounds else {}),
         },
         "dedup": {
             "stem_hash": mig.stem_hash(clean_p),
@@ -505,13 +514,23 @@ class PdfExamAdapter:
         return len(stripped) < 12
 
     @staticmethod
-    def _crop_region(doc, page_idx: int, y0: float, y1: float, out_abs: str, zoom: float = 2.0, margin_x: float = 24.0) -> bool:
+    def _crop_region(
+        doc,
+        page_idx: int,
+        y0: float,
+        y1: float,
+        out_abs: str,
+        zoom: float = 2.0,
+        margin_x: float = 24.0,
+        pad_top: float = 6.0,
+        pad_bottom: float = 8.0,
+    ) -> bool:
         import fitz
 
         page = doc[page_idx]
         r = page.rect
-        cy0 = max(0.0, y0 - 6.0)
-        cy1 = min(r.height, y1 + 8.0)
+        cy0 = max(0.0, y0 - pad_top)
+        cy1 = min(r.height, y1 + pad_bottom)
         if cy1 - cy0 < 24.0:
             return False
         clip = fitz.Rect(margin_x, cy0, max(margin_x + 40.0, r.width - margin_x), cy1)
@@ -531,8 +550,10 @@ class PdfExamAdapter:
         sol_raw: str,
         stem_figs: List[str],
         sol_figs: List[str],
-        crop_jobs: List[Tuple[str, int, float, float, str, float, float]],
+        crop_jobs: List[Tuple],
         collect_crops: bool,
+        page: Optional[int] = None,
+        crop_bounds: Optional[List[Dict[str, Any]]] = None,
     ) -> Tuple[Optional[Dict[str, Any]], Optional[Dict[str, Any]]]:
         base_title = os.path.splitext(display_name)[0]
         allow_visual_short = bool((self.profile.pdf_options or {}).get("allow_visual_short_solution", False))
@@ -588,6 +609,8 @@ class PdfExamAdapter:
             topic_name=base_title,
             mother_index=m_idx,
             sub_title=sub_title,
+            page=page,
+            crop_bounds=crop_bounds,
         )
         if collect_crops:
             rec["_crop_jobs"] = crop_jobs
@@ -712,38 +735,46 @@ class PdfExamAdapter:
             sp_i, sy0, s_npi, s_ny0, stem_raw = stem_map[qn]
             ap_i, ay0, a_npi, a_ny0, sol_raw = sol_map[qn]
 
-            stem_figs, sol_figs, crop_jobs = [], [], []
+            stem_figs, sol_figs, crop_jobs, crop_bounds = [], [], [], []
             for p_i in range(sp_i, s_npi + 1):
                 cy0 = sy0 if p_i == sp_i else 28.0
-                cy1 = s_ny0 if p_i == s_npi else doc[p_i].rect.height - 28.0
+                is_last_stem = (p_i == s_npi)
+                cy1 = max(cy0 + 24.0, s_ny0 - 2.0) if is_last_stem else doc[p_i].rect.height - 28.0
+                pb = 0.0 if is_last_stem else 8.0
                 if cy1 - cy0 < 24.0:
                     continue
                 suffix = "" if p_i == sp_i else f"_p{p_i - sp_i + 1}"
                 rel = f"{self.profile.figure_dir_prefix}/{code}_q{qn:02d}_stem{suffix}.png"
                 abs_p = os.path.join(out_root_abs, *rel.split("/"))
                 if write_figs:
-                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x, pad_bottom=pb):
                         stem_figs.append(rel)
+                        crop_bounds.append({"file": rel, "role": "stem", "page": p_i + 1, "y0": round(cy0, 1), "y1": round(cy1, 1)})
                 else:
                     stem_figs.append(rel)
+                    crop_bounds.append({"file": rel, "role": "stem", "page": p_i + 1, "y0": round(cy0, 1), "y1": round(cy1, 1)})
                     if collect_crops:
-                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x))
+                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x, 6.0, pb))
 
             for p_i in range(ap_i, a_npi + 1):
                 cy0 = ay0 if p_i == ap_i else 28.0
-                cy1 = a_ny0 if p_i == a_npi else doc[p_i].rect.height - 28.0
+                is_last_sol = (p_i == a_npi)
+                cy1 = a_ny0 if is_last_sol else doc[p_i].rect.height - 28.0
+                pb = 0.0 if is_last_sol else 8.0
                 if cy1 - cy0 < 24.0:
                     continue
                 suffix = "" if p_i == ap_i else f"_p{p_i - ap_i + 1}"
                 rel = f"{self.profile.figure_dir_prefix}/{code}_q{qn:02d}_sol{suffix}.png"
                 abs_p = os.path.join(out_root_abs, *rel.split("/"))
                 if write_figs:
-                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x, pad_bottom=pb):
                         sol_figs.append(rel)
+                        crop_bounds.append({"file": rel, "role": "solution", "page": p_i + 1, "y0": round(cy0, 1), "y1": round(cy1, 1)})
                 else:
                     sol_figs.append(rel)
+                    crop_bounds.append({"file": rel, "role": "solution", "page": p_i + 1, "y0": round(cy0, 1), "y1": round(cy1, 1)})
                     if collect_crops:
-                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x))
+                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x, 6.0, pb))
 
             rec, man = self._build_pdf_item(
                 display_name=display_name,
@@ -756,6 +787,8 @@ class PdfExamAdapter:
                 sol_figs=sol_figs,
                 crop_jobs=crop_jobs,
                 collect_crops=collect_crops,
+                page=sp_i + 1,
+                crop_bounds=crop_bounds,
             )
             if rec:
                 items.append(rec)
@@ -870,7 +903,8 @@ class PdfExamAdapter:
                         stop_section_headers
                         and ans_pi is not None
                         and ((p_i > ans_pi) or (p_i == ans_pi and by0 > ans_y0 + 8.0))
-                        and b[0] < page.rect.width * 0.45
+                        and b[0] < page.rect.width * 0.60
+                        and len(btxt.splitlines()[0].strip()) <= 40
                         and LECTURE_SECTION_STOP_RE.match(btxt.splitlines()[0].strip())
                     ):
                         sol_end_pi, sol_end_y0 = p_i, max(24.0, by0 - 4.0)
@@ -897,41 +931,49 @@ class PdfExamAdapter:
             seq_idx = (idx + 1) if allow_reset else None
             tag = f"s{seq_idx:03d}" if seq_idx is not None else f"q{qn:02d}"
 
-            # 多页题干裁剪
-            stem_figs, crop_jobs = [], []
+            # 多页题干裁剪（末页严格止于【答案】锚点上方 -2.0pt 且 pad_bottom=0，杜绝底边渗漏答案）
+            stem_figs, crop_jobs, crop_bounds = [], [], []
             for p_i in range(pi, ans_pi + 1):
                 cy0 = y0 if p_i == pi else 24.0
-                cy1 = ans_y0 if p_i == ans_pi else doc[p_i].rect.height - 24.0
+                is_last_stem = (p_i == ans_pi)
+                cy1 = max(cy0 + 24.0, ans_y0 - 2.0) if is_last_stem else doc[p_i].rect.height - 24.0
+                pb = 0.0 if is_last_stem else 8.0
                 if cy1 - cy0 < 24.0:
                     continue
                 suffix = "" if p_i == pi else f"_p{p_i - pi + 1}"
                 rel = f"{self.profile.figure_dir_prefix}/{code}_{tag}_stem{suffix}.png"
                 abs_p = os.path.join(out_root_abs, *rel.split("/"))
                 if write_figs:
-                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x, pad_bottom=pb):
                         stem_figs.append(rel)
+                        crop_bounds.append({"file": rel, "role": "stem", "page": p_i + 1, "y0": round(cy0, 1), "y1": round(cy1, 1)})
                 else:
                     stem_figs.append(rel)
+                    crop_bounds.append({"file": rel, "role": "stem", "page": p_i + 1, "y0": round(cy0, 1), "y1": round(cy1, 1)})
                     if collect_crops:
-                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x))
+                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x, 6.0, pb))
 
             # 多页详解完整裁剪（遍历 ans_pi..sol_end_pi 每一页，彻底消除跨页截断并尊重讲义板块停止边界）
             sol_figs = []
             for p_i in range(ans_pi, sol_end_pi + 1):
                 cy0 = ans_y0 if p_i == ans_pi else 24.0
-                cy1 = sol_end_y0 if p_i == sol_end_pi else doc[p_i].rect.height - 24.0
+                is_last_sol = (p_i == sol_end_pi)
+                cy1 = sol_end_y0 if is_last_sol else doc[p_i].rect.height - 24.0
+                pb = 0.0 if is_last_sol else 8.0
                 if cy1 - cy0 < 24.0:
                     continue
                 suffix = "" if p_i == ans_pi else f"_p{p_i - ans_pi + 1}"
                 rel = f"{self.profile.figure_dir_prefix}/{code}_{tag}_sol{suffix}.png"
                 abs_p = os.path.join(out_root_abs, *rel.split("/"))
                 if write_figs:
-                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x):
+                    if self._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x, pad_bottom=pb):
                         sol_figs.append(rel)
+                        crop_bounds.append({"file": rel, "role": "solution", "page": p_i + 1, "y0": round(cy0, 1), "y1": round(cy1, 1)})
                 else:
                     sol_figs.append(rel)
+                    crop_bounds.append({"file": rel, "role": "solution", "page": p_i + 1, "y0": round(cy0, 1), "y1": round(cy1, 1)})
                     if collect_crops:
-                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x))
+                        crop_jobs.append((path, p_i, cy0, cy1, abs_p, zoom, margin_x, 6.0, pb))
 
             rec, man = self._build_pdf_item(
                 display_name=display_name,
@@ -944,6 +986,8 @@ class PdfExamAdapter:
                 sol_figs=sol_figs,
                 crop_jobs=crop_jobs,
                 collect_crops=collect_crops,
+                page=pi + 1,
+                crop_bounds=crop_bounds,
             )
             if rec:
                 items.append(rec)
@@ -1138,15 +1182,21 @@ class UnifiedExamIngestor:
         if write and self.profile.source_format == "pdf":
             import fitz
 
-            jobs_by_pdf: Dict[str, List[Tuple[int, float, float, str, float, float]]] = {}
+            jobs_by_pdf: Dict[str, List[Tuple]] = {}
             for rec in kept:
                 for job in rec.pop("_crop_jobs", []):
-                    pdf_p, p_i, cy0, cy1, abs_p, zoom, margin_x = job
-                    jobs_by_pdf.setdefault(pdf_p, []).append((p_i, cy0, cy1, abs_p, zoom, margin_x))
+                    if len(job) == 9:
+                        pdf_p, p_i, cy0, cy1, abs_p, zoom, margin_x, pt, pb = job
+                    else:
+                        pdf_p, p_i, cy0, cy1, abs_p, zoom, margin_x = job
+                        pt, pb = 6.0, 8.0
+                    jobs_by_pdf.setdefault(pdf_p, []).append((p_i, cy0, cy1, abs_p, zoom, margin_x, pt, pb))
             for pdf_p, jobs in jobs_by_pdf.items():
                 doc = fitz.open(pdf_p)
-                for p_i, cy0, cy1, abs_p, zoom, margin_x in jobs:
-                    PdfExamAdapter._crop_region(doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x)
+                for p_i, cy0, cy1, abs_p, zoom, margin_x, pt, pb in jobs:
+                    PdfExamAdapter._crop_region(
+                        doc, p_i, cy0, cy1, abs_p, zoom=zoom, margin_x=margin_x, pad_top=pt, pad_bottom=pb
+                    )
                 doc.close()
         else:
             for rec in kept:

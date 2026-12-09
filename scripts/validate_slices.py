@@ -82,6 +82,20 @@ def _schema_errors(items, schema):
     enums = {k: set(map(lambda z: json.dumps(z), p["enum"])) for k, p in props.items() if "enum" in p}
     issue_enum = set(props["issues"]["items"]["enum"])
     allowed = set(props)
+    nested_specs = {}
+    for nk in ("labels", "provenance", "verify", "hints"):
+        ns = props.get(nk) or {}
+        if ns.get("type") == "object" and isinstance(ns.get("properties"), dict):
+            nested_specs[nk] = (
+                set(ns.get("required") or []),
+                set(ns["properties"].keys()),
+                bool(ns.get("additionalProperties", True)),
+                {
+                    pk: set(map(lambda z: json.dumps(z), ps["enum"]))
+                    for pk, ps in ns["properties"].items()
+                    if "enum" in ps
+                },
+            )
     for x in items:
         qid = x.get("id", "?")
         for k in req:
@@ -93,6 +107,20 @@ def _schema_errors(items, schema):
         for k, vals in enums.items():
             if k in x and json.dumps(x[k]) not in vals:
                 errs.append("%s: %s=%r 不在枚举内" % (qid, k, x[k]))
+        for nk, (nreq, nallowed, nadd, nenums) in nested_specs.items():
+            obj = x.get(nk)
+            if not isinstance(obj, dict):
+                continue
+            for rk in nreq:
+                if rk not in obj:
+                    errs.append("%s: %s 缺少字段 %s" % (qid, nk, rk))
+            if not nadd:
+                for ok in obj:
+                    if ok not in nallowed:
+                        errs.append("%s: %s 多余字段 %s" % (qid, nk, ok))
+            for ek, evals in nenums.items():
+                if ek in obj and json.dumps(obj[ek]) not in evals:
+                    errs.append("%s: %s/%s=%r 不在枚举内" % (qid, nk, ek, obj[ek]))
         for i in x.get("issues", []):
             if i not in issue_enum:
                 errs.append("%s: 未知 issue %s" % (qid, i))

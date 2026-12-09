@@ -757,14 +757,19 @@ class DiagnosticEngine:
             with open(qs_file, "r", encoding="utf-8") as f:
                 questions = json.load(f)
 
-        # 通过唯一适配器加载干净活跃切片：在线测评池默认仅挂载可机判题 (slice_only_gradable=True)
+        # 通过唯一适配器加载干净活跃切片：在线测评池默认仅挂载可机判且允许闭卷投放的题 (slice_only_gradable=True)
         all_active_slices = load_active_slices(
             data_dir, only_gradable=False, exclude_blocking=True
         )
         bank_slices = (
-            [it for it in all_active_slices if it.get("gradable") and it.get("answer_final")]
+            [
+                it for it in all_active_slices
+                if it.get("gradable")
+                and it.get("answer_final")
+                and it.get("allow_closed_book", True)
+            ]
             if slice_only_gradable
-            else list(all_active_slices)
+            else [it for it in all_active_slices if it.get("allow_closed_book", True)]
         )
         if bank_slices:
             if questions is None:

@@ -1,276 +1,276 @@
 {
- "wp": "WP8c",
- "title": "切片题库独立无答案盲解核验补丁 (second_pass 协议)",
- "generated_by": "scripts/slice_second_pass.py compare --emit-patch",
- "generated_at": "2026-12-07T23:06:37",
- "summary": {
-  "blind_verified_count": 22,
-  "mismatches_count": 0
- },
- "verifications": [
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s001",
-   "requires_content_sha16_before": "872729c04e597cec",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 C） | 推导: 圆内接四边形对角互补：∠A=180°-∠C=180°-110°=70°，选C"
-    }
-   }
+  "wp": "WP8c",
+  "title": "切片题库独立无答案盲解核验补丁 (second_pass 协议)",
+  "generated_by": "scripts/slice_second_pass.py compare --emit-patch",
+  "generated_at": "2026-12-07T23:06:37",
+  "summary": {
+    "blind_verified_count": 22,
+    "mismatches_count": 0
   },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s016",
-   "requires_content_sha16_before": "1e3fd228a6c7e3cf",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 C） | 推导: B(0,-4),r=5,P(0,-7)=>BP=3，过P最短弦2√(25-9)=8，最长弦为直径10，整数值8,9,10共3个，选C"
+  "verifications": [
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s001",
+      "requires_content_sha16_before": "872729c04e597cec",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 C） | 推导: 圆内接四边形对角互补：∠A=180°-∠C=180°-110°=70°，选C"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s016",
+      "requires_content_sha16_before": "1e3fd228a6c7e3cf",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 C） | 推导: B(0,-4),r=5,P(0,-7)=>BP=3，过P最短弦2√(25-9)=8，最长弦为直径10，整数值8,9,10共3个，选C"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s025",
+      "requires_content_sha16_before": "2880c419d0d29d97",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 B） | 推导: 圆周角∠C=30°=>圆心角∠AOB=60°，OA=OB=5得等边△AOB=>AB=5，选B"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s001",
+      "requires_content_sha16_before": "c833b15b6ebf5b92",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 55） | 推导: OA⊥PA得∠PAB=90°-35°=55°，切线长PA=PB得∠ABP=∠PAB=55°"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s004",
+      "requires_content_sha16_before": "186fe251adf41456",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 B） | 推导: 等腰△ABC中O为AB中点=>CO⊥AB，以CO为半径作圆C则d=r，相切，选B"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s007",
+      "requires_content_sha16_before": "15ef96d8a24a2263",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 B） | 推导: 直线交x轴于(-3,0)倾角30°，圆P半径1，d=|x+3|/2<1=>-5<x<-1，整数x=-4,-3,-2共3个，选B"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s011",
+      "requires_content_sha16_before": "5526cade456f7c04",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 D） | 推导: 圆周角∠ACB=70°=>∠AOB=140°，切线PA,PB垂直半径=>∠P=180°-140°=40°，选D"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s022",
+      "requires_content_sha16_before": "0103313f4299f78a",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 B） | 推导: 切线长定理得△AEF周长=AB+AC=2AB=4=>AB=AC=2，∠A=90°=>BC=2√2，选B"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s033",
+      "requires_content_sha16_before": "0ac2bfb2ef8561fb",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 3） | 推导: 单位圆内接正十二边形面积=12×(1/2)×1×1×sin30°=3"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s034",
+      "requires_content_sha16_before": "6ec7b985eb773755",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 D） | 推导: 正六边形边长a，中心到顶点距离a，滚动一周6次各转60°=>路径6×(60πa/180)=2πa，选D"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s046",
+      "requires_content_sha16_before": "86642489c9034104",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 C） | 推导: ①|x|=|x/2+2|有2解对；②过原点最小半径4/√5最小面积16π/5≠4π错；③过(0,2)时r²=5x²/4<d²((1,0))=5x²/4+5对，共2个，选C"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s014",
+      "requires_content_sha16_before": "94a355f549215155",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 A） | 推导: 折扇面积=(1/3)π[a²-(a/3)²]=8πa²/27，圆扇面积=πa²/4，8/27>1/4故折扇大，选A"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s015",
+      "requires_content_sha16_before": "2533f9a4d67a117f",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 A） | 推导: 两小扇形半径均为1且圆心角互余和为90°=>总面积=(90/360)π·1²=π/4，选A"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s016",
+      "requires_content_sha16_before": "c2d48a06d15abd81",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 B） | 推导: Rt△ABC中AB=10，两等圆外切r=5，∠A+∠B=90°=>扇形面积和=(90/360)π·25=25π/4，选B"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s018",
+      "requires_content_sha16_before": "7dc9b29dd7b8ce9f",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 A） | 推导: 定圆周角对定弦AB，当PA=PB时点P到弦AB距离最大，选A"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s020",
+      "requires_content_sha16_before": "916e0c16e701dfa3",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 B） | 推导: 弧长l=60×π×6/180=2π cm，选B"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s021",
+      "requires_content_sha16_before": "7b47ff9c47a32c04",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 D） | 推导: Rt△ABC中AB=5，绕A旋90°点B路径长=90×π×5/180=5π/2 cm，选D"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s026",
+      "requires_content_sha16_before": "887a94b1dd9682f1",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 9.3） | 推导: 弧长l=90×3.1×6/180=9.3 cm"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s029",
+      "requires_content_sha16_before": "75d84fdff4f8a170",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 C） | 推导: r=2,R=2√2，阴影=S_扇形OCD(90°)-S_扇形(45°,r=2)-S_△OBD=2π-π/2-2=3π/2-2，选C"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s032",
+      "requires_content_sha16_before": "b70541846771b52d",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 6） | 推导: 圆周长12π=>半径r=6，圆内接正六边形边长等于半径6"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s036",
+      "requires_content_sha16_before": "270926b46bb564cd",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 A） | 推导: r=2，割补法将△OBC移至△OAC，阴影面积=90°扇形OAC=(1/4)π·2²=π，选A"
+        }
+      }
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_62cc7d68_s007",
+      "requires_content_sha16_before": "0a58da83add02efa",
+      "set": {
+        "verify": {
+          "method": "blind_verified",
+          "result": "agree",
+          "at": "2026-12-07T23:06:37",
+          "note": "独立无答案盲解复核一致（答案 D） | 推导: y=ax+3与y=2/x(x>0)交于A,B，①近相切时AB→0错；②a=-1时OA=OB对；③AB→0时S_△AOB<S_△BOC对；④对称性AD=BC得S_△AOD=S_△BOC对，选D"
+        }
+      }
     }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_2e3ee2c4_s025",
-   "requires_content_sha16_before": "2880c419d0d29d97",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 B） | 推导: 圆周角∠C=30°=>圆心角∠AOB=60°，OA=OB=5得等边△AOB=>AB=5，选B"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s001",
-   "requires_content_sha16_before": "c833b15b6ebf5b92",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 55） | 推导: OA⊥PA得∠PAB=90°-35°=55°，切线长PA=PB得∠ABP=∠PAB=55°"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s004",
-   "requires_content_sha16_before": "186fe251adf41456",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 B） | 推导: 等腰△ABC中O为AB中点=>CO⊥AB，以CO为半径作圆C则d=r，相切，选B"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s007",
-   "requires_content_sha16_before": "15ef96d8a24a2263",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 B） | 推导: 直线交x轴于(-3,0)倾角30°，圆P半径1，d=|x+3|/2<1=>-5<x<-1，整数x=-4,-3,-2共3个，选B"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s011",
-   "requires_content_sha16_before": "5526cade456f7c04",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 D） | 推导: 圆周角∠ACB=70°=>∠AOB=140°，切线PA,PB垂直半径=>∠P=180°-140°=40°，选D"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s022",
-   "requires_content_sha16_before": "0103313f4299f78a",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 B） | 推导: 切线长定理得△AEF周长=AB+AC=2AB=4=>AB=AC=2，∠A=90°=>BC=2√2，选B"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s033",
-   "requires_content_sha16_before": "0ac2bfb2ef8561fb",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 3） | 推导: 单位圆内接正十二边形面积=12×(1/2)×1×1×sin30°=3"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s034",
-   "requires_content_sha16_before": "6ec7b985eb773755",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 D） | 推导: 正六边形边长a，中心到顶点距离a，滚动一周6次各转60°=>路径6×(60πa/180)=2πa，选D"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3c5fb5ca_s046",
-   "requires_content_sha16_before": "86642489c9034104",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 C） | 推导: ①|x|=|x/2+2|有2解对；②过原点最小半径4/√5最小面积16π/5≠4π错；③过(0,2)时r²=5x²/4<d²((1,0))=5x²/4+5对，共2个，选C"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s014",
-   "requires_content_sha16_before": "94a355f549215155",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 A） | 推导: 折扇面积=(1/3)π[a²-(a/3)²]=8πa²/27，圆扇面积=πa²/4，8/27>1/4故折扇大，选A"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s015",
-   "requires_content_sha16_before": "2533f9a4d67a117f",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 A） | 推导: 两小扇形半径均为1且圆心角互余和为90°=>总面积=(90/360)π·1²=π/4，选A"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s016",
-   "requires_content_sha16_before": "c2d48a06d15abd81",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 B） | 推导: Rt△ABC中AB=10，两等圆外切r=5，∠A+∠B=90°=>扇形面积和=(90/360)π·25=25π/4，选B"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s018",
-   "requires_content_sha16_before": "7dc9b29dd7b8ce9f",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 A） | 推导: 定圆周角对定弦AB，当PA=PB时点P到弦AB距离最大，选A"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s020",
-   "requires_content_sha16_before": "916e0c16e701dfa3",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 B） | 推导: 弧长l=60×π×6/180=2π cm，选B"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s021",
-   "requires_content_sha16_before": "7b47ff9c47a32c04",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 D） | 推导: Rt△ABC中AB=5，绕A旋90°点B路径长=90×π×5/180=5π/2 cm，选D"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s026",
-   "requires_content_sha16_before": "887a94b1dd9682f1",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 9.3） | 推导: 弧长l=90×3.1×6/180=9.3 cm"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s029",
-   "requires_content_sha16_before": "75d84fdff4f8a170",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 C） | 推导: r=2,R=2√2，阴影=S_扇形OCD(90°)-S_扇形(45°,r=2)-S_△OBD=2π-π/2-2=3π/2-2，选C"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s032",
-   "requires_content_sha16_before": "b70541846771b52d",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 6） | 推导: 圆周长12π=>半径r=6，圆内接正六边形边长等于半径6"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_3e942768_s036",
-   "requires_content_sha16_before": "270926b46bb564cd",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 A） | 推导: r=2，割补法将△OBC移至△OAC，阴影面积=90°扇形OAC=(1/4)π·2²=π，选A"
-    }
-   }
-  },
-  {
-   "id": "sliced_wp1h_beijing_9a_final_specials_62cc7d68_s007",
-   "requires_content_sha16_before": "6fee2945bf332a2d",
-   "set": {
-    "verify": {
-     "method": "blind_verified",
-     "result": "agree",
-     "at": "2026-12-07T23:06:37",
-     "note": "独立无答案盲解复核一致（答案 D） | 推导: y=ax+3与y=2/x(x>0)交于A,B，①近相切时AB→0错；②a=-1时OA=OB对；③AB→0时S_△AOB<S_△BOC对；④对称性AD=BC得S_△AOD=S_△BOC对，选D"
-    }
-   }
-  }
- ]
+  ]
 }

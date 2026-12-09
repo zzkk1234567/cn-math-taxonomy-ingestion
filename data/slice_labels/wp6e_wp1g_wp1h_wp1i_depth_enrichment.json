@@ -3,8 +3,8 @@
  "title": "WP1g/WP1h/WP1i 全量空技能清零与高频几何压轴规范模型补标（零PII声明式精修）",
  "generated_by": "curated_visual_and_structural_review",
  "summary": {
-  "total_entries": 81,
-  "skills_filled": 29,
+  "total_entries": 83,
+  "skills_filled": 31,
   "models_filled": 58
  },
  "labels": [
@@ -999,6 +999,34 @@
    },
    "evidence": {
     "reason": "一次函数与反比例函数双曲线交点及平行线截距综合"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s016",
+   "set": {
+    "skills": [
+     "cnm_219",
+     "cnm_225"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "单循环排球邀请赛问题列一元二次方程（与同册 s013 同源）"
+   },
+   "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s090",
+   "set": {
+    "skills": [
+     "cnm_238",
+     "cnm_237"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "审图确认：点 A(a,b) 与 B(-b,a) 分别在双曲线 y=m/x 与 y=n/x 上求 m+n（反比例函数图象与性质）"
    },
    "requires_skills_before": []
   }

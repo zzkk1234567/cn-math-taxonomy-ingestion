@@ -10,20 +10,20 @@
   "solution_weight": 0.5
  },
  "summary": {
-  "labels": 3713,
-  "active": 2907,
-  "changed_active": 2838,
+  "labels": 3718,
+  "active": 2906,
+  "changed_active": 2836,
   "skill_source_active": {
-   "lexicon_rule": 2778,
-   "unlabeled": 106,
+   "lexicon_rule": 2776,
+   "unlabeled": 107,
    "kept_lookup": 23
   },
   "skills_per_item_active": {
-   "1": 1092,
-   "2": 992,
-   "3": 443,
-   "0": 106,
-   "4": 274
+   "1": 1100,
+   "2": 989,
+   "3": 438,
+   "0": 107,
+   "4": 272
   },
   "curated_recall": 0.365,
   "curated_items": 22
@@ -71542,17 +71542,13 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_327",
-     "cnm_328",
-     "cnm_191"
+     "cnm_139"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_327": 5.89,
-     "cnm_328": 3.92,
-     "cnm_191": 2.97
+     "cnm_139": 1.59
     },
     "model_kp": []
    }
@@ -71658,7 +71654,7 @@
    },
    "evidence": {
     "scores": {
-     "cnm_219": 8.78
+     "cnm_219": 7.03
     },
     "model_kp": []
    }
@@ -71747,18 +71743,16 @@
    "set": {
     "skills": [
      "cnm_221",
-     "cnm_146",
-     "cnm_227",
-     "cnm_228"
+     "cnm_220",
+     "cnm_222"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
      "cnm_221": 21.69,
-     "cnm_146": 20.49,
-     "cnm_227": 20.43,
-     "cnm_228": 19.76
+     "cnm_220": 15.0,
+     "cnm_222": 11.42
     },
     "model_kp": []
    }
@@ -71843,17 +71837,11 @@
    "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s016",
    "requires_skills_before": [],
    "set": {
-    "skills": [
-     "cnm_223",
-     "cnm_226"
-    ],
-    "skill_source": "lexicon_rule"
+    "skills": [],
+    "skill_source": "unlabeled"
    },
    "evidence": {
-    "scores": {
-     "cnm_223": 10.1,
-     "cnm_226": 5.02
-    },
+    "scores": {},
     "model_kp": []
    }
   },
@@ -71894,17 +71882,13 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_232",
-     "cnm_231",
-     "cnm_233"
+     "cnm_232"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_232": 11.83,
-     "cnm_231": 10.68,
-     "cnm_233": 8.74
+     "cnm_232": 8.45
     },
     "model_kp": []
    }
@@ -71920,7 +71904,7 @@
    },
    "evidence": {
     "scores": {
-     "cnm_232": 5.07
+     "cnm_232": 3.38
     },
     "model_kp": []
    }
@@ -71963,7 +71947,6 @@
    "set": {
     "skills": [
      "cnm_009",
-     "cnm_233",
      "cnm_232"
     ],
     "skill_source": "lexicon_rule"
@@ -71971,8 +71954,7 @@
    "evidence": {
     "scores": {
      "cnm_009": 8.87,
-     "cnm_233": 8.74,
-     "cnm_232": 8.45
+     "cnm_232": 4.23
     },
     "model_kp": []
    }
@@ -72052,17 +72034,13 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_232",
-     "cnm_223",
-     "cnm_234"
+     "cnm_232"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_232": 11.83,
-     "cnm_223": 10.1,
-     "cnm_234": 8.45
+     "cnm_232": 6.76
     },
     "model_kp": []
    }
@@ -72079,7 +72057,7 @@
    },
    "evidence": {
     "scores": {
-     "cnm_232": 5.07,
+     "cnm_232": 4.23,
      "cnm_088": 2.22
     },
     "model_kp": []
@@ -72114,7 +72092,7 @@
    },
    "evidence": {
     "scores": {
-     "cnm_232": 11.83
+     "cnm_232": 8.45
     },
     "model_kp": []
    }
@@ -72142,15 +72120,13 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_232",
-     "cnm_197"
+     "cnm_232"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_232": 11.83,
-     "cnm_197": 4.37
+     "cnm_232": 8.45
     },
     "model_kp": []
    }
@@ -72244,15 +72220,15 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_199",
-     "cnm_048"
+     "cnm_048",
+     "cnm_199"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_199": 26.81,
-     "cnm_048": 21.94
+     "cnm_048": 21.94,
+     "cnm_199": 13.4
     },
     "model_kp": []
    }
@@ -72308,6 +72284,24 @@
    }
   },
   {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s057",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_186",
+     "cnm_244"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_186": 10.57,
+     "cnm_244": 6.8
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s061",
    "requires_skills_before": [],
    "set": {
@@ -72344,15 +72338,17 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_262",
-     "cnm_274"
+     "cnm_112",
+     "cnm_260",
+     "cnm_174"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_262": 10.21,
-     "cnm_274": 4.1
+     "cnm_112": 2.49,
+     "cnm_260": 1.78,
+     "cnm_174": 1.33
     },
     "model_kp": []
    }
@@ -72362,14 +72358,12 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_253",
      "cnm_174"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_253": 1.88,
      "cnm_174": 1.33
     },
     "model_kp": []
@@ -72387,6 +72381,24 @@
    "evidence": {
     "scores": {
      "cnm_253": 11.26
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s069",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_245",
+     "cnm_174"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_245": 10.34,
+     "cnm_174": 7.96
     },
     "model_kp": []
    }
@@ -72434,17 +72446,13 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_256",
-     "cnm_258",
-     "cnm_257"
+     "cnm_256"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_256": 20.76,
-     "cnm_258": 13.37,
-     "cnm_257": 10.48
+     "cnm_256": 20.76
     },
     "model_kp": []
    }
@@ -72482,6 +72490,22 @@
    }
   },
   {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s079",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_258"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_258": 22.29
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s080",
    "requires_skills_before": [],
    "set": {
@@ -72502,19 +72526,13 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_258",
-     "cnm_266",
-     "cnm_256",
-     "cnm_278"
+     "cnm_258"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_258": 22.29,
-     "cnm_266": 15.18,
-     "cnm_256": 12.46,
-     "cnm_278": 11.46
+     "cnm_258": 22.29
     },
     "model_kp": []
    }
@@ -72549,6 +72567,24 @@
     "scores": {
      "cnm_252": 14.73,
      "cnm_253": 11.26
+    },
+    "model_kp": []
+   }
+  },
+  {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s086",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_262",
+     "cnm_174"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_262": 2.04,
+     "cnm_174": 1.33
     },
     "model_kp": []
    }
@@ -72595,17 +72631,11 @@
    "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s090",
    "requires_skills_before": [],
    "set": {
-    "skills": [
-     "cnm_238",
-     "cnm_237"
-    ],
-    "skill_source": "lexicon_rule"
+    "skills": [],
+    "skill_source": "unlabeled"
    },
    "evidence": {
-    "scores": {
-     "cnm_238": 11.48,
-     "cnm_237": 10.3
-    },
+    "scores": {},
     "model_kp": []
    }
   },
@@ -72634,17 +72664,15 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_239",
-     "cnm_238",
-     "cnm_237"
+     "cnm_237",
+     "cnm_238"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_239": 18.35,
-     "cnm_238": 11.48,
-     "cnm_237": 10.3
+     "cnm_237": 10.3,
+     "cnm_238": 3.83
     },
     "model_kp": []
    }
@@ -72846,6 +72874,22 @@
    }
   },
   {
+   "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s103",
+   "requires_skills_before": [],
+   "set": {
+    "skills": [
+     "cnm_285"
+    ],
+    "skill_source": "lexicon_rule"
+   },
+   "evidence": {
+    "scores": {
+     "cnm_285": 2.24
+    },
+    "model_kp": []
+   }
+  },
+  {
    "id": "sliced_wp1h_beijing_9a_final_specials_d4ca9ae7_s104",
    "requires_skills_before": [],
    "set": {
@@ -72980,15 +73024,13 @@
    "requires_skills_before": [],
    "set": {
     "skills": [
-     "cnm_244",
-     "cnm_260"
+     "cnm_244"
     ],
     "skill_source": "lexicon_rule"
    },
    "evidence": {
     "scores": {
-     "cnm_244": 8.16,
-     "cnm_260": 3.56
+     "cnm_244": 5.44
     },
     "model_kp": []
    }

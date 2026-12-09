@@ -10,12 +10,14 @@ export_adaptive_packs.py
 3. 03_student_dashboard.md / .html  (学生追踪看板：含首错归因、用时、提示等级、Day 2/7 延迟复测队列)
 """
 
+from __future__ import annotations
+
 import json
 import os
 import re
 import sys
 import datetime
-from typing import Dict, List, Any, Optional
+from typing import Dict, List, Any, Optional, Union
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
@@ -106,7 +108,7 @@ class AdaptivePackExporter:
         orig_id = original_item.get("id", "")
         model_id = original_item.get("model_id")
         topic_num = original_item.get("topic_number")
-        orig_sub = original_item.get("sub_index", 1)
+        orig_sub = int(original_item.get("sub_index") or 1)
 
         items = self.sliced_data.get("items", [])
         # 1. 优先匹配同一母题的下一问 (sub_index + 1)
@@ -332,8 +334,8 @@ class AdaptivePackExporter:
         lines.append("|:---:|:---|:---:|:---:|:---:|:---|:---|")
         for num, it in enumerate(all_stage_items, 1):
             qid = it.get("id")
-            m_id = it.get("model_id", "综合模型")
-            m_name = self.models_by_id.get(m_id, {}).get("name", m_id)
+            m_id = it.get("model_id") or ""
+            m_name = (self.models_by_id.get(m_id, {}).get("name") if m_id else None) or m_id or "综合模型"
             lines.append(f"| {num} | `{qid}` | ____分____秒 | [ ]1 [ ]2 [ ]3 | [ ]✓ [ ]✗ [ ]? | 关联：{m_name[:12]} | 针对性重做同构变式 |")
         lines.append("")
 
@@ -407,16 +409,16 @@ class AdaptivePackExporter:
             sub_title = it.get("sub_title", f"第({num})问")
             diff = it.get("difficulty", "standard")
             var_type = it.get("variation_type", "procedural")
-            m_id = it.get("model_id", "model_linear_function_extremum")
-            m_info = self.models_by_id.get(m_id, {})
-            m_name = m_info.get("name", m_id)
+            m_id = it.get("model_id") or ""
+            m_info = self.models_by_id.get(m_id, {}) if m_id else {}
+            m_name = m_info.get("name") or m_id or "综合模型"
 
-            skills = it.get("skills", [])
+            skills = it.get("skills") or []
             skills_named = [f"`{sk}` ({self.get_skill_name(sk)})" for sk in skills]
 
-            ans = it.get("answer", "详见解析")
-            exp = it.get("explanation", "")
-            hints = it.get("hints", {})
+            ans = it.get("answer") or "详见解析"
+            exp = it.get("explanation") or ""
+            hints = it.get("hints") or {}
 
             sub_lines.append(f"### 题号 {num}. [{stage_label}] {sub_title} (ID: `{qid}`)")
             sub_lines.append(f"- **核心模型归属**：`{m_name}`")
@@ -430,7 +432,16 @@ class AdaptivePackExporter:
             sub_lines.append(it.get("prompt", ""))
             sub_lines.append("")
             sub_lines.append(f"**【参考解答与评分量规】**：")
-            sub_lines.append(f"```text\n{exp}\n```")
+            exp_img_lines = [ln.strip() for ln in exp.splitlines() if re.match(r"^\s*!\[[^\]]*\]\([^)]+\)\s*$", ln)]
+            exp_text_lines = [ln for ln in exp.splitlines() if not re.match(r"^\s*!\[[^\]]*\]\([^)]+\)\s*$", ln)]
+            if exp_img_lines:
+                sub_lines.extend(exp_img_lines)
+                sub_lines.append("")
+            exp_text_clean = "\n".join(exp_text_lines).strip()
+            if exp_text_clean:
+                sub_lines.append(f"```text\n{exp_text_clean}\n```")
+            elif not exp_img_lines:
+                sub_lines.append(f"```text\n{ans}\n```")
             sub_lines.append("")
             sub_lines.append(f"**【H0 - H4 梯级支架提示语 (Scaffolding Hints)】**：")
             sub_lines.append(f"- **H0 (审题指引)**：{hints.get('H0', '明确待求目标与基本已知条件。')}")
@@ -629,6 +640,19 @@ class AdaptivePackExporter:
             tr_list.append(f"<tr>{td_html}</tr>")
         return f"<table><thead><tr>{th_html}</tr></thead><tbody>{''.join(tr_list)}</tbody></table>"
 
+    def _resolve_figure_src(self, raw_src: str) -> str:
+        """将切片中的 figures/... 相对路径解析为相对 HTML 输出目录的可访问路径。"""
+        src = (raw_src or "").strip()
+        if not src or src.startswith(("http://", "https://", "data:", "file://", "/")):
+            return src
+        cand = os.path.join(DATA_DIR, *src.replace("\\", "/").split("/"))
+        if os.path.exists(cand):
+            try:
+                return os.path.relpath(cand, self.output_dir).replace("\\", "/")
+            except ValueError:
+                return "file:///" + cand.replace("\\", "/")
+        return src
+
     def convert_markdown_to_html(self, md_content: str, title: str) -> str:
         """将 Markdown 转为排版精美、可独立离线浏览的 HTML 文件"""
         # 使用简洁高效的内置转换器与现代 CSS
@@ -657,6 +681,13 @@ class AdaptivePackExporter:
         html_body = re.sub(r"^### (.*?)$", r"<h3>\1</h3>", html_body, flags=re.MULTILINE)
         html_body = re.sub(r"^#### (.*?)$", r"<h4>\1</h4>", html_body, flags=re.MULTILINE)
         html_body = re.sub(r"^&gt;\s*(.*?)$", r"<blockquote>\1</blockquote>", html_body, flags=re.MULTILINE)
+
+        def _img_repl(m: re.Match) -> str:
+            alt = m.group(1) or "题目配图"
+            src = self._resolve_figure_src(m.group(2))
+            return f'<figure class="q-figure"><img src="{src}" alt="{alt}" loading="lazy" /></figure>'
+
+        html_body = re.sub(r"!\[([^\]]*)\]\(([^)\n]+)\)", _img_repl, html_body)
         html_body = re.sub(r"\*\*(.*?)\*\*", r"<strong>\1</strong>", html_body)
         html_body = re.sub(r"(?<!\*)\*(?!\*)([^*\n]+?)(?<!\*)\*(?!\*)", r"<em>\1</em>", html_body)
         html_body = re.sub(r"`(.*?)`", r"<code>\1</code>", html_body)
@@ -821,6 +852,8 @@ class AdaptivePackExporter:
   th {{ background-color: var(--mal-surface-soft); font-weight: 600; }}
   tr:nth-child(even) {{ background-color: var(--mal-surface-soft); }}
   hr {{ border: none; border-top: 1px solid var(--mal-border); margin: 24px 0; }}
+  .q-figure {{ margin: 12px 0; }}
+  .q-figure img {{ max-width: 100%; height: auto; display: block; border: 1px solid var(--mal-border); border-radius: 6px; background: #FFFFFF; padding: 4px; }}
   @media print {{
     @page {{ size: A4 portrait; margin: 12mm; }}
     :root, :root:has(> head > meta[name="color-scheme"][content="dark"]) {{

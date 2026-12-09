@@ -1,0 +1,50 @@
+{
+  "wp": "WP11",
+  "title": "WP11: 隔离含教师手写笔迹/答案标注的题干切图出闭卷学生池（第 12 讲圆与辅助圆 A+ 共 6 题）",
+  "generated_at": "2026-12-08T17:58:10",
+  "count": 6,
+  "decisions": [
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s001",
+      "set_status": "draft",
+      "reason": "annotated_stem_figure",
+      "requires_stem_hash": "0c264589c6674b54",
+      "note": "原 PDF（教师版与本地 12A.pdf）均含已压平手写笔迹与答案，先隔离出闭卷学生池，仅保留作教师参考；待获取无批注干净原稿重切后再恢复 usable"
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s006",
+      "set_status": "draft",
+      "reason": "annotated_stem_figure",
+      "requires_stem_hash": "ecd85fabd49021ac",
+      "note": "原 PDF（教师版与本地 12A.pdf）均含已压平手写笔迹与答案，先隔离出闭卷学生池，仅保留作教师参考；待获取无批注干净原稿重切后再恢复 usable"
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s007",
+      "set_status": "draft",
+      "reason": "annotated_stem_figure",
+      "requires_stem_hash": "96fee6c4370dd8d1",
+      "note": "原 PDF（教师版与本地 12A.pdf）均含已压平手写笔迹与答案，先隔离出闭卷学生池，仅保留作教师参考；待获取无批注干净原稿重切后再恢复 usable"
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s008",
+      "set_status": "draft",
+      "reason": "annotated_stem_figure",
+      "requires_stem_hash": "f993dc745d61cf8a",
+      "note": "原 PDF（教师版与本地 12A.pdf）均含已压平手写笔迹与答案，先隔离出闭卷学生池，仅保留作教师参考；待获取无批注干净原稿重切后再恢复 usable"
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s009",
+      "set_status": "draft",
+      "reason": "annotated_stem_figure",
+      "requires_stem_hash": "df1421b91e379d09",
+      "note": "原 PDF（教师版与本地 12A.pdf）均含已压平手写笔迹与答案，先隔离出闭卷学生池，仅保留作教师参考；待获取无批注干净原稿重切后再恢复 usable"
+    },
+    {
+      "id": "sliced_wp1h_beijing_9a_final_specials_668157c0_s010",
+      "set_status": "draft",
+      "reason": "annotated_stem_figure",
+      "requires_stem_hash": "3ff0e9ec21d5a8fe",
+      "note": "原 PDF（教师版与本地 12A.pdf）均含已压平手写笔迹与答案，先隔离出闭卷学生池，仅保留作教师参考；待获取无批注干净原稿重切后再恢复 usable"
+    }
+  ]
+}

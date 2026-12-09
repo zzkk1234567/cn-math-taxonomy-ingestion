@@ -42,7 +42,8 @@ def _find_real_wmf_sample():
 
 def test_wmf_converter_renders_real_wmf_to_hd_png():
     sample = _find_real_wmf_sample()
-    assert sample is not None, "未找到 backups/figures_vector_raw 下的真实 WMF 样本"
+    if sample is None:
+        pytest.skip("独立子仓快照未包含外部 backups/figures_vector_raw WMF 样本")
     _, blob = sample
 
     res = wmf_converter.convert_wmf_to_png(blob, scale=2.5, min_height=44)
@@ -306,3 +307,83 @@ def test_pdf_adapter_max_qnum_section_stop_and_visual_short_solution(tmp_path):
     assert items[1]["provenance"]["sub_title"] == "第2题（原编号52）"
     assert len(items[1]["solution_figures"]) >= 1
     assert any(m["qnum"] == 53 and m["reason"] == "empty_solution" for m in manual)
+
+
+def test_pdf_adapter_lecture12_q6_crosspage_stop_and_q7_tail_banner_and_provenance(tmp_path):
+    """回归用例：
+    - 第6题场景：跨页解析保留第2页上半末步，遇到「考点检测二」「考点定位」「考点点拨」即截断，不产生第3页串页图；
+    - 第7题场景：题干末页下界止于【答案】上方（不渗漏），解析末尾遇到「解答题（每题12分，共24分）」即截断，且答案仍为 D；
+    - 落盘 provenance.page（1-based）与 provenance.crop_bounds。
+    """
+    import fitz
+
+    pdf_path = tmp_path / "lec12_regression.pdf"
+    doc = fitz.open()
+
+    # Page 1: 第6题题干 + 解析前半
+    p1 = doc.new_page(width=595, height=842)
+    p1.insert_text((45, 70), "6. 如图，AB是圆O的直径，点C在圆O上，求证PC是圆O的切线并求三角形PBC的面积。", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 220), "【答案】（1）证明见解析；（2）9/4", fontname="china-s", fontsize=11)
+    p1.insert_text((58, 260), "【解析】（1）连接OC，由直径所对圆周角为直角得证。", fontname="china-s", fontsize=11)
+
+    # Page 2: 第6题跨页末步 + 下一节考点检测二（须截断）
+    p2 = doc.new_page(width=595, height=842)
+    p2.insert_text((58, 80), "（2）继续推导得 CH = 3/2，所以 S_PBC = 9/4。", fontname="china-s", fontsize=11)
+    p2.insert_text((60, 260), "考点检测二", fontname="china-s", fontsize=13)
+    p2.insert_text((60, 300), "考点定位：定长辅助圆与中位线", fontname="china-s", fontsize=11)
+
+    # Page 3: 后续考点点拨例题 + 第7题选择题 + 尾标解答题横幅
+    p3 = doc.new_page(width=595, height=842)
+    p3.insert_text((60, 70), "考点点拨", fontname="china-s", fontsize=13)
+    p3.insert_text((60, 100), "例1：干扰例题不应进入第6题解析。", fontname="china-s", fontsize=11)
+    p3.insert_text((45, 220), "7. 如图，点A(2,0), B(0,2), BC=1, M为AC中点，则OM的最大值为（ ）", fontname="china-s", fontsize=11)
+    p3.insert_text((45, 260), "A. 1   B. 2   C. 3   D. 4", fontname="china-s", fontsize=11)
+    p3.insert_text((58, 340), "【答案】D", fontname="china-s", fontsize=11)
+    p3.insert_text((58, 380), "【解析】取OD=OA=2，由中位线知OM=CD/2，最大值选D。", fontname="china-s", fontsize=11)
+    p3.insert_text((60, 520), "解答题（每题12分，共24分）", fontname="china-s", fontsize=13)
+
+    doc.save(str(pdf_path))
+    doc.close()
+
+    profile = uei.ExamProfile(
+        batch_id="test_lec12_reg",
+        wp="WP1h",
+        title="第12讲回归测试",
+        source_format="pdf",
+        layout_mode="anchored_pdf",
+        extractor="beijing_9a_special_pdf",
+        source_type="beijing_special_pdf",
+        figure_dir_prefix="figures/test_lec12_reg",
+        output_rel="data/slice_additions/test_lec12_reg.json",
+        pdf_options={
+            "zoom": 1.2,
+            "scan_last_pages": 0,
+            "allow_reset_qnums": True,
+            "max_qnum": 120,
+            "stop_section_headers": True,
+            "allow_visual_short_solution": True,
+        },
+    )
+    adapter = uei.PdfExamAdapter(profile)
+    items, manual = adapter.extract_file(str(pdf_path), write_figs=True, fig_base_abs=str(tmp_path))
+    assert len(items) == 2, f"应提取2题，实际 {len(items)}，manual={manual}"
+
+    q6, q7 = items[0], items[1]
+    # 第6题保留第2页上半跨页末步，切掉考点检测二及第3页例1
+    assert "S_PBC" in q6["solution"]
+    assert "考点检测二" not in q6["solution"]
+    assert "考点定位" not in q6["solution"]
+    assert "干扰例题" not in q6["solution"]
+    assert len(q6["solution_figures"]) == 2
+    assert q6["provenance"]["page"] == 1
+    assert len(q6["provenance"]["crop_bounds"]) >= 3
+
+    # 第7题答案仍为 D，解析切掉尾标「解答题」，且题干裁剪下界严格小于【答案】顶边
+    assert q7["answer_final"] == "D"
+    assert q7["gradable"] is True
+    assert "解答题" not in q7["solution"]
+    assert q7["provenance"]["page"] == 3
+    stem_bounds = [b for b in q7["provenance"]["crop_bounds"] if b["role"] == "stem"]
+    sol_bounds = [b for b in q7["provenance"]["crop_bounds"] if b["role"] == "solution"]
+    assert stem_bounds and sol_bounds
+    assert stem_bounds[-1]["y1"] < sol_bounds[0]["y0"]

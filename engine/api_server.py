@@ -315,7 +315,10 @@ def start_session(req: StartSessionRequest = Body(...)):
 
 
 @app.get("/api/session/next")
-def get_next_question(session_id: str = Query(...)):
+def get_next_question(
+    session_id: str = Query(...),
+    closed_book: bool = Query(True, description="闭卷模式：默认不在作答前下发答案、解析与终极解答 H4"),
+):
     data = get_session_data(session_id)
     if not data:
         raise HTTPException(status_code=404, detail="Session not found")
@@ -372,9 +375,44 @@ def get_next_question(session_id: str = Query(...)):
             "skill_name": sk_topic.get("name", sk)
         })
 
+    raw_hints = q.get("hints") or {
+        "H0": "审题指引：明确题目已知与待求解目标。",
+        "H1": "条件挖掘：寻找点坐标与几何线段对应关系。",
+        "H2": "解法指引：代入解析式或建立几何等量关系。",
+        "H3": "运算突破：规范求解方程，排除增根。",
+        "H4": "参考解答：代入条件方程化简得解。"
+    }
+    if closed_book:
+        safe_hints = dict(raw_hints)
+        safe_hints["H4"] = "【闭卷模式已隐藏终极解答，提交作答后解锁完整参考解答】"
+        question_payload = {
+            "id": q.get("id"),
+            "prompt": q.get("prompt"),
+            "difficulty": q.get("difficulty", "standard"),
+            "variation_type": q.get("variation_type", "procedural"),
+            "type": q.get("type", "short"),
+            "skills": q.get("skills", [item["topicId"]]),
+            "model_id": q.get("model_id"),
+            "hints": safe_hints,
+        }
+    else:
+        question_payload = {
+            "id": q.get("id"),
+            "prompt": q.get("prompt"),
+            "answer": q.get("answer"),
+            "explanation": q.get("explanation", ""),
+            "difficulty": q.get("difficulty", "standard"),
+            "variation_type": q.get("variation_type", "procedural"),
+            "type": q.get("type", "short"),
+            "skills": q.get("skills", [item["topicId"]]),
+            "model_id": q.get("model_id"),
+            "hints": raw_hints,
+        }
+
     return {
         "session_id": session_id,
         "is_completed": False,
+        "closed_book": closed_book,
         "progress": {
             "current": len(sess.answers) + 1,
             "total": sess.limit
@@ -385,24 +423,7 @@ def get_next_question(session_id: str = Query(...)):
         "topic_id": item["topicId"],
         "topic_name": topic.get("name", item["topicId"]),
         "topic_domain": topic.get("domain", "数与代数"),
-        "question": {
-            "id": q.get("id"),
-            "prompt": q.get("prompt"),
-            "answer": q.get("answer"),
-            "explanation": q.get("explanation", ""),
-            "difficulty": q.get("difficulty", "standard"),
-            "variation_type": q.get("variation_type", "procedural"),
-            "type": q.get("type", "short"),
-            "skills": q.get("skills", [item["topicId"]]),
-            "model_id": q.get("model_id"),
-            "hints": q.get("hints", {
-                "H0": "审题指引：明确题目已知与待求解目标。",
-                "H1": "条件挖掘：寻找点坐标与几何线段对应关系。",
-                "H2": "解法指引：代入解析式或建立几何等量关系。",
-                "H3": "运算突破：规范求解方程，排除增根。",
-                "H4": "参考解答：代入条件方程化简得解。"
-            })
-        },
+        "question": question_payload,
         "related_skills": related_skills
     }
 
@@ -484,6 +505,9 @@ def submit_answer(req: SubmitAnswerRequest = Body(...)):
         "is_completed": is_completed,
         "current_answers_count": len(updated_sess.answers),
         "total_limit": updated_sess.limit,
+        "correct_answer": q.get("answer") if q else None,
+        "explanation": q.get("explanation", "") if q else "",
+        "solution_hint_h4": (q.get("hints") or {}).get("H4", "") if q else "",
         "skills_posterior": updated_sess.skills_posterior,
         "ancestor_confidence": updated_sess.ancestor_confidence,
         "confidence": confidence,

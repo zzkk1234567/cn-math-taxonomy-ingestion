@@ -64,7 +64,8 @@
           "options_unparsed",
           "duplicate_stem",
           "generic_hints",
-          "model_topic_mismatch_suspect"
+          "model_topic_mismatch_suspect",
+          "annotated_stem_figure"
         ]
       }
     },
@@ -226,8 +227,10 @@
             "candidate_recall",
             "human_confirmed",
             "topic_rule",
-            "evidence_rule"
-          ]
+            "evidence_rule",
+            "unlabeled"
+          ],
+          "description": "模型/顶层标签来源；unlabeled 表示初始入库尚未标注 model_id，不等同于无技能标签（技能来源见 skill_source）"
         },
         "skill_source": {
           "enum": [
@@ -347,6 +350,46 @@
             "visual_transcription_beijing_pilot"
           ],
           "description": "exam_score 的核验方法来源；visual_transcription_beijing_pilot=逐页视觉渐染原卷+人工转录核对（北京2017/2018/2019/2022/2023/2024试点）"
+        },
+        "crop_bounds": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "PDF 切片对应原卷页码（1-based）及纵轴裁切边界记录",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "file",
+              "role",
+              "page",
+              "y0",
+              "y1"
+            ],
+            "properties": {
+              "file": {
+                "type": "string",
+                "minLength": 1
+              },
+              "role": {
+                "enum": [
+                  "stem",
+                  "solution"
+                ]
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "y0": {
+                "type": "number"
+              },
+              "y1": {
+                "type": "number"
+              }
+            }
+          }
         }
       }
     },

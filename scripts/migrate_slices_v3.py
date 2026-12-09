@@ -64,6 +64,7 @@ ISSUE_LIST = [
     "duplicate_stem",              # 归一化题干与其他条目重复
     "generic_hints",               # H0~H4 为多题共用模板，与本题无关
     "model_topic_mismatch_suspect",  # 模型与所属专题明显不符（查表标注副作用）
+    "annotated_stem_figure",         # 题干切图含教师手写笔迹/答案标注，不得进入闭卷学生池
 ]
 # 出现即不得进入练习/判分池的问题（WP10 GATE-13 --strict 使用）
 BLOCKING_ISSUES = {
@@ -290,7 +291,11 @@ def annotate_issues(items, old_items=None):
                 and x["labels"]["model_id"] == "model_linear_function_extremum"
                 and "一次函数" not in (x["provenance"]["topic_name"] or "")):
             issues.add("model_topic_mismatch_suspect")
+        if any(d.get("reason") == "annotated_stem_figure" for d in (x.get("decisions") or [])):
+            issues.add("annotated_stem_figure")
         x["issues"] = [i for i in ISSUE_LIST if i in issues]
+        if "annotated_stem_figure" in issues and "annotated_stem_figure" not in x["issues"]:
+            x["issues"].append("annotated_stem_figure")
         # 初始状态：仍是占位答案 → draft；其余 → usable（之后再重放处置决策）
         x["status"] = "draft" if "placeholder_answer" in issues else "usable"
 
@@ -734,6 +739,8 @@ def apply_decisions(items, old_items=None, exclude=()):
                     raise SystemExit("[决策失败] %s：%s 旧库题干已变化（%s ≠ %s），决策前提失效，请复核"
                                      % (rel, d["id"], have, need_sha))
             x["status"] = d["set_status"]
+            if d.get("reason") == "annotated_stem_figure" and "annotated_stem_figure" not in x["issues"]:
+                x["issues"].append("annotated_stem_figure")
             x["decisions"].append({"wp": wp, "set_status": d["set_status"],
                                    "reason": d["reason"], "file": rel})
             ev = d.get("evidence") or {}
