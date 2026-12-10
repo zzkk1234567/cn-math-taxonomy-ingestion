@@ -40,8 +40,15 @@ import math
 import os
 import random
 import re
+import sqlite3
+import struct
 import sys
 from collections import Counter, defaultdict
+
+try:
+    import numpy as np
+except ImportError:  # pragma: no cover
+    np = None
 
 import migrate_slices_v3 as mig
 
@@ -52,6 +59,9 @@ OUT_PATH = os.path.join(ROOT, *OUT_REL.split("/"))
 IDF_BASELINE_PATH = os.path.join(DATA, "skill_idf_baseline.json")
 LEX_MD = os.path.join(ROOT, "reports", "slice_quality", "wp6b_skill_lexicon.md")
 SAMPLE_MD = os.path.join(ROOT, "reports", "slice_quality", "wp6b_review_sample.md")
+TRIAGE_MD = os.path.join(ROOT, "reports", "slice_quality", "wp6b_triage_review.md")
+TRIAGE_JSON = os.path.join(ROOT, "reports", "slice_quality", "wp6b_triage_summary.json")
+DEFAULT_VECTOR_DB = os.path.join(os.path.dirname(ROOT), "question_vectors.db")
 KEEP_EXTRACTORS = {"targeted_step", "micro_algebra"}      # 人工精选技能，不改，用作召回检验
 SKIP_EXTRACTORS = {"beijing_zhongkao"}                   # 来源不实（draft），不处理
 MAX_LEX, REL_MIN, CHAPTER_BONUS, SOL_W, MAX_TOTAL, TAIL_MIN = 4, 0.35, 1.3, 0.5, 4, 0.5
@@ -350,8 +360,10 @@ def main(argv=None):
     g = ap.add_mutually_exclusive_group()
     g.add_argument("--check", action="store_true")
     g.add_argument("--write", action="store_true")
+    g.add_argument("--triage", action="store_true", help="只读生成置信度门控与三类分流审核清单（不覆写 wp6b_relabel_skills.json）")
     g.add_argument("--freeze-idf", action="store_true", help="将当前活跃池 IDF 冻结写入 data/skill_idf_baseline.json")
     ap.add_argument("--recompute-idf", action="store_true", help="忽略冻结基线，基于当前活跃池重新计算 IDF")
+    ap.add_argument("--vector-db", default=DEFAULT_VECTOR_DB, help="可选：根仓 question_vectors.db 路径，用于语义近邻技能推荐")
     args = ap.parse_args(argv)
 
     with open(os.path.join(DATA, "topics.json"), encoding="utf-8") as f:
@@ -425,7 +437,7 @@ def main(argv=None):
     else:
         idf = {k: math.log((N + 1) / (df[k] + 1)) + 0.2 for k in lex}
 
-    def choose(x):
+    def choose_with_meta(x):
         row = cache[x["id"]]
         st = source_text(x)
         sc = {}
@@ -435,7 +447,7 @@ def main(argv=None):
                 v *= CHAPTER_BONUS
             sc[k] = v
         if not sc:
-            return [], {}
+            return [], {}, {}
         # 阈值以“非情境类”知识点的最高分为准（情境类只在没有其他线索时才参与）
         core = {k: v for k, v in sc.items() if k not in CONTEXT_KP}
         base = core or sc
@@ -444,7 +456,11 @@ def main(argv=None):
         drop = {z for k in ranked for z in SUPPRESS.get(k, [])}
         ranked = [k for k in ranked if k not in drop]
         ranked = [k for i, k in enumerate(ranked) if i < 2 or base[k] >= TAIL_MIN * top][:MAX_LEX]
-        return ranked, {k: round(sc[k], 2) for k in ranked}
+        return ranked, {k: round(sc[k], 2) for k in ranked}, base
+
+    def choose(x):
+        ranked, sc_out, _ = choose_with_meta(x)
+        return ranked, sc_out
 
     suspects = []
 
@@ -471,8 +487,9 @@ def main(argv=None):
         return ks[:MAX_TOTAL - len(mks)] + mks
 
     labels = []
+    conf_by_id = {}
     for x in sorted(targets, key=lambda y: y["id"]):
-        ks, sc = choose(x)
+        ks, sc, base_sc = choose_with_meta(x)
         om = old_model_kp(x, "\n".join(text_parts(x)))
         mks = model_kp(x) or ([om] if om else [])
         if ks:
@@ -485,9 +502,11 @@ def main(argv=None):
             new = merge(plaus, mks)
             if not new:
                 src = "unlabeled"      # 旧技能全部可疑、又无替代：宁空勿错，等人工指定
+        conf = compute_confidence(base_sc, ks, src, new)
+        conf_by_id[x["id"]] = conf
         labels.append({"id": x["id"], "requires_skills_before": list(x["labels"]["skills"]),
                        "set": {"skills": new, "skill_source": src},
-                       "evidence": {"scores": sc, "model_kp": mks}})
+                       "evidence": {"scores": sc, "model_kp": mks, "confidence": conf}})
 
     # 统计/报表口径：最终活跃池。本文件之后还有退役、去重决策；退役判定不依赖技能标签、提示与盲解补丁，
     # 排除本文件及之后的所有下游标签/提示/盲解补丁取最终状态，避免重跑时触发下游前置校验死锁
@@ -529,8 +548,13 @@ def main(argv=None):
     print("[WP6b] 重标注 %d 条（活跃 %d，技能有变 %d）；来源 %s；活跃池每题技能数 %s" % (
         len(labels), len(act_l), changed, dict(srcs), dict(sorted(nsk.items()))))
     print("[WP6b] 人工精选技能召回率 %.0f%%（%d/%d，%d 道）" % (100 * recall, rec_hit, rec_tot, len(gold)))
+    conf_tiers = Counter(conf_by_id[r["id"]]["tier"] for r in act_l)
+    print("[WP6b] 活跃池置信度分档：%s" % dict(sorted(conf_tiers.items())))
+    if args.triage:
+        write_triage_review(act_l, {x["id"]: x for x in items}, tid, conf_by_id, args.vector_db)
+        return 0
     if not args.write:
-        return {"labels": labels, "items": items, "suspects": sorted(set(i for i in suspects if i in final_active)), "final_active": final_active, "cache": cache, "df": df, "tid": tid, "rec": rec_rows, "recall": recall}
+        return {"labels": labels, "items": items, "suspects": sorted(set(i for i in suspects if i in final_active)), "final_active": final_active, "cache": cache, "df": df, "tid": tid, "rec": rec_rows, "recall": recall, "confidence_tiers": dict(conf_tiers)}
 
     tmp = OUT_PATH + ".tmp"
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
@@ -549,6 +573,7 @@ def main(argv=None):
     write_kept_review(act_l, {x["id"]: x for x in items}, tid)
     write_model_suspects(sorted(set(i for i in suspects if i in final_active)), {x["id"]: x for x in items})
     write_sample(act_l, {x["id"]: x for x in items}, tid)
+    write_triage_review(act_l, {x["id"]: x for x in items}, tid, conf_by_id, args.vector_db)
     return 0
 
 
@@ -640,6 +665,281 @@ def write_sample(act_l, by_id, tid, n=60):
     with open(SAMPLE_MD, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(L) + "\n")
     print("[写入] %s" % SAMPLE_MD)
+
+
+def compute_confidence(base_scores, ranked, src, new_skills):
+    """计算单题规则标注置信度与 margin，用于三类标签不足分流门控。"""
+    vals = sorted(base_scores.values(), reverse=True) if base_scores else []
+    top1 = round(float(vals[0]), 3) if vals else 0.0
+    top2 = round(float(vals[1]), 3) if len(vals) >= 2 else 0.0
+    margin = round(top1 - top2, 3) if vals else 0.0
+    margin_ratio = round(margin / top1, 3) if top1 > 0 else 0.0
+    hit_count = len(vals)
+
+    if src == "unlabeled" or not new_skills:
+        tier = "zero"
+    elif src == "kept_lookup":
+        tier = "low"
+    elif top1 < 2.2 or (hit_count >= 3 and margin_ratio < 0.15):
+        tier = "low"
+    elif top1 < 3.5:
+        tier = "medium"
+    else:
+        tier = "high"
+
+    return {
+        "tier": tier,
+        "top1": top1,
+        "top2": top2,
+        "margin": margin,
+        "margin_ratio": margin_ratio,
+        "hit_count": hit_count,
+    }
+
+
+def _load_vector_index(vector_db_path, active_ids):
+    """只读加载 question_vectors.db 向量矩阵，用于待审题的 Top-K 语义近邻技能推荐。"""
+    if not vector_db_path or not os.path.exists(vector_db_path):
+        return {}, [], None, []
+    conn = sqlite3.connect(vector_db_path)
+    try:
+        rows = conn.execute("SELECT item_id, skills, embedding FROM questions WHERE embedding IS NOT NULL").fetchall()
+    finally:
+        conn.close()
+
+    vec_by_id = {}
+    ref_ids = []
+    ref_vecs = []
+    ref_skills = []
+    for iid, sk_raw, blob in rows:
+        if not blob or len(blob) % 4 != 0:
+            continue
+        dim = len(blob) // 4
+        if np is not None:
+            v = np.frombuffer(blob, dtype=np.float32).astype(np.float32, copy=True)
+            norm = float(np.linalg.norm(v))
+            if norm > 1e-8:
+                v = v / norm
+        else:
+            v = list(struct.unpack("<%df" % dim, blob))
+            norm = math.sqrt(sum(c * c for c in v))
+            if norm > 1e-8:
+                v = [c / norm for c in v]
+        vec_by_id[iid] = v
+        try:
+            sks = json.loads(sk_raw) if sk_raw else []
+        except Exception:
+            sks = []
+        sks = [s for s in sks if isinstance(s, str) and s.startswith("cnm_")]
+        if sks and (not active_ids or iid in active_ids):
+            ref_ids.append(iid)
+            ref_vecs.append(v)
+            ref_skills.append(sks)
+
+    ref_mat = np.vstack(ref_vecs) if (np is not None and ref_vecs) else ref_vecs
+    return vec_by_id, ref_ids, ref_mat, ref_skills
+
+
+def _recommend_skills_for_item(iid, vec_by_id, ref_ids, ref_mat, ref_skills, tid, top_k=5):
+    qvec = vec_by_id.get(iid)
+    if qvec is None or not ref_ids:
+        return 0.0, [], 0
+    if np is not None:
+        sims = ref_mat.dot(qvec)
+        order = np.argsort(-sims)[: top_k + 3]
+        neighbors = []
+        for idx in order:
+            rid = ref_ids[int(idx)]
+            if rid == iid:
+                continue
+            neighbors.append((float(sims[int(idx)]), ref_skills[int(idx)]))
+            if len(neighbors) >= top_k:
+                break
+    else:
+        scored = []
+        for rid, rv, rsk in zip(ref_ids, ref_mat, ref_skills):
+            if rid == iid:
+                continue
+            sim = sum(a * b for a, b in zip(qvec, rv))
+            scored.append((sim, rsk))
+        scored.sort(key=lambda t: -t[0])
+        neighbors = scored[:top_k]
+
+    if not neighbors:
+        return 0.0, [], 0
+
+    best_sim = round(max(0.0, neighbors[0][0]), 4)
+    sk_votes = defaultdict(float)
+    chapters = set()
+    for sim, sks in neighbors:
+        w = max(0.0, sim)
+        if w <= 0:
+            continue
+        for s in sks:
+            sk_votes[s] += w
+            ch = (tid.get(s) or {}).get("chapter") or ""
+            if ch:
+                chapters.add(ch.split(" ")[0] + " " + (ch.split(" ")[1] if len(ch.split(" ")) > 1 else ""))
+    top_recs = [
+        {"skill": s, "name": (tid.get(s) or {}).get("name", ""), "score": round(v, 3)}
+        for s, v in sorted(sk_votes.items(), key=lambda kv: (-kv[1], kv[0]))[:3]
+    ]
+    return best_sim, top_recs, len(chapters)
+
+
+def write_triage_review(act_l, by_id, tid, conf_by_id, vector_db_path=DEFAULT_VECTOR_DB):
+    """输出置信度门控与三类标签不足分流清单（表述漂移 / 组合新颖性 / 真正新类或纯图缺字）。
+    若最终 sliced_questions_v3.json 中该题已由 wp6d/e/f 人工精修（skill_source == 'curated' 且 skills 非空），
+    则视为已消项，单独计入 curated_resolved_count，不再重复进入待审噪声队列。
+    """
+    active_ids = {r["id"] for r in act_l}
+    vec_by_id, ref_ids, ref_mat, ref_skills = _load_vector_index(vector_db_path, active_ids)
+    vector_enabled = bool(ref_ids)
+
+    v3_curated_ids = set()
+    v3_path = os.path.join(DATA, "sliced_questions_v3.json")
+    if os.path.exists(v3_path):
+        try:
+            with open(v3_path, encoding="utf-8") as fh:
+                v3_doc = json.load(fh)
+            for item in v3_doc.get("items", []):
+                lbl = item.get("labels") or {}
+                if lbl.get("skill_source") == "curated" and lbl.get("skills"):
+                    v3_curated_ids.add(item["id"])
+        except Exception:
+            v3_curated_ids = set()
+
+    conf_tiers = Counter(conf_by_id[r["id"]]["tier"] for r in act_l)
+    src_counts = Counter(r["set"]["skill_source"] for r in act_l)
+
+    raw_candidates = [
+        r for r in act_l
+        if conf_by_id[r["id"]]["tier"] in ("zero", "low")
+        or r["set"]["skill_source"] in ("unlabeled", "kept_lookup")
+    ]
+    curated_resolved_count = sum(1 for r in raw_candidates if r["id"] in v3_curated_ids)
+    candidates = [r for r in raw_candidates if r["id"] not in v3_curated_ids]
+    tier_order = {"zero": 0, "low": 1, "medium": 2, "high": 3}
+    candidates.sort(key=lambda r: (tier_order.get(conf_by_id[r["id"]]["tier"], 9), r["id"]))
+
+    triage_items = []
+    triage_counts = Counter()
+    for r in candidates:
+        iid = r["id"]
+        x = by_id[iid]
+        conf = conf_by_id[iid]
+        raw_text = IMG.sub("", (x.get("prompt") or "") + " " + (x.get("solution") or "")).strip()
+        readable_len = len(re.sub(r"\s+", "", raw_text))
+        head = IMG.sub("[图]", x.get("prompt") or "")[:64].replace("\n", " ").replace("|", "\\|")
+
+        best_sim, top_recs, chap_span = _recommend_skills_for_item(
+            iid, vec_by_id, ref_ids, ref_mat, ref_skills, tid, top_k=5
+        )
+
+        if readable_len < 15:
+            bucket = "3a_visual_only"
+            action = "纯图/缺文字切片：需结合原题高清切图人工补标（不扩 taxonomy）"
+        elif vector_enabled and best_sim >= 0.72:
+            bucket = "1_concept_drift"
+            action = "表述漂移：优先扩充 wp6b LEX 同义词表正则（不扩 taxonomy）"
+        elif vector_enabled and best_sim >= 0.45:
+            bucket = "2_compositional_novelty"
+            action = "组合新颖性：采纳语义近邻候选人工核验（不扩 taxonomy）"
+        else:
+            bucket = "3b_novel_candidate"
+            action = "低相似度/疑似新题型：纳入季度 taxonomy 评审候选池"
+
+        triage_counts[bucket] += 1
+        triage_items.append({
+            "id": iid,
+            "skill_source": r["set"]["skill_source"],
+            "current_skills": r["set"]["skills"],
+            "confidence": conf,
+            "readable_len": readable_len,
+            "vector_best_sim": best_sim,
+            "neighbor_chapter_span": chap_span,
+            "semantic_recommendations": top_recs,
+            "triage_bucket": bucket,
+            "recommended_action": action,
+            "prompt_head": head,
+        })
+
+    summary = {
+        "total_active": len(act_l),
+        "vector_index_enabled": vector_enabled,
+        "vector_reference_count": len(ref_ids),
+        "curated_resolved_count": curated_resolved_count,
+        "skill_source_counts": dict(sorted(src_counts.items())),
+        "confidence_tiers": dict(sorted(conf_tiers.items())),
+        "triage_total": len(triage_items),
+        "triage_counts": dict(sorted(triage_counts.items())),
+        "items": triage_items,
+    }
+
+    os.makedirs(os.path.dirname(TRIAGE_MD), exist_ok=True)
+    with open(TRIAGE_JSON, "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(summary, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+
+    nm = lambda ks: "、".join("%s %s" % (k, (tid.get(k) or {}).get("name", "")) for k in ks) or "（空）"
+    rec_fmt = lambda recs: "；".join("`%s` %s (%.2f)" % (rc["skill"], rc["name"], rc["score"]) for rc in recs) or "（无近邻推荐）"
+
+    bucket_titles = [
+        ("1_concept_drift", "一、表述漂移候选（Concept Drift · 建议扩充 LEX 同义词表，不新增标签）"),
+        ("2_compositional_novelty", "二、组合新颖性候选（Compositional Novelty · 建议按语义近邻复核，不新增标签）"),
+        ("3a_visual_only", "三（A）、纯图/缺字切片（Visual-Only Gap · 需看原图人工补标，不新增标签）"),
+        ("3b_novel_candidate", "三（B）、低相似度/疑似新类别候选（Novel Class Candidate · 纳入季度 taxonomy 评审）"),
+    ]
+
+    L = [
+        "# WP6b 标注置信度门控与三类标签不足分流审核清单",
+        "",
+        "> **统计口径**：活跃池共 **%d** 道题；向量语义协同状态：**%s**（参考库 %d 题）。" % (
+            len(act_l), "已启用（基于 question_vectors.db 余弦近邻）" if vector_enabled else "未启用（降级纯规则模式）", len(ref_ids)
+        ),
+        "> **置信度分档**：`high`=%d ｜ `medium`=%d ｜ `low`=%d ｜ `zero`=%d（其中 `unlabeled`=%d，`kept_lookup`=%d；已由 `curated` 精修消项 **%d** 题）。" % (
+            conf_tiers.get("high", 0), conf_tiers.get("medium", 0), conf_tiers.get("low", 0), conf_tiers.get("zero", 0),
+            src_counts.get("unlabeled", 0), src_counts.get("kept_lookup", 0), curated_resolved_count,
+        ),
+        "",
+        "## 分流总览（共 %d 道待审题）" % len(triage_items),
+        "",
+        "| 分流类别 | 题数 | 治理动作 |",
+        "|:---|:---:|:---|",
+        "| `1_concept_drift`（表述漂移） | %d | 扩充 `wp6b` 规则词表同义表述，不增新标签 |" % triage_counts.get("1_concept_drift", 0),
+        "| `2_compositional_novelty`（组合新颖性） | %d | 借助语义近邻推荐复核补标，不增新标签 |" % triage_counts.get("2_compositional_novelty", 0),
+        "| `3a_visual_only`（纯图/缺字切片） | %d | 对照高清切图补标或补 OCR，不增新标签 |" % triage_counts.get("3a_visual_only", 0),
+        "| `3b_novel_candidate`（疑似新类别） | %d | 进入季度 taxonomy 扩展评审池 |" % triage_counts.get("3b_novel_candidate", 0),
+        "",
+    ]
+
+    for bkey, btitle in bucket_titles:
+        sub = [it for it in triage_items if it["triage_bucket"] == bkey]
+        L += ["## %s（%d 道）" % (btitle, len(sub)), ""]
+        if not sub:
+            L += ["本类别当前为 0 道。", ""]
+            continue
+        L += [
+            "| # | 题目 ID | 来源/置信度 | top1 / margin | 当前技能 | 近邻最高相似度 | Top-3 语义近邻推荐技能 | 题干摘要 |",
+            "|:---:|:---|:---:|:---:|:---|:---:|:---|:---|",
+        ]
+        for idx, it in enumerate(sub[:120], 1):
+            c = it["confidence"]
+            L.append(
+                "| %d | `%s` | `%s` / `%s` | %.2f / %.2f | %s | %.3f | %s | %s |" % (
+                    idx, it["id"], it["skill_source"], c["tier"], c["top1"], c["margin"],
+                    nm(it["current_skills"]), it["vector_best_sim"],
+                    rec_fmt(it["semantic_recommendations"]), it["prompt_head"],
+                )
+            )
+        if len(sub) > 120:
+            L += ["", "*（本类共 %d 道，完整清单见同目录 `wp6b_triage_summary.json`）*" % len(sub)]
+        L.append("")
+
+    with open(TRIAGE_MD, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(L) + "\n")
+    print("[写入] %s" % TRIAGE_MD)
+    print("[写入] %s" % TRIAGE_JSON)
 
 
 if __name__ == "__main__":

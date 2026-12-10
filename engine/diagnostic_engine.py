@@ -496,7 +496,43 @@ class TrioTrackScheduler:
     def __init__(self, engine: "DiagnosticEngine"):
         self.engine = engine
 
-    def get_track_candidates(self, session: Session) -> Dict[str, List[str]]:
+    # 正交元数据权重乘数表（来自 data/topic_exam_meta.json）
+    FREQ_MULT = {"high": 1.35, "medium": 1.15, "low": 1.00, "unobserved": 0.95}
+    WEIGHT_MULT = {"high": 1.25, "medium": 1.10, "low": 1.00, "unobserved": 0.95}
+    COV_MULT = {"solid": 1.15, "sparse": 1.00, "zero": 0.80}
+
+    def exam_meta_priority_score(self, topic_id: str) -> float:
+        """基于北京考频、分值权重与题库弹药健康度计算综合调度优先权重；无元数据时恒为 1.0。"""
+        meta = (getattr(self.engine, "topic_exam_meta", None) or {}).get(topic_id)
+        if not meta:
+            return 1.0
+        ft = (meta.get("beijing_exam_frequency") or {}).get("freq_tier", "unobserved")
+        wt = (meta.get("score_weight_proxy") or {}).get("weight_tier", "unobserved")
+        ct = (meta.get("coverage_health") or {}).get("tier", "sparse")
+        return round(
+            self.FREQ_MULT.get(ft, 1.0)
+            * self.WEIGHT_MULT.get(wt, 1.0)
+            * self.COV_MULT.get(ct, 1.0),
+            4,
+        )
+
+    def get_exam_meta_badge(self, topic_id: str) -> Optional[Dict[str, Any]]:
+        """返回该技能的结构化考频/权重/题库弹药徽章字典；无元数据时返回 None。"""
+        meta = (getattr(self.engine, "topic_exam_meta", None) or {}).get(topic_id)
+        if not meta:
+            return None
+        freq = meta.get("beijing_exam_frequency") or {}
+        weight = meta.get("score_weight_proxy") or {}
+        cov = meta.get("coverage_health") or {}
+        return {
+            "freq_tier": freq.get("freq_tier", "unobserved"),
+            "weight_tier": weight.get("weight_tier", "unobserved"),
+            "coverage_tier": cov.get("tier", "zero"),
+            "active_count": int(cov.get("active_count", 0)),
+            "priority_weight": self.exam_meta_priority_score(topic_id),
+        }
+
+    def get_track_candidates(self, session: Session, use_exam_meta: bool = True) -> Dict[str, List[str]]:
         """提取三条轨道的候选知识点/技能集合"""
         order = session.order
         st = lambda tid: self.engine.status_of(session, tid)
@@ -521,11 +557,14 @@ class TrioTrackScheduler:
                     weak_cands.append(pid)
 
         # 针对薄弱微技能，若存在高信心错误（顽固错误图式），优先置顶排程 (2.0x 调度权重)
+        # 若引擎加载了 topic_exam_meta 且启用加权，则以「北京考频 × 分值权重 × 弹药健康度」作为次级排序键
+        has_meta = bool(use_exam_meta and getattr(self.engine, "topic_exam_meta", None))
         unique_weak = list(dict.fromkeys(weak_cands))
         unique_weak.sort(
             key=lambda tid: (
                 -session.skill_weight_multipliers.get(tid, 1.0),
-                0 if any(hce.get("topic_id") == tid or hce.get("first_error_skill") == tid for hce in session.high_confidence_errors) else 1
+                0 if any(hce.get("topic_id") == tid or hce.get("first_error_skill") == tid for hce in session.high_confidence_errors) else 1,
+                -self.exam_meta_priority_score(tid) if has_meta else 0.0,
             )
         )
 
@@ -535,6 +574,8 @@ class TrioTrackScheduler:
             if tid not in session.attempts and st(tid) in ("unknown", "tentative")
             and self.engine.is_testable(tid)
         ]
+        if has_meta and len(unseen_cands) > 1:
+            unseen_cands.sort(key=lambda tid: -self.exam_meta_priority_score(tid))
 
         # Track 3: Maintenance (处于 tentative 置信度累积待锁定、或早期 mastered 需防遗忘/交错验证)
         maint_cands = []
@@ -550,7 +591,7 @@ class TrioTrackScheduler:
                     maint_cands.append(tid)
 
         return {
-            "weak": list(dict.fromkeys(weak_cands)),
+            "weak": unique_weak,
             "unseen": list(dict.fromkeys(unseen_cands)),
             "maintenance": list(dict.fromkeys(maint_cands))
         }
@@ -624,12 +665,16 @@ class TrioTrackScheduler:
         if not q:
             return None
 
-        return {
+        res = {
             "topicId": chosen_tid,
             "question": q,
             "attempt": attempt,
             "track": chosen_track or "unseen"
         }
+        badge = self.get_exam_meta_badge(chosen_tid)
+        if badge is not None:
+            res["exam_meta_badge"] = badge
+        return res
 
 
 class DiagnosticEngine:
@@ -641,7 +686,8 @@ class DiagnosticEngine:
         dependencies: List[Dict[str, Any]],
         questions: Optional[List[Dict[str, Any]]] = None,
         legacy_ancestor_inference: bool = True,
-        models: Optional[List[Dict[str, Any]]] = None
+        models: Optional[List[Dict[str, Any]]] = None,
+        topic_exam_meta: Optional[Dict[str, Any]] = None,
     ):
         self.topics = topics
         self.dependencies = dependencies
@@ -649,6 +695,7 @@ class DiagnosticEngine:
         self.index: Dict[str, int] = {t["id"]: i for i, t in enumerate(topics)}
         self.legacy_ancestor_inference = legacy_ancestor_inference
         self.models = models or []
+        self.topic_exam_meta: Dict[str, Dict[str, Any]] = topic_exam_meta or {}
 
         self.graph = nx.DiGraph()
         self.prereqs: Dict[str, List[Dict[str, Any]]] = {t["id"]: [] for t in topics}
@@ -781,7 +828,20 @@ class DiagnosticEngine:
             with open(models_file, "r", encoding="utf-8") as f:
                 m_doc = json.load(f)
                 models = m_doc.get("models")
-        inst = cls(topics, deps, questions, legacy_ancestor_inference=legacy_ancestor_inference, models=models)
+        topic_exam_meta = None
+        exam_meta_file = os.path.join(data_dir, "topic_exam_meta.json")
+        if os.path.exists(exam_meta_file):
+            with open(exam_meta_file, "r", encoding="utf-8") as f:
+                em_doc = json.load(f)
+                topic_exam_meta = em_doc.get("items") or {}
+        inst = cls(
+            topics,
+            deps,
+            questions,
+            legacy_ancestor_inference=legacy_ancestor_inference,
+            models=models,
+            topic_exam_meta=topic_exam_meta,
+        )
         inst.all_active_slices = all_active_slices
         return inst
 
@@ -1433,14 +1493,16 @@ class HybridDiagnosticEngine(DiagnosticEngine):
         dependencies: List[Dict[str, Any]],
         questions: Optional[List[Dict[str, Any]]] = None,
         legacy_ancestor_inference: bool = False,
-        models: Optional[List[Dict[str, Any]]] = None
+        models: Optional[List[Dict[str, Any]]] = None,
+        topic_exam_meta: Optional[Dict[str, Any]] = None,
     ):
         super().__init__(
             topics=topics,
             dependencies=dependencies,
             questions=questions,
             legacy_ancestor_inference=legacy_ancestor_inference,
-            models=models
+            models=models,
+            topic_exam_meta=topic_exam_meta,
         )
 
 

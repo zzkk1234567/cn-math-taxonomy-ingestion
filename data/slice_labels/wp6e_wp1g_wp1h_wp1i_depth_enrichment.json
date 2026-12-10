@@ -3,8 +3,8 @@
  "title": "WP1g/WP1h/WP1i 全量空技能清零与高频几何压轴规范模型补标（零PII声明式精修）",
  "generated_by": "curated_visual_and_structural_review",
  "summary": {
-  "total_entries": 83,
-  "skills_filled": 31,
+  "total_entries": 84,
+  "skills_filled": 32,
   "models_filled": 58
  },
  "labels": [
@@ -1029,6 +1029,23 @@
     "reason": "审图确认：点 A(a,b) 与 B(-b,a) 分别在双曲线 y=m/x 与 y=n/x 上求 m+n（反比例函数图象与性质）"
    },
    "requires_skills_before": []
+  },
+  {
+   "id": "sliced_wp1g_beijing_9a_final_exams_41ad07ec_q16",
+   "set": {
+    "skills": [
+     "cnm_244",
+     "cnm_245",
+     "cnm_256"
+    ],
+    "skill_source": "curated"
+   },
+   "evidence": {
+    "reason": "2023-2024北京西城九上期末Q16：三角尺沿直尺无滑动连续滚动，考查图形旋转中心/旋转角性质与顶点弧长路径计算（cnm_244/245/256）"
+   },
+   "requires_skills_before": [
+    "cnm_244"
+   ]
   }
  ]
 }
